@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:2835a670",
+  "sha256": "c67f0d1743a8adb63107a78abde93d0da4c23a0bcfbf49520a7904b3e60b81b2",
+  "en": "I'm telling you, we've gotta go after Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835a810",
+  "sha256": "ebfdda1d40e8a07dad7ed1e6f1e62ace78df21837abec075454ecfda666e0d07",
+  "en": "A ballute, a shuttle, anything! Haven't you got something we can use?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835aa10",
+  "sha256": "ae3a140d4125bdf758b390e75df4f95c82e8d707cd87549b07ff3fb6ed40ac4d",
+  "en": "We're working on it. Wait just a little longer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835ab40",
+  "sha256": "ad5cff0e4ba3bad4ed7473a32bc02351977cdf24db0cc0c359d8f9557bd5e1e9",
+  "en": "How long's a little longer?! Hey, hello?! Hellooo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835ad80",
+  "sha256": "6c21ab38b3d7407f9acb3abea1dd2363577dada85c97f8f931148776496bd19d",
+  "en": "Easy, Hyoma. Pestering them won't speed things up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835af70",
+  "sha256": "71997e784341a0d9090c20cfa3929778f518cfe0c3656773a6fcd559e9e892f6",
+  "en": "The Macross and the Unified Forces have their hands full with rescue work and negotiations with the giants.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835b1d0",
+  "sha256": "e4819f4f3e133b8a06535c943a4b3089a20f872bc594a861e32ccb5164f980d5",
+  "en": "They're arranging our descent. Let's get ourselves ready in the meantime. You've got Ayato's position, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835b500",
+  "sha256": "b21ca266fd51d74523989bd3350b66aabb7e08adbba1616898973206c4c28974",
+  "en": "Yes, we've still got him on radar for now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835b660",
+  "sha256": "b2c5b916cb21b7c46f2a04e655d52705266ac383efa8ef2d48a1ebe9a0a7871f",
+  "en": "But the way he looked… that incredible power… What the hell happened to Ayato and the RahXephon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835b940",
+  "sha256": "b9c95f4ee5eff0f07f6a0b06a746158ee187c8dbdb7ebbc54ef9b649b1d21d67",
+  "en": "I can't even begin to guess…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835b9e0",
+  "sha256": "8c70885538a64f3fcfe687d09089c3122ce20e81a73692323f8c9f91aebb25d9",
+  "en": "Maybe the scientists on Karun Mutiara Island have found something…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835bc60",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835bc90",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835bd00",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835bd40",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835bd80",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2835bdb0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

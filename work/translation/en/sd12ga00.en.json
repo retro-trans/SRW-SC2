@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:024230e0",
+  "sha256": "70a6a95f5eb85b51fd1018792129cb02f1155946e265ef04fbe9ea2faa9c9617",
+  "en": "A transmission from the enemy? Put it on speaker.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423240",
+  "sha256": "2a8b782293eea81fcd2b50efdd9c95e53bae50e0fc3cee18618666fc5046f05a",
+  "en": "Attention, AEUG and all those associated with it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423400",
+  "sha256": "1d9c36912f9ed9e5a474bc776b225b465e972350e6f244d26cad201f69b9897f",
+  "en": "This is Captain Ben Wooder, executive officer of the Sudori.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423590",
+  "sha256": "04cf18758e8e6c40930581ee8d761acf10518998c376bdd5148ee53f5a3bdf4f",
+  "en": "Unless you surrender the Audhumla immediately, we will begin indiscriminate attacks on New Hong Kong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423860",
+  "sha256": "457a1e145b7d59d76ab9b3d514b1acf7fd9ec54d2a5bff212cc7c40561205493",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024238d0",
+  "sha256": "09c5aa6a486faf7d089871f2bf1139ad231b8fc18c04df179681b4ac07b9f3d5",
+  "en": "Holding the city hostage to force our surrender…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024239f0",
+  "sha256": "3f174795fd9f48934c4957b46046f0bab480e0f9c4e810c0de633a766051c9d1",
+  "en": "Those bastards!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423aa0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423ae0",
+  "sha256": "53f3c9b981c14a2de25ea1df1207b2a807f0200f0fff4563018657e3b8e84736",
+  "en": "Wooder",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423b30",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02423b80",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

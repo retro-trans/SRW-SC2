@@ -1,0 +1,212 @@
+[
+ {
+  "id": "03:134f5d80",
+  "sha256": "980f22f2bd818bda756621452af4085766a78aa5c80ef04009a9570cac720359",
+  "en": "What on earth is going on?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f5ea0",
+  "sha256": "5b8bb8565aaa02870d46dfee6c74c7d55b1b38af0b99705cb214b6479c0c7921",
+  "en": "I don't know…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f5f30",
+  "sha256": "beff74ca56a2be47fd86e5c40df57ef0cb608951e126b6bc52a57aa4bd3ca17a",
+  "en": "Every radio frequency is jammed with traffic. Apparently swarms of small, humanoid flying machines have appeared all over the world…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f61f0",
+  "sha256": "7de81dbf0b3aecad4372794b98075f98100770a205460ef44408190610c0552f",
+  "en": "Could it be the MU?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f62b0",
+  "sha256": "2ca49f0fa10380de217b7f941f714208dfeb3818689cfe93676c0e722ac3565f",
+  "en": "Details are sketchy, but it doesn't sound like them. They're supposed to look like insects.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f64f0",
+  "sha256": "8afaf57f05bbf95dddd31830d3961b99fd621e6a35405ced8b620ae2c21ba432",
+  "en": "Insects…? Hey, Ryo. Do you think…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f6660",
+  "sha256": "df22f7e44b27dd1ac92f345111581d27b1819f7835a9f15189b875666e22768b",
+  "en": "Yeah… I was just thinking the same thing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f6770",
+  "sha256": "1bff2138f86e88612799aca4d2be638712b5ad0a4fd233ff2c8af736befd8d6d",
+  "en": "What's showing up all over the world right now is a whole army of Aura Battlers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f6930",
+  "sha256": "1c8a057668cc1841aef47e88695cd5cced7b51d75450b18dd4078ca6510e64c0",
+  "en": "Aura… Battlers? What are those?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f6a40",
+  "sha256": "c714f992e1c3a9146747e0901f5b7359fa81624a8b6fd244c1cef32325074df8",
+  "en": "That's a long story.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f6b20",
+  "sha256": "6b30cdb85007093d1186981f32d834e6507c5b64d06918df0cf470267b96a3de",
+  "en": "For now, just think of them as weapons from another world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f6ce0",
+  "sha256": "42390d6f62813dc3894d55119512b095d4ad035586c4343319fce4f002cbf71c",
+  "en": "Another world…? You mean we've got another power like the MU on our hands?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f6ee0",
+  "sha256": "39e62898146f7ca812b3dfb9e790657b55f837ee4c45e3cd345c6d723057054d",
+  "en": "Hmm, I don't know about that. From talking to them, they seemed like ordinary people, just like us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7150",
+  "sha256": "bb2c74b8d14b4291624eb8755a06970169f6268acdfc4b529912f5cd0517f41d",
+  "en": "But why are there Aura Battlers here? Have they launched an invasion of Upper Earth?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7390",
+  "sha256": "bf235ec44bdfbec74f8e586eec30cfe9e3ee612b1d7cb1302ef29e9c528fab5f",
+  "en": "No, I think it's something else.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f74b0",
+  "sha256": "b747d2908df84859527465d58bf7bcb76229e2019104df1c0a35beb8faf507a8",
+  "en": "You know, Tetsuya. That woman, the leader of the Ferarios or whatever…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f76b0",
+  "sha256": "3bcea3c4957d92891eee32d5f4e9b9c6cde4edb47e186cdcf0681e6740cd5ba2",
+  "en": "Jacoba Aon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7770",
+  "sha256": "bf39a85cc63c766fbcddd0bbc6116d8b052cae03ca3a3feee55d476ea39d54da",
+  "en": "Of course! That girl Mao might've heard her voice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f79a0",
+  "sha256": "21999d57c25af3ebe1abfd12a4cae8852f89df09f21d391d887d560aa835a880",
+  "en": "Did Show fail to keep his promise to Jacoba?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7b40",
+  "sha256": "ee6db91888fff638700a6272aede906cc0eb0a32de1718c9dd51d4e36eb7198b",
+  "en": "I think it's time you filled the rest of us in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7d60",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7db0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7e00",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7e40",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7ec0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7ef0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7f20",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7f50",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7f70",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:134f7fa0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

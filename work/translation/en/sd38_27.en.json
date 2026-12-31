@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:2b640f10",
+  "sha256": "a7009dfe366d4f5316c50cd8a7f89b8d1c667592a908e70ff06251fc6c0829b8",
+  "en": "Shin! Sis! Hurry, hurry! It's starting!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b6410a0",
+  "sha256": "a589a6aafbe64b58e900bf043254f4ceb6a0d3e0645a3a5ea60bbc309f135c18",
+  "en": "Sorry, we're coming!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b641120",
+  "sha256": "a68d9f3ae74bc3c3dae9bc6a6c0930057f9553b6b6b360d4df13c82b88aa4211",
+  "en": "What were you two doing out here alone in the dark, anyway?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b6412b0",
+  "sha256": "3c816c30b95c364c76ae4959869b1e6cc8f9255741a00285050e9f00847e8e4d",
+  "en": "Oh, don't tell me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b641350",
+  "sha256": "73db92c59d2e6110ced2135895395fde077db468deaf47c754758abcd2e69544",
+  "en": "D-Don't get the wrong idea! We were just looking at the stars!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b6414c0",
+  "sha256": "57655f4ad22a9f13356b265d8b1c6e4cde638e00d087af51b39e8cce4c47982f",
+  "en": "Stars? You can do that anytime.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b641600",
+  "sha256": "5ac67a34ec7aa16c9a4c5f0fdb895bb213e96170901fe55d2358ae6e12e666fc",
+  "en": "We were thinking about Show and Marvel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b641760",
+  "sha256": "e3936c8511a5cf43380bc73aeb83d52f72080f686cf7ca295c425bc15f96c519",
+  "en": "They say there are no stars in Byston Well. Instead, you can see the lights of deep-sea fish in the sky.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b641a10",
+  "sha256": "e5741a499b653caffa851545558c31f82b5435f56616def3f980e1d1698024c2",
+  "en": "Huh… I wonder if it's like what I see when I go diving.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b641c10",
+  "sha256": "9fa884b0c9d794358f39a90d6d175261b1524c0a930efbeffe0c9ac42d17843d",
+  "en": "Could be. They say it's a world between the sea and the land.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b641e20",
+  "sha256": "16a2d430fbd142a803b7ca91e91c2217ab76743820fa9e1a1bdbd87652e400e0",
+  "en": "Maybe it's just beyond the seabed where you dive, Mao.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642000",
+  "sha256": "3b1595bdff2098bb351c684012c8f96328f2fe02d8174d6fbe6a16f13b5bc6a9",
+  "en": "I wonder if they made it home safely…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b6420f0",
+  "sha256": "274cee6e0169223ddf52f38c245ce5515bf24060775d9df8117165fba19b53f9",
+  "en": "They're okay. I'm sure they made it back to their world. I can feel it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642320",
+  "sha256": "0ea4d693c4c81400cce7d8c1661e9524b9288084aee834e094ef93fed2811edd",
+  "en": "If you say so, Mao… Your powers as a priestess are even stronger than mine now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642560",
+  "sha256": "1950ed6b1133735f78ce3bfce23386aceb38ce4fe8eca2c3dde5da3f1225c7ce",
+  "en": "Never mind that, it's starting! Come on in! This is the only TV on the island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642850",
+  "sha256": "aca77780d430a11051fa3ff7ee32c5fde044ddba8dceaea7aa75f322b904a945",
+  "en": "You okay with this, Sara? I thought you hated TV…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642990",
+  "sha256": "e44e9325a0e49decba0d58c8cd699be1ff2bcd0d700b432036622ede47b74394",
+  "en": "Mao's the priestess now. She lives in harmony with both nature and civilization…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642c00",
+  "sha256": "aac0123b60bec44c3c76ee2f9e22872bac83aa80020fd21dea500b58485a1de8",
+  "en": "I'm sure… I'm sure this is how it should be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642d10",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642d40",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b642d90",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:0296cc20",
+  "sha256": "be230c0315f4d83c3367f490751f851dee41a056b4bd74ddff4a971e9f04acb3",
+  "en": "What the hell is THAT?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296ccd0",
+  "sha256": "65b5597f95e183c43a3299d1053317b0009fe74ebf256b245364b6744782fefb",
+  "en": "That's where the voice came from…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296cd70",
+  "sha256": "a3fd371c7e717ceef8daba76389c3dee64b6fa9e47641e601033e2007a0b2791",
+  "en": "The jamming's so strong…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296ce20",
+  "sha256": "6455d8d2429f75576233c641fd730b60ac6d880c81d783b3f6763a820a7415b7",
+  "en": "So that thing's been causing all the interference!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296cf40",
+  "sha256": "5cfc4996669e2c0e9fd7a450e66acadfae5d8654ea1f381f95c0158e524f4db2",
+  "en": "What the…?! It's like the Mimetic Beasts are protecting it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296d0b0",
+  "sha256": "40b4ebbb0868d9f10abb5bf28a6268ac86957f128c3f1c1b71cfd163bc5f85e4",
+  "en": "I told you they were acting funny! You're the idiot, Goh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296d2d0",
+  "sha256": "99a7bc537299a1b89ce5b162a72f68685397ac1c9642c4015b1a5fdf2ba5e0c8",
+  "en": "Is it using those radio waves to control the other Mimetic Beasts?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296d480",
+  "sha256": "b9f78a1f599e4c3753fb39f21a730967f38e91e08afbf5e8547570bc1912a999",
+  "en": "It went underground?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296d520",
+  "sha256": "b274c4a4bab9e6c4626538a2f935d443df3418eba0159efd73c63c0a2fee92af",
+  "en": "Damn it! How can there be so many Mimetic Beasts on such a tiny island?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296d6f0",
+  "sha256": "b635d906a21d3ce12f19ee4abdfe4f5ccd1deb741343b9a300089dffe48bdd2c",
+  "en": "They're not the source of the signal! There's something else here…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296d8a0",
+  "sha256": "f380c1a46e7f81fb41c62b0873f7451b86c2788c0160be313846371a845569cb",
+  "en": "And something's different this time… It's like the Mimetic Beasts are working together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296dad0",
+  "sha256": "2dec7283593eff30afc1c866a4c0e3fd00faad870e0fc38bc11e9a13948682bb",
+  "en": "Don't be stupid! Mimetic Beasts aren't smart enough to…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296dc20",
+  "sha256": "d4a1c3c316ba2d5722c66bc77bdccc96bb432335df0235aae18c156d01a006f7",
+  "en": "Who are you calling stupid?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296dd00",
+  "sha256": "bf926c85a1b5ebc59cb04884e372c77e1c4cbc714a09d8e8cd0b577cf8223f98",
+  "en": "Well, we're not getting anywhere till we clean these things up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296dea0",
+  "sha256": "eb28e2774060be3cb901863f9c89e2e5382589905fb3e5bc186b6bb76db87f4a",
+  "en": "Let's go, everyone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296df50",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296df80",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296dfb0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0296dfe0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

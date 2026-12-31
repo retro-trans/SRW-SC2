@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:14588660",
+  "sha256": "7a19bce95df440bd1df6f9da5e14aebc1ffec544b43469f4793766f07d5df4c9",
+  "en": "No… The city…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14588700",
+  "sha256": "0fa62438e53b33ae6eb559482ce4b47d94d82c8992a0629c63609b944f886b2f",
+  "en": "It was our… our mistake…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:145887d0",
+  "sha256": "b89415739bd28a38a0cb8d8d8bccad6ab60e62f0a387470994cac66bb8720e15",
+  "en": "We couldn't save Masato's father. And now we've lost an entire city.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14588a20",
+  "sha256": "69f5eaf2ecaba118b11e2dc0ceb55f9e89759fc99139bc44009d1ced474dca4f",
+  "en": "Everyone who lived there… They're all gone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14588bb0",
+  "sha256": "c0e5e8fd288d995ce609ffbdd56a1e391f23e35cf1a2e82abf598c63a8afb33f",
+  "en": "Damn it! Daaaaamn it!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14588cb0",
+  "sha256": "1d6ab04540a366dd83e1bc099ff9f2a0f9a6e6204629b75f8365e3e4597a1908",
+  "en": "Can you believe what you're seeing, folks?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14588e30",
+  "sha256": "8625f841e85ac9f5c2c237f46b24177b1d936235d06690c5744edfb4449e9afe",
+  "en": "The U2 reconstruction zone is no more! It's been wiped off the map of Japan, along with everyone who couldn't evacuate in time…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:145891b0",
+  "sha256": "fbf6455beedc792c8de546f4bafa588957992e40c979c2bd47073d3c2b2e0b65",
+  "en": "I repeat, unauthorized combat by A3 super robots has devastated Area U2, including the entire city center!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589490",
+  "sha256": "3f4ad3eb3eeec8af586e6601f1657638559737c54516b8a018d67fcad6554aef",
+  "en": "Who will take responsibility for this catastrophe? And how could they ever make amends…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589720",
+  "sha256": "43f1ae38e1b2ab58179e51cf6191a8b7887ecd7915196cc74a11d3c50c06c71e",
+  "en": "Uh… Uhh… Aaaaaaaaaaagh!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589850",
+  "sha256": "e4a20043f06656220c8dc05907ebe9858873c93e06f5c96cdb5e1e13675ffcc4",
+  "en": "First mission complete…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589990",
+  "sha256": "e338e6bb81757d2fc4d656bdae44814d248e04f36f8b077b09669a3a2ba08ef5",
+  "en": "Heh heh… Now, ladies and gentlemen of A3, let the real game begin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589bd0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589c10",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589c30",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589c50",
+  "sha256": "31b4ba60b44a7cbc7c682e834170739e942b8b84584cbe2b32e79b3e1e73f4ca",
+  "en": "News Chopper",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589ca0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589cd0",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14589d10",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

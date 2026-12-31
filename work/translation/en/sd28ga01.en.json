@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:05818ab0",
+  "sha256": "a59fce9b07477455b5c820a640be91b8ce720f250fadf7a09825d493f7e7157c",
+  "en": "Rats scurrying everywhere!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05818b90",
+  "sha256": "be7b2729160ae03705769b7b7a0c371728c938db24f519bd7a547530ae46b563",
+  "en": "Heh! Come on, you big brutes!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05818cc0",
+  "sha256": "7a9f2c22b8af46e94c702edc58091faeb9e8b23afde961bbf1db5c3e548b3ff0",
+  "en": "So many more people died because of you! Innocent people!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05818e80",
+  "sha256": "5b514b6b112701a330233d32b4b673ce1b6a4fde955bebd7845bca17f8643060",
+  "en": "You killed them! Hundreds of thousands… Millions of people!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05819020",
+  "sha256": "85d878e76f582dd5ed2c953427cfc58d0fa67a29313dab7357c679bb757a040a",
+  "en": "I'll never forgive you! How high do the bodies have to pile up beneath your feet?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05819220",
+  "sha256": "c3ed5a9d0cf7dd527a5a0ee1a13e62f1b57ff5d7b8b253db46a98274986d3037",
+  "en": "You wanna join 'em? I'll be happy to oblige!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05819360",
+  "sha256": "65fd98df27e43769f073ee6ff0d389c551501531ecac861e08f251bf365904d6",
+  "en": "Don't make me repeat myself! You're all gonna join 'em!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05819580",
+  "sha256": "091eb5d253fb2f85a9a78e9687c5eea662665b04e8f04d4d036251b9e8b8910b",
+  "en": "G-Gaaaah! Not me! Not here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05819700",
+  "sha256": "e6b561a7892dfb3d534197d74d058f8e5f8b9894422f6349b52cea8a72c5aaa1",
+  "en": "Yazan",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05819740",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05819770",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058197c0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

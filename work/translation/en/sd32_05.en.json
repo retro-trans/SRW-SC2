@@ -1,0 +1,254 @@
+[
+ {
+  "id": "03:205ae5c0",
+  "sha256": "4a13555f136c77e5bfc88b6542827930e812aa947d3e44cf3c157b27e55bc1b5",
+  "en": "You've had quite a time of it, haven't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ae6b0",
+  "sha256": "c14062a61fe9bcb40ae3aae1be71b5324932b80b7baae4520fec954a892e0741",
+  "en": "Taking South Ataria Island, recapturing the Macross, saving the PLANTs from further damage up on the moon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ae930",
+  "sha256": "7844e2c78852afe3e03e133b3f14fc46db9e3e0487c4a7b017a6bed6fdc932f1",
+  "en": "And I hear they've finally lifted the Menage Zero order. Congratulations.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205aeb80",
+  "sha256": "cffaa414c4d88fb7974537515e33a1d85f683fde8469dbf72c1d6856b4c57573",
+  "en": "You can steer the conversation that way all you like. I'm not selling you information on A-Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205aedb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205aee00",
+  "sha256": "ec218960d8b4c2ca83400027dbfc7703e7d62f30934434a052e01c876f7dc334",
+  "en": "So in your eyes, A-Force deserves more trust than TERRA does these days?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205af090",
+  "sha256": "296ff3581e3705d4198fb0c06d1266e714886962574ccf27484b01b04e84628b",
+  "en": "I'll leave that to your imagination.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205af160",
+  "sha256": "4d2b48ab3ac743947567bf1b9561267f1d7ac5276590632932bb395ae7a04725",
+  "en": "Just as I'm not asking how a mere newspaper reporter got his hands on all that information.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205af3c0",
+  "sha256": "d16ada99f4fe797e492ef5801e3652bb70ccb9da844d87efc7ab13166f4c8866",
+  "en": "A newsman's sources are his livelihood, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205af500",
+  "sha256": "fb221c0a04a9c6a4c218ae0703ddded97cc2ada7945c5e855b83e2f65bd95455",
+  "en": "Well, rest easy. For now, there's only one story I'm interested in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205af750",
+  "sha256": "9da22cd035fad5dfb922c1780b356d4ec77b10972ad1572275b96d9fe7a8fc5c",
+  "en": "I hope so.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205af7e0",
+  "sha256": "4c75a8efab2c9bec67e5a209265af993df5b19640390f3e8d788cbe985716864",
+  "en": "I've done some digging since I got back to HQ, but I still don't know much about Quon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205afa10",
+  "sha256": "1b999a664aae1da21e1a616f15c912449d50e7008ec61692896fe758e32b3c1b",
+  "en": "It looks like the Bahbem Foundation will be taking custody of her, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205afbb0",
+  "sha256": "4237464d6c9352a44d3b1412e4fd23830a41847f0c569f37004f75fc053909ec",
+  "en": "The Foundation, eh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205afc20",
+  "sha256": "f77213065724b592acecf38b52d35958165efd409dff2c7da5d52f73c1936607",
+  "en": "It's all but official.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205afd80",
+  "sha256": "36204fd46f49edca7fd2bbcae014ce142e819f33557cfe12b88bbee829ee0e79",
+  "en": "Now that's quite a scoop you've given me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205afee0",
+  "sha256": "17ca01222789e19b0152a9ff32c693f5b7b6378ae0e18c83149725980ee2e68d",
+  "en": "By way of thanks, let me give you a little tip of my own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b00e0",
+  "sha256": "64f73bd720e3bca9310831e3c8aadf8ec6f0b6aba42c15902e7657bcb4cd1fb1",
+  "en": "Shogo Rikudoh. Your uncle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b0220",
+  "sha256": "b2f752b1e862224ab8ef608212c62fda46d54bcd4e5aad7ecccdd6f3a206a89a",
+  "en": "What about him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b02a0",
+  "sha256": "9b1ac9237ec31ae2306ad1f80396bc3e0a5c02a0d3f7ee792f6b5c598629073d",
+  "en": "Did you know your uncle had a daughter?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b0460",
+  "sha256": "3d5cb087e31e4e219c4e8468bfe5e8c214bbddd89f249b7c1debeda2ad54238f",
+  "en": "My uncle's single.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b0510",
+  "sha256": "b233f83993a50401560398fd1179c068c560af4d4e0ab12da73ef3314650ac65",
+  "en": "Exactly! And yet, somehow, he had a daughter.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b06e0",
+  "sha256": "df2c1674bc308f1aab392bc5c04c3976230da98aa7492197464637c350c9856a",
+  "en": "She left home when she was seventeen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b0840",
+  "sha256": "96b59abe9bba8dfb2b818cb49825c21bdfdaa2ff4f3ef2a243de7bed6fae8d82",
+  "en": "Before you were born, mind you. No reason you'd know about it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b0a60",
+  "sha256": "f686ee4946cdc7982c23089a9dd19ee5c3806cc32ec0de00222e7d2e6b697fe6",
+  "en": "So? Even if my uncle did have a daughter, what's that got to do with you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b0c90",
+  "sha256": "a4772c91d5e68c73f3ae52d1a13d6dd6fe171f2e76f67318fce03eb1a7a135b9",
+  "en": "Just hear me out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b0d90",
+  "sha256": "bc7c0b6cb78899b94592dfcee621f3a5cd08869ec6c23e1dcdb0c01310513ff0",
+  "en": "She got married in Tokyo and took her husband's name. And what a name it was.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b1020",
+  "sha256": "7dae1fdc1b53ec6f14c0b4e1053788e2e287d9e416549cfa7509e15b8696d066",
+  "en": "Get to the point.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b10d0",
+  "sha256": "e34c50c0d096ee1072ef9c285d0130a382bd712b323d320b10c6d7b027eb1f20",
+  "en": "Kamina. Written with the characters for \"name of God.\" Lovely name.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b1200",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b1230",
+  "sha256": "31659eff939e77e164188ef1a901e93cbd2bf41f1aeb2619f71dec4cedc758a9",
+  "en": "The reverse spiriting away… Thirty-eight years ago, two girls appeared out of nowhere in the woods on this island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b14e0",
+  "sha256": "502bdec435318a73c31139a4d1af28515772565b6dfd0a0af09f154b2a435ac4",
+  "en": "One slept on without aging a day. The other…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b1630",
+  "sha256": "a9075b998a672f01e5924eeefbe96e8e4d0ad9bd6d5718bc97929dfa0c7eb63a",
+  "en": "Dr. Rikudoh knows the secret. Seems he's more than a retired archaeologist. Why don't you look into it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b1920",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b1980",
+  "sha256": "8095b4535ccf5d52abe74e7ebe68424e765c0b632d5efc4da98aa275846a4cc0",
+  "en": "Futagami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205b19b0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

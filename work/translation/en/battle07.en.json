@@ -1,0 +1,3052 @@
+[
+ {
+  "id": "07:00000030",
+  "sha256": "56ccc0d85c8a09bab332cc42adfbc533e05154cb034919f002b95e622cde3582",
+  "en": "Aaaaaagh!!"
+ },
+ {
+  "id": "07:00000830",
+  "sha256": "283065ac7953afc27d243133864fd9b9d513e1c1d4d4233f6f0c55b465956559",
+  "en": "D… Damn it all!!"
+ },
+ {
+  "id": "07:00001030",
+  "sha256": "91e04aeaaf8e6653124946aca8d713b088497063c60c9e6d8037bb513119cd92",
+  "en": "Gah! This is bad!"
+ },
+ {
+  "id": "07:00001830",
+  "sha256": "987cc04a5fa649cea04002b8ca11dd29e2833d793662cdc6462f1ef51b940720",
+  "en": "Waaaaagh!"
+ },
+ {
+  "id": "07:00002030",
+  "sha256": "20e16b06047b0e9996a9dbf770d390b5f57825cbd8e1d9b131c6a5fdbe848ebb",
+  "en": "Wh…?! W-where are you aiming?!"
+ },
+ {
+  "id": "07:00002830",
+  "sha256": "fbbd0b62a7fb74fcc815961b1e12f14afbe10ccaa28190baa7009df2fcd2734b",
+  "en": "Gaaagh! Y-you've gotta be kidding me!"
+ },
+ {
+  "id": "07:00003030",
+  "sha256": "fa33da3eeef18d308b73cad67db2e9ff8a00e761e42fc79b9dccd45caf7355a4",
+  "en": "S-sorry…!"
+ },
+ {
+  "id": "07:00003830",
+  "sha256": "a4fbcdc2592494ca5beb07ea5ee7b32f6447177c1db13986ea342d3a2b5fa29a",
+  "en": "Oh, crap! Now I've done it!"
+ },
+ {
+  "id": "07:00004030",
+  "sha256": "a8ea814c41c16fb0aa6d9fc20a66ccf5351808262c3ead005527f9202fb11664",
+  "en": "M-my bad!"
+ },
+ {
+  "id": "07:00004830",
+  "sha256": "08ef21a0f36c8252007f46caee3a399737cdf055155a278d09ee543c32611e19",
+  "en": "Ghh! No way…!"
+ },
+ {
+  "id": "07:00005030",
+  "sha256": "e799474847f0a2683b929748209d76faf3d7874ed65c547c436f8043b342b030",
+  "en": "Wh-what?!"
+ },
+ {
+  "id": "07:00005830",
+  "sha256": "49699ac2d4239d284210e310c6d23649dd2dd32b1c37155fed4d6d983b5e8623",
+  "en": "Nghhh!"
+ },
+ {
+  "id": "07:00006030",
+  "sha256": "1cc6d75c46f0fbe9e5ae3db5011035b613c380b5b76c05a6555d2147b70952e8",
+  "en": "Damn it! Where are you aiming?!"
+ },
+ {
+  "id": "07:00006830",
+  "sha256": "ec862e7d8727ac7f29c80782ed76e756f94f665f3e754e800a8632f6d0b82f3c",
+  "en": "Damn it! Don't shoot your own side!"
+ },
+ {
+  "id": "07:00007030",
+  "sha256": "c04bf8b2be36514fe08cd562c728a8dbb2514eed191b88e9b37ae5b4d59e761e",
+  "en": "What?! Impossible!"
+ },
+ {
+  "id": "07:00007830",
+  "sha256": "4fde9a3f33ef2f7e6f978a973c850baf331f398445b7e6fd983a79b88ba7cc8b",
+  "en": "S-sorry…!"
+ },
+ {
+  "id": "07:00008030",
+  "sha256": "f40ca002ad9552f4af2c5bd94bb1631004c544b2f560ab1ff41d31472038061c",
+  "en": "Sorry…! That was a mistake!"
+ },
+ {
+  "id": "07:00008830",
+  "sha256": "f6a2676eee6ee2a3f4b309177632e6a858e66db0280147a76b3acc4981344fb4",
+  "en": "Oh no! Are you all right?!"
+ },
+ {
+  "id": "07:00009030",
+  "sha256": "67aa1a940691e86a69b7ae63d3c5da8c2587f6665516197d53a38b0d255285b4",
+  "en": "We can't go down to something like…!"
+ },
+ {
+  "id": "07:00009830",
+  "sha256": "e799474847f0a2683b929748209d76faf3d7874ed65c547c436f8043b342b030",
+  "en": "Wh-what?!"
+ },
+ {
+  "id": "07:0000a030",
+  "sha256": "67aa1a940691e86a69b7ae63d3c5da8c2587f6665516197d53a38b0d255285b4",
+  "en": "We can't go down to something like…!"
+ },
+ {
+  "id": "07:0000a830",
+  "sha256": "c6573ba0856a5b8d2519560ac9a80ad89ec6b6064c36f4d62735459fa428a8e0",
+  "en": "Agh! What?!"
+ },
+ {
+  "id": "07:0000b030",
+  "sha256": "2cda5649ce96658a6167ad5499db938c7afe02dd880269fd469f2ccb8d4f3374",
+  "en": "What?! You're attacking us too?!"
+ },
+ {
+  "id": "07:0000b830",
+  "sha256": "8bf4ca00f9e66824259a69f9817e832fc06b73b11a975a1815318765dd2ea08d",
+  "en": "I-impossible!"
+ },
+ {
+  "id": "07:0000c030",
+  "sha256": "b7e243d1b812cfff6223f0f682062ad70869892cd00198c7e4b2350c4ec7371e",
+  "en": "Oh no, I hit one of ours…!"
+ },
+ {
+  "id": "07:0000c830",
+  "sha256": "a4b622b644510ec446fb506daf8b453ed8dfff55c9671dc8394e82527162a6c2",
+  "en": "I-I'm sorry!"
+ },
+ {
+  "id": "07:0000d030",
+  "sha256": "ee9be902317124d8f070584c2f9ac862b099082e323a03629c4cb6f3b5e6cf64",
+  "en": "Th-this wasn't supposed to happen…!"
+ },
+ {
+  "id": "07:0000d830",
+  "sha256": "2a6d3e5dface2cdfdc26f5bc10f01ae2f9ab5ad297739d3fba04f302e0b9a1f7",
+  "en": "Not bad! You're keeping up with Liger!"
+ },
+ {
+  "id": "07:0000e030",
+  "sha256": "193e2b4fc5455265f0ccec93eb644b325ac2f625a9055a3db8ce6e43f203ffac",
+  "en": "Tch! I couldn't dodge it in time!"
+ },
+ {
+  "id": "07:0000e830",
+  "sha256": "a60042affeed46255fb6421bebc19e579c4ea4e7ae923e409f2f168e1166caf3",
+  "en": "Ghh…! You actually hit Liger!"
+ },
+ {
+  "id": "07:0000f030",
+  "sha256": "955dee8c6432231f2404b456995d92b691ddb9ca2e39d9e634be590648732ff0",
+  "en": "Hey! Leave us out of it!"
+ },
+ {
+  "id": "07:0000f830",
+  "sha256": "1ad1749a8dbdb52057180eb93041ce4c2cf2e07fda2416394984677271d44669",
+  "en": "Tch! You'd better have a damn good explanation for that!"
+ },
+ {
+  "id": "07:00010030",
+  "sha256": "10ecc74142faa640d38f79931704c5b4deb987d6b2832db494a5431784134113",
+  "en": "Damn! Did I just help the enemy…?!"
+ },
+ {
+  "id": "07:00010830",
+  "sha256": "d14c5f34598eccfc41eba998414631be7d7f8e3a6610cc523cdd917bd73a9cc3",
+  "en": "Damn it! What power!"
+ },
+ {
+  "id": "07:00011030",
+  "sha256": "f7c256d853d92bf42b1bbe3b1a7ed7f835c78e92cd580e7881cabf78c13e9ae3",
+  "en": "Tch! We're in a bit of trouble!"
+ },
+ {
+  "id": "07:00011830",
+  "sha256": "a99383bee4f423d92c99dfaec6cf3ef85436e4628383504b5269b923cec48eac",
+  "en": "Whoa, I blew it!"
+ },
+ {
+  "id": "07:00012030",
+  "sha256": "e21afcc6a5d14fce8f5ef39be4a90c14462f0b1f680681fd9c1ec60a56a9226d",
+  "en": "Hey, come on! Give me a break!"
+ },
+ {
+  "id": "07:00012830",
+  "sha256": "1cd9b9eca0b79e650712d14cf6bd06012c594ab3e5696cd7020b8d0eff2eff66",
+  "en": "Ow! What the hell are you doing?!"
+ },
+ {
+  "id": "07:00013030",
+  "sha256": "daae555c4255696d5de18355d9d33a0b023e9417192744ece27ea2356de5b039",
+  "en": "Whoops! I hit you!"
+ },
+ {
+  "id": "07:00013830",
+  "sha256": "50734a2cee0accd09d1c9ee6a869ff963c773297f2b0e7d726b8436b86066484",
+  "en": "S-sorry! Are you okay?!"
+ },
+ {
+  "id": "07:00014030",
+  "sha256": "3381e9b73c85ab05ce324cbdbe27222db755c9c1690c484aac2f4dd9ec3d9a57",
+  "en": "S-sorry!"
+ },
+ {
+  "id": "07:00014830",
+  "sha256": "e33ec3c0f3bd5a75bb4b9b43a8cc916cdacc36e412088b4d3ae8e90c1deda3d9",
+  "en": "Hang in there, Raideen!"
+ },
+ {
+  "id": "07:00015030",
+  "sha256": "a548b066a5455914d02cd2c9956c255cef16220312267349f08f650d436507ba",
+  "en": "Ugh! Aaaagh!"
+ },
+ {
+  "id": "07:00015830",
+  "sha256": "6ce8ef1a6530619390aff718dd51c17b8feb9044d1d4dc5f26d014286a0d0551",
+  "en": "Wh-what the…?!"
+ },
+ {
+  "id": "07:00016030",
+  "sha256": "566065dde83afec51036a876350b934e923e99bd7d1a84992a05de7e7e073402",
+  "en": "What?! We got caught in the blast?!"
+ },
+ {
+  "id": "07:00016830",
+  "sha256": "5161670320d5a2ba853df287dce54e77f81eea6fcb1820ba3b0e9ba70554d559",
+  "en": "N-no…!"
+ },
+ {
+  "id": "07:00017030",
+  "sha256": "871eeef92523986944faa0b73ef7cb3a76a0c9c040f7fc7f60c0fa86b5f7848b",
+  "en": "H-how could you fire on an ally?!"
+ },
+ {
+  "id": "07:00017830",
+  "sha256": "9271d7f2c4dd4adbacb09dfc24943b98ef1448fb21e6a7b120f22d5364d8770a",
+  "en": "Oh no! I hit one of ours!"
+ },
+ {
+  "id": "07:00018030",
+  "sha256": "aa4278dd9297e16eb5b3a189497c4770ac322e1821acb06419d6592bc9914973",
+  "en": "Th-this is bad!"
+ },
+ {
+  "id": "07:00018830",
+  "sha256": "98aea99dd87a4245fcf34d1b38c2da445d7b727073395231b27cb84c9cac96f9",
+  "en": "I-I'm sorry!"
+ },
+ {
+  "id": "07:00019030",
+  "sha256": "f4ea52b0638d14f72a10e0debc00ed5b65c0ac2c082e5ea5980139386e24f5b0",
+  "en": "You bastard! That was a neat little trick!"
+ },
+ {
+  "id": "07:00019830",
+  "sha256": "d82f90a6b4905c5908df3baae2950e7fb9d43869bb3acf4762e5a8d88f113b74",
+  "en": "I can't go down like this! Not with Akira watching!"
+ },
+ {
+  "id": "07:0001a030",
+  "sha256": "384cf3b8360b01dddea3611fb8b23a567d34710352e8ae20fe551586efafd755",
+  "en": "You idiot! Now you've done it!"
+ },
+ {
+  "id": "07:0001a830",
+  "sha256": "156756b392d9829328ab0c7ca683aa6c74edcc230738a65e92b989f3ce85f6ea",
+  "en": "Hey! Are you blind?!"
+ },
+ {
+  "id": "07:0001b030",
+  "sha256": "df15277de0c34262d3e8860d2114fbcb33b31920b1a03d66b914b070d5937353",
+  "en": "Tch! I should know better…!"
+ },
+ {
+  "id": "07:0001b830",
+  "sha256": "a481e2f9b4c6c2b741bf1c7f329550ca5b5adf56b5de7c9a8c373e0dc0b8164d",
+  "en": "Aaaagh! I blew it!"
+ },
+ {
+  "id": "07:0001c030",
+  "sha256": "2b39d3b74b276c40998cca361885a2713893fbb41c00de768aa75ab44052b4b1",
+  "en": "Whoa! D-damn it!"
+ },
+ {
+  "id": "07:0001c830",
+  "sha256": "278215f91d3c92a30c43d26922a7250f3e06ab425e5a2db8525eeb5cea9b67b7",
+  "en": "Wh-what the hell?!"
+ },
+ {
+  "id": "07:0001d030",
+  "sha256": "4106c0a377daeea5e195a8531cd5acc642fc191ac49ed27fbd110e940ddd10c7",
+  "en": "Is everyone okay?!"
+ },
+ {
+  "id": "07:0001d830",
+  "sha256": "9bfa8bac0008497f56888dee0da5d6317ba70be38c4e5f03a3e1b7a97c179f96",
+  "en": "Aagh…! You idiot! What the hell are you doing?!"
+ },
+ {
+  "id": "07:0001e030",
+  "sha256": "f3a95b1e3f5dce97659cc2d0aad4f175fd234e913c9c2c5f206f97d7df5d8483",
+  "en": "Aaagh! Wh-what was that for?!"
+ },
+ {
+  "id": "07:0001e830",
+  "sha256": "6a5b77395a2c0b7868f181c58bb7bd700d1527b66f8cf5a5fcbfb3fbbb08a5e6",
+  "en": "W-we're on your side!"
+ },
+ {
+  "id": "07:0001f030",
+  "sha256": "9efc82537d57d46deec5b42ddd79486fdc6a6dcea0e6acb797cb08d8f0001e28",
+  "en": "S-sorry!"
+ },
+ {
+  "id": "07:0001f830",
+  "sha256": "fc4596de7c50ce6422bc2b605189ac51571eec6296546698a069403a6f2cf49d",
+  "en": "Damn! I hit one of ours…!"
+ },
+ {
+  "id": "07:00020030",
+  "sha256": "7b889ece19e9442d901b9ba1addb2debc2ef983642108cb1e8b865fd07bf3265",
+  "en": "Oh, c-crap!"
+ },
+ {
+  "id": "07:00020830",
+  "sha256": "bb327ea9ec80599e17d5c4c78eceab8496604a6ad906100a528920a108ce5622",
+  "en": "Whoa! D-damn it!"
+ },
+ {
+  "id": "07:00021030",
+  "sha256": "ae33f914d12eeb5f519ef0098de1006b461fbd0e78259227620493e83c9f9d78",
+  "en": "D-damn it all!"
+ },
+ {
+  "id": "07:00021830",
+  "sha256": "9107cfab0e5d2b987cae66ce7c77c15d91bc25ea75889b4ac5bc781eb09e7092",
+  "en": "You've gotta be kidding me!"
+ },
+ {
+  "id": "07:00022030",
+  "sha256": "38c5d52950200cf4c2d1942dcb3a786faccf1719830bbad87405a210ef66f8bd",
+  "en": "What the hell are you doing?!"
+ },
+ {
+  "id": "07:00022830",
+  "sha256": "f0210ea95432ca1bbf94c3a64ca59961c58c6d0ece44d64fc108f415594d924a",
+  "en": "Tch! Where are you looking?!"
+ },
+ {
+  "id": "07:00023030",
+  "sha256": "ad046f3ae5de21980aa4a3f9fedacd29c2e5afdaef5f3e7e6f98c117ee5ac2ab",
+  "en": "Damn it! This is no joke!"
+ },
+ {
+  "id": "07:00023830",
+  "sha256": "d1075f1681120e4d0a5b183f6517548bf22da3eb85b3850cf2153b277bf26de9",
+  "en": "Whoa! S-sorry!"
+ },
+ {
+  "id": "07:00024030",
+  "sha256": "7f8de97cda43446f032ad0dc3ed375ce237ba1fbefcbf82667d68346b033194e",
+  "en": "N-now I've done it…!"
+ },
+ {
+  "id": "07:00024830",
+  "sha256": "9271d7f2c4dd4adbacb09dfc24943b98ef1448fb21e6a7b120f22d5364d8770a",
+  "en": "Damn! I hit one of ours!"
+ },
+ {
+  "id": "07:00025030",
+  "sha256": "1ca286c0e6f8f6d7d40cc549d1dd8de062dacff7dd8877044dc315236b784358",
+  "en": "Guh! A direct hit!"
+ },
+ {
+  "id": "07:00025830",
+  "sha256": "6be7c3ea8ce9c722342780ccdf79d26cb2bbd00b04c65fc41e7cde714db00d47",
+  "en": "Ghh! Cham, are you okay?!"
+ },
+ {
+  "id": "07:00026030",
+  "sha256": "fe5993b3a0b2307aff01d44b760258b7b92c5f402fc718bcda27cc1bb9bad22e",
+  "en": "I'm not getting shot down here!"
+ },
+ {
+  "id": "07:00026830",
+  "sha256": "ce0f3275b04e232b9e76445c41b5f288f2706a7abe87fb9ab4dfbbb4d7c6b156",
+  "en": "Ugh! What's the big idea?!"
+ },
+ {
+  "id": "07:00027030",
+  "sha256": "ac110043e7fb7ea382541febe147f1cde9779318fb1ed39b3f88547e718dced1",
+  "en": "Aagh! Don't you care who you hit?!"
+ },
+ {
+  "id": "07:00027830",
+  "sha256": "799c193ba1b55aa68d172c9f18cb0a099a8cdffbf4891b388b6d5e46edc3727a",
+  "en": "You all just do whatever you want!"
+ },
+ {
+  "id": "07:00028030",
+  "sha256": "0671562750c5c3ff045095448e2fd12adf094d9d88707ca7c325fe858a1ff031",
+  "en": "What?! You got in the way?!"
+ },
+ {
+  "id": "07:00028830",
+  "sha256": "57eb23bca3911497bfd0753bffd9f4b7d9e01234650b8f7da5a5f1e846325053",
+  "en": "I'm sorry!"
+ },
+ {
+  "id": "07:00029030",
+  "sha256": "86eab59d6f3e7838a223fe9da4514e4481a44c8bbbaabbc46e2ada7c680fb579",
+  "en": "D-damn it!"
+ },
+ {
+  "id": "07:00029830",
+  "sha256": "ce20bc5635d902401fed2ce0052fd4061b0f1b4500a2ce6f6fa99fd7e2e7d9b6",
+  "en": "Ghh! I couldn't dodge it?!"
+ },
+ {
+  "id": "07:0002a030",
+  "sha256": "5dd235c7f00f5c04dc8600222b3e3097537159478c5bc10ee205f60f73e0dc17",
+  "en": "Looks like I needed one more push…!"
+ },
+ {
+  "id": "07:0002a830",
+  "sha256": "a958f38f43d5ae5e6fbd9396d5a668a144ebac33809918aa46e30cf4874205ee",
+  "en": "Ugh! My armor!"
+ },
+ {
+  "id": "07:0002b030",
+  "sha256": "734e624cadf464da1007eac5c667c781eec2ee27b1ff0d3971662a876f5c2796",
+  "en": "No! Friendly fire?!"
+ },
+ {
+  "id": "07:0002b830",
+  "sha256": "257a6c083ee4dd45bfd43fa95022861e708fd3ae90be258f1658a05493947c2b",
+  "en": "Ghh! I couldn't get clear!"
+ },
+ {
+  "id": "07:0002c030",
+  "sha256": "bf3879d6311f50612ef0538bdd601bb79ece6270361b418656ed19f25e4ee0cf",
+  "en": "Wh-what have I done…?!"
+ },
+ {
+  "id": "07:0002c830",
+  "sha256": "51fb6954652bfd0d034cf5004272fcdbe898d23f5f0f9dd90f4deae08c206b25",
+  "en": "I-I'm sorry!"
+ },
+ {
+  "id": "07:0002d030",
+  "sha256": "e2ba164d61fdd3e9f12faa14d889439597d4046f23052f784ef58a8d17678f22",
+  "en": "Damn! A direct hit?!"
+ },
+ {
+  "id": "07:0002d830",
+  "sha256": "52778bb99139c2714a45d317ef3fc0eb95aa98246fa45613a185960233ba30f7",
+  "en": "I'm not going down!"
+ },
+ {
+  "id": "07:0002e030",
+  "sha256": "c2e9bf803fd0e08d12c83a27bfcc4db84bb59b4ae9a81e92b061eeeba3a33890",
+  "en": "Aagh!"
+ },
+ {
+  "id": "07:0002e830",
+  "sha256": "c84c0d2ed887167b3164a4853dceeb4978106ccaf5e45dd66069d93eb5b4f42b",
+  "en": "Wh-what do you think you're doing?!"
+ },
+ {
+  "id": "07:0002f030",
+  "sha256": "8532c5b3326e69a2e4c321e79c7b28fd6da337eb11bf0e5e65eaeb9d1f5c02bc",
+  "en": "You're taking me down with you?!"
+ },
+ {
+  "id": "07:0002f830",
+  "sha256": "1867e1db25d2ab71bf89f613a00b9b5cc53e1d2c67990a70ede80182e62c7ac5",
+  "en": "Wh-what?!"
+ },
+ {
+  "id": "07:00030030",
+  "sha256": "f361057174f76707e65c5d4779745e514406f7880acab11a80b00e690913f800",
+  "en": "D-damn it!"
+ },
+ {
+  "id": "07:00030830",
+  "sha256": "5213089976346ad283493f44c7a8ab98781182fd071e727d02a3ee78665be513",
+  "en": "Not yet! It's not over yet!"
+ },
+ {
+  "id": "07:00031030",
+  "sha256": "7ab6e06522007bcc27654c9f7f4923f10584d6b78c8b51db804522630aac9526",
+  "en": "Tch! A direct hit!"
+ },
+ {
+  "id": "07:00031830",
+  "sha256": "68357fbebb2b592d2638b0759f47d5cf916bfd5ab48f5c949679bf24faef02b5",
+  "en": "This is absurd!"
+ },
+ {
+  "id": "07:00032030",
+  "sha256": "52249cc7858f2f69b16e6f241391617e6702ecd55dc931e782e1acc0afb5c234",
+  "en": "What?!"
+ },
+ {
+  "id": "07:00032830",
+  "sha256": "8b7c6b6fc076535931a3164bb405be3ba663cd8b7156c308f855bfbd0f7b1175",
+  "en": "…!"
+ },
+ {
+  "id": "07:00033030",
+  "sha256": "62895430bed64c013935cf0ccf58e9e95f4362805d78bbfe000f41f206a28720",
+  "en": "Ghh… I should have known better…!"
+ },
+ {
+  "id": "07:00033830",
+  "sha256": "49b84112ab3c797fd677ff216f6f3ff9212206f0bc60bf2d2b2a6cb83a9745ed",
+  "en": "Ghh! This is bad…!"
+ },
+ {
+  "id": "07:00034030",
+  "sha256": "6ea5049d14e3988d550a07fcfbbb182b872f3233fa4d58031f4ad1d0f2a9d70d",
+  "en": "At this rate…!"
+ },
+ {
+  "id": "07:00034830",
+  "sha256": "d34f6d532eee342bc9e4288150bc8621ddaf593d581b6622d7e128eca3bb4e44",
+  "en": "A direct hit…?!"
+ },
+ {
+  "id": "07:00035030",
+  "sha256": "d4195248773fd1fd506f169b4ba080ea2d918682e0b68aca5e504b7bcb01975d",
+  "en": "Ghh! Where are you aiming?!"
+ },
+ {
+  "id": "07:00035830",
+  "sha256": "44008e7554e8a3c5aebd69110de43bcc39654a9a5d5ee5ad4788df98d87b0886",
+  "en": "Tch! I failed to evade!"
+ },
+ {
+  "id": "07:00036030",
+  "sha256": "8b7c6b6fc076535931a3164bb405be3ba663cd8b7156c308f855bfbd0f7b1175",
+  "en": "…!"
+ },
+ {
+  "id": "07:00036830",
+  "sha256": "1bd0adc0b6be8e5b12177ec573551ccc797045a9c7caf5be4d95e15099f2aa43",
+  "en": "Ugh… I'm losing control…!"
+ },
+ {
+  "id": "07:00037030",
+  "sha256": "7df6bdf44d72954d5c41cea4abbdcb440242adbc2f2a3562960061e17fd08ee9",
+  "en": "A direct hit?! How bad is it?!"
+ },
+ {
+  "id": "07:00037830",
+  "sha256": "1766f0c183b5892853b4abcd36196197948981a28aa16e800efb60936399f78c",
+  "en": "Aaaah!"
+ },
+ {
+  "id": "07:00038030",
+  "sha256": "4400ea07ddf94c33094b1458cb6f8cc3ccb5edcf5276024b07d455e73b60d795",
+  "en": "Ghh! I couldn't evade it!"
+ },
+ {
+  "id": "07:00038830",
+  "sha256": "9d0e24fcfa64dcf1aecd12c289fbb399f6d724076030034cd999c7e4a30062df",
+  "en": "You there! Where are you aiming?!"
+ },
+ {
+  "id": "07:00039030",
+  "sha256": "734e624cadf464da1007eac5c667c781eec2ee27b1ff0d3971662a876f5c2796",
+  "en": "No! Friendly fire?!"
+ },
+ {
+  "id": "07:00039830",
+  "sha256": "b1edf91b1f364d7536c7057ce7371186e159f55e9613c69d49f3a8c7cf840407",
+  "en": "What have I done…?!"
+ },
+ {
+  "id": "07:0003a030",
+  "sha256": "8c2ee06fcfde8b71d45c771adde7148b29f212e5e06f16e57dd48a6766faf96c",
+  "en": "H-how did it come to this…?!"
+ },
+ {
+  "id": "07:0003a830",
+  "sha256": "3bfa6c439787d840ef5f7abbdac465508b73c2e13a87cdbece8b589979113055",
+  "en": "Ghh! A direct hit, of all things!"
+ },
+ {
+  "id": "07:0003b030",
+  "sha256": "78e564ac56d90efcb2740fb70e12eee893eb735b9135fd7e720cc32741ce05d3",
+  "en": "Ugh! I won't let them take me down here…!"
+ },
+ {
+  "id": "07:0003b830",
+  "sha256": "ce20bc5635d902401fed2ce0052fd4061b0f1b4500a2ce6f6fa99fd7e2e7d9b6",
+  "en": "Ghh! I couldn't dodge it?!"
+ },
+ {
+  "id": "07:0003c030",
+  "sha256": "2109dcb9ac4b5bcef705dc0b506de70b1dad7ada3da5be94fa1cfcc54d464906",
+  "en": "N-no!"
+ },
+ {
+  "id": "07:0003c830",
+  "sha256": "c4173954cd46c270eed7b3a7dcf558493fa0650574e4624c01dea87ee46b3ade",
+  "en": "You caught me in the blast too!"
+ },
+ {
+  "id": "07:0003d030",
+  "sha256": "b7a5d3da094b2c8bce12955ab305431144d50b6543a82926d49745071107ee09",
+  "en": "Oh no! Did I hit an ally?!"
+ },
+ {
+  "id": "07:0003d830",
+  "sha256": "7affacea198498d790b77e179e4912f07412192584c478c486972a2d63721686",
+  "en": "D-did I hit you?!"
+ },
+ {
+  "id": "07:0003e030",
+  "sha256": "80a04c4489c7fcc283ed69dcb2b1148edffde16166c9c02d760085f2f868d45f",
+  "en": "…! At a disadvantage…"
+ },
+ {
+  "id": "07:0003e830",
+  "sha256": "b2512bc5c42703bdb147a3db00f692fc287020f72a4dce3a8f8f1d764a6aae34",
+  "en": "Tch. They hit me…"
+ },
+ {
+  "id": "07:0003f030",
+  "sha256": "03a143fc0cce2d768fb6156d33d1075e117e2425bef01f409d4c54c9d20fb4e0",
+  "en": "I can still fight…"
+ },
+ {
+  "id": "07:0003f830",
+  "sha256": "4a8f181ae186b9f6a611b2dbe79f474a7143a88a272fd3e1b2538064b12094ac",
+  "en": "What…?!"
+ },
+ {
+  "id": "07:00040030",
+  "sha256": "392d85ce566bb6ce24f4d5a32c6925389f0af1ba9ca7432938b849351485d9c5",
+  "en": "Don't worry about it…"
+ },
+ {
+  "id": "07:00040830",
+  "sha256": "999fbedff8b998ee37a15ce4af2f28368a6aaed270e7f0d76215a8b90d951bf5",
+  "en": "…!"
+ },
+ {
+  "id": "07:00041030",
+  "sha256": "df477d674705806c03402dcec6cb153cf92930dda9abb614d4b8e4ce0bbb394b",
+  "en": "Stay… out of my way!"
+ },
+ {
+  "id": "07:00041830",
+  "sha256": "ff87440c5ff6d53846255a31e61f7729ca242058f27351bb9595f4a458f20a45",
+  "en": "My… mistake…"
+ },
+ {
+  "id": "07:00042030",
+  "sha256": "999fbedff8b998ee37a15ce4af2f28368a6aaed270e7f0d76215a8b90d951bf5",
+  "en": "…!"
+ },
+ {
+  "id": "07:00042830",
+  "sha256": "412eac8403adcb0908914f89b9bd8c27e8139c2d60c8a07c579a104a2de31cf1",
+  "en": "Ow! You think you can just do as you please?!"
+ },
+ {
+  "id": "07:00043030",
+  "sha256": "595d88f35bf3516d2fe858194f1f714b18613adb5e394e6892bf0cb4e187a32e",
+  "en": "Don't make me mad… Not if you wanna live!"
+ },
+ {
+  "id": "07:00043830",
+  "sha256": "9565aae1ddf7d3ae1fc87d27361d80a95b79f8bcf2248cb4f7c0f1feac556990",
+  "en": "Some God of Death I turned out to be!"
+ },
+ {
+  "id": "07:00044030",
+  "sha256": "9aff37114d05f793376f0f9644e9b083e05150537aabb37134d3a7a75c93f462",
+  "en": "Hey, who's supposed to be the God of Death here?!"
+ },
+ {
+  "id": "07:00044830",
+  "sha256": "d1176d28f1789c382cbde0699cf926c1c5f09bad27762ec13a2b31cf70ffb7d8",
+  "en": "Ghh! Taken out by my own side? That's a sick joke!"
+ },
+ {
+  "id": "07:00045030",
+  "sha256": "c24eaeb7a3fd513202af0c57bb56d7c8882a01dde68a6f955306a2b440f93bff",
+  "en": "Jeez… Give me a break!"
+ },
+ {
+  "id": "07:00045830",
+  "sha256": "88e3e6738ed7c73159be5df7d3cfa1c372f5ac9be58b16e2fea37c1182847801",
+  "en": "Come to hell with me… Wait, no! Not you!"
+ },
+ {
+  "id": "07:00046030",
+  "sha256": "3b74f258c7a2601887e2e3d01301ba133815227fcce0515b22dd36f6aafd5886",
+  "en": "Sorry! Let's pretend that never happened!"
+ },
+ {
+  "id": "07:00046830",
+  "sha256": "e2d00cdcbbff11a4d286b3ab3c78e70e4d4aeeba57e8db40fd693c8c8423e97b",
+  "en": "Sorry!"
+ },
+ {
+  "id": "07:00047030",
+  "sha256": "7524ac3d70095d9dfe978cb6e6175d0b9d94c87a50eee464b5f007a03f6c6a3b",
+  "en": "Damage check… No impact on mission performance."
+ },
+ {
+  "id": "07:00047830",
+  "sha256": "d259be2dcff380d689485d319212aa889bfb5369f1c30eefd6cf0f2dacaf5207",
+  "en": "…I should have finished it."
+ },
+ {
+  "id": "07:00048030",
+  "sha256": "19b73f0ac590e4c1dd3a746740cd2b9055b4336c202ea43cffeb1ad23023bc11",
+  "en": "…I can withstand this much."
+ },
+ {
+  "id": "07:00048830",
+  "sha256": "fad4e59f7761796bb7e1792a6f8b7728894d7399176d2c7db3e3583ce12ac597",
+  "en": "Don't worry about it. It happens."
+ },
+ {
+  "id": "07:00049030",
+  "sha256": "b3ade4710a1601e3939221b6a2ccf925482bdc555d9b9df8c94692a842d629a3",
+  "en": "…Don't worry about it."
+ },
+ {
+  "id": "07:00049830",
+  "sha256": "9f74de5e292b31b23414f6f99708bc5dc44d247bc7378d7fcede2aff14a19f25",
+  "en": "My mistake… Sorry."
+ },
+ {
+  "id": "07:0004a030",
+  "sha256": "8fed12305d2071ca5781a5bff24238dd977b095565cc9fc1f848788b2aadaf55",
+  "en": "…My mistake."
+ },
+ {
+  "id": "07:0004a830",
+  "sha256": "999fbedff8b998ee37a15ce4af2f28368a6aaed270e7f0d76215a8b90d951bf5",
+  "en": "…!"
+ },
+ {
+  "id": "07:0004b030",
+  "sha256": "f5a91bcc72302e12876113196e16127141f8030e83f539414151b2f0fbda3956",
+  "en": "I can't back down now!"
+ },
+ {
+  "id": "07:0004b830",
+  "sha256": "fcf8ab731ee1f2773533c4dd2af3e162244214133ea50589a120a3a05f6d2301",
+  "en": "Ghh! Sandrock and I can still fight…!"
+ },
+ {
+  "id": "07:0004c030",
+  "sha256": "42c4a95934464acae801d83ac0c006d25ace79d84c057e1ab498f2a59cee281b",
+  "en": "I won't let them overwhelm us!"
+ },
+ {
+  "id": "07:0004c830",
+  "sha256": "8d53fd0eac95729bbe5837b534dee02c9f8fc4fc651151add850b7aec35a5450",
+  "en": "I-I'm all right!"
+ },
+ {
+  "id": "07:0004d030",
+  "sha256": "ea127f2b14a639e3c6994d22908c673db7edae2d6f6d76e4e78b2541d99bc717",
+  "en": "P-please don't worry about me!"
+ },
+ {
+  "id": "07:0004d830",
+  "sha256": "e4bb1edf3d741b23ed4bccf8716deab85167ed32d014b5a70de56878ae284c52",
+  "en": "Wh-what have I done?!"
+ },
+ {
+  "id": "07:0004e030",
+  "sha256": "43eaa302b6e6c2923f750068d35cd4e1da5596e01ec9be9df845284766145172",
+  "en": "I-I'm sorry!"
+ },
+ {
+  "id": "07:0004e830",
+  "sha256": "0bf8d1ef2db578fedcdc30d6bbc4f329fd5921c4c943a1d63b484f72f738b659",
+  "en": "Ghh! Are you saying I still have doubts?!"
+ },
+ {
+  "id": "07:0004f030",
+  "sha256": "f5764d164b20071e19dcf3e5cc5356649f6a3e7a10a7f2e071d81d5ab8d4d3e7",
+  "en": "Don't think that's enough to stop Nataku and me!"
+ },
+ {
+  "id": "07:0004f830",
+  "sha256": "c0cabd8a5403bcc2f10f4ca29167e3e14e0c7480d3d29d0cafdb566906906d5b",
+  "en": "Ghh! Not yet! This isn't settled!"
+ },
+ {
+  "id": "07:00050030",
+  "sha256": "fe0a4b16098da2513c104ea5f572420ed3891068a3909676c4ef3853ba5da799",
+  "en": "You bastard! What do you think you're doing?!"
+ },
+ {
+  "id": "07:00050830",
+  "sha256": "b536cc3c293195da519fcd39446c5ca149be96f0eaa0c7b479aca0d0721788f1",
+  "en": "Ghh… I still have much to learn!"
+ },
+ {
+  "id": "07:00051030",
+  "sha256": "6f49fc73340ebe0c05e3f912a543d45277ff9fe75a133b39cec5773303901f41",
+  "en": "Guh! What do you think you're doing?!"
+ },
+ {
+  "id": "07:00051830",
+  "sha256": "657b1d650695efbfd470a328d5cb8390e0cdd2b863ff901fd48a280c3d3f49ef",
+  "en": "If you're weak, stay out of Nataku's way and mine!"
+ },
+ {
+  "id": "07:00052030",
+  "sha256": "8cbf0205e2e456733fcc629619cc02b7ba71087bf1eba5f7aa913dc0e72998c8",
+  "en": "Hmph! You managed to hit me!"
+ },
+ {
+  "id": "07:00052830",
+  "sha256": "6a8fb1ffcb13daa610c83f43c965fa4b93ac77694a3540c7e386d21f65955c91",
+  "en": "The damage is too severe!"
+ },
+ {
+  "id": "07:00053030",
+  "sha256": "651609317580c1b1634863cdd627a5b02a488bddf59ebec2bc04a94fd204ff79",
+  "en": "Ghh! Well played…!"
+ },
+ {
+  "id": "07:00053830",
+  "sha256": "410cebd53bb5b8f94b480d9eb11f9f8a39349a07a63478d37ecfcae892ca6781",
+  "en": "What…?!"
+ },
+ {
+  "id": "07:00054030",
+  "sha256": "3abce3a4e9ffe7b9325dd87ce9e6e129478494db40f7f7c1861a6d50949f5883",
+  "en": "Where are you aiming?!"
+ },
+ {
+  "id": "07:00054830",
+  "sha256": "2ad8ddf7b39dca3563fcf23609e0151ae6aaf9aaf4e47761f608ac0de4852dba",
+  "en": "You actually hit me…!"
+ },
+ {
+  "id": "07:00055030",
+  "sha256": "02a95e696a078c6110e68a20e2e67b7d1e44119116c0008fe00c6348659e7d5e",
+  "en": "Ghh…! I slipped up…!"
+ },
+ {
+  "id": "07:00055830",
+  "sha256": "d0c8f3edc7df88b73993298884f0b8e12de778cb80f21657e53272b1cf81584d",
+  "en": "Damn! My shot went wide!"
+ },
+ {
+  "id": "07:00056030",
+  "sha256": "12bc04ffb1064facd7642b365832e74a717bc5a55cbd9c2f0a1255e3f5e4645c",
+  "en": "Ghh! They're pushing the Freedom back?!"
+ },
+ {
+  "id": "07:00056830",
+  "sha256": "234c4eb334e1f7c8261ee7bc5f1dddd83fdfacc8ab3361186e23b81dba951ea7",
+  "en": "What is this power?!"
+ },
+ {
+  "id": "07:00057030",
+  "sha256": "94a0f9322413dc7403540546aad7f9a48aafec7530a659133ea71597efd5288c",
+  "en": "I can't let them shoot me down… I can't!"
+ },
+ {
+  "id": "07:00057830",
+  "sha256": "c401e6ac6d7a35f57d05ff93c89e1733e94d4f75d11f08489dca403ef0b776cc",
+  "en": "Was I too reckless? Did I go too far ahead…?!"
+ },
+ {
+  "id": "07:00058030",
+  "sha256": "a2092c97aee6f49dfeebefe4cb755c5bc6718a164dddf1b00d682f024098d742",
+  "en": "I'm fine! Focus on what's in front of you!"
+ },
+ {
+  "id": "07:00058830",
+  "sha256": "b1598989729f2c5ba06c10cbbb86e87ba2b2220fa9fe4470faea1661c25e8e76",
+  "en": "No! Why you?!"
+ },
+ {
+  "id": "07:00059030",
+  "sha256": "85a7fbf83040d649f9fc0a32069613a40f64d62b3e7e9d4f4566d221b91a7fa9",
+  "en": "No… How could this happen…?!"
+ },
+ {
+  "id": "07:00059830",
+  "sha256": "8256e1c4ae59e645eda77492705b974314b72403b7511ec8e040b86f27f2e23e",
+  "en": "I'm sorry! I was too late telling you to pull back…"
+ },
+ {
+  "id": "07:0005a030",
+  "sha256": "955c1b40a5b6d4d1009375100c45caf9a95bfb55d3f38fc9ec1ad4b607f023e9",
+  "en": "Come in! Are you all right?!"
+ },
+ {
+  "id": "07:0005a830",
+  "sha256": "695a72312b65b3fff35ee4c2f11035f637c0d8838896d8fdccb7f7be64fd616e",
+  "en": "Ghh! They hit me!"
+ },
+ {
+  "id": "07:0005b030",
+  "sha256": "484de8fefc4e82bf61fca3f454586fdac4a5dd0b02bae3aa955c098911d673e1",
+  "en": "I'm not dying here!"
+ },
+ {
+  "id": "07:0005b830",
+  "sha256": "9fb9718db8bcb52c0749124ac081ab1d642c13554242c036eb923053fc185708",
+  "en": "Did I let my guard down…?! No, they're just that good!"
+ },
+ {
+  "id": "07:0005c030",
+  "sha256": "0d16b999a81d810f069dd3856f690ac5d0dbc0e13fd7840fa672512b19a87d9e",
+  "en": "What?! Friendly fire?!"
+ },
+ {
+  "id": "07:0005c830",
+  "sha256": "f15f9470b390ad5257b374686180d2f9093f231910e88a5f428bc36c63056f7b",
+  "en": "Ghh! I couldn't dodge it!"
+ },
+ {
+  "id": "07:0005d030",
+  "sha256": "5f9f155278e8093eff3dfef428831441931b458e70d14814416ed9422ca4b839",
+  "en": "What's the meaning of this?!"
+ },
+ {
+  "id": "07:0005d830",
+  "sha256": "b7a5d3da094b2c8bce12955ab305431144d50b6543a82926d49745071107ee09",
+  "en": "Damn! Did I hit an ally?!"
+ },
+ {
+  "id": "07:0005e030",
+  "sha256": "59e64f948eeaded29dfb90ec52d65e2633e4c8f6afbc9d9c7a69adba9b3327e4",
+  "en": "Sorry, that was my mistake…!"
+ },
+ {
+  "id": "07:0005e830",
+  "sha256": "1ab2d29495cf50a62c5d98633b8ff3a64e45c0385abe6bd0a97dd2f16f166c7f",
+  "en": "My mistake…!"
+ },
+ {
+  "id": "07:0005f030",
+  "sha256": "ed62c5a83d084c5f67cccc79840a384a74edf58828735390b3c4dd166556275a",
+  "en": "Check power across all systems! I can still fight…!"
+ },
+ {
+  "id": "07:0005f830",
+  "sha256": "6e6c0d7c3efa7c1851b1c2391b61c1516eb75798977d8dce5738b23a948dbb81",
+  "en": "Damn it! You're better than you look!"
+ },
+ {
+  "id": "07:00060030",
+  "sha256": "3d4b358492ae4081005770726ef07e028c3ba8efb8a16e11d5822bfa46bd2201",
+  "en": "Enough! Don't get cocky!"
+ },
+ {
+  "id": "07:00060830",
+  "sha256": "c7b49815514324ccec473bcf5ea5dd04a21040bfb6aa0d99c2120e70bc6dce3b",
+  "en": "What the hell are you thinking?!"
+ },
+ {
+  "id": "07:00061030",
+  "sha256": "987b92c75d6a7a11da86206a43f2aff250e605547ec18b431ed359e69506dea3",
+  "en": "Can't you tell friend from foe?!"
+ },
+ {
+  "id": "07:00061830",
+  "sha256": "754b3c10fe5ba2b8149e4adaa43cedf3d092f5323995a34d49265b294aa06289",
+  "en": "Where do you think you're aiming?!"
+ },
+ {
+  "id": "07:00062030",
+  "sha256": "6982c28ed8e9dcdcf9f2e5ed914603250468a3738735172b8394324a9f4b5201",
+  "en": "Ghh! Why were you there…?!"
+ },
+ {
+  "id": "07:00062830",
+  "sha256": "e3f19c5f492934896c02c8790691bee79a74e6b4fddb7d2c01395d1a2e100383",
+  "en": "But I told you to pull back…!"
+ },
+ {
+  "id": "07:00063030",
+  "sha256": "a7b25184e22621e68db5d57005cdc25801bee384e5b1961060fd9d75502925ad",
+  "en": "What?!"
+ },
+ {
+  "id": "07:00063830",
+  "sha256": "1a98ae3ff88baefcff3035fb71c2a88b90700f29647586bada0d0f96154e50a3",
+  "en": "Aaaah!"
+ },
+ {
+  "id": "07:00064030",
+  "sha256": "bd2d5c05b0a7ee7ff0e185cba427114d402363bcbac0fd342d57b83e3de1e49a",
+  "en": "Ghh! Don't you dare say it's because you're better than me!"
+ },
+ {
+  "id": "07:00064830",
+  "sha256": "12a56a4bee0b5a99ce211f8e2088ec819134942997637b22d9c7b5eca2b83477",
+  "en": "That's some accurate shooting!"
+ },
+ {
+  "id": "07:00065030",
+  "sha256": "2c85259fb62600aa7c56dae4762177071a658305b8bc8eb673e9b34658226892",
+  "en": "Wh-where did that come from?!"
+ },
+ {
+  "id": "07:00065830",
+  "sha256": "44f7c1e4f0ab417f591e3f33304abc95a9adf71a129e24e94ca7beefa95d0827",
+  "en": "Hey! I'm on your side!"
+ },
+ {
+  "id": "07:00066030",
+  "sha256": "1a98ae3ff88baefcff3035fb71c2a88b90700f29647586bada0d0f96154e50a3",
+  "en": "Aaaah!"
+ },
+ {
+  "id": "07:00066830",
+  "sha256": "234c3b6a83a200ad372d55d4f78d996387b8fb4ac1471a1576746876b65b1486",
+  "en": "Oh no! I hit a friendly!"
+ },
+ {
+  "id": "07:00067030",
+  "sha256": "e90e1def7a947e9d2f0d3b4507c985def7a3167eb466ddd9de6ca658034d834d",
+  "en": "My aim was off…?! No way!"
+ },
+ {
+  "id": "07:00067830",
+  "sha256": "ecfbaeca2434f454e2158981e94fd9a606ff5d423008e95906a111aa584d3df6",
+  "en": "No! I hit a friendly!"
+ },
+ {
+  "id": "07:00068030",
+  "sha256": "019f593c85404f346aa995f6883c7e9d625a24e914425b509acc5199e9be2d6a",
+  "en": "They're strong…! But I can't go down!"
+ },
+ {
+  "id": "07:00068830",
+  "sha256": "048a5fb1640ecf77d6efdb9c58ed758daea8f277450a442d0db5ec59f89329a2",
+  "en": "N-no…! This is getting bad!"
+ },
+ {
+  "id": "07:00069030",
+  "sha256": "dffaf31dd96e3e35b820de6cdb15f1dfb844ecbf89329f51a5d4c1f15ac3b54c",
+  "en": "Not yet…! I can't die just yet!"
+ },
+ {
+  "id": "07:00069830",
+  "sha256": "fef78bd1025c9f296dfa7bb4bf01ae109558f7d802d10416925367b0aeacde5b",
+  "en": "What?! Were you aiming for me?!"
+ },
+ {
+  "id": "07:0006a030",
+  "sha256": "bd391f4e9e39d3d541bad243812bd7fb3c8bece955a2056f14a05b2cfa3ce6c2",
+  "en": "Wh-what are you doing?! I'm not the enemy!"
+ },
+ {
+  "id": "07:0006a830",
+  "sha256": "bcb87b72ec7c10a963f9effd3055d365747693127928bd29e81d997eb6f46527",
+  "en": "Ghh! So that's how you want it!"
+ },
+ {
+  "id": "07:0006b030",
+  "sha256": "9136b100993924ae7b6c5103be873440418e3060adab2a17b7d91bb94ec33cdd",
+  "en": "S-sorry! I didn't mean to hit you…!"
+ },
+ {
+  "id": "07:0006b830",
+  "sha256": "e7462942d1273c4da42f43a129805927b96339cc013e68f122918d175c30e200",
+  "en": "What have I done…? I caught an ally in the blast…!"
+ },
+ {
+  "id": "07:0006c030",
+  "sha256": "a4b622b644510ec446fb506daf8b453ed8dfff55c9671dc8394e82527162a6c2",
+  "en": "I-I'm sorry!"
+ },
+ {
+  "id": "07:0006c830",
+  "sha256": "287591e923662571747059e3794a594c94cf1d98b296c35fa7d34d0aaa36a3c5",
+  "en": "Ghh! That one really hurt…!"
+ },
+ {
+  "id": "07:0006d030",
+  "sha256": "9c495fbfa745d98171c77a8ff1397be66d044644c30bbd73f3a7d420c07d8933",
+  "en": "Ugh! You've got quite an eye!"
+ },
+ {
+  "id": "07:0006d830",
+  "sha256": "1b734436e9b8e45d3e350ec45db39ae1691d8143198bee20565962c3bb153213",
+  "en": "A direct hit?! Maybe I fooled around too long!"
+ },
+ {
+  "id": "07:0006e030",
+  "sha256": "d7815654d9e5b1565514dc7a9b997087c55e1efe088fdf50459222cf72f1edb6",
+  "en": "Oh, brother. Shot by my own side!"
+ },
+ {
+  "id": "07:0006e830",
+  "sha256": "2100fb50d8411ec2280ac478d66ee354065c7d4142d0b4e60603b106dde6bfe9",
+  "en": "Hey! Make sure you've got the right target!"
+ },
+ {
+  "id": "07:0006f030",
+  "sha256": "518c9d60fe5b62c8298faa71bd8be69dba7722f056d92f85b76b03c4061d082c",
+  "en": "Oops! Bit late for that, I guess…"
+ },
+ {
+  "id": "07:0006f830",
+  "sha256": "0fdf5a55eba3271a2497c5905cf5da353f657b23257b7645011f904660363d3a",
+  "en": "Sorry! Though I guess sorry won't cut it…"
+ },
+ {
+  "id": "07:00070030",
+  "sha256": "aee4c219fdd86da5e450aee43914d78e0a67c78e61bb39f095af9b9159208f63",
+  "en": "Ghh! A direct hit!"
+ },
+ {
+  "id": "07:00070830",
+  "sha256": "fae6e62c0b860cccb5292916237c76f6e358cec881fb103e3abb8191b71e9ebe",
+  "en": "They managed to hit me!"
+ },
+ {
+  "id": "07:00071030",
+  "sha256": "9bc3e3f885964aa2153130cf7a2bf80bdb94325652e7ff1bd1ca0f58eeb46ad8",
+  "en": "Such power… More than I expected…!"
+ },
+ {
+  "id": "07:00071830",
+  "sha256": "a51a7dcb85a195f45f12252f5a6179f48e38c3ebb9973031d1513b97fbc80293",
+  "en": "Damn! I was too slow to fall back!"
+ },
+ {
+  "id": "07:00072030",
+  "sha256": "b3ade4710a1601e3939221b6a2ccf925482bdc555d9b9df8c94692a842d629a3",
+  "en": "…Don't worry about it."
+ },
+ {
+  "id": "07:00072830",
+  "sha256": "e5638d1112206f55170d1888ea497d9bf50805ddc69dca7bb3790b91a5b847a2",
+  "en": "…Don't worry. I'm unharmed."
+ },
+ {
+  "id": "07:00073030",
+  "sha256": "7f395e90a3539c7889abfa3281f4b9633208379ee037b47e16bd21534ef2df02",
+  "en": "I caught an ally in the blast…!"
+ },
+ {
+  "id": "07:00073830",
+  "sha256": "17ec4a41953357c5244ae0439dbdcc0ecd15f7506068ec5655e548fd5d537a31",
+  "en": "I'm sorry."
+ },
+ {
+  "id": "07:00074030",
+  "sha256": "fa5f5e8dfe46f90f33a91a9081a3de058402d1de6c9b509724469590f4a7807d",
+  "en": "Tch! I caught an ally in the blast…!"
+ },
+ {
+  "id": "07:00074830",
+  "sha256": "b26bec449c8e70683fbc8201f68c93e25926147e3d70a5b41f1998bc0d2a4578",
+  "en": "Damn it! I'm not going down here!"
+ },
+ {
+  "id": "07:00075030",
+  "sha256": "8650a50cac89c037a8a83b6d720e53835252dcb1510bc682603afef01c989237",
+  "en": "Whoa! The Valkyrie!"
+ },
+ {
+  "id": "07:00075830",
+  "sha256": "8b4ce9c0aac51a164ec9869657deac8ba4e72360c84ef7e12a4e088d2c768c93",
+  "en": "Another hit like that and I'm in trouble…!"
+ },
+ {
+  "id": "07:00076030",
+  "sha256": "9fd0cca0361bdaf49ab01f83fd1a3439fe5e1520ffff56bf49f3c5eb9a582f3a",
+  "en": "Y-you've gotta be kidding!"
+ },
+ {
+  "id": "07:00076830",
+  "sha256": "3c8c5e3d558e705b7bc6056a81590b1816030af2a0d7d31516cf2aeb8c9d3db3",
+  "en": "B-but I'm on your side!"
+ },
+ {
+  "id": "07:00077030",
+  "sha256": "764df34c8b1543f823a00b3b0aaedfb72884596bede9d1c4ff9aa67c3c9ef664",
+  "en": "Oh, c-crap!"
+ },
+ {
+  "id": "07:00077830",
+  "sha256": "b4aee64bd45b8592dced7b77a7874211a0e05510363f9530afc4e1900a5a459f",
+  "en": "I-I didn't mean to…!"
+ },
+ {
+  "id": "07:00078030",
+  "sha256": "2cda5d275fa4fba7fb90e4a3d4fc6dc2b2b2ca176466083d1082905d94e30e09",
+  "en": "Gaaah! Now you've done it!"
+ },
+ {
+  "id": "07:00078830",
+  "sha256": "a1b9b3acd8812f62b7a7fb3a562b6cf497cbd1000543cdcdea122e11c10acb53",
+  "en": "Whoa, this is bad! At this rate the Valkyrie will…!"
+ },
+ {
+  "id": "07:00079030",
+  "sha256": "cbde22c628ccc8e7c7bb7bc3a64d610192bf388271feca93bc7e8024cdef0f0d",
+  "en": "Ghh! Did I let my guard down?!"
+ },
+ {
+  "id": "07:00079830",
+  "sha256": "d9c7beeb4d9a89f313124f7b9be2f4d8433bc41650e0f60d3fee5e4883178b09",
+  "en": "You idiot! Are you blind?!"
+ },
+ {
+  "id": "07:0007a030",
+  "sha256": "f256669c91888f414a9ca9148e64615bb65a0476ddfa34798eb5efe30b3864db",
+  "en": "Are you drunk or something?! Huh?!"
+ },
+ {
+  "id": "07:0007a830",
+  "sha256": "ab5eec61b9f241a516247b59a2bba305bb549226ab99e1a276b896b455f49104",
+  "en": "Damn! I should know better!"
+ },
+ {
+  "id": "07:0007b030",
+  "sha256": "59312130cdbaa382de934ef40a15322bdf22e0f30d41193739dffc01d28a4ca4",
+  "en": "Ghh! I can't believe I couldn't dodge that!"
+ },
+ {
+  "id": "07:0007b830",
+  "sha256": "9d37562b39f425286eb2038d076d00c2ea0cab6e175690dd3d662d9c11eace94",
+  "en": "Ugh! Nice aim!"
+ },
+ {
+  "id": "07:0007c030",
+  "sha256": "349b18be2fa720181aaccfdc7ccc2ed294e46ece5976cb88d9f1fb4b7e7ced38",
+  "en": "You hit me! Well done!"
+ },
+ {
+  "id": "07:0007c830",
+  "sha256": "cb46f114d8ee1f1440c654fdc1712095b6854fd83ba475f7b904a002f98f53b1",
+  "en": "Y-you must be joking!"
+ },
+ {
+  "id": "07:0007d030",
+  "sha256": "2b21d4fc46344cf14aee599195b81c3697d96e87802371655e852849d02b71ef",
+  "en": "Ghh! Even I didn't see that coming…!"
+ },
+ {
+  "id": "07:0007d830",
+  "sha256": "f9bb07d7da5b3d5a2456f23684d178489c831b7a986b3c4212f6416303d0c2e0",
+  "en": "You're aiming at the wrong target!"
+ },
+ {
+  "id": "07:0007e030",
+  "sha256": "64f6ce69c33188bb8bae6cca8230ac87083e6079d1c5edf6986461574d29fee0",
+  "en": "H-how could I…?!"
+ },
+ {
+  "id": "07:0007e830",
+  "sha256": "639c0bbb5cf790172206f4d1eb73f6485f12ad974b92af2904a641a821fa5843",
+  "en": "I can't believe I made a mistake like that…!"
+ },
+ {
+  "id": "07:0007f030",
+  "sha256": "2f33066b72871c40480464c1f08a6de598eecbdf5c10c8b03dd8c5571bb1a68c",
+  "en": "I'm sorry!"
+ },
+ {
+  "id": "07:0007f830",
+  "sha256": "eb01da031c6d12101f2805a582aeb3b6f515e98fd8fbd4b936e5dfdbde7780cc",
+  "en": "Ghh! Th-that didn't hurt a bit!"
+ },
+ {
+  "id": "07:00080030",
+  "sha256": "b2f3dcdda07e0cff1e7faae08570ddbb9df03932503a6c267a0d8c1ae57c2535",
+  "en": "Aagh! C-Captain, help me!"
+ },
+ {
+  "id": "07:00080830",
+  "sha256": "2a9d7042157f88172d3223e75945e185ebd883e65d9e8072f8498fe15aaeba85",
+  "en": "Ghh! I'm not letting my part end here!"
+ },
+ {
+  "id": "07:00081030",
+  "sha256": "bc40678ffc3c9a4d9a4387fdddd7059dc1d2c6e23cda79ece540d2cfa8738747",
+  "en": "I could understand the enemy shooting me, but my own side?!"
+ },
+ {
+  "id": "07:00081830",
+  "sha256": "b24e9595e9099a700ca1b56586fe41afd6ed47934a4d5671f814f04b66ff11c2",
+  "en": "N-nobody warned me about this!"
+ },
+ {
+  "id": "07:00082030",
+  "sha256": "87d717510260a94d4c6301c5f3e8558d9cfcf577e9a72690fd9ba73c79669a2c",
+  "en": "Shot by my own side?!"
+ },
+ {
+  "id": "07:00082830",
+  "sha256": "dc33f69db570f653f6c1cb06baa25a16738d3c65a30dd381f9a5a842fb65fc5b",
+  "en": "I was supposed to hit the enemy, not my own side!"
+ },
+ {
+  "id": "07:00083030",
+  "sha256": "66bc84c330a2bad1c99eb07f3df24cbdd88dc640c0ee085f342092d12b005c88",
+  "en": "I hit one of ours!"
+ },
+ {
+  "id": "07:00083830",
+  "sha256": "8873061d7cef3a5a740ff7125d7b7493669ffebdd9bdbde5f9465c06f28e0021",
+  "en": "Oh, n-no!"
+ },
+ {
+  "id": "07:00084030",
+  "sha256": "f753cd0ac6c4f0ab99c555fe6ae49c3dc723ec32a507d8d53b67c1b892510ea0",
+  "en": "Interesting… A worthy opponent!"
+ },
+ {
+  "id": "07:00084830",
+  "sha256": "8e7ca9cc96a5c1f733213437fb244b98a60ae0d2840b1da6dd169f07343c7e37",
+  "en": "You scored a direct hit on me?!"
+ },
+ {
+  "id": "07:00085030",
+  "sha256": "b09755d09729f792695f6dfa72f97db262cbdb97576ef392ed7950e9af447cd4",
+  "en": "What?! Is their pilot better than I am?!"
+ },
+ {
+  "id": "07:00085830",
+  "sha256": "fe0a4b16098da2513c104ea5f572420ed3891068a3909676c4ef3853ba5da799",
+  "en": "What do you think you're doing?!"
+ },
+ {
+  "id": "07:00086030",
+  "sha256": "64ac24d78ff6f88b66104e75b937e24278bc26ba0372dc6b5add457cd9c1a8b9",
+  "en": "I'm not your enemy anymore!"
+ },
+ {
+  "id": "07:00086830",
+  "sha256": "14300cef617dcbe727afd6d012f53c433a45840641e117a8a02adb55d4836160",
+  "en": "Impossible!"
+ },
+ {
+  "id": "07:00087030",
+  "sha256": "f6c28cd3f1418a758e4c248979600c65737838102c6c9d25a7fb8dfb671e0739",
+  "en": "Oh no…!"
+ },
+ {
+  "id": "07:00087830",
+  "sha256": "e8109a3f1f030668738c082ece1af321c7c0e04f75934adc97d5461e273bbc79",
+  "en": "I-I'm sorry."
+ },
+ {
+  "id": "07:00088030",
+  "sha256": "4b49064b4d63d6b21755595abe81fe216ac39108025a6d828dde70696a321ea3",
+  "en": "S-sorry, Max!"
+ },
+ {
+  "id": "07:00088830",
+  "sha256": "5bd299b6156b1a43fb5cd9971235ebd642143e757480e1a27a8c8aa08b94e6a0",
+  "en": "Ghh! They caught up?!"
+ },
+ {
+  "id": "07:00089030",
+  "sha256": "ab488da6d8e6a210ebcdd7717115aa5d368704074781a025dc4779c3abba8137",
+  "en": "Damn it! I won't lose!"
+ },
+ {
+  "id": "07:00089830",
+  "sha256": "86ceece5bfdefc51c0605eddb9f5bfd45d3da8134a7e3d0ceea12dc99b32116d",
+  "en": "Tch! This thing's so heavy!"
+ },
+ {
+  "id": "07:0008a030",
+  "sha256": "791b8ab396cd570075bfc15099298e6c53dabf980d360ec971e909d98e499b65",
+  "en": "Ghh! What's the big idea?!"
+ },
+ {
+  "id": "07:0008a830",
+  "sha256": "e59813c2a14e430de0d347ecb1abe11d2ab9fe68631139c541eb153379b02928",
+  "en": "Hey! Where are you aiming?!"
+ },
+ {
+  "id": "07:0008b030",
+  "sha256": "13b7fa2924b01d2e522e957338e9e676fb70ae54e69e5ef00b5f0569d93e7271",
+  "en": "What?! No!"
+ },
+ {
+  "id": "07:0008b830",
+  "sha256": "13b7fa2924b01d2e522e957338e9e676fb70ae54e69e5ef00b5f0569d93e7271",
+  "en": "What?! No!"
+ },
+ {
+  "id": "07:0008c030",
+  "sha256": "010e88419107107af796c0d15bd471784f9fcfbfb58ed66f50e85cea44322e21",
+  "en": "N-no! I was…!"
+ },
+ {
+  "id": "07:0008c830",
+  "sha256": "7ccd7048ab2d004fdac16bff0433dc41a094ec481b9b3469f20bac997bb24ac9",
+  "en": "No!"
+ },
+ {
+  "id": "07:0008d030",
+  "sha256": "7c5629cf16597ee128d32aa21ecc01f8c05f565e8873c015b3c30ad4af21512b",
+  "en": "Gaaaaagh!"
+ },
+ {
+  "id": "07:0008d830",
+  "sha256": "e64d3a6074bc42a3c240e3d0a49e77806cce844833e87820406e7f9050c10bc5",
+  "en": "Ghh! Did I take that head-on?!"
+ },
+ {
+  "id": "07:0008e030",
+  "sha256": "56d398169ba1dc83ce6c5a12e5d730cc07e481e42843394878c2b3929a5b19c3",
+  "en": "Ghh! A little hit like that can't…!"
+ },
+ {
+  "id": "07:0008e830",
+  "sha256": "a08fe85bcb61a610a329e5388721710423d9b61fcab4778260a46a4e0d9b1daa",
+  "en": "Ghh! Taken out by my own side…?!"
+ },
+ {
+  "id": "07:0008f030",
+  "sha256": "67ebfbc7f0474aa1e15afe79716f971c0fe6a65f41f6b93f6ef5c75aef8974a9",
+  "en": "Hey! What's the big idea?!"
+ },
+ {
+  "id": "07:0008f830",
+  "sha256": "fe848c0fd5bf2ce87e71cef519e05838142dd7a197c18b26e38e0eb5ffdbf9e9",
+  "en": "Friendly fire?! …No way!"
+ },
+ {
+  "id": "07:00090030",
+  "sha256": "47713be0e7b8839e7a930f8245dabf33f9a22bb7eb21df3ee057f52d9892ed22",
+  "en": "Of all people, I had to hit a friend…!"
+ },
+ {
+  "id": "07:00090830",
+  "sha256": "c50f48b61e2893901cf4a02ea3115b26ce22d4c1fc978330fb11f88bd7e4615f",
+  "en": "Sorry! I didn't do it on purpose!"
+ },
+ {
+  "id": "07:00091030",
+  "sha256": "3d0aa1521fd1e520fc63cb916ba384b63643c1ee70aabb309d68514bc2da34c7",
+  "en": "Damn it…! I hit one of ours!"
+ },
+ {
+  "id": "07:00091830",
+  "sha256": "bf99af6a712b1b5089093ef8cf3f09dae6b0ce8eec895b76cb988e36f86f2469",
+  "en": "Aaaaaah!"
+ },
+ {
+  "id": "07:00092030",
+  "sha256": "1cab0ab97f1b2d2a407c804c8f8dec5889a0d4a22738065616964b284006f2dc",
+  "en": "I-if this keeps up…!"
+ },
+ {
+  "id": "07:00092830",
+  "sha256": "169ea06c57f0ee9034eeb3dee1ab7bb5c80d912adef6d023505f169612a99d6b",
+  "en": "But I can't… afford to lose!"
+ },
+ {
+  "id": "07:00093030",
+  "sha256": "2524e42a460e3430133af1e4c6158425b138644be0a1e68409a8b3f4930f4320",
+  "en": "Aaaah! What? What…? What was that?!"
+ },
+ {
+  "id": "07:00093830",
+  "sha256": "721a451346010953de80717ae25c813758d3d5856de8fda6257ab6e1f078190e",
+  "en": "Friendly fire…?! Come on, pay attention!"
+ },
+ {
+  "id": "07:00094030",
+  "sha256": "192182db54c82da490361d575ec43e0248749699e43d9cae0b856fa396b89767",
+  "en": "I flew right into an ally's line of fire…!"
+ },
+ {
+  "id": "07:00094830",
+  "sha256": "a5ac0799b734f8a148d0b1400b4fc1124ae04f2834f3b5ea2143b18dba70287a",
+  "en": "I-I'm sorry!"
+ },
+ {
+  "id": "07:00095030",
+  "sha256": "105dc40d48e22c56ca2a9cc2c333641e6dd78c6555015f3823da6e39797dc51b",
+  "en": "I'm sorry! I didn't mean to…!"
+ },
+ {
+  "id": "07:00095830",
+  "sha256": "b9f869d57502b92020f9fc9c740fc4d76ae70fefe6c29c9cd8402e00ead9f992",
+  "en": "Oh no! An ally's right in front of me…?!"
+ },
+ {
+  "id": "07:00096030",
+  "sha256": "af35a35873208235b808e47fe75e5e9e6da6b1b7a27e01b2a794f8ac0418d54d",
+  "en": "Ghh! A little hit like that won't stop me!"
+ },
+ {
+  "id": "07:00096830",
+  "sha256": "f0d1bef48539ce762cda796f4145a1a1748ed4d133d7daa945ce735f20c253d7",
+  "en": "I've still got some fight left!"
+ },
+ {
+  "id": "07:00097030",
+  "sha256": "f11588df532cbaa614002f136fcf7ef75c63d8f7b15e40851c6792e4b6a17453",
+  "en": "I can't… I can't die again here!"
+ },
+ {
+  "id": "07:00097830",
+  "sha256": "a8fd7928e75601b8cd96be76db7899708a4d15aca37fea715a819c826ffb9ac6",
+  "en": "What?! I got in range of a friendly attack…?!"
+ },
+ {
+  "id": "07:00098030",
+  "sha256": "fa358832519f70eaacd2ee1d9d791183e91dfb4a55c29060fbeefd726b8131f8",
+  "en": "Getting a little rusty, aren't you?"
+ },
+ {
+  "id": "07:00098830",
+  "sha256": "290c39e50b4888e74b0388bcc0c705490318fa0a6ffea7e74eb1bf401b15f61a",
+  "en": "I'll hear your excuses later."
+ },
+ {
+  "id": "07:00099030",
+  "sha256": "6f2e5ae6e0de367176d167cfbb2dc8ebcf4737a83ac16c6f7dcac5c6afe6abae",
+  "en": "H-how could I…?!"
+ },
+ {
+  "id": "07:00099830",
+  "sha256": "835f7c5601369baf723788ed1aa20869c66bbf22bf448017feeec1f631af8b56",
+  "en": "Oh no! I hit an ally!"
+ },
+ {
+  "id": "07:0009a030",
+  "sha256": "ba7b1a57de3d0c138dc36a2aad861ef9acd2a93fc4719c4e580007d9c90a03dc",
+  "en": "You cut right in front of me! Do you want to die?!"
+ },
+ {
+  "id": "07:0009a830",
+  "sha256": "cb420dfe9b6e319ba2c1c83335eaa9d60d01f08e61154b4bfcffed5fe2d1c855",
+  "en": "Aaaaah!"
+ },
+ {
+  "id": "07:0009b030",
+  "sha256": "d491cc5f3b92f5a9bbf387269f2ecda732dbded7629c4b9f249860ae15432a94",
+  "en": "Pathetic… I couldn't even dodge an attack like that…"
+ },
+ {
+  "id": "07:0009b830",
+  "sha256": "72d098f57756e93d38950de41443d315ab6fea1294a73c2557e7d64a3aef6485",
+  "en": "I won't die! Who do you think I am?!"
+ },
+ {
+  "id": "07:0009c030",
+  "sha256": "158cafffd5ed950bdbfa343c9aa6bdeecba79d1cdf8da49c8a340e112dd67ffe",
+  "en": "Ghh! Who do you think I am?!"
+ },
+ {
+  "id": "07:0009c830",
+  "sha256": "73fb6b35d51266293354cd84e6b56bef5351d4716caf6348f12075da07bf4ff9",
+  "en": "Don't just watch the enemy! Anticipate their moves!"
+ },
+ {
+  "id": "07:0009d030",
+  "sha256": "8a7fe8229bf730246edc3afded21eb38cbe78f7ba857f5e8822ee9e17159bfc8",
+  "en": "You're buying when we get back!"
+ },
+ {
+  "id": "07:0009d830",
+  "sha256": "e04d6b071d03b8558d77627e20a86a73a91e70f8f118fc3d43167737099c50ff",
+  "en": "Ghh…! Calm down, Shizuru!"
+ },
+ {
+  "id": "07:0009e030",
+  "sha256": "d37f09c3c899b0d2084dc60da6c872c63019cc661301c4c2f95bb4c9e1313adc",
+  "en": "I-I'm sorry! I didn't mean to hit you…"
+ },
+ {
+  "id": "07:0009e830",
+  "sha256": "43de9e9e1b0bfcac34479303497e62aa2cb570c0d7ac049864b090f061034f8b",
+  "en": "Aaaaaagh!"
+ },
+ {
+  "id": "07:0009f030",
+  "sha256": "51ed6a317995d70bd5017157f6130ea22bab04cb3d9af2897751ae1ae55afc03",
+  "en": "Damn youuuu!"
+ },
+ {
+  "id": "07:0009f830",
+  "sha256": "c1b8750b048078b25d6778eb7a60d456b0489daef67f97934bd560db3e23ccb9",
+  "en": "I'm not… going down that easily!"
+ },
+ {
+  "id": "07:000a0030",
+  "sha256": "0f9305f0cd78a2c253c8c7bb54b44307822b7775107b90f2a7b847c6e0b9688e",
+  "en": "Y-you've gotta be kidding!"
+ },
+ {
+  "id": "07:000a0830",
+  "sha256": "e7a9ed1cbe4184c64f9be65dd36aa5bc246aa6f29f63bc8299fd10fed2a88686",
+  "en": "Whoa, whoa, whoa! …At me?!"
+ },
+ {
+  "id": "07:000a1030",
+  "sha256": "ad0215084f5afb9b59eb1e06f4d4911a3e783acc044383ee69fe18df56bf76ea",
+  "en": "Gwah! Wh-why me?!"
+ },
+ {
+  "id": "07:000a1830",
+  "sha256": "a21d39b4456cf4f41a2cc063670e23f8672992ca7fe12c53619ce647710f3697",
+  "en": "I screwed up…?! That is so NOT OK!"
+ },
+ {
+  "id": "07:000a2030",
+  "sha256": "12d36640ea75e301d01352a125383bddba397ba3c27fdf3a9a0428b1d356e8d7",
+  "en": "I missed?! Wait, did I hit a friendly?!"
+ },
+ {
+  "id": "07:000a2830",
+  "sha256": "14fe4e8db50aae4fcf97d084cf3d16a2123a4f2dde708943f40114e4d23fd17d",
+  "en": "Oh, crap! Did I get carried away?!"
+ },
+ {
+  "id": "07:000a3030",
+  "sha256": "1343d485cfc0f49c7a2ee7ac99231512c451d5a5a45797f540f6e7d3aafe8926",
+  "en": "Aaaaah!"
+ },
+ {
+  "id": "07:000a3830",
+  "sha256": "13c3d671b4b29e8f413f81c2e7b8efd66db0ca8521b772d37cf3afa26a4caa01",
+  "en": "Ugh… Ghh… Ah!"
+ },
+ {
+  "id": "07:000a4030",
+  "sha256": "7c3ad6e413ae8a5740cc411304c94424dbc3e1dd1c892b7b323ecd928540b6a9",
+  "en": "I won't lose! No way will I lose!"
+ },
+ {
+  "id": "07:000a4830",
+  "sha256": "1343d485cfc0f49c7a2ee7ac99231512c451d5a5a45797f540f6e7d3aafe8926",
+  "en": "Aaaaah!"
+ },
+ {
+  "id": "07:000a5030",
+  "sha256": "cc4f84537227e7e98b0188889cfde6bc665f5cbe52c65878383c8679cae10e2f",
+  "en": "Where are you aiming?!"
+ },
+ {
+  "id": "07:000a5830",
+  "sha256": "9661f58af88e52003689a2039545dd3405d31ac0929d6028941439166ec3759d",
+  "en": "You hit an ally… and you call yourself a pilot?!"
+ },
+ {
+  "id": "07:000a6030",
+  "sha256": "3072d2bf4c53b3c36151fbc5bbda55c6e8fc386d004c2e1a0bac3b48a3fbe0b3",
+  "en": "N-no…!"
+ },
+ {
+  "id": "07:000a6830",
+  "sha256": "d51a32b432e10f826ce88d8c2f2854a64ea91d73d9189fa65f6c1a5e3583ee58",
+  "en": "Why are you there?! Move!"
+ },
+ {
+  "id": "07:000a7030",
+  "sha256": "1e07535543aeed073cc366911275b5e003bdb5fcd25172456d1129587808cbe2",
+  "en": "I aimed… at the wrong target!"
+ },
+ {
+  "id": "07:000a7830",
+  "sha256": "28f24292440ef2827bea7bb51939a61e454091559cfebc094e976fb9a892f3da",
+  "en": "Nghhh! Impressive!"
+ },
+ {
+  "id": "07:000a8030",
+  "sha256": "0a90d447f6289e4f4d6c8dbc6e4016c81c673bb1254c2b71fdce976dd2ae014f",
+  "en": "It's no use! You can't beat me!"
+ },
+ {
+  "id": "07:000a8830",
+  "sha256": "c494b03b9d13c3cbc541e2ad9ba543615aaf4f8912816c6eed73319b6aae5e06",
+  "en": "Are you trying to make me fight for real, you bastard?!"
+ },
+ {
+  "id": "07:000a9030",
+  "sha256": "6ddef29a1ca74af45b69ea7c0350d861741b269105e168d2949b18b99a50e195",
+  "en": "Friendly fire?!"
+ },
+ {
+  "id": "07:000a9830",
+  "sha256": "c2c996f0a42d6e0bcf20a06560efb6197b92031e6a50848a0da9f2e82dfc22c5",
+  "en": "…Think nothing of it…!"
+ },
+ {
+  "id": "07:000aa030",
+  "sha256": "c22d147581bded7bc8ae7b6eb705ed9668156775e7b91407f2247a77246f92c2",
+  "en": "No matter! I knew all along!"
+ },
+ {
+  "id": "07:000aa830",
+  "sha256": "217e480c5248063901a2e0c6def2ce55a917493514c00f9b0acdd0d41d4c9f78",
+  "en": "Forgive me…!"
+ },
+ {
+  "id": "07:000ab030",
+  "sha256": "1d62af8281b3deb4f37035582ee7617ac18b37cc60a8c0609e45611c4a5c4888",
+  "en": "Move! You're in my way!"
+ },
+ {
+  "id": "07:000ab830",
+  "sha256": "11746588767002f310e18d9f10b8722fd7414ef15b7ce70b666eea65b70db07f",
+  "en": "A-aaaagh!"
+ },
+ {
+  "id": "07:000ac030",
+  "sha256": "b9de202b1460004ca1425bc3de20880e332347dbec40793d2c1f336107dad7c5",
+  "en": "Ghh! I can't lose! I just can't!"
+ },
+ {
+  "id": "07:000ac830",
+  "sha256": "dfb7b870ccf39fb0b97538ece54cceb66f9e31e1533068e968513b808c097f82",
+  "en": "Damn it! I won't let you take me down!"
+ },
+ {
+  "id": "07:000ad030",
+  "sha256": "ed03efe9889aa7894db623091d76b3124aa2051ab85807fc42cad940de059b01",
+  "en": "F-friendly fire?!"
+ },
+ {
+  "id": "07:000ad830",
+  "sha256": "c714ef1ac85706b58d31c7abe0cd307514db7ee1f305c2469dded9f83a34d591",
+  "en": "Y-you caught me in the blast too!"
+ },
+ {
+  "id": "07:000ae030",
+  "sha256": "360fb6f68c8b1668f60c3c73a9a47ab81c62beb986e697ad3964d229af43c4b4",
+  "en": "Wh-what's going on?!"
+ },
+ {
+  "id": "07:000ae830",
+  "sha256": "1520e27dc4ece371af30e54f14303fc57424ec9150b89604a0988c2d7ea0c96a",
+  "en": "I-I didn't mean to!"
+ },
+ {
+  "id": "07:000af030",
+  "sha256": "d54ede11bdb758904bdd20f0ee89a1125ea05d8fe486c0ac7b2fa08b59cb9865",
+  "en": "I-I'm sorry!"
+ },
+ {
+  "id": "07:000af830",
+  "sha256": "dae69d52787f341a6517e9ad9501671942e1dae76d1afffd608eae45a988b67b",
+  "en": "I… I…!"
+ },
+ {
+  "id": "07:000b0030",
+  "sha256": "b8e66f79efbd8bf23e3b980393b8f322ba63939b94f4e2683652db8cf8f3a8a5",
+  "en": "Tch! I took a direct hit!"
+ },
+ {
+  "id": "07:000b0830",
+  "sha256": "6f373f5d0e165cc942881032b423d9b8cd12195675504d84712466ce9063f7cd",
+  "en": "Nghhh! I can't afford to lose!"
+ },
+ {
+  "id": "07:000b1030",
+  "sha256": "b34f1f98aa3330a7e0e1ee6cf26eb43aa6a0ad3ac1c14e6365e75931dfd7f984",
+  "en": "Ghh! I can't afford to lose!"
+ },
+ {
+  "id": "07:000b1830",
+  "sha256": "349afc054c57a71859a3b19fa620202883c0cc1f51ab370827f2c0fa74e16da9",
+  "en": "W-were you aiming for me?!"
+ },
+ {
+  "id": "07:000b2030",
+  "sha256": "37023cf324885d79d10d33446b84fc59d48477c01d313a27af7d4aca66baf1f0",
+  "en": "Ugh! What do you think you're doing?!"
+ },
+ {
+  "id": "07:000b2830",
+  "sha256": "e7cebc56a282d2a07c375a45249b5d8d38f52dbb7687a88b355caebccd12c93a",
+  "en": "Ghh! An ally locked on to me…!"
+ },
+ {
+  "id": "07:000b3030",
+  "sha256": "5af249912e564f64240e83e6177f54063ac01c5d6408126a789119ffeeb60f26",
+  "en": "Oh no! I hit a friendly!"
+ },
+ {
+  "id": "07:000b3830",
+  "sha256": "9d7618ddfffd93f88fbd694aa2ad1cfafa13b8c2157e7a8520a491eab3071241",
+  "en": "Damn!"
+ },
+ {
+  "id": "07:000b4030",
+  "sha256": "57eb23bca3911497bfd0753bffd9f4b7d9e01234650b8f7da5a5f1e846325053",
+  "en": "I'm sorry!"
+ },
+ {
+  "id": "07:000b4830",
+  "sha256": "868464c0b1fc5c1d8a69dc09c22660e94b40c04b6eb1c69f55a0fdea19ea0100",
+  "en": "What?! They broke through?!"
+ },
+ {
+  "id": "07:000b5030",
+  "sha256": "32216d1a3e8aa8455a7039659eb870b98feb46d9f4ac7cb8f1530ab5e0b73957",
+  "en": "A direct hit?! Aaaagh!"
+ },
+ {
+  "id": "07:000b5830",
+  "sha256": "a767db863f03fd1cc6e1c4a597f3b6e7a7b1cf7d3cf19521006acfcd120bbb7b",
+  "en": "Ugh! The Habakiri!"
+ },
+ {
+  "id": "07:000b6030",
+  "sha256": "8e16639451eaebcf41e087943f57c9b2c9d27d80da2d99000c617162ccdae711",
+  "en": "Agh! They hit the Ame no Habakiri!"
+ },
+ {
+  "id": "07:000b6830",
+  "sha256": "c312f6d9909917f12597900a8a35b6f44c4bb68cebf38d63029fe6cef247103f",
+  "en": "Aagh! Friendly fire?!"
+ },
+ {
+  "id": "07:000b7030",
+  "sha256": "84e7aaabb8abfd50a05509b6dc07602dc5b6228bc8fb5cd6ef9a675a9d928f0f",
+  "en": "Wh-what do you think you're doing?!"
+ },
+ {
+  "id": "07:000b7830",
+  "sha256": "135c6ebc30b7e16ecd201d49c60921cf31335275a27f0978ac5b2ab5d5e64a5f",
+  "en": "Ugh! Did I charge in too far?!"
+ },
+ {
+  "id": "07:000b8030",
+  "sha256": "4c0dddf66a7f10a16753029d101f152d3b00c8e9739574837b4671b8562e1f86",
+  "en": "F-feedback in the circuits! I'm losing control!"
+ },
+ {
+  "id": "07:000b8830",
+  "sha256": "5af4e242547da085516274fb90e48b8333aa34a0099ffef0e4aa4ac53663ee56",
+  "en": "I-I'm sorry! Are you all right?!"
+ },
+ {
+  "id": "07:000b9030",
+  "sha256": "24685804ce77a5a3fdf8265c975ef794a58d21c550d7c588f4f568e8c842f268",
+  "en": "I don't want to shoot my friends, Habakiri!"
+ },
+ {
+  "id": "07:000b9830",
+  "sha256": "d1cac2c14b29231ff282f32592e05bf716b00932f332e5d4d1fc269a55b42daa",
+  "en": "Agh! Aaaagh!"
+ },
+ {
+  "id": "07:000ba030",
+  "sha256": "f611cf07fab55f36324d555c2189a06faf54b6c476aa5c51295c2ad96a1f920c",
+  "en": "Gaaaagh!"
+ },
+ {
+  "id": "07:000ba830",
+  "sha256": "d1cac2c14b29231ff282f32592e05bf716b00932f332e5d4d1fc269a55b42daa",
+  "en": "Agh! Aaaagh!"
+ },
+ {
+  "id": "07:000bb030",
+  "sha256": "f611cf07fab55f36324d555c2189a06faf54b6c476aa5c51295c2ad96a1f920c",
+  "en": "Gaaaagh!"
+ },
+ {
+  "id": "07:000bb830",
+  "sha256": "902bd2a7f0de3d709349e5af04b5330f294d5bbd4dde1277dca770f3afab7d1d",
+  "en": "I-I can't… control it…!"
+ },
+ {
+  "id": "07:000bc030",
+  "sha256": "e7df769a6bf32c2b16903976de37e3d77e2747c57c22d8a69b1d5ce04230a53c",
+  "en": "Please… get away from me…!"
+ },
+ {
+  "id": "07:000bc830",
+  "sha256": "7c79e2d8990aa6473fd5a1c94fabfc3bbda2635dc82f453d6ef91abd4cbec659",
+  "en": "Wh-what's happening?!"
+ },
+ {
+  "id": "07:000bd030",
+  "sha256": "86eab59d6f3e7838a223fe9da4514e4481a44c8bbbaabbc46e2ada7c680fb579",
+  "en": "Oh, n-no!"
+ },
+ {
+  "id": "07:000bd830",
+  "sha256": "0ed8ef8ada801a3676a837d9681a5c9e8e16f74becc8ec2d456265ff9394e90e",
+  "en": "Aaaaagh!"
+ },
+ {
+  "id": "07:000be030",
+  "sha256": "287591e923662571747059e3794a594c94cf1d98b296c35fa7d34d0aaa36a3c5",
+  "en": "Ghh! That one really hurt…!"
+ },
+ {
+  "id": "07:000be830",
+  "sha256": "9c495fbfa745d98171c77a8ff1397be66d044644c30bbd73f3a7d420c07d8933",
+  "en": "Ugh! You've got quite an eye!"
+ },
+ {
+  "id": "07:000bf030",
+  "sha256": "1b734436e9b8e45d3e350ec45db39ae1691d8143198bee20565962c3bb153213",
+  "en": "A direct hit?! Maybe I fooled around too long!"
+ },
+ {
+  "id": "07:000bf830",
+  "sha256": "d7815654d9e5b1565514dc7a9b997087c55e1efe088fdf50459222cf72f1edb6",
+  "en": "Oh, brother. Shot by my own side!"
+ },
+ {
+  "id": "07:000c0030",
+  "sha256": "2100fb50d8411ec2280ac478d66ee354065c7d4142d0b4e60603b106dde6bfe9",
+  "en": "Hey! Make sure you've got the right target!"
+ },
+ {
+  "id": "07:000c0830",
+  "sha256": "518c9d60fe5b62c8298faa71bd8be69dba7722f056d92f85b76b03c4061d082c",
+  "en": "Oops! Bit late for that, I guess…"
+ },
+ {
+  "id": "07:000c1030",
+  "sha256": "0fdf5a55eba3271a2497c5905cf5da353f657b23257b7645011f904660363d3a",
+  "en": "Sorry! Though I guess sorry won't cut it…"
+ },
+ {
+  "id": "07:000c1830",
+  "sha256": "5fe6a8098f63ac0bad97286ae610d4bfdace9451964073eebd6f1b97538b5637",
+  "en": "Gah! Anna, are you okay?!"
+ },
+ {
+  "id": "07:000c2030",
+  "sha256": "2f94a864c2c019da0a1b3bc11a1c22686c08ad0c92a21b98ae6890c8b6f3151a",
+  "en": "Aaaaaah! G-Goh!"
+ },
+ {
+  "id": "07:000c2830",
+  "sha256": "3feecb2ea46f7c768c1ceec54377fe8dec5ff5b5bc7fcc37ea7b644cd4534432",
+  "en": "G-Gohhh!"
+ },
+ {
+  "id": "07:000c3030",
+  "sha256": "9e2ab84844f00f4f06492fa207d8ea699d4f3ec2f663db758587c72f36a816d4",
+  "en": "Ghh! Taken out by my own side…?!"
+ },
+ {
+  "id": "07:000c3830",
+  "sha256": "67ebfbc7f0474aa1e15afe79716f971c0fe6a65f41f6b93f6ef5c75aef8974a9",
+  "en": "Hey! What's the big idea?!"
+ },
+ {
+  "id": "07:000c4030",
+  "sha256": "e3ae016589e81f00bd8a867e9a7f33302320c7d22bcf0db29fe435de1708ae6d",
+  "en": "Friendly fire?! …No way!"
+ },
+ {
+  "id": "07:000c4830",
+  "sha256": "09c6ce889537ad49f6695636350d2a7d032a1db35c4a6b2527bd4ac403b4c03f",
+  "en": "Hey, Goh! What are you doing?!"
+ },
+ {
+  "id": "07:000c5030",
+  "sha256": "f5670f70be96387812031e34b4aecaa350b2ea219b6eabe422abffea3786470c",
+  "en": "You can chew me out later! Focus on the fight!"
+ },
+ {
+  "id": "07:000c5830",
+  "sha256": "866d7924e7ddd76382822808644d971a91406419c289d80c38eb6d30569a8db0",
+  "en": "Oh, come on…"
+ },
+ {
+  "id": "07:000c6030",
+  "sha256": "f490b739209d62ecc17389d1bbf78cb5ff36e34dd3931c028cfe3ad6b1892e69",
+  "en": "Gah! Sh-Shizuru, are you all right?!"
+ },
+ {
+  "id": "07:000c6830",
+  "sha256": "3ce9778968ebb12fac4eb2a82abf4e799742c283f79b2966666935e21115a02d",
+  "en": "Ghh! Koji! You still alive?!"
+ },
+ {
+  "id": "07:000c7030",
+  "sha256": "43de9e9e1b0bfcac34479303497e62aa2cb570c0d7ac049864b090f061034f8b",
+  "en": "Aaaaaagh!"
+ },
+ {
+  "id": "07:000c7830",
+  "sha256": "303a34fad59d154b89bd4f3b75f0a38da5f6fe969f11792ee138fe879d134892",
+  "en": "Damn it! Hit me if you want, but not Shizuru!"
+ },
+ {
+  "id": "07:000c8030",
+  "sha256": "8a7fe8229bf730246edc3afded21eb38cbe78f7ba857f5e8822ee9e17159bfc8",
+  "en": "You're buying when we get back!"
+ },
+ {
+  "id": "07:000c8830",
+  "sha256": "0e33502ae0e722b21fb2d2cf62d94ccbd4083c8e19b26972bbc546d875fe6cb0",
+  "en": "What are you doing, Koji?!"
+ },
+ {
+  "id": "07:000c9030",
+  "sha256": "14fe4e8db50aae4fcf97d084cf3d16a2123a4f2dde708943f40114e4d23fd17d",
+  "en": "Oh, crap! Did I get carried away?!"
+ },
+ {
+  "id": "07:000c9830",
+  "sha256": "c15e3af0f007eba8680de30dac728ed35a250373805beb46dacbe814c99d018b",
+  "en": "Ghh! Lou, are you safe?!"
+ },
+ {
+  "id": "07:000ca030",
+  "sha256": "b89c3d52b896aebc0d4365d873048c2424cc678b6f618bba77e286c85ccdfe5e",
+  "en": "Ghh…! Are you okay, Ken?!"
+ },
+ {
+  "id": "07:000ca830",
+  "sha256": "6ddef29a1ca74af45b69ea7c0350d861741b269105e168d2949b18b99a50e195",
+  "en": "Friendly fire?!"
+ },
+ {
+  "id": "07:000cb030",
+  "sha256": "c2c996f0a42d6e0bcf20a06560efb6197b92031e6a50848a0da9f2e82dfc22c5",
+  "en": "…Think nothing of it…!"
+ },
+ {
+  "id": "07:000cb830",
+  "sha256": "c22d147581bded7bc8ae7b6eb705ed9668156775e7b91407f2247a77246f92c2",
+  "en": "No matter! I knew all along!"
+ },
+ {
+  "id": "07:000cc030",
+  "sha256": "62bdad23affa3b496006fbe9055f3612f2c66e291b7bccc70ffc840a4d71234a",
+  "en": "…Forgive me…!"
+ },
+ {
+  "id": "07:000cc830",
+  "sha256": "1d62af8281b3deb4f37035582ee7617ac18b37cc60a8c0609e45611c4a5c4888",
+  "en": "Move! You're in my way!"
+ },
+ {
+  "id": "07:000cd030",
+  "sha256": "876a21f44795679983db5549aa01a52bf0cedd9fc49c5fe25745dc069a07825f",
+  "en": "Agh! Aaaaagh!"
+ },
+ {
+  "id": "07:000cd830",
+  "sha256": "31c0bf1c4a6a67b002d52f6fd0457fe8f256304b1190d9daf7a6495c76e1e420",
+  "en": "Gaaaaaagh!"
+ },
+ {
+  "id": "07:000ce030",
+  "sha256": "e71444a61c32c59f6c325ebfcc8c16a521567bf752aa562928faddf791321f4e",
+  "en": "Ghh! Sorry, Mira! Run a systems check!"
+ },
+ {
+  "id": "07:000ce830",
+  "sha256": "a873e4a584f0b814650131774194791292691a79acc6a75af446b5514afef489",
+  "en": "We're fine! We can keep going!"
+ },
+ {
+  "id": "07:000cf030",
+  "sha256": "a08fe85bcb61a610a329e5388721710423d9b61fcab4778260a46a4e0d9b1daa",
+  "en": "Ghh! Taken out by my own side…?!"
+ },
+ {
+  "id": "07:000cf830",
+  "sha256": "67ebfbc7f0474aa1e15afe79716f971c0fe6a65f41f6b93f6ef5c75aef8974a9",
+  "en": "Hey! What's the big idea?!"
+ },
+ {
+  "id": "07:000d0030",
+  "sha256": "fe848c0fd5bf2ce87e71cef519e05838142dd7a197c18b26e38e0eb5ffdbf9e9",
+  "en": "Friendly fire?! …No way!"
+ },
+ {
+  "id": "07:000d0830",
+  "sha256": "a129a83ac3376ebed1beb9e802ec21af257b4c6483239a74d0bcd880c6b6884f",
+  "en": "D-damn it…! I hit one of ours!"
+ },
+ {
+  "id": "07:000d1030",
+  "sha256": "2432fb8475fea8f1fc96a926141a8a53c25e630be3c6c19adbbd0e83bd442b2b",
+  "en": "Goh! Don't rush it!"
+ },
+ {
+  "id": "07:000d1830",
+  "sha256": "4efb828c830466fff8ce31892f5e6d94cdf7d8c32705d84de29003ee64169d1c",
+  "en": "Damn! Me, of all people?!"
+ },
+ {
+  "id": "07:000d2030",
+  "sha256": "87b4fd4253ee1776b8a8103cd457ce2976cbd662ce992fba70d17eb5a8fd6a05",
+  "en": "I slipped up?! How could someone like that…"
+ },
+ {
+  "id": "07:000d2830",
+  "sha256": "5db964e2b88cf58e26c0f050fe1856cebdef96ff0a1768cc3cabdc239fa7b8c4",
+  "en": "Whoa! What the hell is that?!"
+ },
+ {
+  "id": "07:000d3030",
+  "sha256": "f09e61af94cb577d903d1b8250e66ca1853b4f4a796a8e80da9f592b8b74d813",
+  "en": "Ghh! I won't lose!"
+ },
+ {
+  "id": "07:000d3830",
+  "sha256": "c59aa26c0907d5d01ee5d136e3d381d825429508bfdb60582d782c3abc5b81d0",
+  "en": "What? What just happened?!"
+ },
+ {
+  "id": "07:000d4030",
+  "sha256": "6550deb4424f20d3f1cfa623ac122417f7d0fc4394005b8e609cafbd1f407ae8",
+  "en": "I-impossible!"
+ },
+ {
+  "id": "07:000d4830",
+  "sha256": "3a093374fd13d0fcc3ca429375e3ef2f00512efff85c5acceca2d797a92b2d97",
+  "en": "Ghh! Damn you… Damn you!"
+ },
+ {
+  "id": "07:000d5030",
+  "sha256": "4c2ef14bb97d38ec24a86a32ec8b3128577dfcd6ba14c064d3b08bd593e0a14d",
+  "en": "Whoa! Wh-what?!"
+ },
+ {
+  "id": "07:000d5830",
+  "sha256": "9828c9fbd7c783d61fcb66f1437a910753bb1fd316923e5d783827a26dddb072",
+  "en": "S-such power…"
+ },
+ {
+  "id": "07:000d6030",
+  "sha256": "e70366b9a5d124108fe8265206881df411a63ef1e7929d29d3152c99870460a2",
+  "en": "Ngh?! Now you've done it!"
+ },
+ {
+  "id": "07:000d6830",
+  "sha256": "8bc4d3fb9d3ed038f94b687084bf898023869e8fd1d7a5f8ef9851b847df23c9",
+  "en": "Insolent wretch!"
+ },
+ {
+  "id": "07:000d7030",
+  "sha256": "4a67b931531c0d7bc007220eebbc58bd1d459a0e154353b4d6f85b64bc5db5e2",
+  "en": "Gaaaaaah?!"
+ },
+ {
+  "id": "07:000d7830",
+  "sha256": "5c15c998f92f81550fcd11c4341adbaa0e8bc5daa431c666cc2376dc6140fc0e",
+  "en": "Gah… I blew it!"
+ },
+ {
+  "id": "07:000d8030",
+  "sha256": "5b6cc2a8f297e29b8ffad029266022b7fa3dcd25f435368a926ba3aa7aa356ff",
+  "en": "Damn you! Damn you!"
+ },
+ {
+  "id": "07:000d8830",
+  "sha256": "074af5e2d3ebf049099b111a95a0f9aa1e8edb4d8005416af2f47757f7814676",
+  "en": "You managed to wound me! Impressive!"
+ },
+ {
+  "id": "07:000d9030",
+  "sha256": "0c59a528663178f2cbfdf5a2b1b09fd9e18b0bdbb5a023f1894cb1d45d7423e7",
+  "en": "Ghh… Impossible! This can't be!"
+ },
+ {
+  "id": "07:000d9830",
+  "sha256": "fedab9af126b16cda642d1bd00ed9f2641626ee96f01d43a1a00403f0aec0f27",
+  "en": "D… Damn you! At this rate…"
+ },
+ {
+  "id": "07:000da030",
+  "sha256": "7844a16d9a1e1c6c19a1e48abeaaeaa9ee49e44d045221ee6a231bb3b4b9725c",
+  "en": "Wh-what?!"
+ },
+ {
+  "id": "07:000da830",
+  "sha256": "e1c36f4a939c328f429f6e3ff09eed73d359b808ae5f66988bdff098613a9a35",
+  "en": "Ghh… How could this happen?!"
+ },
+ {
+  "id": "07:000db030",
+  "sha256": "58e3aa555c636fb6b7105bfc85be4ce2d081631aa6cea14ced9153a7061fe870",
+  "en": "Blast it! A trifling blow like that!"
+ },
+ {
+  "id": "07:000db830",
+  "sha256": "95a8e3719bd89e427b8d3943d62233204ba3b13737503215a030aa8c7878c85e",
+  "en": "What is this thing…?! It's strong!"
+ },
+ {
+  "id": "07:000dc030",
+  "sha256": "eae2be6b58d84ca2681494af09461fbcf104f3e8872c511017f01f8d56b43c1c",
+  "en": "Tch! Outmatched in combat? Me?!"
+ },
+ {
+  "id": "07:000dc830",
+  "sha256": "8ae364ace4118ddccbda6c96ab95a77e887c25604e7a4f1d957835febb749224",
+  "en": "Damn it! What the hell's going on?!"
+ },
+ {
+  "id": "07:000dd030",
+  "sha256": "21c81112c70ee7e23b2235b853242260dd74c3003c7ea2ed4ae895cd386f7a65",
+  "en": "Damn it! What the hell are you doing?!"
+ },
+ {
+  "id": "07:000dd830",
+  "sha256": "c312ab5b8d4328f7d7b4792f16e0f9aa6d02c9e963d4e2feff860ad2b68e2f43",
+  "en": "You bastard! Don't hit me!"
+ },
+ {
+  "id": "07:000de030",
+  "sha256": "def01a153a383d70461b00b610100ce073fb652915dd8df646242387b4f50d3e",
+  "en": "Ghh! I didn't see that coming!"
+ },
+ {
+  "id": "07:000de830",
+  "sha256": "61a61b7c2fb0fb20b2fea2b8ba861300576f78a149aab160777fa7d0acc2c320",
+  "en": "Tch! Right in my way…!"
+ },
+ {
+  "id": "07:000df030",
+  "sha256": "76d005cafe09a17d6edff81216c703e4edef75f32271fd904efa5b9971c8dc8e",
+  "en": "Idiot! Dodge a shot like that!"
+ },
+ {
+  "id": "07:000df830",
+  "sha256": "dd1e8b36aa46486f31395319b1093cb6f8ac3c58a42e588267ccae43031232bb",
+  "en": "Your fault for being there!"
+ },
+ {
+  "id": "07:000e0030",
+  "sha256": "967d865b44817f3f4599b91376f67df67d83885758c9ca4d0dad03c971e115e2",
+  "en": "Ghh…! How dare you!"
+ },
+ {
+  "id": "07:000e0830",
+  "sha256": "c095336a4f530a401748c274857a661e97fb220860abbcf5f1a08856215d6a53",
+  "en": "You actually hit me…!"
+ },
+ {
+  "id": "07:000e1030",
+  "sha256": "b0703d3d41a3a64f4167d83fa5325771b24fd9dc73d8689212daf59f960f0820",
+  "en": "Th-this is nothing…!"
+ },
+ {
+  "id": "07:000e1830",
+  "sha256": "21f61596d33029cfe75533d33701908d86f65928325c074bcdca1c80c8d6221e",
+  "en": "Wh-what are you…?!"
+ },
+ {
+  "id": "07:000e2030",
+  "sha256": "a82e097bf37a94dc07c4ffbeb1fd03f5ab53bf08a126c98f76f888f67ff9ec11",
+  "en": "Your fault for not dodging…!"
+ },
+ {
+  "id": "07:000e2830",
+  "sha256": "c63791b802528e04ea5fbfef6b8ca5f73d826d1e8ad526467645fdbe3766991d",
+  "en": "Wh-what the hell is this thing?!"
+ },
+ {
+  "id": "07:000e3030",
+  "sha256": "fea1f33f0dbcc0045ea9d17c2e506538d5183f791adf660c68197406559969db",
+  "en": "No way! The bastard hit me!"
+ },
+ {
+  "id": "07:000e3830",
+  "sha256": "5ec7b81d68283cda7f1a479f428fdd9f2aa97a97313e67ce81f59b374bb94c7f",
+  "en": "What the hell's going on?! This is bad!"
+ },
+ {
+  "id": "07:000e4030",
+  "sha256": "626e1c22c6f6d1338405587af6208444087d2ea3061c19e7b2739cc308c397e9",
+  "en": "What are you doing, moron?!"
+ },
+ {
+  "id": "07:000e4830",
+  "sha256": "63e6ea91d69e4debdc553c326565560287bc78ccbb709bf858f8cbd70b48fd03",
+  "en": "That idiot! Where the hell are they aiming?!"
+ },
+ {
+  "id": "07:000e5030",
+  "sha256": "8b7a53acdb1673be30ed2406a0036e692ceac4188073161d7b1d2f60d47e97c4",
+  "en": "That bastard! I'll make you pay!"
+ },
+ {
+  "id": "07:000e5830",
+  "sha256": "7f1ae4ed8ed4df5d0d1124e97de0ca8ee65743e0cfa626ce075824e5fbeca268",
+  "en": "Whoops… My bad, my bad!"
+ },
+ {
+  "id": "07:000e6030",
+  "sha256": "408933488939d5435edad55bed729444a1ff216a1abf4602999dadd52f98e8f5",
+  "en": "Ha ha! Your fault for not dodging!"
+ },
+ {
+  "id": "07:000e6830",
+  "sha256": "8446118bb00b0220439a453cc72701bde707c612dbd56134bfea66371b2ccaa1",
+  "en": "Learn to dodge, amateur!"
+ },
+ {
+  "id": "07:000e7030",
+  "sha256": "287591e923662571747059e3794a594c94cf1d98b296c35fa7d34d0aaa36a3c5",
+  "en": "Ghh! That one really hurt…!"
+ },
+ {
+  "id": "07:000e7830",
+  "sha256": "9c495fbfa745d98171c77a8ff1397be66d044644c30bbd73f3a7d420c07d8933",
+  "en": "Ugh! You've got quite an eye!"
+ },
+ {
+  "id": "07:000e8030",
+  "sha256": "f15e7e9d37d875192a6be0e5804ac1887841a7707e3b4067d3041111be7f8a19",
+  "en": "Tch! This one's full of surprises…!"
+ },
+ {
+  "id": "07:000e8830",
+  "sha256": "d7815654d9e5b1565514dc7a9b997087c55e1efe088fdf50459222cf72f1edb6",
+  "en": "Oh, brother. Shot by my own side!"
+ },
+ {
+  "id": "07:000e9030",
+  "sha256": "2100fb50d8411ec2280ac478d66ee354065c7d4142d0b4e60603b106dde6bfe9",
+  "en": "Hey! Make sure you've got the right target!"
+ },
+ {
+  "id": "07:000e9830",
+  "sha256": "518c9d60fe5b62c8298faa71bd8be69dba7722f056d92f85b76b03c4061d082c",
+  "en": "Oops! Bit late for that, I guess…"
+ },
+ {
+  "id": "07:000ea030",
+  "sha256": "0fdf5a55eba3271a2497c5905cf5da353f657b23257b7645011f904660363d3a",
+  "en": "Sorry! Though I guess sorry won't cut it…"
+ },
+ {
+  "id": "07:000ea830",
+  "sha256": "d2eed4446b827c915d1aa56626f0ab437edb8a623ad0af14e651c0987d83c878",
+  "en": "Wh-whaaat?!"
+ },
+ {
+  "id": "07:000eb030",
+  "sha256": "52c035669fab709568380323093fb50d86000d6655d4fb982132ce5aa8e9421b",
+  "en": "Enough! Don't get cocky!"
+ },
+ {
+  "id": "07:000eb830",
+  "sha256": "7b0a811f1ed6dcfdfa8dd9e8b29fcb59db1e20469ae8aaf73bf77abcd9e8c853",
+  "en": "Ghh…! Am I being cornered?!"
+ },
+ {
+  "id": "07:000ec030",
+  "sha256": "5a7b5758852a0836c9fd969f53ae973ef6f45bd534a1df596bcd9134b1807a62",
+  "en": "Impossible! This can't be!"
+ },
+ {
+  "id": "07:000ec830",
+  "sha256": "f19faff5e25a1fb12ef2c15c219463c0f5d963c7842f993a5113a91777a78f38",
+  "en": "Ghh…! I had no idea you were this skilled!"
+ },
+ {
+  "id": "07:000ed030",
+  "sha256": "535f0ee43bcb5a1a3ad0f0d58990eeea3df30be13de209ab678bf481bc558dc9",
+  "en": "You bastard!"
+ },
+ {
+  "id": "07:000ed830",
+  "sha256": "0caa2efd83ed3277dd47830e6dbfa86eb5277ba559f8cb0a7ab9f071425b0e14",
+  "en": "You! What are you doing?!"
+ },
+ {
+  "id": "07:000ee030",
+  "sha256": "3907291016ceda011a2daa026500ad3783bf0b893809c878cc4ca9abd62c94cb",
+  "en": "What's taking you so long?!"
+ },
+ {
+  "id": "07:000ee830",
+  "sha256": "b9caa3931074cc10ae2fac9bc652a17cfbd4694a3858b8baf18c893a22a64d85",
+  "en": "You're dead weight! Fall back!"
+ },
+ {
+  "id": "07:000ef030",
+  "sha256": "753c02d07b0829d12b196e8affd9e68665e4941ff3b3bbb5ed3dd7f4a312190f",
+  "en": "Tch…! I should know better!"
+ },
+ {
+  "id": "07:000ef830",
+  "sha256": "b07350e2a268b5ff70b1da005e9069b0cb2cfd5df0903068b1ec3a5b3c0cfc6a",
+  "en": "Tch! You got me!"
+ },
+ {
+  "id": "07:000f0030",
+  "sha256": "a22529c7f60a41d0b65182e99fd1f87c442910c6801783dad493fd2a69860903",
+  "en": "Damn… Did I underestimate them that badly…?!"
+ },
+ {
+  "id": "07:000f0830",
+  "sha256": "107e8080126a2f284d422759024d5b04e76b09207498fe3bd581b180fea9de30",
+  "en": "You got some nerve, pulling that on me!"
+ },
+ {
+  "id": "07:000f1030",
+  "sha256": "6e0e8f77f82e89f281c0ca7d79383e6a4dd583a10f0a81865f588a211f703f8d",
+  "en": "What the hell is this…?! A nightmare?!"
+ },
+ {
+  "id": "07:000f1830",
+  "sha256": "6e0e8f77f82e89f281c0ca7d79383e6a4dd583a10f0a81865f588a211f703f8d",
+  "en": "What the hell is this…?! A nightmare?!"
+ },
+ {
+  "id": "07:000f2030",
+  "sha256": "753c02d07b0829d12b196e8affd9e68665e4941ff3b3bbb5ed3dd7f4a312190f",
+  "en": "Tch…! I should know better!"
+ },
+ {
+  "id": "07:000f2830",
+  "sha256": "fb38d85168610a00e9f28047d4b7e561a3734bce4a23dba7dcc565164d2f75d0",
+  "en": "Aaaaaagh!"
+ },
+ {
+  "id": "07:000f3030",
+  "sha256": "35bf89a3c671d09091e3d6dd750392f72946788b8a140a780d076525beb2f9c2",
+  "en": "I refuse to fall in a place like this!"
+ },
+ {
+  "id": "07:000f3830",
+  "sha256": "6538d2f18b57bb939155c346926c85be3b3639960a601904bd2caada20465af4",
+  "en": "Wh-what in the world?!"
+ },
+ {
+  "id": "07:000f4030",
+  "sha256": "55c39f5e55362180f78a2e8567ea650321fad829859c2ae6a433775351513944",
+  "en": "You insolent wretch!"
+ },
+ {
+  "id": "07:000f4830",
+  "sha256": "935175f5c133d6aec003c9e2c16cc592bfb16b6546382a7e83f4279daf8e8c6b",
+  "en": "D-damn you! Such insolence!"
+ },
+ {
+  "id": "07:000f5030",
+  "sha256": "4adf3b9d9c2852a0fc2887508863116604c984b401386a37f552e674daf57a5e",
+  "en": "H-how could this happen?!"
+ },
+ {
+  "id": "07:000f5830",
+  "sha256": "7eb8a817331199752d27b8ceaec7bceeee0468c9dcf58292b827cea66511b144",
+  "en": "Naaaaagh!"
+ },
+ {
+  "id": "07:000f6030",
+  "sha256": "f8f3c47b2ab990fe680ceda7819859f7e70ddccb2df3bf3234e61600ae069b6c",
+  "en": "What…?! What's happening?!"
+ },
+ {
+  "id": "07:000f6830",
+  "sha256": "461357a5de1d3952d561a34b3d992fcc3767db4870dfdfcc03e6a054c939b4ae",
+  "en": "Wh-what?!"
+ },
+ {
+  "id": "07:000f7030",
+  "sha256": "d579c4888d5429051e4714728b224801dc5494bfab4548502f26bd8bede91f02",
+  "en": "Well played! But there won't be a next time!"
+ },
+ {
+  "id": "07:000f7830",
+  "sha256": "7eb8a817331199752d27b8ceaec7bceeee0468c9dcf58292b827cea66511b144",
+  "en": "Naaaaagh!"
+ },
+ {
+  "id": "07:000f8030",
+  "sha256": "2ec742374b65a0a47550bb34d8ba249054943380483fd44053747d4eb8e98550",
+  "en": "L-Lord Barao!"
+ },
+ {
+  "id": "07:000f8830",
+  "sha256": "cf70d970c35935019e3b65855bab754ad3d5eae0feafe3e4a411ff47062f8edd",
+  "en": "Gaaagh! Brother!"
+ },
+ {
+  "id": "07:000f9030",
+  "sha256": "0d54bb73e5cccf359f4370fd63756cf22cc87147faa415f6844802df243e2f1b",
+  "en": "Ngh! How could…?!"
+ },
+ {
+  "id": "07:000f9830",
+  "sha256": "96fbfe3ff2c7c98eb4cded041490dfc0623d82ee002da829154b09296d45dc7b",
+  "en": "Ghh…! What?! Are you saying I'm going to lose?!"
+ },
+ {
+  "id": "07:000fa030",
+  "sha256": "5db913792512854331e21b638da53f44e09a81f8b2aabb21f211cea3ab5b0930",
+  "en": "Wh… What?!"
+ },
+ {
+  "id": "07:000fa830",
+  "sha256": "254113756968dadc2f0a6aba897e89ab1d4180a3326035562cb9023c9d17ca45",
+  "en": "Impossible! Me, of all people…!"
+ },
+ {
+  "id": "07:000fb030",
+  "sha256": "c2eeb1ecd1f626913a4eaf33184a82f07a351266040d8dee46ed20e4015e2881",
+  "en": "Have I been defeated?!"
+ },
+ {
+  "id": "07:000fb830",
+  "sha256": "dded9123d9092ae0ce7a6bfad3e5bc2de2b8897e63d36defa008f948d81fdbdc",
+  "en": "I'm being driven back?! Me…?!"
+ },
+ {
+  "id": "07:000fc030",
+  "sha256": "78d08608153f471f0dee558559989f4111c465d6ab4719e0db9800dc1bd793c5",
+  "en": "Wh-what incredible power!"
+ },
+ {
+  "id": "07:000fc830",
+  "sha256": "bc85528c98003394ce5bac4d285ee596ad27ff286fa3eb39282f55556fbbe5bb",
+  "en": "Ghh! D-damn you!"
+ },
+ {
+  "id": "07:000fd030",
+  "sha256": "77f89720ddfc86f6eb000fac495c48e61bd4ae4533252762d0372ad1b036e3f7",
+  "en": "Not yet! I won't fall just yet!"
+ },
+ {
+  "id": "07:000fd830",
+  "sha256": "8048d91c1609c04e6ba641a8220c619be53ea23b69bc1579c9d256bc9a407a29",
+  "en": "Ghh! You bastard!"
+ },
+ {
+  "id": "07:000fe030",
+  "sha256": "9161b7abc4183b927074e044dca7bcf466c64d78a5b12fee0f506081ae465f76",
+  "en": "What?! A hit…?!"
+ },
+ {
+  "id": "07:000fe830",
+  "sha256": "b8454b1e93ba4b8165ec27bca06e846ee672236c4f3fd079b725080363eed1bc",
+  "en": "Ghh! Impressive!"
+ },
+ {
+  "id": "07:000ff030",
+  "sha256": "0d5163bbaa80397cc34a27824f98ab51c95732d14270a27f2a996e9338970d31",
+  "en": "Ghh! Did I slip up…?!"
+ },
+ {
+  "id": "07:000ff830",
+  "sha256": "b96728f785e478e1f27122fcdd30446e5f48b006b250b51c9e669dcc91d4d662",
+  "en": "What?! What is this power…?!"
+ },
+ {
+  "id": "07:00100030",
+  "sha256": "1b9ea5f524b425e7914754b09029dd77a51defed6e1f56aeaf7f1b977f65208e",
+  "en": "Gah! Damn, this is getting a little hairy…"
+ },
+ {
+  "id": "07:00100830",
+  "sha256": "f2bf38fc4435bbb7b29f01ff9aa986f73c99305ff4ad9441560a7f6ddfa1096f",
+  "en": "Impossible! They're pushing ME back?!"
+ },
+ {
+  "id": "07:00101030",
+  "sha256": "e5f1d40d84b02487346572897e532e94e15b4e5005088cb3c52227dc35cbed02",
+  "en": "Tch! Now you've done it!"
+ },
+ {
+  "id": "07:00101830",
+  "sha256": "ef184b06dc4bd9083f7251911c48e82af90523e5ac77aaae73d73c0399bab2e2",
+  "en": "What? A direct hit?!"
+ },
+ {
+  "id": "07:00102030",
+  "sha256": "faf6c6b703d1c802a7d10d671afe6eaa2e08f29b890c533f5e612a5b0c0332fe",
+  "en": "This one's… good!"
+ },
+ {
+  "id": "07:00102830",
+  "sha256": "e3ba9a2a64ebf5f5aa5779aa4b9e1eacd92835d7a81791b0e03fc36c44c9a53f",
+  "en": "Ghh! I won't go down that easily!"
+ },
+ {
+  "id": "07:00103030",
+  "sha256": "4228e5542430c7e15aa5c1b1ee19d86b875574c4c36b088a46be85ac819ab80c",
+  "en": "Ugh! I won't let you get away with any more of this!"
+ },
+ {
+  "id": "07:00103830",
+  "sha256": "7c29f3b7ecdf381ec82dde5cdaad469fadbfac3d43b661a9c463a399cf26a650",
+  "en": "That attack is nothing!"
+ },
+ {
+  "id": "07:00104030",
+  "sha256": "089a85f0ba34464615502d6cc5e9d443bef99c0009c82791bbcb4ad95a83e159",
+  "en": "Tch! They got me!"
+ },
+ {
+  "id": "07:00104830",
+  "sha256": "a7fea343fc918a16338ab9f4ece13cf2c81568d5c3948dd281c7a99dd82ec2c7",
+  "en": "What?! Impossible… Me?!"
+ },
+ {
+  "id": "07:00105030",
+  "sha256": "403c3f17ae3877d74a772bd7549f8f3831dad352ee08d7bd5eccae11d9da744c",
+  "en": "Ugh! Damn… Where was I hit?!"
+ },
+ {
+  "id": "07:00105830",
+  "sha256": "48f95c4012a2d169e34b8f5d27320ae20613b51445d02eec87971bd16054fd4f",
+  "en": "Ghh! Don't underestimate me!"
+ },
+ {
+  "id": "07:00106030",
+  "sha256": "75bbed424c45007bbddb732dc886a8d8cd3d4f1290b860691899c55031590ad2",
+  "en": "Ugh! Y-you insolent…!"
+ },
+ {
+  "id": "07:00106830",
+  "sha256": "c0c69787c7efd3ac62d5e78271b23003a4619e459e69f0a5e81081c1ca85f87c",
+  "en": "What?! They got me?!"
+ },
+ {
+  "id": "07:00107030",
+  "sha256": "a478f51b9392442c16c5cea0da3b70779a3b9006de0f5d261b94579986fd6c28",
+  "en": "Tch! This looks bad…"
+ },
+ {
+  "id": "07:00107830",
+  "sha256": "02f2e59e62608f028f41d39f1e6ad0fe77bf726adee76f84ec5b4a608bbd8738",
+  "en": "Impossible! We're being pushed back?!"
+ },
+ {
+  "id": "07:00108030",
+  "sha256": "47dd4af5b8e657ce575f85f3a78fe2c5b1464111902c2c05249579281ebb1c06",
+  "en": "A hit?! …Impossible!"
+ },
+ {
+  "id": "07:00108830",
+  "sha256": "d374b99354366684a2688115758a439b50ee1ca96ffe2b3713ce9aa2e22314e0",
+  "en": "Ngh! Now you've done it!"
+ },
+ {
+  "id": "07:00109030",
+  "sha256": "56e4ddbfbc3384e15f3b3d526baddd373ca7222c8d2baeec091cf3c318f9447d",
+  "en": "Wh-what?!"
+ },
+ {
+  "id": "07:00109830",
+  "sha256": "19aa2283a0805b432c06a4e5f12d3cfd390c566c89e79b8db668b5d78e150834",
+  "en": "Impossible! How could I fall so easily?!"
+ },
+ {
+  "id": "07:0010a030",
+  "sha256": "390c68bd5a42a52d5a66a7e760cd3a6cdef143364f27b9fcba0890c7474c65a8",
+  "en": "What?! You actually hit me?!"
+ },
+ {
+  "id": "07:0010a830",
+  "sha256": "86395fd5a5b0425b8536ca23c7e137b1f89cae166ce7743c99faaee6d0493628",
+  "en": "Tch! Don't let it go to your head!"
+ },
+ {
+  "id": "07:0010b030",
+  "sha256": "0cabf5c0e59739b711c6321e65af310a58a8fdf763171e72b9cbe3dd2524e76a",
+  "en": "Damn it! I'm not done yet!"
+ },
+ {
+  "id": "07:0010b830",
+  "sha256": "48eaa1f7a47815c6ed33dd714b1a58481dc06eadd080bbe59d2bf214dce7f664",
+  "en": "Wh… Impossible!"
+ },
+ {
+  "id": "07:0010c030",
+  "sha256": "2bc4875ac835e90a8f98b84bd3c6e2c73b598c8131cd5991b6d40780a256482a",
+  "en": "What?! This power… What is it?!"
+ },
+ {
+  "id": "07:0010c830",
+  "sha256": "089858e1f14dc35b285efba87844ff769f78f5d5220e8fc00a7e5f3688e7c796",
+  "en": "Ghh! They're driving me back?! Me?!"
+ },
+ {
+  "id": "07:0010d030",
+  "sha256": "869bbcd6ad2ea44f935adc3d2723d646a988307140e2c36303211ce4db1638ad",
+  "en": "Nghhh! Not yet! I can still fight!"
+ },
+ {
+  "id": "07:0010d830",
+  "sha256": "50a6d6bdf64a57585230218e6b948d88915e4c2990846e6fd9e8f982a6bc3cb4",
+  "en": "Tch! Looks like you'll put up a little fight!"
+ },
+ {
+  "id": "07:0010e030",
+  "sha256": "b8f9210be37feff3a108df7f49dc41e4be7c35c20927a250c26af729129da58a",
+  "en": "W-whoa!"
+ },
+ {
+  "id": "07:0010e830",
+  "sha256": "96e8deb27b48d4347e5310b7666b59957aa640aa67f20e736f4d69051a109730",
+  "en": "What…? A direct hit?!"
+ },
+ {
+  "id": "07:0010f030",
+  "sha256": "636e7ba015b569ec9010890962c52ff74fd03fec5ad6b7547b0770b08952df82",
+  "en": "Impossible! How can you have that much power?!"
+ },
+ {
+  "id": "07:0010f830",
+  "sha256": "781079ef9778b3f8c2dd0db801629018a745848893169f428422ff927f05dfee",
+  "en": "Ha! It'll take more damage than that to bring down the Vierres!"
+ },
+ {
+  "id": "07:00110030",
+  "sha256": "0ac5358c4398972c5a3261df27bc147bf7a649753a0c21d7ad6bddf2586ce418",
+  "en": "Ghh! N-not bad!"
+ },
+ {
+  "id": "07:00110830",
+  "sha256": "dcf832d46f37d8bebc4205bacb9ea8e21f22de5811bbf600d7bc6e3546b5f080",
+  "en": "Wh-what?! Aaaaagh!"
+ },
+ {
+  "id": "07:00111030",
+  "sha256": "8befc52410496b9e6ac953dcce8cc848f2b3b4e06c66ff5035a34ca3ceea7be9",
+  "en": "Impossible! This is no ordinary foe!"
+ },
+ {
+  "id": "07:00111830",
+  "sha256": "fd2b65893d2e5f0d99923b923862d095acc6ad8c66bdf465e11e01b7d08b73df",
+  "en": "Whoa! Th-the power gap is too great!"
+ },
+ {
+  "id": "07:00112030",
+  "sha256": "6511f082ca2270fe4b8e63e1faf18442191d42d10518631659639dd3c5e391e1",
+  "en": "Tch! How dare you!"
+ },
+ {
+  "id": "07:00112830",
+  "sha256": "e96bb818983a5f7b26d96b4654a3f3bcd6d7212004a1ce6aa608ad35a4cc3711",
+  "en": "You! I won't let you do as you please!"
+ },
+ {
+  "id": "07:00113030",
+  "sha256": "340efd0340e7679d92d3f08a15c906890b8dd3efac2aa828a249b550454872a6",
+  "en": "Y-you… Don't underestimate me!"
+ },
+ {
+  "id": "07:00113830",
+  "sha256": "faa3ff9a3f81a0c2395a4d9b0aa8c7e56da6232294bf9aff99c7117142a712ad",
+  "en": "Gah?! Impossible…"
+ },
+ {
+  "id": "07:00114030",
+  "sha256": "f36992df1ed6d04e43f4130f53a5b3cba6041ac812bdf8453a6290553cd0056f",
+  "en": "Tch. Looks like you might be a challenge."
+ },
+ {
+  "id": "07:00114830",
+  "sha256": "08c6954f75d8b5accb69a6d6e7de8228d0259955816a31ea4ca2e7dd8340d393",
+  "en": "Tch! They hit me!"
+ },
+ {
+  "id": "07:00115030",
+  "sha256": "0a00718f5675b836f9227f007159244dd193e27722865ca06936efd400c4127d",
+  "en": "Ow… Now you've done it!"
+ },
+ {
+  "id": "07:00115830",
+  "sha256": "6e555e13ecaae44fe1964659c8203815dc749b43ef4320be0ccef82e0589bf3e",
+  "en": "Ghh! This one's… good!"
+ },
+ {
+  "id": "07:00116030",
+  "sha256": "65c8f51e7bbfc34bf8aeb87db09b9b898ce2feace10fa9a41b27e48b99fbd391",
+  "en": "Gah! Not yet! I won't let you beat me!"
+ },
+ {
+  "id": "07:00116830",
+  "sha256": "aad82c07d419b33f1bc21d836d5885cc5c8274afbb5005b9ed8fe6156dd8a816",
+  "en": "What?! You have that much power?!"
+ },
+ {
+  "id": "07:00117030",
+  "sha256": "de7d431176d13268ee3f2a363dd0d63f81409f7f6dee1354f15418d0839e6ef6",
+  "en": "Ghh! Such skill!"
+ },
+ {
+  "id": "07:00117830",
+  "sha256": "a729cdc49cae326d7f2dbdcda916d1ab8f71dcbb7f75ead9067e7d4f772b666e",
+  "en": "Whoa! This is no ordinary foe!"
+ },
+ {
+  "id": "07:00118030",
+  "sha256": "981eb482fd877c7a9eb2d8bedfab39d329d7c23c95b3d44846f6e60bc7c5921d",
+  "en": "What…? Impossible!"
+ },
+ {
+  "id": "07:00118830",
+  "sha256": "3b92e1b6e583edd6ff3781787e951c99d704d13c30e13e9e1a2b83a6120c4f76",
+  "en": "What?! This power… What is it?!"
+ },
+ {
+  "id": "07:00119030",
+  "sha256": "b50efdb93366a7dce8b88486ef6c8ef9cbd35eda6b5642ea71acedd263493e70",
+  "en": "Ngh! Not yet! I won't fall yet!"
+ },
+ {
+  "id": "07:00119830",
+  "sha256": "721e36587fc82aad98e5488f28bcb8881143e259e31a9fe19667c60bc8832393",
+  "en": "Impossible! They're pushing me back?!"
+ },
+ {
+  "id": "07:0011a030",
+  "sha256": "8a81f62d7cfad1e50b9ac79950a0bee3f2e16f3f0b039508cf6a141c879e6bb3",
+  "en": "Tch! You have some skill, but…"
+ },
+ {
+  "id": "07:0011a830",
+  "sha256": "742a97d84ef2687b15fc9151dc4e207191bc3c40918f5a466ba624dde90f6196",
+  "en": "Tch! Such impudence!"
+ },
+ {
+  "id": "07:0011b030",
+  "sha256": "d78b59584fd8767fb17414eee3d4e526488397e854bdad38a74460eea87a9556",
+  "en": "Ugh! Don't get cocky, you!"
+ },
+ {
+  "id": "07:0011b830",
+  "sha256": "7cfe084096d86818588404cd15ab03551b0b0353214504c832b253de4b746a76",
+  "en": "What?!"
+ },
+ {
+  "id": "07:0011c030",
+  "sha256": "b89c1464c5e181e1f3af55a615bf9297126ecca048eb7be8bb22a1418214ae98",
+  "en": "A mere commoner dares strike me?!"
+ },
+ {
+  "id": "07:0011c830",
+  "sha256": "683f3f3959c6e70c67670172b3304f77a38bdd279db4844fe74fa9b734935da7",
+  "en": "Tch! How careless of me…!"
+ },
+ {
+  "id": "07:0011d030",
+  "sha256": "a6aba1980674e197b9a493e977689b5d83dab77e8bdcbe8c4feb2e09deb3c658",
+  "en": "Ugh! You're just a doll!"
+ },
+ {
+  "id": "07:0011d830",
+  "sha256": "e2e7be9ef49f3a38c0a03be31059b0edb7fbcf64c40d8c80484340e713dad5e7",
+  "en": "Ghh… My head… It hurts…!"
+ },
+ {
+  "id": "07:0011e030",
+  "sha256": "83c7f2e3f9d36a2c0d491b94409136ffbd75d0dafdffaf67c80ee0d62b9d5390",
+  "en": "Friendly fire?!"
+ },
+ {
+  "id": "07:0011e830",
+  "sha256": "0cbabf64519f17d74f71c0e20b6fbe40a664c82de23ed2b85e79be09ca4911ca",
+  "en": "A-are you all picking on me?!"
+ },
+ {
+  "id": "07:0011f030",
+  "sha256": "30de6c7ce69089b69357cf0b99c45849adb43b52dd25df8405f39bd80a518c4f",
+  "en": "That's what you get for being there!"
+ },
+ {
+  "id": "07:0011f830",
+  "sha256": "1d7de2271741ca9be2113275dbad455b52b1adc49a0d202347b7455fe0960722",
+  "en": "Debran deculture! (What a foe!)"
+ },
+ {
+  "id": "07:00120030",
+  "sha256": "7a50ccb1702d55595ed046263381d9bf3be5f81e4b529700b4ab8ac7d525a949",
+  "en": "Zark Milia de kants?! (You've driven me this far?!)"
+ },
+ {
+  "id": "07:00120830",
+  "sha256": "dddf0043720d2587a3f95352f2d9fad77e58834a309adc11548407d07cc3c3a5",
+  "en": "Ugh! Yack de dants?! (Impossible! I can't believe it!)"
+ },
+ {
+  "id": "07:00121030",
+  "sha256": "dddf0043720d2587a3f95352f2d9fad77e58834a309adc11548407d07cc3c3a5",
+  "en": "Ugh! Yack de dants?! (Impossible! I can't believe it!)"
+ },
+ {
+  "id": "07:00121830",
+  "sha256": "f54b0e0dd58aca72c33536749354fdd01892631cd97ca13227ff64fddf022059",
+  "en": "Yack deculture! (How could this happen?!)"
+ },
+ {
+  "id": "07:00122030",
+  "sha256": "d14c7df3585555e475a7eaa34d7b63c997c62b5c50c8d39c715aea3b729e3829",
+  "en": "Hah, hah, hah… Hah, hah…!"
+ },
+ {
+  "id": "07:00122830",
+  "sha256": "31b000ca22e246b4637b929d14c2ad0182c8bb2b17136afbd624afd108d13d66",
+  "en": "Impossible…! What's happening…?!"
+ },
+ {
+  "id": "07:00123030",
+  "sha256": "6f8c45109468308e57a26bdf48e0c637ca76a6fe114a9db2851be3c402e67175",
+  "en": "We of the blue blood, beaten by the likes of you?!"
+ },
+ {
+  "id": "07:00123830",
+  "sha256": "daa44eec5e4b1f8b653e5f7548b77349845cf75dfa7cd7d6a4607aef9aff6f03",
+  "en": "Ugh…! With the power of the MU, the likes of you…!"
+ },
+ {
+  "id": "07:00124030",
+  "sha256": "c287ffe81510502fe82985b270efe9a29cca133af1dcf936f146e61051f6e00c",
+  "en": "D-damn them…! Where does that power come from?!"
+ },
+ {
+  "id": "07:00124830",
+  "sha256": "ef9e3353da69a5379d54feb6b8c179c6edd47a7394cc0b0d52c5f0a9fa50ddb6",
+  "en": "What?! Is that some kind of monster?!"
+ },
+ {
+  "id": "07:00125030",
+  "sha256": "1ca58e425cb0051fe64ea0f79cd7d98a4f0ac86d3c15ba817cee2c888474bc59",
+  "en": "You think that's enough to shoot this thing down?!"
+ },
+ {
+  "id": "07:00125830",
+  "sha256": "95a8e3719bd89e427b8d3943d62233204ba3b13737503215a030aa8c7878c85e",
+  "en": "What is this thing…?! It's strong!"
+ },
+ {
+  "id": "07:00126030",
+  "sha256": "eae2be6b58d84ca2681494af09461fbcf104f3e8872c511017f01f8d56b43c1c",
+  "en": "Tch! Outmatched in combat? Me?!"
+ },
+ {
+  "id": "07:00126830",
+  "sha256": "8ae364ace4118ddccbda6c96ab95a77e887c25604e7a4f1d957835febb749224",
+  "en": "Damn it! What the hell's going on?!"
+ },
+ {
+  "id": "07:00127030",
+  "sha256": "df8c25b4f5eca49d567a361b28e8cb18dbddacdfd595c62df712df991491a865",
+  "en": "You idiot! What the hell are you doing?!"
+ },
+ {
+  "id": "07:00127830",
+  "sha256": "e9c0de7859bbe4502b9ecd4bda603a163f2e397da0d580bc079297c7f214a0bd",
+  "en": "Tch! Once I finish off the enemy, you're next!"
+ },
+ {
+  "id": "07:00128030",
+  "sha256": "28f7bc055f51b97c384f093dad4cd7d3ecfe1c6eb1bc09c91cba0f24ee0fa3c2",
+  "en": "Slowpoke! You should've dodged that!"
+ },
+ {
+  "id": "07:00128830",
+  "sha256": "418c957915f234f7d24e910580400dad15a09879caf2f0a69e5f81d276a8eea9",
+  "en": "Sorry! You were in my way too!"
+ },
+ {
+  "id": "07:00129030",
+  "sha256": "3853f1b9783a157789561730a11a74dbdf32b9a5d65d798406634e04222b1eba",
+  "en": "You're as good as I thought…!"
+ },
+ {
+  "id": "07:00129830",
+  "sha256": "f951cc80c3f7100b53059333af83ffc6c688678a1b2186f51fad2c2f18aecaa6",
+  "en": "Hmm. Better than I expected… I shall have to revise my assessment."
+ },
+ {
+  "id": "07:0012a030",
+  "sha256": "7b5d38a1f12543f137a98598600fe0df43f438d305e09b874cccb517bd676709",
+  "en": "Splendid! Such resistance! Just as it should be!"
+ },
+ {
+  "id": "07:0012a830",
+  "sha256": "451d4d2aea25050499981b93cfb658d3c1fcc1bfe469ca1f62d4ae2f77b82a1e",
+  "en": "It'll take more than that to shatter Azoeb's body!"
+ },
+ {
+  "id": "07:0012b030",
+  "sha256": "8eba448e692ba7e8a7f74377fa72420c4d1969cc851541b9426440026e49fd34",
+  "en": "You still mean to resist…?"
+ },
+ {
+  "id": "07:0012b830",
+  "sha256": "bdaddee14e090d217587a7d83e2a574d21943b4d6220685659fca4118fd6c3e9",
+  "en": "A crack in the reactor?! Impossible!"
+ },
+ {
+  "id": "07:0012c030",
+  "sha256": "07945cbf659193573cd98276b3cf83b5b8c01b5f9248e8f74bad51816bc7f5be",
+  "en": "Impossible! How can this be?!"
+ },
+ {
+  "id": "07:0012c830",
+  "sha256": "58888337142fa04066562c3a67de349a2346f04a47f97a1c61c059571b6344c2",
+  "en": "Gaaaagh! Impossible! Impossible!"
+ },
+ {
+  "id": "07:0012d030",
+  "sha256": "c2f927c3a3fb136a0bb799f014b48bfbf41f75e75f2ed4d33c256af7b1f7bbf1",
+  "en": "Do you still not understand how futile this is?!"
+ },
+ {
+  "id": "07:0012d830",
+  "sha256": "6090221cf9d4d6d4164464096c5573b747373d36f85ecb9b6b60f03344df9553",
+  "en": "Ghh… Even I can only take so much…!"
+ },
+ {
+  "id": "07:0012e030",
+  "sha256": "8c1012ef23751cf14239e488616a5a0a7a5e1d211b780ea3ddcecad07a391e62",
+  "en": "You people are becoming quite tiresome…!"
+ },
+ {
+  "id": "07:0012e830",
+  "sha256": "e7dc8e6197bb6f096dcab19121402b7c9a520eeab036d3eb210f606e7eb1899b",
+  "en": "Ngh! Clever little pests!"
+ },
+ {
+  "id": "07:0012f030",
+  "sha256": "1c8949698e01924414dce17725efe888be8e74be99905a5f49514ce098795dbf",
+  "en": "Ghh! I'll never forgive you… Never!"
+ },
+ {
+  "id": "07:0012f830",
+  "sha256": "0f7c6e22bea313fb7434539ffc9b59c1ca7e30cffde4e2233fa35711f86026eb",
+  "en": "Ghh! The reactor output…?!"
+ },
+ {
+  "id": "07:00130030",
+  "sha256": "b1ee2da3f54eb61e29ad4952e6435f44111143bc603a9b2ea18301b24018be9f",
+  "en": "You're the ones who will perish! Not I!"
+ },
+ {
+  "id": "07:00130830",
+  "sha256": "3f3eea64f6d11dfc88e63128a4bc1bf691bcbc7f05ffb580eacb61694e8f3aea",
+  "en": "Nghhh! Damn you!"
+ }
+]

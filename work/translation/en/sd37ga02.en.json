@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:07880a10",
+  "sha256": "b90b1d206c9ae31614ce2bd23377d54919dc1ef794ec00aab3fef71dae24f2d4",
+  "en": "This is the 7018 Adoclas Fleet. Macross, do you read?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07880bc0",
+  "sha256": "e9e0edd6f1bd9ea151f7e76445e9b0c16dcf8174a0f3243282b4f02ac9472770",
+  "en": "Loud and clear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07880c40",
+  "sha256": "dff5104c211972752c69160ae220913793cc23f262108233491e706362e3fee8",
+  "en": "A sister ship of my Nopti Baganis has broken through our lines and is heading your way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07880ec0",
+  "sha256": "841426541a2f90e4d059e9a1730baeb52c989e493ad2d35c6e1682b563db59cd",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07880f40",
+  "sha256": "41e790bb00aaada6d7e1106a9d2d0bba3224ac9aeb7edef9e8eb3b887911e6c0",
+  "en": "Its main gun is already preparing to fire. They likely intend to close to a range where evasion is impossible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078811e0",
+  "sha256": "34db39d5c4c13cd299ed422cf48c48fd8d0c4e2383730c9d5fa9fbcabd2644c5",
+  "en": "We're pinned down. We can't send help. Deal with it yourselves or you'll be sunk.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07881480",
+  "sha256": "28983e8ca2267bdd2b7c952b37e7a4a9229578e024309d42955fc83f9eb10006",
+  "en": "Ghh! Intercept it! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07881540",
+  "sha256": "350ea008586c6f13ac8700ed0878e8c2ccb8e21b4deb86c3a9c38d29cf6f1f52",
+  "en": "All units! Did you hear that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07881630",
+  "sha256": "f98847c5cec404a509292f50e5c2a0b060620c644c8dd2d097f13b01450e55c0",
+  "en": "Britai 7018",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078816c0",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07881720",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07881790",
+  "sha256": "aee77ca391e0360e1923a98e34cdeebf5256e850640491d7212b60cc7d08dbdd",
+  "en": "Exsedol 4970",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07881830",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

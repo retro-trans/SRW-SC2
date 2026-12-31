@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:04b992d0",
+  "sha256": "8530cf2c1920bb755530b1c297fcfdf8bc60d2859b28324af9d7b21ca72ec12d",
+  "en": "Wh-What's this?! I'm losing power?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99410",
+  "sha256": "10dade148c21f2cb1018e9a254c672e3f525c1be199563ae07a6afa2dbfd95f1",
+  "en": "Impossible! The reactor's rejecting me?! Yukimura! You set me up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99640",
+  "sha256": "ac52e340b6d78d48699ec09ea7faafba4ff19ab364df071fb27f028d1ee16d4b",
+  "en": "Hey, what happened?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99700",
+  "sha256": "71ef12e53c1d2ee505720d1254916f1b1813f7c9ec092e4d8303918fc57f771b",
+  "en": "No idea, but he's slowing down! Now's our chance, Shinobu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b998d0",
+  "sha256": "39f27e54ba70f8712bf4b97bd2906216723ac7c46f9521613e3c23db6dc1bdf3",
+  "en": "All right! Let's do it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b999e0",
+  "sha256": "7a7919aa8ec1141b340978f3c1fbc9daabc9e996011564a03c6afb99d90356bb",
+  "en": "You… How dare you… HOW DARE YOU?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99b10",
+  "sha256": "a9135a36b8f07a4becb361486ee7c1269893058a14174b0422953ee106b18b66",
+  "en": "Heh! See what we can do?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99c10",
+  "sha256": "095af5dc94efaac0d2d7a8aaa139bf7728437971a0009b275701cc4ccb570f99",
+  "en": "There's only one place for a ghost like you. Enjoy your stay in hell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99e00",
+  "sha256": "9eb337a902920ea1aeef2a27488f1481ccba85a36d4507a316b11bc78f3d077f",
+  "en": "Pilot (Muge)",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99ea0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04b99ec0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:1eeba680",
+  "sha256": "92e21717aafb3d41ab9d58cc3fcdab1eb8e5eb87c7a97c849e7bbefd9a16be8e",
+  "en": "Operation Iconoclasm complete, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eeba7d0",
+  "sha256": "251d1f58a9a1d872a80d981144db65a215d6f41f3ff8d92c0625759b309162ba",
+  "en": "But Max… Of all people…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eeba8e0",
+  "sha256": "7aa57890af10cc869f2c2a32a8b18aff20a86007dafb5ea5cbe5994f41f840a1",
+  "en": "Roy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eeba930",
+  "sha256": "cdb6878d5d2fd044e947bd607e3fe753e1d3cabd70c704b0bdbf6a669974a5da",
+  "en": "We lost Lt. Jenius's signal as he approached the alien ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebab00",
+  "sha256": "893bc25fd0449da534533c884308a64c112290c309c84c43305c3060aecc889c",
+  "en": "I'm sorry, but he was most likely shot down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebac60",
+  "sha256": "33fc7dbed3d64d4c70f5973627c974cffaec4ce8afda9455582e943a1c4840e7",
+  "en": "I can't see Max going down that easily…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebae10",
+  "sha256": "c1c77d1c795c4967b6d57077fdd11b9f823324cb3faaefb4fd364291cebbc69d",
+  "en": "What do we do, Commander? First Hikaru goes missing, now Max… That leaves just me and Kudo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebb120",
+  "sha256": "95d0648c17a2384cfb95565180e9ec2f41bc1952e2c36156de973ffc9c6a0972",
+  "en": "I know… I know…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebb210",
+  "sha256": "34d052d2ef2ddc0d8283f266f70fb1b66bc10ca97b6f24d3a10902fbed3c1ddf",
+  "en": "Excuse me! Let me through! Somebody get a stretcher! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebb3c0",
+  "sha256": "180a52bb172743dd4e393f9231e48da6ab5b117024f0a1927abef7de3b06edf3",
+  "en": "Ugh… Aah! Aaaaah! Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebb4e0",
+  "sha256": "3afc403cf125ef035fbf8e3f1bd79453d3c2d9775bb88138c4445b9892d88a27",
+  "en": "Keiji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebb540",
+  "sha256": "633dda6af7a511ed982b0cd357b9eddb1d389c24747281e665d6745b70514ac0",
+  "en": "Damn it! He'd been fine lately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebb680",
+  "sha256": "b138d80cd35ceb0122d86de66640f55a59f019cade85c3b44e0269ffdf8e5f03",
+  "en": "It started while he was fighting that Yukimura guy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebb7f0",
+  "sha256": "03f57a2726bf3aaab178f3bfe4de73ff0cd89912a7c0a69ac9ab7697b87a4e5c",
+  "en": "Tachibana drew far more power from the reactor than we anticipated.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebba10",
+  "sha256": "7d215bca949374b15b13a7fba43c6501b74956c17bbaca1aab50153040f43b95",
+  "en": "Dr. Aoi…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebba60",
+  "sha256": "f21df2eca174057095020d5e96f470968e3c453652acdc0c6b1f30be0ed8a5d3",
+  "en": "Yes. He needs a full examination right away. Let's hope both his brain and his mind are intact…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbd00",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbd60",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbdd0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbe00",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbe70",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbeb0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbee0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbf00",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eebbf50",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:00bccbc0",
+  "sha256": "feac1c7d876844fdfa7b9fa3d772754f5d24f7d2931042f9e91ba89e3534dde4",
+  "en": "D-Damn it! They were hiding after all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bccd30",
+  "sha256": "1763fc2f65a87f6cf3f53e9d5116b247bbc9978c773bf3a05205ed3f865c3434",
+  "en": "Wahahaha! Combattler V!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcce50",
+  "sha256": "59e5c612ac02c08f49b2014868aa5f16877c39df288a28ed29b4333a8ed7b70f",
+  "en": "I meant to crush the Connection while you were away… And here you come, bringing all your friends!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcd170",
+  "sha256": "58c6018a2870af1572955b1f9c8d9379563b52287dd7d8cff3f86c6df2dbe6c2",
+  "en": "Then we'll settle this here! Attack, my Magma Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcd370",
+  "sha256": "51fad8e4bb89b43ead525590b3eb05dc683d31fea5d93e7e6889e3a0af22bb5f",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcd3c0",
+  "sha256": "51fad8e4bb89b43ead525590b3eb05dc683d31fea5d93e7e6889e3a0af22bb5f",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcd410",
+  "sha256": "9f3bf9d23738ce9b51937f1114eb5b14b65656366c4b8408e4ea5bb1c201d24d",
+  "en": "Wahahaha! Over here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcd4f0",
+  "sha256": "3adb29f4b720eb1a19de89226837bfebf3d6a09d428feebe884bcdfa0855b052",
+  "en": "I meant to crush the Connection while Combattler V was away… And here you come, bringing all your friends!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcd830",
+  "sha256": "3b677e2df2c82273f22514a0cd0eaddec1b74aebc5e8353aa7cfc26447b8e693",
+  "en": "I'll crush you all at once! Attack, my Magma Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcda20",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcda50",
+  "sha256": "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730",
+  "en": "Dangel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcdaa0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00bcdae0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

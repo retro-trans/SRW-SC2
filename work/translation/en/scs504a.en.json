@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:007558d0",
+  "sha256": "a94464fb1e19b6db4f5f625afa3025aa1778192942640936bbfef4fe6953305f",
+  "en": "★ Custom Tactics",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00755950",
+  "sha256": "ecebbe1cbbbb3b1243cea1687f606d7fc483ecdc8eed08b16087ed0ab126876b",
+  "en": "You'll find Custom at the bottom of the Tactics menu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00755b30",
+  "sha256": "037fdc2ba67cfe1465dc91d8a7a3bc6bc332092026e960ad1c2f6228eadd9189",
+  "en": "Choose it to see a list of your unit's attacks, each with a five-step gauge.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00755de0",
+  "sha256": "fe57b578bf7ff5221e7f87a2660645fea24284cb30cfb3e5397f8c53e9655d0b",
+  "en": "Press left or right on the D-pad to adjust each gauge. You decide which attacks to use and how often.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007561c0",
+  "sha256": "69584f08aee7f90a0ec47026385ae600bca142e94def73373a36ec64c5a48588",
+  "en": "Let's take Mazinger Z as an example.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00756300",
+  "sha256": "916b74bedec3103fd199f749785ff3dfd8c56501e679650b36e5cf6238813399",
+  "en": "We've set Rocket Punch to 3 and Photon Beam to 1.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007565c0",
+  "sha256": "adddb1b902daa9339abe0640cdaf3ff762cab610d01690c263fe0bbf88bdcbf0",
+  "en": "Mazinger Z now has a 3 in 4 chance of using Rocket Punch and a 1 in 4 chance of using Photon Beam.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00756900",
+  "sha256": "231ebba9fcdc1609ca5c9832f3d2c25aa5121af0122b4391c73182e97cfe8704",
+  "en": "Mazinger Z will use only these two attacks. Since both have some range, it'll fight at a distance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00756cf0",
+  "sha256": "24d258a9cda8800d8ff424383a06f594bb92b2d37042296ceaa2017bf5534dbf",
+  "en": "Now let's set Melee 1 and Rocket Punch to 1 each.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00756f90",
+  "sha256": "c8846ab03968de1985872ea6cabe9f513d55f2273e609c6983be96b0139c8185",
+  "en": "Both attacks now have an equal chance of being used.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00757170",
+  "sha256": "e9ce794a55c33aae67793ed708ec642703259b38f757463fd14f9cdac7f99535",
+  "en": "Setting Melee 1 and Rocket Punch to 5 each gives the same result.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00757400",
+  "sha256": "75895af3808822643c335792a0550210ae20b19c5918b5a2d077a47670bd36d1",
+  "en": "That covers custom tactics. Try them in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00757650",
+  "sha256": "55c85d150a0d1c6cfcb7abc01cc07df46eb44a9a802326d687e8843b93412032",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00757720",
+  "sha256": "6666d7e752d34cc3dc71b1a30cd5c3f756371189b07401022e645b13149e6ca8",
+  "en": "No, thanks",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007577e0",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007578e0",
+  "sha256": "2a4cd29de388234371bc79cbe1a5f5f4be746f847cb493cd25169455b082796c",
+  "en": "Three enemies are on the map. Use custom tactics to defeat them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00757b80",
+  "sha256": "b05d4b3d2727aaf1bf50c6fa31c71d32d54192a0991ab744e87934e62a5d9701",
+  "en": "That completes the exercise. Fight again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00757d50",
+  "sha256": "7baaae43eefd8009d52ae29cc0b762ab5486fa461d26769846471352abc9b6e4",
+  "en": "Yes, fight again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00757e40",
+  "sha256": "6666d7e752d34cc3dc71b1a30cd5c3f756371189b07401022e645b13149e6ca8",
+  "en": "No, thanks",
+  "name": false,
+  "status": "reviewed"
+ }
+]

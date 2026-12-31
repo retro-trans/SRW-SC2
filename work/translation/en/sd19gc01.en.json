@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:04048690",
+  "sha256": "6f4a5f62acb4e201d46d7934854c81c0213e4b435ba846ca8c2daa7c8f59a28d",
+  "en": "D-damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04048710",
+  "sha256": "c4d366fed681176da841695d5bb7718fe2f4038b2a4cef2fe8a7fb68fb69e537",
+  "en": "They've broken through our last line of defense! We're too late!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040488a0",
+  "sha256": "bf5012d68038ece216a9a1386ddb434caada26123e347e1a429fe6b7b4e2995d",
+  "en": "Oh, no… Damn it all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040489b0",
+  "sha256": "4bf59d02b5e86959f1d7f3122f2dd0bf2bfe42c0b5eccc27b3acfcf821b3fc9a",
+  "en": "Is that it…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04048a70",
+  "sha256": "4998588749ccb6ffd3454e063cfddcedf4daf71ebd811d58731b7e12d2f4707a",
+  "en": "Did most of them go after the chemical complex and the city after all?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04048c10",
+  "sha256": "febf6a2747ea967f278029a7c067bb31cf41cc88dc04fa898573778767874a78",
+  "en": "No! I'm still picking up contacts closing in! But… what are these?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04048db0",
+  "sha256": "2f7bf00b8ccc749ff769a11e47fb03660aeb49fec56465dd2ae83597fd0cef84",
+  "en": "We've got them on scope too! They're Mimetic Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04048f50",
+  "sha256": "a499ca38529f80820ce60c369e975ec049b418f4b30da5e6c4ec7b19e0713e89",
+  "en": "M-Mimetic Beasts?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04049000",
+  "sha256": "5aa4aa50bb2627d6c87e4cc9097ceb86e736e54b71932d46a569b72cd2d9c53b",
+  "en": "Two Type 16s and two Type 18 variants confirmed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040491d0",
+  "sha256": "44bd40c2fb1863eb3a69fa9de8328cd255cdee67c2884fdab391dfd645015d03",
+  "en": "Four of them?! Now, of all times?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040492d0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04049300",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04049370",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040493a0",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ }
+]

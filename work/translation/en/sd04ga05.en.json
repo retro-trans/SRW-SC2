@@ -1,0 +1,23 @@
+[
+ {
+  "id": "03:00da1b80",
+  "sha256": "ede2285804a4f69713ebf22ce1a5fb82d323687e22670c4a05a7f228852d869a",
+  "en": "More Mimetic Beast readings! They're coming in from the east, too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00da1d30",
+  "sha256": "8fbb86fef9d19adc20ecdcf921acdd487913ed04de03749bbbceb76e4a84e11d",
+  "en": "Ah! Th-The lab…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00da1e10",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

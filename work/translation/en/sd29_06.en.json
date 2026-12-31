@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:1de92710",
+  "sha256": "273857a55110f045018a9b822794ea51f6d6c3a5a750f02c1f9a8d3eff6d7cb7",
+  "en": "What's wrong, Lieutenant?! Get us out of here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92830",
+  "sha256": "3d328594e247ec9785b6aedfaaa4b6a72728d690bdb194863a84ca3821d7e7cd",
+  "en": "Minmay… How can we leave them behind…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92990",
+  "sha256": "8f7fc4bc5422718b4592367167ec779bbd68375b21a24f73fe1065b7609b0a51",
+  "en": "Lieutenant…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de929e0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92a10",
+  "sha256": "e97f1beb2a7b68929d548e1fb389170b4d223293f40648f075ede408611ea45b",
+  "en": "What's this…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92a90",
+  "sha256": "981d5c0f30a7467be34026aae50961711994186950b94438ea39151fef9d2cdb",
+  "en": "A fold! This ship's about to fold!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92c50",
+  "sha256": "7ecbbefaa12b51789e3a3f509bdb3a373145e0ceb65006e33da724e5620b04bf",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92c90",
+  "sha256": "51bda733c6520781f4a05bfdde362c01b13b7783fbfe5bf23bae864949a6c864",
+  "en": "Hurry, Hikaru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92d10",
+  "sha256": "cf2187ab229e8d44b7ca416519e87739aae9387f9be5e630041b7a025da311bf",
+  "en": "M-Minmay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92da0",
+  "sha256": "43de9e9e1b0bfcac34479303497e62aa2cb570c0d7ac049864b090f061034f8b",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92e40",
+  "sha256": "41d78ec610581798ca8dab7cdaa0b95802b9b3f89a1d23ef37ab522a0448d48d",
+  "en": "Hikaru?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92e90",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92ec0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1de92ee0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

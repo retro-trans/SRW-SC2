@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:025cf760",
+  "sha256": "00812147c05942142910350c6448f8aa13ada0fe9e32e6582726bea662ef3de5",
+  "en": "No…! Impossible! Fire! Shoot it down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:025cf8e0",
+  "sha256": "1792902fcf2d20ef5cabeac53428547aa2b445d184d9019780a882780a776c34",
+  "en": "Damn it! What's the Freedom doing in Orb?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:025cfa30",
+  "sha256": "d4c2b0d47bc95bc597cd2860fb92fa70a9ce6b371345e9a734ab53cc1bbe2178",
+  "en": "This one's… strong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:025cfae0",
+  "sha256": "838bd7cdd00b329a31153d3ebf94e564f02aa3e86e3a8d509dc631c4d78a61fd",
+  "en": "Ghh! Don't bother with them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:025cfbf0",
+  "sha256": "cb320d005bb5387c242bc86cd3836ae3ed2060cf2160bb1bdd0be65fd2681a22",
+  "en": "The target's vital signs are still coming from inside! Anything goes now! Blow up the whole building!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:025cfeb0",
+  "sha256": "6fa6be82a1304d63f0d4e32326421f3a5aa71f9227386ec5a59c41169b4ed591",
+  "en": "Commando",
+  "name": true,
+  "status": "reviewed"
+ }
+]

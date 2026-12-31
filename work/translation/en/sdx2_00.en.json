@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:2bba0b30",
+  "sha256": "0d672c5dd8c30896d9c8c67f519eae9c56acd224a49d178ac161eceb935007e6",
+  "en": "Well, looks like we'll reach HQ in another two or three hours.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba0ca0",
+  "sha256": "5b2beb2cdea755d314ead4bc8aeccb9aee96a7c348c2e231cb65c533db2d4b1e",
+  "en": "The Argama's going into dry dock for maintenance, so pack your things and get ready to disembark…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba0f10",
+  "sha256": "1d712dda1c64d0f302e19320edd5bd7733300c1bc92e1cbef45ff2589f00b3bd",
+  "en": "Hm? What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba0fb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1000",
+  "sha256": "b9975af75574e73120c153492e0e0f15aa51ca105b6cb0c96b2cff4ddb2d36ed",
+  "en": "Goh, look…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba10a0",
+  "sha256": "63aefec4771a583e5155ecc6a8cb23933767fe9ed0094c88c4e27d20f112a63b",
+  "en": "Are those… Lou's clothes?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1160",
+  "sha256": "b60402ace17c13ed3f37b317636f25b1aa87ffde14008be5057008deb3e5aeb7",
+  "en": "They got mixed in with the stuff in my trunk.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1270",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba12c0",
+  "sha256": "6a895a84b02c0819360d9537a731a6089d2682a112cdcf43f05f094cb6b70516",
+  "en": "I wonder what she's doing for a change of clothes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1400",
+  "sha256": "aaec1060a80a94e01f52aecbdcec66d8ecc301327fec3a5a34d6646dd85e9e82",
+  "en": "She just disappeared without taking anything…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1580",
+  "sha256": "900559a68fe4e2ae99902466193e3d20cf7721eb1cdb2e525c0a1aa2b8c91434",
+  "en": "I hope she's… doing okay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1640",
+  "sha256": "73b4c3cd09512c7ba8186b642bb717252278f1d5025d4a2b8b1b56feb6cb2f42",
+  "en": "Anna…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1690",
+  "sha256": "343d76d98daeb13bcb64e76cf4d8d8c191457e3ff5a47a06bb69c580df8925c3",
+  "en": "Sorry, Goh. It's been so long, but seeing these brought it all back…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1890",
+  "sha256": "a4fe5163ef10e556a05b84323862676ee2c01eb7931138d1942a844e6d4fac5c",
+  "en": "Lou… If you were gonna leave, you could've at least said goodbye…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1a10",
+  "sha256": "2e6bef31a41e160deeedadeb5fc5b8acce51d3abbf73af9524952ffa329befea",
+  "en": "You dummy… Lou, you big dummy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1ad0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bba1b00",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

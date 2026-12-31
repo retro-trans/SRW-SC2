@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:15687850",
+  "sha256": "c937dfe78d93904def776c7598643ff54e5e6d90f3e6da02815e3171be6ddf15",
+  "en": "What's up, kiddo? You're beet red.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15687970",
+  "sha256": "816e5f0b5c494cce8d17085cc49a768c079bd78157df1abcdacdf28f05e96173",
+  "en": "M-maybe your monitor needs adjusting!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15687b00",
+  "sha256": "9070fbe31e6768b23ffee80b2996135ce14d85b35a315ad26e7a570b423f320b",
+  "en": "Right now we need to go over the situation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15687c00",
+  "sha256": "63225a5697073c92d915e9395fbe5a2dccb11a7a19bb7d9e9ab82e1bfc63bcb2",
+  "en": "We've confirmed Mycenaean incursions in three areas. The first is a major metropolitan area.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15687e70",
+  "sha256": "715624e451e815973034337a58abb89d8de9a538ebba271c3232b53783336e4e",
+  "en": "Next is a new chemical complex in the mountains. And the last one's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15688060",
+  "sha256": "b14983b6df7beae3e5602467f388cfe6e59427176bcdcad9a298df3298c04c8e",
+  "en": "That's right by Dannar Base?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15688180",
+  "sha256": "f51e56528e0b193f42d69b4a811726220ea87170353b3711632c460d26d3ff5d",
+  "en": "Yes. Evacuations are underway in all three areas, but at this rate, they may not get everyone out in time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15688450",
+  "sha256": "0b59f0d2fe8ec8eecc3d9de294a430959bb0a6e2a6397385e83ff9bb82b7abac",
+  "en": "They're still evacuating? What on earth is Japan's Central Bureau doing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15688660",
+  "sha256": "9039c1b289c7d1150dd5b410ee02570e7463decd0e85542a9733595d1a4be2e3",
+  "en": "Oh, right. We can't count on them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15688810",
+  "sha256": "f7607983ee581174e430f77c947dfe6619c70723fce8eb0f031ce197f8909de5",
+  "en": "We'll have to split up. I'll take the area around Dannar Base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:156889f0",
+  "sha256": "4b3ee6a81545d0d3856bc12e04715711360a61a201fc06e25ed332a262138593",
+  "en": "Right. Nobody knows that area better than you, Saruwatari. I'll head for the chemical plant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15688c40",
+  "sha256": "0c9fa768259708d3016388c212a85d9a557c3590fc327f5373fb80ccdd7f2cf0",
+  "en": "Then I'll take the city! No way am I letting those Mycenaean punks run wild!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15688f10",
+  "sha256": "d1e7ba3c4ada6ce4e76a6e6488c0a48720733c3cad28e423151e663210157ed7",
+  "en": "All right! You three will lead the teams on site. Everyone else, back them up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15689200",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15689220",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15689290",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:156892c0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15689300",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15689330",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

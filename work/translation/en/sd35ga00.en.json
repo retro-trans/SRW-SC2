@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:06b1a5e0",
+  "sha256": "cf71806c8908ab89de4b08dc7ed5975684e268f7ea501a0fa07357c1ee9b28b1",
+  "en": "You sure about this, Lacus? We might be a little too far out front…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1a770",
+  "sha256": "3b0e26405b43025ea0565d107ad66364cb3f7fcf991bb3e6fc422f7a801c1eed",
+  "en": "It's fine. We're the decoy. We need to draw as much attention as we can.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1aa00",
+  "sha256": "b7ae122dc3645081df7f9b0953fbb37c49a7636b5f04c7b29753a54d1a985d08",
+  "en": "Don't worry… I'll protect the Eternal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1ab40",
+  "sha256": "fe9e41b5e73ee250565a85757ff9ec3c4d0e1ebe3044cde940bfe3358fd4965e",
+  "en": "Here they come! Enemy mobile suits inbound from Messiah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1ace0",
+  "sha256": "cb2b19cb0ed068101620a0ff1187cd4e5f7a008d06832aa284627eb43e425127",
+  "en": "Just mobile suits? Still underestimating us, are they?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1aeb0",
+  "sha256": "0d76f917a6cba8bd23014d065808d46937d866175132c3f81cc4b87bacf28056",
+  "en": "Time to show them it'll take more than that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1b0c0",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1b140",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1b180",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06b1b1b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

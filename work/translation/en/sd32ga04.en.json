@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:061dd470",
+  "sha256": "8ef11e6b9d6e636d9c8f7f563bd9f5ef87fe564a31284d1371e88feafbfbc848",
+  "en": "Kamina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd4d0",
+  "sha256": "cc21c362852d44121c5b11c42727a739b0a7faebce1779ad164b8f22f000c1e2",
+  "en": "I'm going home!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd570",
+  "sha256": "f21392b9d64e50efdaeffaf4690ed7226dd2d121ecb45a1b52cb49f9f5512637",
+  "en": "A quantum corridor… It's forming?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd670",
+  "sha256": "863456f57fd1d0280ed0fce7a1f28dc5eb780c518ab7aab30df69d7576a56141",
+  "en": "Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd6d0",
+  "sha256": "e5ff724b3724c8cd210242bbb4b9e5d6d5f11451b656fc2d3e4fbee593f7b966",
+  "en": "Damn iiiit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd760",
+  "sha256": "e60bb7ae0f30ce1599534d516bcfa435663d660a8c46aec70164cb2c5128a4bf",
+  "en": "If only… If only you… If only you didn't exist!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd900",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd970",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd9c0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dd9f0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061dda30",
+  "sha256": "463ace9d34e2405d96654d66be11f409277a5e1f2e0d6c514640361a9e896ca6",
+  "en": "Mulian Allegretto",
+  "name": true,
+  "status": "reviewed"
+ }
+]

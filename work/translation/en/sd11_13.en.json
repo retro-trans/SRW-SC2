@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:10a0ab60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0abb0",
+  "sha256": "98a639e38c4338abdaa8b5a782352f601bb04a37b913475bc058bc1ae89a2cec",
+  "en": "What's wrong, Ayato? You seem miles away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0adb0",
+  "sha256": "4b07d3c1d7ef103cda435e60cd1bdfe7dd58c573fcca501c7a10cfda739a1367",
+  "en": "Dr. Kisaragi…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0ae20",
+  "sha256": "7518bbd4eae8f601fe337f909a5dd352b35ee65d962518dc40478c67d42fb146",
+  "en": "Call me Itsuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0aea0",
+  "sha256": "34e6f53f30de2aa201d8c0443cdef448e566fdbe21b454c5e1c05f10bd8a9b56",
+  "en": "Is it much farther… to the detention camp?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0afa0",
+  "sha256": "78d855085e4b8943729c76f4db59203022680c81f1e3274b9b18d5115288d272",
+  "en": "Detention camp, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0b010",
+  "sha256": "c4e8cdf03e86c0cf30ceea5497bc65bb30c8729fc70b3f088b7745137b7ddbc5",
+  "en": "Believe it or not, TERRA's going to a lot of trouble to make you comfortable.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0b1c0",
+  "sha256": "252eaefa9e2e4cbca7e2caade5c13833b1071f52ce8a2d41580fcdf459e58c08",
+  "en": "And Nirai Kanai's a nice place. Always something new and exciting in the air… Great fish, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0b4c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0b510",
+  "sha256": "364136496532fbf84cd70a20993561441760cea20d45516b325e5b081b05bbec",
+  "en": "Don't like me much, do you? I rather like you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0b6e0",
+  "sha256": "b6cf8a81e11429d2296cad03d50e5aa45d15558280f6b3c842ad626c3fe0e614",
+  "en": "Or perhaps I should say you interest me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0b810",
+  "sha256": "a040cad2254b63f17da492468413b6ca4bc254c8a111a8ed0a498066f7c93fb1",
+  "en": "As a test subject, you mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0b950",
+  "sha256": "272b57cd3447a90d58078f3706616b6b31bad9fb55f9434c6a3087379d0ad923",
+  "en": "No. Why would you look at it that way?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0bad0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0bb20",
+  "sha256": "359a190adb232f4ce91a4d782ea440b8739d1e52c14cc2d6e1ff7475cae4918f",
+  "en": "Well, we're almost there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0bbf0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a0bc20",
+  "sha256": "89f48ce511ecb4c55f412caf3900a894472eea52cdf60b9ae3ff8c45fd752aba",
+  "en": "Itsuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

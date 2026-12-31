@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:126d86e0",
+  "sha256": "894d8accf4dc39abc5919871cf5b57b2fd26fa08ef92afdeacd07003ed975891",
+  "en": "My new machine? This…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d87f0",
+  "sha256": "934cf67cef4f0a86feca5b2f7999d8e778921748f29c9b2403046fce2d0c7b81",
+  "en": "Yes, it just arrived this morning.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d88d0",
+  "sha256": "eac14536a412eb3553dd41716962a3bf6cd33bd5d3747b72e975faad27bd615e",
+  "en": "The Vermillion… Apparently it was cleared for production quite a while ago as the ultimate weapon against the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d8b70",
+  "sha256": "d067d1e81d6d923a2a768b594689df826b016b2d9aaab2c9e862d715634db3f7",
+  "en": "I doubt the Federation ever imagined A3 would be using it, even temporarily.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d8e20",
+  "sha256": "d77383d44f52108dbddd773c072ccdcf4f04cb42da731c5a346a765b1b87ed9f",
+  "en": "The ultimate weapon against the MU… A special mobile weapon… So this is a super robot too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d8fe0",
+  "sha256": "cf3fa47b0af11f70f79cd0ff5c64cc5583d359cfbdd8f503843e66e11ad8d95c",
+  "en": "Yes, but all we know is that the foundation supplied it. The whole thing smells fishy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d9220",
+  "sha256": "bdd88bb622149fa38ac4aaed9fd2944775eebcdbfc6de5b5c47078aa52144962",
+  "en": "You can turn it down, you know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d92d0",
+  "sha256": "7f1cb09db0bfd74fd1fe08ae3ad58090e5ca8a99055942cc36648be6ff7765bc",
+  "en": "No, I'll fly it. I'll show you I can!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d93c0",
+  "sha256": "1c1b3fa7dc52a137c1b45062eeba05775db957671fb9223e0e3aba61ba18b3bf",
+  "en": "If my flying this thing means those kids won't have to go into battle as often… Yes, I'll fly it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d96b0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126d9700",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

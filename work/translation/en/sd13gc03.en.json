@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:029eb240",
+  "sha256": "f91284ac872207079a98a55e5ae604c48444230ffa8f77f3b2e9761b7bd1cc3d",
+  "en": "Aaaah! The circuits…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029eb340",
+  "sha256": "84ae54a3726f7d757283f56779aac6d85a132f6289976a9d2ce3acd228ae64a8",
+  "en": "It's boosted the signal…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029eb410",
+  "sha256": "81733760c4789766a1def7f557d2743961034a33a43359835de05a8483969139",
+  "en": "Watch out, everyone! It's like an EMP weapon… If this keeps up, the pulse will fry our circuits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029eb700",
+  "sha256": "24c05446dd566700bcd46db60a2617468ee7eb9ffff91ba533e28e5945e86280",
+  "en": "One last desperate move, huh? Fine by me! We'll finish it off in one shot before it gets us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029eb9d0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029eba00",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029eba30",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

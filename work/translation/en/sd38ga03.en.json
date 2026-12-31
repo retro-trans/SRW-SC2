@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:07c06400",
+  "sha256": "c8a643759a769465ce833c7052889cd368e3bb186ae1bb8fe23ae47317d27f8d",
+  "en": "Ghh! What's wrong, Azoeb?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c06500",
+  "sha256": "82cd1e21d72b065eef028de132222aabe321985dfb96a74a3d712c14d2b6f27c",
+  "en": "Is the Origin Unit still repairing itself? Or is the damage worse than I thought?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c06770",
+  "sha256": "5f2d531a62ccb2e3dfae4bb83323ebf69ffb868144f702bd3dabac09e3a6618f",
+  "en": "If that piece of trash hadn't landed that hit… If this thing would just work properly…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c06960",
+  "sha256": "28a12693409868d494c0e867ee63d23b4d0d6a76a2c158c3d295b1db86f7941f",
+  "en": "I'd wipe you all out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c06a00",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

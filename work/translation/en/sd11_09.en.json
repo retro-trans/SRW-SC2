@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:105fd610",
+  "sha256": "f400920187490d05a64651a0277c2bae5714af6a0938e255b2fe8e94075eb35a",
+  "en": "Keep it coming, keep it coming\u2026 Stop!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fd720",
+  "sha256": "139bbefd36c90d1133f9d8cbf9573e65deb2887e5fd2ecb41f9155f82aa22e76",
+  "en": "Listen up! It's a rush job, but no cutting corners! Not so much as a single screw, got it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fd9b0",
+  "sha256": "6791ebec014220f05fbafcf80e30903d27a43c4273a2635268bb27882224be69",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fda20",
+  "sha256": "eb77e9e8933a1e4e27b340a9278fbdb301da1f420b2e6c8315324b4052b16d5a",
+  "en": "Sorry we can't help you boys with your machines\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fdbd0",
+  "sha256": "524663ff96f109c301733471136f867a41d175f558bc8aca0fa19fe0955fdb10",
+  "en": "Don't worry about it. We've always made a point of fixing our own machines.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fde80",
+  "sha256": "74ddc59aa623f8bdecd9b7171b589e0db0ca94276c7f75c612d456d88988034d",
+  "en": "Yeah, just letting us raid your parts bin is a huge help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fe070",
+  "sha256": "2ff923d69480c4018e4f14b047eba773606d1152aed9894d9f8a596ea0a4c0d9",
+  "en": "Oh, hey, Wufei. Done already?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fe1b0",
+  "sha256": "5f7f15ff94cddccf1a6a2dc878477dc4221afdb96146cb6aafc0b56348c79f15",
+  "en": "Ages ago. You two are slow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fe2e0",
+  "sha256": "bce6ac7c375a4dce92d6d29391a0d759bf82567789cef3561629b4a681cb3c1e",
+  "en": "Yeah, yeah\u2026 A thousand apologies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fe400",
+  "sha256": "c4d9629f99bc30e08941af1f265dda0085793e8261ee965b72db7e0753ebd609",
+  "en": "Depending on our orders, I may be heading into orbit. If you're coming, be ready.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fe680",
+  "sha256": "8e84135353e002af043d28c1818d4e297dc45377a43ad683f754e2adae25efa3",
+  "en": "Have the Preventers learned something?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fe7f0",
+  "sha256": "ec7dccb483287ceb8210445447fe1c228c18550860939e1d67732d9906414e55",
+  "en": "Nothing yet. But Cosmo Base is A3's eyes and ears in space.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fea30",
+  "sha256": "1beaef0af3556a8aac15b4a5bb2b3401cbc5e80d8a30aa80f8247f4a3fcb4d66",
+  "en": "Now that it's down, the Federation and the Titans are likely to make a move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fec30",
+  "sha256": "5571c955e9336697ed7e6771687060f732a20281a7e041ef8610a027306d045a",
+  "en": "Figures\u2026 Man, I'm sick of this\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fed90",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fedc0",
+  "sha256": "eabb272d733520dc68cfedb03d3602256bac3ea5ab930958447fc16bdc7232a2",
+  "en": "Hiiragi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fede0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fee20",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:105fee60",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ }
+]

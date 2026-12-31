@@ -1,0 +1,16 @@
+[
+ {
+  "id": "03:01eb9250",
+  "sha256": "d16390deadc2cf67208ebc2aa6d3924da07ca5c12c67829b981f4e4631abebf9",
+  "en": "The castle guard… Looks like I'll have to take them down before I can get to Silkie!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01eb9480",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ }
+]

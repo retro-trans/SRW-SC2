@@ -1,0 +1,317 @@
+[
+ {
+  "id": "03:0b6b58f0",
+  "sha256": "bf65937bfc391784120b357b6a38696fffdde31643143d6fa104fddf10090a0c",
+  "en": "Come on, Kamina! Hurry up! We're gonna be late!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b5a50",
+  "sha256": "47e279aadc2f054ff0b66e9539c5c9fd59ae6a92f247dc9273107fd009fd177f",
+  "en": "Yeah, yeah, I hear you, Asahina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b5b50",
+  "sha256": "36dcc3f803413eaf4597e87f335f3728b2b52fbcdcb08608610731be4a3d1d40",
+  "en": "Hey, get a move on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b5bd0",
+  "sha256": "85bd0ee010d402f2eb6f8fbc785008429763d906dd3f0224248e2047114088a1",
+  "en": "Think we'll make it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b5c60",
+  "sha256": "94189eb481a233e4dbc74455c94e89ed9aebee8798e8ff4804154e8c4b283381",
+  "en": "Whatever happens, happens.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b5d30",
+  "sha256": "6e1296fd48e3e1bc1aa028c17f0dfed026dea3d146aaa1b5bfb0413aa4bbe4b8",
+  "en": "C plus O2 makes CO2…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b5dd0",
+  "sha256": "e01590291319a818dc9f0c45a0816052a39a95a2e8228d7723eea7614f758bbc",
+  "en": "Oh, give it a rest, Torigai. It's too late to cram now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b5f20",
+  "sha256": "cb4529c53ec463f739262b92808811e7a95abe2340606acbfc60c605150c416e",
+  "en": "You're supposed to keep trying right to the end, aren't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6010",
+  "sha256": "3bfa944de237d6c0214c8974764ebcbb6a5e0da8d5c855630e54424bb343af9f",
+  "en": "I prefer watching other people try.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6110",
+  "sha256": "623b21a7411fbf26ebe084f303d5a803fdbef88f1f52b385696bfc747d077f52",
+  "en": "That's one way to look at it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b61b0",
+  "sha256": "1e0d8084dd3459d0468b0dec3db6e469612450bb0e5b72600ac7cdc36e66a54e",
+  "en": "But even Ayato Kamina puts in a little effort now and then!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6330",
+  "sha256": "54d5fd1934bc56c1ae283bcb902aa7c01e80a2c2b8df1d09f903b068beb941b4",
+  "en": "What's that supposed to mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b63c0",
+  "sha256": "8a7ec3f6b5ee7a8360d50b8958b72a5863662f6d47431964bdec1039332b29c6",
+  "en": "Practicing your little drawings…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6460",
+  "sha256": "ff01077d23d4f7af1c2e7493d1764c7c019edf18f424152c18ee8eb1f5e3f94b",
+  "en": "Guess it's too much to ask an ordinary person like you to understand art, Asahina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6620",
+  "sha256": "d728a8976ba1438fb78085c36420829b40812ed44a22e7933a79e44f207dc7e5",
+  "en": "Excuse me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6680",
+  "sha256": "4f421deb54f691c4f58492b1249d43f94dd944310dd62e084fb541cafec897f9",
+  "en": "Lay off Ayato, Hiroko.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6790",
+  "sha256": "4a7fbb0caa0cb548a94a5709aab812b0ab25c5c89b586dad0754c0528f9d59ab",
+  "en": "Ugh, you boys always stick up for each other!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6870",
+  "sha256": "095125da0d08d931137d1771df4f0f8c029318caa3c25264e2def57439fea715",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b68e0",
+  "sha256": "913aea467c52062985037fbe5d61accd2d9b003332c81412bf48171d95bd94b8",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6960",
+  "sha256": "6e65448e471d7c23864f47ecc9b756df1110557617279450c119344fe9b905a8",
+  "en": "Ngh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b69a0",
+  "sha256": "7be1ecc6643f790ccf00769ce58ccbcc83f3718e5d8df84376391b9cda4b0363",
+  "en": "Wh-What was that?! A plane…? It couldn't be… a-aliens…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6b50",
+  "sha256": "7c629c223a7ac4af18819e6487b6e22f94345799b79dcb25299a9e069f602855",
+  "en": "…! Hey, Mamoru? Mamoru! Asahina! Asahina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6cb0",
+  "sha256": "96dab2460b88666f044f65d8ffedee331ed9d20c5f4cd4dd5a180d0610a621fa",
+  "en": "K-Kamina…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6d50",
+  "sha256": "e7890a38dae852af544b03fcd8d059e61136c1cc1ab7456e39bbdb133b60c72a",
+  "en": "Ow…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6da0",
+  "sha256": "1dbcd2a9d51a0cc5e932a9a81ec9fef6c3505ddeb4b1ec5ec5eacbd602d14bfe",
+  "en": "Blood… Help… I've got to get help!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6ed0",
+  "sha256": "47edebaa41ce12b1b2215c1fe66d64f570d530d12cc76b112b5c1c5eb9c9cff3",
+  "en": "Ugh… Uhhh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b6f50",
+  "sha256": "0d48a56d5dfe28c7314f4bd82b595b6f0a23d52b56341114313203ea1346ca84",
+  "en": "Torigai? Torigai… Hey, are you okay? Torigai!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b70c0",
+  "sha256": "5299bdd382c89a2675524dac6275f1e3dda27af829d46f003353acd140e46a45",
+  "en": "Stay with Mamoru! It's okay, I'll be right back with help!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7290",
+  "sha256": "d6ebe450f3cc4aaaf4852506688aff4256982a20ea2f41cd320e7efeb3e5af52",
+  "en": "Wait… Kamina! Kamina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7370",
+  "sha256": "0e043aad4ec31eda4e83b651393b12c4f97ae29de7b0d5961d3e5056b5c80368",
+  "en": "What… What the hell's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7480",
+  "sha256": "08cef7d18da8de8c655982f918489144a4d35711a7e81dc1452addf78148318a",
+  "en": "Could it be… those aliens they said destroyed the world two and a half years ago…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7640",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7670",
+  "sha256": "893589b590b4f699a48fb69fe3188706cdb90d1bbe8e2213a165d141d001c295",
+  "en": "Laaaaaaaaa…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7770",
+  "sha256": "9baabe950d2abb59e7caa0ee3d1d22122988c0ffe2d8faf447ed0e1babfd653a",
+  "en": "A… girl…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b77e0",
+  "sha256": "f67a3a6974a41bc04c20b833335e9ba64d6b9ca8fed4edd8f8864f95ae6a4992",
+  "en": "Hey, you! It's dangerous out there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7930",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7980",
+  "sha256": "090ed1deb4e70ef011c71a4db87cfdc66a40a2af1546eed06dc811ec966b8736",
+  "en": "You're…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b79d0",
+  "sha256": "52204f698c84f0b1654fb1bdd35b2a17ba2c29af47c0e2f35f849d75bbf47e03",
+  "en": "Reika… Mishima?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7a40",
+  "sha256": "66d70095ad7cbefeea37dc7c9b737930ed554bba7c55b256f4690a23768549b4",
+  "en": "Mishima! That's you, right? It's me, Ayato Kamina! We're in the same class!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7c20",
+  "sha256": "2a9521f59b379895e326f5250c116f5bb974b95b18237db2f51cfdbfbedc1ce5",
+  "en": "Wait! Where are you going, Mishima?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7d40",
+  "sha256": "9cadf34bfc044a1eabd4b8beaf29ef1f02072538867bd65c9c4f43ab8701057a",
+  "en": "Asahina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7d80",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7db0",
+  "sha256": "54a4a2ecc335aeeca0bdd02b55db48927d401ba8f57707126bc5aef04d1e1083",
+  "en": "Torigai",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7de0",
+  "sha256": "919110d05033e7ce2223544e67e23cb0444f2d210962ad1c2c435fc0efcfb13a",
+  "en": "Girl",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6b7e10",
+  "sha256": "2e58db2501683c995ae908b1ed69fb33be4407f42e5a146cd63389d3da6f8875",
+  "en": "Reika",
+  "name": true,
+  "status": "reviewed"
+ }
+]

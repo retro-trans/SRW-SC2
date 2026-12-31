@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:0c50c770",
+  "sha256": "6a87d625a94191b1712fe30435bb89ad8624c4a57868fb9a590ac5afdebf071e",
+  "en": "(Last night I saw a flash of light over there. What was it?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50c9e0",
+  "sha256": "287957bbeb4a5c78abe1346894b9f15e04f268fd9c462a82b28e1775b473ceea",
+  "en": "Pretty fast… That's no Japanese plane. Whose is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50cba0",
+  "sha256": "05b33962e03e32e1535433d01d590b80315ad50c607c6f1ac00dbc2906903bb3",
+  "en": "Oh, Akira! Who cares about some airplane?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50cd50",
+  "sha256": "7456eef0dd6d95fdaf299c850efc48a0baadcb3ca09227f937c155e9e48ee3b9",
+  "en": "Your dad's back and you beat the Demon Empire, didn't you? Why are you on patrol again today?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50d020",
+  "sha256": "21b7e4da94be0258e7f3e891be29a74107f61489fcf7f03041c0af204590d443",
+  "en": "When are you going to take me on that date you promised me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50d1a0",
+  "sha256": "bb0de320ebe32998eca49aca1ddd313ec40ff5e27f498c6bd15bf78a8ee5edea",
+  "en": "Sorry, Mari.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50d230",
+  "sha256": "edb33951382af5ba08b1209bdab41794a8dc4a99f72b0ec72c8c409f32ec80db",
+  "en": "But the Demon Empire's still out there. All we did was beat their commander, Sharkin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50d510",
+  "sha256": "5cb9f432c479515c7b0159839210c14628331451a4990a332b3e01291fbed7b0",
+  "en": "Isn't that the same thing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50d5b0",
+  "sha256": "79edd2346322cc3620e262f6dd29d850031772575dd714f2534ad433a56f7f36",
+  "en": "Dad and I talked it over yesterday.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50d6b0",
+  "sha256": "9099e144271321ce56559d170f6c721fabfebf9b1719c3eb6c533a5e617d7bde",
+  "en": "Sharkin's dead, all right. But he wasn't the one behind it all. The demons will be back…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50d970",
+  "sha256": "5312245209bb7800d56916f1e80ca7c3527f978041ae7bb1c53e34875e060902",
+  "en": "And they're hardly the only threat to peace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50db10",
+  "sha256": "581657395eb26df6d9c779a0592213670974def858467ed854149f4c0f81da04",
+  "en": "We pledged to use Mutron for peace. Maybe Raideen's real fight is only just beginning.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50de20",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50de70",
+  "sha256": "1651168bbb5dfb582cdf782397f99b36438b06a6f6a019d5c037c705f6f643ad",
+  "en": "Yeah… I understand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50df10",
+  "sha256": "642de9484327bd45540cf87d11d0a718d86c300393b993dfc3b6ea936a66f730",
+  "en": "Heh, listen to me. This is the path you chose, Akira…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50e110",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c50e130",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ }
+]

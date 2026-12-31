@@ -1,0 +1,282 @@
+[
+ {
+  "id": "03:1668d5b0",
+  "sha256": "2f0b7d89519eebc95e2761b10edf0542ce71de95e9e9f185a6ad9bd169b311a6",
+  "en": "Loading ramps seven through fourteen clear. Two more Destroid Monsters to bring aboard and we're done.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668d8a0",
+  "sha256": "b9769390580690b78bd3f83356dd0570e70f4b7362da6af4d0acc26477b7404d",
+  "en": "Using heavy Destroids as gun turrets… Who'd have thought?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668da30",
+  "sha256": "5822eecec189a34b41fcc3ba73ba282ba5b40cecf584c3f770220697a4d5c670",
+  "en": "We had little choice. There wasn't time to install all the turrets.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668dbe0",
+  "sha256": "771be35be9c7d700ac56a1869b98e0969669fa715cb6b405e7ef5a3ab4c03da6",
+  "en": "With our main force gone, getting the Macross finished ahead of schedule is the only way to keep A3 at fighting strength.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668de90",
+  "sha256": "e9f7d10bb0a50877833eb49615c3a8e35d9614d62a748e4cf1d1dadf6a7d95b5",
+  "en": "How are the main engines coming along, Claudia?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668dfd0",
+  "sha256": "95d5ce3686ff78f6e411bd160bc212b9e9acada9f69d395fdd1ca17e98be92f5",
+  "en": "Reactor adjustments complete. Main engine tests complete as well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668e1c0",
+  "sha256": "2b27aa87caf18df06e5571d2109b544c4ba7c2411873ba1ecc9144e81ba0bbf0",
+  "en": "We can launch as soon as those Destroids are aboard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668e3b0",
+  "sha256": "5c1a302b9d46ca4f30b521d5c4e275e3fb43dca8a65cbdc68b87eb50de2b8f4c",
+  "en": "Hmm… I thought the Federation might attack before we finished. Perhaps I worried for nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668e640",
+  "sha256": "e5b24e6bbc3c4e6612f64c13e99cb77401e5f05aeebc0b48c9fe81e28073583a",
+  "en": "Captain, Special Operations Commander, incoming transmission from just outside A3 territorial waters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668e810",
+  "sha256": "f404aac42c2a8878400ccc7b83372afa79bc4fb475609e4a23888b252bc35d8c",
+  "en": "It's… Skull Squadron?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668e8d0",
+  "sha256": "e360e98b76f63e43aae33cdf96d9c6186f5d06588c18ac7976150b75531a454d",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668e920",
+  "sha256": "e0bbf50d527777713391260cff8170a5e346406fc24b3e4c9735b2d8902f0450",
+  "en": "Put them through, Lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668e9f0",
+  "sha256": "ad4a6d611f91c476eed54b11482ed4c0cfe87fb67f77469237a4c5a523546ef6",
+  "en": "Uh, Skull Leader calling Delta One. Come in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668eb70",
+  "sha256": "77071b624367a9b3fc279389fb26278f0068671a46ac230b612d5e98717bed8e",
+  "en": "Roy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668ebc0",
+  "sha256": "40859021231d85dcd0682e2747c7f20eb9bb7af1e99c572fe9364a703ed51ea2",
+  "en": "Focker…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668ec60",
+  "sha256": "1497a9930ceacd149d7071e86182371b258a49d1d4cdcd28d1130bee8502d0c2",
+  "en": "Oh! Long time no see, Captain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668ed70",
+  "sha256": "5ed76845ce9f6123c56590b7fa4493bcdfe54e88366634b2dbdd01b8d59859fe",
+  "en": "Hey, Claudia. You get prettier every time I see you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668eee0",
+  "sha256": "7528f8bdd578f39b52c12ba520420cac8c20552ba432672f54531d870f4fa60e",
+  "en": "You idiot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668ef40",
+  "sha256": "2300f4b36e5b5b36c02cc42f9c2d80367bf4bf014686c45dba39bc96b7be719c",
+  "en": "But what's Skull Squadron doing here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668f070",
+  "sha256": "6518ca764b4e9ba022e75f3ea1836c984dca7537c23cd68d118a0c106d8899e4",
+  "en": "We got word a Federation strike force was headed for the island. Thought we'd drop by and warn you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668f360",
+  "sha256": "c19edebcd6dc510f40f4121cfc29a4cbc701a28a3e616fb74e9ab6b563b026ef",
+  "en": "A Federation strike force…? Claudia, anything on radar?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668f530",
+  "sha256": "1014320b2dba0a81d440163a8bef9ad9776d10ee9d98450a5bf2828328166e67",
+  "en": "Nothing besides Skull Squadron and our own air defenses…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668f720",
+  "sha256": "04e57f4a4926e9a99126efd6f17860259e190946c2b339a1e48199a4ed3792ff",
+  "en": "No, wait!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668f830",
+  "sha256": "fed7338d941238287248a3de6d6e7b0d5755b1b98200dff57b67076ae53aa5ce",
+  "en": "Something on radar! Moving incredibly fast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668f9a0",
+  "sha256": "ea74ba985978263da2c04ca6dccbd5df513dd4ce9d161e85339d4ff3a0b5d000",
+  "en": "Damn! Looks like we just made it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668fb10",
+  "sha256": "6d9ac13d6291c367f639a957109e519ae38dba539bece56c33004d262c556a36",
+  "en": "Focker, turn back. Fortunately, we've just finished preparations. We'll start up the Macross and assume defensive…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668fe80",
+  "sha256": "e7b2395032b9e981aa259db5b358e6df8d5f942264f69161db8235ba0328a2c3",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668fed0",
+  "sha256": "3ebbb1688cdf7ea65803de94b3b5b921257f963b84aaed3290815309ebe720ca",
+  "en": "Ugh! What's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1668ff90",
+  "sha256": "a6b74d4e9d29fe822ec712dc0adaf3cf83b362c3fd6b8ebffc2617837bfbc29c",
+  "en": "Port main engine hit! Was that… a reaction warhead?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16690100",
+  "sha256": "ddd3c3d21e9ed54b133bf30fe90f440623f2394e944b64af20640840326fb6ed",
+  "en": "What?! Impossible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:166901e0",
+  "sha256": "a19561c935453208a168eac82c60bfec6d0624152a58f46db85896438f5b9b71",
+  "en": "Hey, what's wrong?! What's going on over there?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16690310",
+  "sha256": "f14339b3305e6c1d5ca88f436972a11526dcf698d004bc368977502f2d98db2d",
+  "en": "It can't be! They fired at point-blank range… From Runway Two?! S-Second volley incoming!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16690560",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16690590",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:166905c0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16690610",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16690670",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:166906e0",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16690750",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:166907b0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:039be8a0",
+  "sha256": "8b5a794bceb7c126b7698644d98782b4e68c5956a619ce92a48687aedd8dc8f1",
+  "en": "Heat signatures astern! Federation mobile suits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039be9f0",
+  "sha256": "049e96674a99b73c3d16c4913ed0a7b0875da6d4cda7a522d780d8b8b0e807d1",
+  "en": "That didn't take long! All right, everyone, we're counting on you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039beb80",
+  "sha256": "4b12ccac21eb7a1e0b711e799e5bee9225dcb7e129918771abc32a1c9986a782",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bebe0",
+  "sha256": "f88a4955062b5a93d2992e093d7881ce867eda1c1fc1a6c175db557856e15efd",
+  "en": "They're fighting the Federation already?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039becd0",
+  "sha256": "fc01b2321663f5cc5672c8e97fb73a3dd0b9b78420e6f2dc7dfecb93d7372c37",
+  "en": "Remember, Shinn. Our target is the Archangel. Ignore the Federation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039beee0",
+  "sha256": "5fff37de0c8188700973be77a6884aef6fbce30eb1e6913def5a3c6da3132e09",
+  "en": "I know. Luna, you okay over there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf030",
+  "sha256": "454b35e60b992f089b8cafd17173461fedabb32db356dcdd7aff5f66de231509",
+  "en": "Don't you worry about me! I earned my ZAFT red uniform too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf1f0",
+  "sha256": "42555d78a90209bb5850e65b723c7f39e3b100a2da74f4f39a4d1c0662a6efd3",
+  "en": "If I can just disable the engines without hurting the crew…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf340",
+  "sha256": "d2d7427e4bae5ae526e699399e3b1a332322c69284ba3187064ee62ce12cc435",
+  "en": "Can I really do it…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf3f0",
+  "sha256": "ae48c16831d2da5669aa3d76d883abbd8fa3522cc3c4999e488ef1b8724cc5dd",
+  "en": "You're out here too, aren't you, Kira…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf500",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf550",
+  "sha256": "92d0fb55357d02e7df8f91591bb6e321a5900563a0aaece5bb4eeacc64de80ac",
+  "en": "Pretty impressive! Heine Westenfluss, launching in the GOUF!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf780",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf800",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf830",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf860",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf890",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf8f0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039bf940",
+  "sha256": "db71a196d9584aa5392ee5716ff0e8d32b3b24ecac955196f7ed79d141eb02c6",
+  "en": "Heine",
+  "name": true,
+  "status": "reviewed"
+ }
+]

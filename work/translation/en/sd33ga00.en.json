@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:064aa600",
+  "sha256": "36dcb73a4170c7d67562fa54c50c34050583897695aeaf4d93f5bcf9735435d9",
+  "en": "Asahina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064aa660",
+  "sha256": "a7c428c9ba9414fcef5d4c5b0d39c2a70b691eb2f51b531c17c1338225e4b0a5",
+  "en": "K-Kamina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064aa6d0",
+  "sha256": "7c4191be71b59f742f6c5f709e80169eab2dabf9fdc365b47a662879f704e582",
+  "en": "Thank God… You're safe, Asahina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064aa810",
+  "sha256": "6a10421ad0e004d612f61d61e828442b86807a4e9267eefe7d5de5901f207543",
+  "en": "Kamina… Wh-What's happening?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064aa910",
+  "sha256": "26b961f914234dad230b1b82f764e4ed89da0016ac4e148906d919ff8e201a89",
+  "en": "The people at the hotel said to evacuate right away! But without you, I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064aab40",
+  "sha256": "8268f767d1f1c3dcbb41fe05b29eb80553d591f8a3970043bba297a05bab5df5",
+  "en": "I had to wait here for you! I…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064aaca0",
+  "sha256": "973bf052cd7bb4c7c78fd754d1fe852ebd61200224efd0a71504ced4ac78109e",
+  "en": "I'm sorry… I'm so sorry, Asahina. I should never have left you alone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064aae90",
+  "sha256": "ee90f12eac08d1a1808eafcc1be5acfd575da42209d8b1d5477a755c9e23eca5",
+  "en": "(Damn it! Mimetic Beasts… even here in town?!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab000",
+  "sha256": "f33799d6815268c2bb096b4dcee2ed60bb0b6d2bfda0176c8f9f693e9cb37110",
+  "en": "(Wait! That's…!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab0b0",
+  "sha256": "abbb806b72f9f0fcc8ee8b35725238fecf498bfb6b65740c83582d3c5bbbefb0",
+  "en": "(A-Force!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab150",
+  "sha256": "08da8ee71de4f0f51dea0dde707ccd861a6cb1440597d184a15bdca8a284fed3",
+  "en": "He hasn't come to the shelter…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab280",
+  "sha256": "af18dfe240c370bf7c29ec87a3cf10dba74b143e55e3d7be0eb54952acca5505",
+  "en": "He's still outside? You're still out there, Kamina?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab3a0",
+  "sha256": "65250ae065b23ab7989292feaa8324fc1ba14004992cd0546e6d5535956bf38e",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab420",
+  "sha256": "01060f7c7c118fa146a35aab4043258f7766642bdb3e1446a746526f147f20d7",
+  "en": "It's okay! It's okay, Asahina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab520",
+  "sha256": "f20b6845ca8d2217e670f37feb1afaec0b1c183dc1768badc02bc742b5abc4f6",
+  "en": "A-Force… My friends in A-Force will save us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab6b0",
+  "sha256": "3fd8404e15e25a8bfc00f556b796532bc7c26bb91b80783ae38fce3a3e6ddb14",
+  "en": "A-Force…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab750",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab780",
+  "sha256": "9cadf34bfc044a1eabd4b8beaf29ef1f02072538867bd65c9c4f43ab8701057a",
+  "en": "Asahina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:064ab7c0",
+  "sha256": "8095b4535ccf5d52abe74e7ebe68424e765c0b632d5efc4da98aa275846a4cc0",
+  "en": "Futagami",
+  "name": true,
+  "status": "reviewed"
+ }
+]

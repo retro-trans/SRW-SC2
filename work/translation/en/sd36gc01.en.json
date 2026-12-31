@@ -1,0 +1,226 @@
+[
+ {
+  "id": "03:0768a370",
+  "sha256": "cab56ddbdfcd55fd30e4bfcfaf57bc964455d0406657d6f362d47851f7e70839",
+  "en": "Hey… Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768a3e0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768a410",
+  "sha256": "8739ce7f5ac92806b45b71b9cd063920e9f841394aade0aac2850721782cb3cf",
+  "en": "What's wrong? Don't tell me you've forgotten me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768a580",
+  "sha256": "cf6118673cfba5c7cefeb6b0e17d239cda28e55e6a5cfe0f64c2fed283ac204a",
+  "en": "Mamoru? Why… How…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768a660",
+  "sha256": "6c96261e8e168b8714869204ca5b1a32f7f51970a9ab985df9c2039f791200f8",
+  "en": "He vanished?! Where'd he go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768a710",
+  "sha256": "59c928f746bd9880f24fe8a7805613861303288c6ed0347566b2dcf0a5f10b50",
+  "en": "You the commander here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768a7f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768a840",
+  "sha256": "1e1c4120f14e5a2d7660c54d9f5cb4d38cb861a12e8558edeb0fc5045cb09d92",
+  "en": "My name here is Mamoru Torigai. Mamoru means \"protect.\" Funny, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768aa50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768aaa0",
+  "sha256": "ae37ea0ae13a99b02685b2db0c0c935f5089c7467562b6b0b254a3f1cb628a03",
+  "en": "You people may have just opened Pandora's box.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768ac30",
+  "sha256": "e01d6da569e72cab0036288eb12e51ba7256dbd8983b2e37bf7f66300b69f9cf",
+  "en": "There's always hope left at the bottom of Pandora's box…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768ada0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768adf0",
+  "sha256": "7aa758599f10a7b73c45311308a1ecfef44e14e34cf75ca4c34304d867f855a9",
+  "en": "Heh! I like you! You're a whole lot better than that Kuki guy on our side!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b010",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b060",
+  "sha256": "a3f4abd9485f361cc9f19a61f04e473be09f36b60c202b32e35027ce21b47c75",
+  "en": "What are you going to do, Mamoru?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b100",
+  "sha256": "5d4389c24958435cc0e9ff579660c566b89ca123a36cea0a640251876b33aa31",
+  "en": "What do you think? You know better than anyone, Ollin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b2b0",
+  "sha256": "bb19a97e4bd9b0eb52150faea7887970777d8bdcad6451dd9fd03df00e84e410",
+  "en": "Ollin?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b310",
+  "sha256": "555b926de32e99d2d55aed3d658a20650ea6bf24484813f05d8c1f1b9113ca24",
+  "en": "That's you, Ayato. The one who bears the mark of the instrumentalist. You've got it, haven't you? The mark!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b540",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b570",
+  "sha256": "b33811e23f846fb092da91171cd92aa65ec3d4cbc2331100cf5a8ac59ea61f45",
+  "en": "I've been watching you this whole time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b690",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b6c0",
+  "sha256": "9d2686e3b3a125ff96d4a78c8cc105bdbde2268bdd47d395387bfe19dc1f03af",
+  "en": "That's a lie! Then all that time we spent together…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b7d0",
+  "sha256": "9e5a71cc39b7dd286be8257c1455c6f42ef75f317cf3bfcec68453dcc46d44b5",
+  "en": "I thought you were my friend! That's why… I wanted to protect all of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768b9f0",
+  "sha256": "b82dd44367fd885c0d15cd8e9c8c04f243167138aafa69d5cf2bb33335dad1fe",
+  "en": "Protect? You, protect us?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768baa0",
+  "sha256": "d3c56dc75ed8b53d4bfde99c8192651017620056b1fdbcca45b7d1886d59d108",
+  "en": "Ahahahahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768bb80",
+  "sha256": "448f4d9e67f68f109644f69af3ae116997eea5f2350264543f37d56b9ef02e2b",
+  "en": "You couldn't even protect Hiroko!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768bc70",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768bca0",
+  "sha256": "8a05c7fa3796ac113b17b3aa0ea474000a24ad5d72f8a5434a4be138423f928b",
+  "en": "Hiroko loved you. You, not me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768be50",
+  "sha256": "bddfdf9e5b46c63f4c53eb7a0a1aa86972f92e9e2a5a591a9ab27763bb3a3829",
+  "en": "And the one who killed her was…\nYou, Ollin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768c000",
+  "sha256": "bd3957cd771b099ae4513cbc027aa2847d6ad7f5f2000ae58905253a36af21c1",
+  "en": "Shinon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768c040",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0768c070",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ }
+]

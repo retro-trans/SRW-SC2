@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:00d88840",
+  "sha256": "73070555010882cf6e209510127da05d817d953beb95c5db844ea9f5fa6c6e8b",
+  "en": "It's over, Tetsuya…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d88900",
+  "sha256": "6e41bff827c35c9d1f663943dc09331d370565a9cecf8bb20f34908f1f57dcf3",
+  "en": "Yeah. We owe this victory to you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d88a10",
+  "sha256": "da16d0701e96f08976eeaf789d5db0f9e0a0646886103030ef1e87f046074df3",
+  "en": "Nah, we did it together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d88b30",
+  "sha256": "5dd62e9a7a87b55dd16cd8d1edcafb695b3cecb56b753e08552801c4473b8f98",
+  "en": "I'd like to add my thanks. Thank you… Mazinger Z.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d88cb0",
+  "sha256": "027dcabdaf2ff60619f5f486d5211b834dfb98195d84d19f980d85d17f3470b9",
+  "en": "You still won't call him by name? Isn't it time you told him, Doctor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d88ec0",
+  "sha256": "ea1257bb451726b61b2e88843490118c2130154652d8612e00c4d2ac3fca7e9d",
+  "en": "Are you listening… Dr. Kabuto?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d88f80",
+  "sha256": "b5d8984b6189431f52b5f9828ba4fa04d89f2087ad817c520ae0439ae877d554",
+  "en": "Dr… Kabuto?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d88fe0",
+  "sha256": "8456b970475da80e18460c201911a6c18a4a20e78a36232a8719191d97307491",
+  "en": "Yes. Dr. Kenzo Kabuto… Your father.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89110",
+  "sha256": "eda12477484e1fbcb32894ed86894c09bd96292f83c6d7e5922b81c652ca4184",
+  "en": "Dad…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89180",
+  "sha256": "2b7a35eb3965b5762ccbb7ec8445b2c4bbe250530d04d92d2bf750fab425a913",
+  "en": "But… I thought Dad died in a lab accident…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89300",
+  "sha256": "802237b641de773bf02095f9275fbd0befe254c2d108c3c222febf2602af8072",
+  "en": "He survived, thanks to a mechanical body. He's been looking out for us all along.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89570",
+  "sha256": "a73c9a427f3ab2bef3e8bbc495034bf77cdcc56a33befeb23a08b024afd37936",
+  "en": "Koji…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d895c0",
+  "sha256": "d80ebebe0552620c52e8112932f5f96e7a8835c01cebecf65a96a165342ae4d2",
+  "en": "Dad…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89630",
+  "sha256": "8e9b951ae49432c97ff89ac0efa06892a5bf3ec79361cf352e68755652d5c27c",
+  "en": "Look how you've grown, Koji…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89700",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89760",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d89790",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d897c0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ }
+]

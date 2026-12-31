@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:028a0940",
+  "sha256": "9b91d558dfc0b1de9c524efb03d745b613306c4633116cc4b8ad460b8e26d8d2",
+  "en": "One of them's underwater!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a09e0",
+  "sha256": "fc0d8c0a2303b121965fd738103830204db47f55d9d4b5c367dcc4fb3b588cf3",
+  "en": "All right! That's my cue!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a0b10",
+  "sha256": "26d08449bcca9226b0724d73beeb8898ed5175d72798b2092294f0e7be5c53de",
+  "en": "Huh? You wanna take on the Abyss underwater?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a0c70",
+  "sha256": "3c1acdb1b3743079d810caf5840c5d3f2ff73d96b63de965519f206d652ff018",
+  "en": "You're mine this time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a0d40",
+  "sha256": "c6e2c0e758e21051ce9e903b4e03f771e25e268bf7f2ccea38fc57444fd80c42",
+  "en": "Damn it! Why's A3 getting in my way?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a0e70",
+  "sha256": "4bfe466a71e397a6e8785c6c669167b934265bd40c69c806af3c2c685f896069",
+  "en": "That's all my machine can take? Tch! You expect me to run home again?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a1020",
+  "sha256": "644b43ef560d9b7992af58dc7b69ef243486a600afd87a5e998bab64702b3253",
+  "en": "Gah! Seriously?! I'd better get out of here while I still can!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a11c0",
+  "sha256": "0bab06bc119816f32f4273528661f8a1b6e4a66068634b474256ce686800731d",
+  "en": "Ghh…! A3's as much trouble as ever!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a1300",
+  "sha256": "fb7abd06464fcbbaafc4d98d98205f364c410c783cb873fe2b1343494ff4b04c",
+  "en": "They got me… again? Daaaamn it!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a1450",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a1480",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a14b0",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a14f0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a1550",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028a1580",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ }
+]

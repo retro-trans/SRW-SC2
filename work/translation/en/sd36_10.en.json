@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:24ad9d50",
+  "sha256": "c11426ec7b8c7246a2c6ff7f4b7e514458414a3c3168d00645e66ff618485da4",
+  "en": "I can't accept this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ad9de0",
+  "sha256": "a9b1f29c7e864f4dae57512273fb397652aded446aa59015a96eb7d4cfb48315",
+  "en": "The giant Mimetic Beast and the MU Dolems are both heading for these waters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ad9ff0",
+  "sha256": "06d3abf4cfd7d919b72d8ec2a0fc409aec1eab33653475dff79e03d6fe8f55d1",
+  "en": "As things stand, we have no other option. The decision is final.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ada180",
+  "sha256": "e2cbdbedec3a9f089204982b13fa60720b56ad1253160d5e505058841bc5523f",
+  "en": "As deputy commander, I have the right to object to a reckless operation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ada350",
+  "sha256": "b74402eab4183ea48979f6fa2b088ae8bfcf3fbd673cde2eb173e5a96d22b069",
+  "en": "Let it go, Major. He won't change his mind. You know that better than anyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ada5c0",
+  "sha256": "af464d09c94bbcea4921881b509faff65f2410bdd9eb036e7420fb964a3504d9",
+  "en": "Itsuki!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ada620",
+  "sha256": "5d7e1c186e76738dd00fa9aa3654f85b2771b1e1d73c49e4e528d80888494a5b",
+  "en": "You really don't know how to bend, do you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ada710",
+  "sha256": "9483ae10f3127debbd9f866e94506b15b991b4a4d9edeec9c924781133477ad8",
+  "en": "It's the only way I know how to live.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ada820",
+  "sha256": "cc7be6de3414d7ae054294037b734c68a577dfe1cbbc6f95b9b375a999bba423",
+  "en": "I envy you that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ada910",
+  "sha256": "dc6c30e104d3cba0e9a2d5bf0c9c00d7dcffe52ef3779bbd571f5000b77f3521",
+  "en": "Is that clear, Soichi? It's an order.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adaa20",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adaa70",
+  "sha256": "4dbe7e1eabfecad60f35ba3fcd863a4c72e9880e50f455d7ddc5a3a7e0a429eb",
+  "en": "That's not fair… It's not fair, Commander Kunugi…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adabb0",
+  "sha256": "d7f30d5cbdf155904356bce6129fc7390bbac7cf4891e5c7174c5a2ad8cadd4a",
+  "en": "Must you do this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adac80",
+  "sha256": "e50048e38beb515c9c58d46579a581f0353dbb4ff8484df986e6326445df082f",
+  "en": "It's like a thorn lodged in my memory. Sooner or later, I have to pull it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adaf00",
+  "sha256": "344c80e126991915fd76278fd825f0543d2f6192df3cb9dec055458e8d03e8a7",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adaf60",
+  "sha256": "d51dee99d55933f96dc4d05be855afc124aef06b3ca09689efb4a0a1d45148df",
+  "en": "Director, please evacuate with the others.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adb060",
+  "sha256": "6913559395997d466a73e18eeec9c4ceb5c1e3e7b9fd188d94beeeda49f87a36",
+  "en": "Thank you… for inviting me to join TERRA.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adb1f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adb260",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adb290",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adb2c0",
+  "sha256": "89f48ce511ecb4c55f412caf3900a894472eea52cdf60b9ae3ff8c45fd752aba",
+  "en": "Itsuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24adb2e0",
+  "sha256": "df730fc013418771e35159f524c3452938b3b3a2b6709df56488447eabe60c39",
+  "en": "Watari",
+  "name": true,
+  "status": "reviewed"
+ }
+]

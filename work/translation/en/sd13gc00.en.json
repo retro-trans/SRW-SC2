@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:02920330",
+  "sha256": "8447be6678b7dc390041c4a7fafae925f3dba1fb1a0885715e63494ec1a81bcf",
+  "en": "Are you sure this is the island?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029203f0",
+  "sha256": "ff5654eb66370f144475f16906b41661d31969c3a96e8feb87270e08b573308e",
+  "en": "Yes, positive. The jamming comes in intermittent bursts. It's stopped for now, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920680",
+  "sha256": "2c3ddb1b905f80934a2f8d1e7de6367cc1460a2e4e109f5c8cbfe7c1bdfb4959",
+  "en": "Wh-What's all that shaking?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920760",
+  "sha256": "f5753a7bbcda29fa2630f69535ad499e4e54963a7201e693a3f76d2247e4ca7f",
+  "en": "It's a volcanic island. You'd expect a few tremors, wouldn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029208d0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920900",
+  "sha256": "5f3e16fed5d8eedfbabba7873cfb1fe24672bcc22ccf82d81bd873f1905ddc9a",
+  "en": "Looks like there's more to this island than a volcano.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920a80",
+  "sha256": "0fec6c8b1277e19203e448f4916caf4b6e916d9c7741251055ee947d75100605",
+  "en": "If everything were quiet, this'd be the perfect spot for a vacation with Shizuru…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920c90",
+  "sha256": "36368b2ea271a832e64493ddb8169faa0d676325fc2cb6e607a0dfa443fd88cc",
+  "en": "Why, you…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920d10",
+  "sha256": "a2541c32dfd4b8b79aa5eae77ab0ef17781d866ccd2a024eb3931659158943f8",
+  "en": "Confirmed! I'm picking up Mimetic Beasts on the island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920e70",
+  "sha256": "74061f23ffdfbb354d2e3965bf1574929a4088e71ce898f37aedc7560654cd22",
+  "en": "What?! Way out here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02920f50",
+  "sha256": "aacb4878ca5b507adf99567d8be02a954b637b54867b6cff275a6148464d0076",
+  "en": "But what do Mimetic Beasts have to do with radio interference?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02921080",
+  "sha256": "119dd7997d6c0b6502d2af8a075404722d01d424c037df96618bf22c75736c9d",
+  "en": "I don't know yet, but I'll bet there's a connection!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02921240",
+  "sha256": "f9b4b9006e203b9b1b333bfd8b07e011fba76a9d6f42281c2f25aac12cc8d78f",
+  "en": "Near the center of the island… detec… radio… jamm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029213a0",
+  "sha256": "6771190179ab5f2daf2d50808371b8e9e1a4ff0f8aaecd2aeb1ec80f781e0b25",
+  "en": "Damn! More jamming?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02921480",
+  "sha256": "1cdf97434f296f10dee0e978a409d2137cb920d9f18a0a46db41dd5a336ace42",
+  "en": "I'm switching to external speakers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02921580",
+  "sha256": "1d9eb2c99214854a376b70a1bb33aae20f003de6dced6895c3d1c574dd81f2f3",
+  "en": "Well, if there are Mimetic Beasts here, I guess we'll just have to blow them away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02921780",
+  "sha256": "2c6343fa4f77f383d5397b02999d28180ea908aa97fd4f72e79a4bc6d29c7549",
+  "en": "Right! Watch yourselves, everyone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029218d0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02921900",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02921970",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029219a0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029219d0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

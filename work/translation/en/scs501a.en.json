@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:006be480",
+  "sha256": "f635dbb74a7ea472ba3c407bbb0c86f4a16a7bf17ce8d8e595f5e227e658d495",
+  "en": "★ Supporting Allies",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006be530",
+  "sha256": "fb9c60b7231855b801f8e3d63945ab99b1924e5ac6f7b6964523154b9f2ca8a8",
+  "en": "Choose Follow from the Move menu. A target cursor appears over an ally if one is on screen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006be8f0",
+  "sha256": "2c6b06dcece342074715afc171345e232a5f67f96bd5fddc9c0f500684bfb27c",
+  "en": "If no allies are on screen, use the right stick to bring one into view. The cursor will appear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006becc0",
+  "sha256": "be3357f0d03f51b3a07cd661d9d607a120210785c86b748c301abde7581d5988",
+  "en": "With the cursor on an ally, press ○ or □. Your unit will follow and support that ally.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bf0e0",
+  "sha256": "650fd7c8f044666f6670ebf9aaf851ead60d18a109c8d11d0f9badcc98a79939",
+  "en": "Use Follow Me at the bottom of the Move menu to order several allies to follow you at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bf470",
+  "sha256": "ad62ef6f3efcd5919a9074aac4d836eded26fb9ee3a56ae497150ed26882ec3e",
+  "en": "Press up or down on the D-pad to select a unit from the list, then press right to mark it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bf830",
+  "sha256": "f1fa6a0eb74763c2785de064466399fe3795f75e0df01baa3c2ca2856315ff0e",
+  "en": "Do the same on All to mark every ally.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bfb00",
+  "sha256": "22fa8299670060085d37f5cf8f741d76bc8e0cf2e07b3d4defab515ca8869ffa",
+  "en": "Try following an ally in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bfc50",
+  "sha256": "55c85d150a0d1c6cfcb7abc01cc07df46eb44a9a802326d687e8843b93412032",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bfd20",
+  "sha256": "49a673336beebdb9a82ea9fd5fd5824202e30916d4f8ee05f181cdde84e15fde",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bfe00",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006bff00",
+  "sha256": "43d4fa0d92923d88ff5debc60c300332dffc93b2838d7405e2730ab5a5203abf",
+  "en": "Open Mazinger Z's Move menu and use Follow to have it follow Great Mazinger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c0270",
+  "sha256": "7f64e8cb25a302b0aaf788c52159086c71ef7ad9f33fdd4324ce250233266a98",
+  "en": "Mazinger Z is now following Great Mazinger and providing support.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c04a0",
+  "sha256": "d2554950b1e239aa0894d434d131cbfb227c53b863f33650b5bcd01a51bb179c",
+  "en": "Now move Great Mazinger to the checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c0740",
+  "sha256": "ba663db38604fbe049e41cf1991e1df0ffde86a416a8d38bb4505edc97f19746",
+  "en": "Combat has begun.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c0820",
+  "sha256": "8e868aa8fa0a9a709b51572e5e3c22ab5fd505f7afda35b1bf18b48a14c34650",
+  "en": "As Great Mazinger's escort, Mazinger Z will give priority to enemies attacking Great Mazinger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c0bf0",
+  "sha256": "c9bc13a5340c402bb877146260e29bf46d42e611547c926b11ade65791982e02",
+  "en": "Keep practicing how to follow allies?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c0d60",
+  "sha256": "05d92b1046a033423678170c61449ffdb657d38556519017f74ea891f908c6fa",
+  "en": "Yes, try again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c0e40",
+  "sha256": "16c53b55141cf6ebe922a38a69ec680bc50b8d41213d86a37e98daa3af28aeb0",
+  "en": "No, try Follow Me",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c0f70",
+  "sha256": "0bb547b757b97b95effd40904db81707389a3a51c7f3356422df8cd63934d468",
+  "en": "Now let's practice using Follow Me in the Move menu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c1130",
+  "sha256": "d69513f60f839672800599fc7fe4f85b5c6d219bff92991f1c36e788fc845e59",
+  "en": "For this exercise, you can only control Great Mazinger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c1320",
+  "sha256": "900be099764c4f35b90f79ab23e2e2e1a93714524c549a7c25da4bc77fdca7a4",
+  "en": "Use Great Mazinger's Follow Me order to call all allies to your aid. Lead everyone to the checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c16e0",
+  "sha256": "41cc5a7fa4c9d68cfc79941bd48d1c8fb624b55cef687fabb4e61ce4442ede17",
+  "en": "That covers supporting allies. Keep practicing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c1870",
+  "sha256": "666b7458ef3390ff53ede25a384de907fd10df4f9737178e34caa95aba27f5cd",
+  "en": "Yes, try Follow Me again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006c19b0",
+  "sha256": "547b5bd6eea981fc9f3a0d64c98ffd44f6113d8f85dad6a277231d313eecbf79",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,359 @@
+[
+ {
+  "id": "03:14e810d0",
+  "sha256": "f6acf6a1c2dcf7ca7739239afc1d39f5762460e6d04576770dfc140cfe0ee8d5",
+  "en": "Good work, Lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e81190",
+  "sha256": "d623978398943da09cfcfafa97917ae35b7444d7e56f902343ff5068fce5e496",
+  "en": "It's been a while, Captain Quattro. Is this Captain Amuro?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e81340",
+  "sha256": "60565b55890216166b229c2f7f34beee6e78b312719ae2a5532edb988f21bdde",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e81380",
+  "sha256": "18675e610edfb801f98a4045d6e028ce3966e5355ea3824b5bb996f8f920846f",
+  "en": "I've actually seen you before. About two and a half years ago, outside a mansion in Cheyenne.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e815f0",
+  "sha256": "62a74c0a47045ede26e1406bfefebfb9ba038344b1beca964f06f3ce5ce61f61",
+  "en": "I remember laughing at the thought that even in this day and age, some gloomy young man had inherited the family fortune.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e818a0",
+  "sha256": "bc354eb58c26b88cc1a269e1a5b7902d325ec5939b4d170901fa6e7e264f03ae",
+  "en": "That place… You'd look gloomy too if someone watched your every move, day in and day out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e81ad0",
+  "sha256": "0862de2db55d2d9f5893566cedd793dcdf0d8d9fde92abb5b8358dcdc27f315f",
+  "en": "Lieutenant Emma! Was that you on the shuttle we just met up with?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e81cf0",
+  "sha256": "b43fce2cff8bfee02d40a598553343aa6859dd3db108a71d58e59a6e2fd6478e",
+  "en": "It's been a while, Kamille. I hear things have been rough. Have you grown up a little?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e81f60",
+  "sha256": "85c43f500ca7b69c97a42cf913de2a6b95f2ecef4bd48c9271ee7f41d2462fa4",
+  "en": "I haven't changed at all. It's the world that's changing. And for the worse…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82230",
+  "sha256": "ac45626bff65bca29955e0ea572687601ff63dee6844c94dd32c3536ce38c079",
+  "en": "Anyway, what brings you down to Earth, Lieutenant?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82350",
+  "sha256": "2fc7ad6083b455472d8310ec5d776d4d7c21a5cc6828f6772867daabece1e298",
+  "en": "Why, you're the reason I had to come all this way down here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82510",
+  "sha256": "35871054f4a391823ea16a181fd5775f665cbb623f14dde60b980fa42cac5211",
+  "en": "Me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82550",
+  "sha256": "408df7ab2eb96686f7682df65852ccbac277023acc1b185feace0d32132eb221",
+  "en": "I'm partly to blame too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e825f0",
+  "sha256": "96e30a27972d8d1c698d98800a054c127129249e25dc0e0152203f7f5c9b481b",
+  "en": "Captain Amuro?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82670",
+  "sha256": "70d648ad04bd9a5af74049c8e39bc4553111d8dfd7f4d3052acab74ca829653a",
+  "en": "Hee hee… Sorry. That was mean of me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e827f0",
+  "sha256": "eeee0c12a9b16a099d7838def021c1adc7afd0d397746bfa15746f7a5799dd96",
+  "en": "I came down from the Argama to deliver new machines for you two.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e829e0",
+  "sha256": "d74ca7b816cf785f0c8d986d6f990c7e3c5d2661a328a60ca272c2effa6402d2",
+  "en": "New machines…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82a40",
+  "sha256": "1914c00400ac69d1d17d88263ae29abd4e3ffe7d134755d325a8628c1328f3e1",
+  "en": "The Zeta…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82a80",
+  "sha256": "6dcb54ab55e366ec0eeb593cd12340a84a1a9c23c1a5847bdd523969b40fb7fe",
+  "en": "They finished the Zeta…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82b20",
+  "sha256": "d754992c8545d14e240c853a0fc5ca5d62776089ee6f619fcc7d145921adec38",
+  "en": "Oh? You could at least try to look happy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82c90",
+  "sha256": "925d2e5088e61cce2caad95e5d313b4f4be4543f168936912e46f49008e3e533",
+  "en": "Lieutenant Apolly told me the Zeta Gundam might as well have been built just for you, Kamille.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e82f40",
+  "sha256": "989b8cd04a7fe671aa43810ff2f1e83eabbcd506bffd324502fa0194919a667e",
+  "en": "It's hard to celebrate right now. The Mycenaeans could invade at any moment, and then there's the Federation…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e83210",
+  "sha256": "4330da3ce6f958c6fd3fadc3f139a889c091c28be93268b90eb073451bf8cbbb",
+  "en": "I see… Maybe you really are growing up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e833e0",
+  "sha256": "91a792c39b6429d4f343c50b27e686dd31a6d9c4729ac0d74d599b0dfe2b43d6",
+  "en": "I told you, I haven't changed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e834b0",
+  "sha256": "23586ab789e916bf06e649ac21084a112a9b912375239a8f1e26699a55cd5320",
+  "en": "Hey, I hear the new models are in! Mind if we take a peek?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e836c0",
+  "sha256": "ee57ae24601095f6ec8159b706083ecfa55825321de33f6a54cf54d40c2a5d1b",
+  "en": "Whoa! They're both Gundams. Come on, Wufei, get over here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e83900",
+  "sha256": "8f3beb855f2393f03e3681a4fcb2733ec07a5361333a1663f4e50654b3440ba9",
+  "en": "Sorry, but I have no interest in any machine besides Nataku.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e83a40",
+  "sha256": "4c9ee46b58e7cba3e0895f50249db91c0684d74e2c5934b09dd90294cf349333",
+  "en": "Though if you insist, I suppose I could take a look.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e83ba0",
+  "sha256": "e46bcaa7097a4d53ac1abbcc97a53b37ccbe4bc6b9dca6e04fd98e24c9cccbc9",
+  "en": "Why can't you just admit you're curious?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e83ca0",
+  "sha256": "fea3ddb42383596feed3285e32e8d67047c6ce24cd3fc50b554225cf226bfc78",
+  "en": "Still, you're a regular social butterfly next to Heero. He's supposed to be on this very ship, but where is he…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e83fa0",
+  "sha256": "b73d5e501690f9723ed117c76d87dddd78a4513358eb00f3c9743310a0193015",
+  "en": "Could this be… that special Newtype machine I've heard about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84100",
+  "sha256": "6ae8860ba81982d4b741a1f6095b3ce24a5b2ed05b9bcdd58b1686c0cd53bbc7",
+  "en": "You'd be better off calling it Captain Amuro's personal machine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84260",
+  "sha256": "205b286675c5ab50d9e512e94f53c5efb6ff7cb219e95ea9457b76e929bd7d13",
+  "en": "Weapons designed for Newtypes originally used Zeon technology…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84400",
+  "sha256": "058d191b11733b2cc964919d713b16ab5608b981638392baabf048aefdd0189d",
+  "en": "They say that big machine we fought in Hong Kong was for Newtypes too, but this looks like a different system.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84710",
+  "sha256": "b451e10259106d6f74b211c9637262a3ad1c87c9260acc9b78b0f828976698a7",
+  "en": "Did the technology come from Axis…? No, the Deikun faction, perhaps?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e848f0",
+  "sha256": "1edc94ad6c69fde396c8d38bab8f1a2e987dfa87cb43e307830d97e9aaac48c3",
+  "en": "If that's what you want to believe, I won't deny it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84a00",
+  "sha256": "aef684a6c3e841c44c2150aefaa12c025f50800e02b8ff57ba6e05a1175503f2",
+  "en": "Still, I'm surprised we could get new machines at a time like this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84bb0",
+  "sha256": "d59a7262e6270677f39f11d64520b1f1cef220a0801f26621bda41d9fef9a3d0",
+  "en": "Both machines rolled off the line and were delivered before the incident.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84de0",
+  "sha256": "9a0e0b0381a742ada4f31e49ad4e1e3b874154ef0ae22811b90495a15ed3f0dc",
+  "en": "The flow of weapons from Anaheim's already starting to dry up…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e84fa0",
+  "sha256": "00e0377bba06cdc5c1832432ee9ef368e1f30b0dcdce3c329a63a973d6b748b8",
+  "en": "Anaheim? Those guys would sell weapons to either side without a second thought. That's hard to believe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85250",
+  "sha256": "f5781e132c9e02d460e7b3b8854ab31ec27c4b230c57e7c0b9ed3cf357b3ea1e",
+  "en": "Hmph… Starving us out. An old tactic, but an effective one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e853e0",
+  "sha256": "9811d999d8ab5de9e303400fd84a8d6ace0dcaf56ea5157564069d4df989e6ea",
+  "en": "Hmm? What's all that commotion over there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85510",
+  "sha256": "3bd315bcc5589a21c94cc2498d95f766c306ab9b2326d4b8137a045ef43b4c8f",
+  "en": "Looks like something happened in the simulator room.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e856b0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85700",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85730",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85770",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e857c0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85800",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85830",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14e85870",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

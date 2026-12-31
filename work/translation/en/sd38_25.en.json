@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:2b53f660",
+  "sha256": "74dddcbf77e1dc149a0e350616acaca1b762e4ff2ef1cd6fe949df01b7deef8e",
+  "en": "Jeez! Who do you think you are?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b53f770",
+  "sha256": "1dcc8baf3c8e3260be78d3d51babaaa52916c5ea6a09a2da757579af52bd9f53",
+  "en": "Your superior officer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b53f7f0",
+  "sha256": "46d3b6f6a122ce69f9cdd0db590ae6b1bcee681550e9eff98a593dba85adb6c9",
+  "en": "I know that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b53f8c0",
+  "sha256": "9ceffb4af61b3473a122610d8fb4604fe0bba015d1ac12cc7a2cccfbdcbcf30e",
+  "en": "Shinn! There you go snapping at people again! Bad habit, you know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b53fab0",
+  "sha256": "7bafceb09e4faf7765da0ab2444f00c54e084f465c1d090dc1ce9aef461c7689",
+  "en": "Hawk Two to Nataku. Terrorist vessel approaching the abandoned colony. Entering projected engagement zone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b53fd50",
+  "sha256": "6b9f02f379013b4fc38ae3664f7b245e51d35507106cce666e0ed21b4de9a39e",
+  "en": "Roger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b53fda0",
+  "sha256": "dd14a2f9e8d725bc9771736612fb52aa154f64133ba13cd85ec610dbb98d75c2",
+  "en": "Even in peacetime, there are all kinds out here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b53ff30",
+  "sha256": "fe34034fa9d632cafc629d6f55f5f8299be0abf10f9030dfab727ca5937eb8e1",
+  "en": "Well, this is it, Shinn. Our first job as Preventers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540100",
+  "sha256": "532d2b4e23e2a55bf899f38ff7c22be95ec92a99d61a28f5a6aba87f37a68b3a",
+  "en": "Yeah. Don't push yourself, Luna.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b5401f0",
+  "sha256": "55dbbdf285dac2352e63b502815f4f6dfefc96f1f5f02de2e718cd2f816d82ce",
+  "en": "I'll be fine. Have a little faith in me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b5402d0",
+  "sha256": "414ba30650375322c253d3fd694b4b4b4c6019d4558b1faa9b58d43886fdb60b",
+  "en": "You're the cream of the crop among Coordinators. Your potential should exceed even mine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540560",
+  "sha256": "3b0fd024c1127a2b506548ca882a24b6138964723d3b8ff280925efc086d8331",
+  "en": "Until Londo Bell is formally established, it's our job to protect this sector.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b5407a0",
+  "sha256": "f8dd7c3e39cd65e6a239bbfb43fc24ba4ea46fb6d8f48307a4f4d1a26b8131f3",
+  "en": "Let's see if you can fill the gap Zechs and Noin left behind…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540960",
+  "sha256": "5413c4398a21e94a7e8be814963dc18473634dae34bed26c427723394af4dde5",
+  "en": "Show me what you can do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540a70",
+  "sha256": "905cd198333d9a2dd43e5759f0c2c66b7258e90c22ca726ff1526e8b78d5cc60",
+  "en": "All right already! Let's go, Luna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540b50",
+  "sha256": "aa7e0c37c2e4b36c429b995c4a5418e24b22638a67120a240a3417753942c88a",
+  "en": "Okay! Let's wrap this up before the broadcast! Give us a hand, Meyrin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540da0",
+  "sha256": "3f4d4be4d882812fb60ac2eb750fbf44ba0f8da8a39b3bbc4b8ffd47d8527ee7",
+  "en": "Roger, Sis!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540e60",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540e90",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540ec0",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b540f20",
+  "sha256": "61c7e3c8bc665111e042ea9dfd24497ece31059faf64836f07601def47d4e550",
+  "en": "Meyrin",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,478 @@
+[
+ {
+  "id": "03:20b93590",
+  "sha256": "2dc3d2fcc3e81886ef84b367d22c4b3adfabdbb591faaba0aeb69eaf72e9cc25",
+  "en": "Welcome home, Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93610",
+  "sha256": "bb553feafd2b42883311b9807d1ee814df805844f76a778a4f285b45710c7d3c",
+  "en": "I'm home…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93680",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b936d0",
+  "sha256": "12a1cdfd79963df58001e871f175a5b62822e66b15ec1f9a9c49c2cc3702f0d4",
+  "en": "Who are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93770",
+  "sha256": "2902aff55a9a184569a603a514fd309f250ec80eaa1c8aae9a18b83c2872658c",
+  "en": "There's nothing to worry about.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93850",
+  "sha256": "d736b4e06edf040943da8eeb074ed468bb52dae8b9ede9e8e46794ae1563fad9",
+  "en": "You're a good boy. You always have been. I know that better than anyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93a60",
+  "sha256": "e08265be2f2d086ee18d176b0ca8e20a23433cb878ecd3d25f425a9b652eb6cc",
+  "en": "After all, I raised you with my own two hands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93bf0",
+  "sha256": "33caa55c7c2dad1ccdd79700266f78416e60f4350e49fd2f31ff411c13c6071c",
+  "en": "Who… am I?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93c60",
+  "sha256": "89ab5ebfea8c86bb8aacd7a751e737aa6375dffbbf195db99f5334feeae11846",
+  "en": "You're Ayato. The very same Ayato you believe yourself to be. No one else.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93ec0",
+  "sha256": "39f1dc1f296018fb3da409f314fbb1cac530b379017848902312012dcb72e927",
+  "en": "This is reality… This is the world I lived in…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b93ff0",
+  "sha256": "dbf3c92dc1e6994f55314b40679cf000772052b3a9c87f2158d3340248c1fcc1",
+  "en": "This world was here for you, Ayato. For you alone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94230",
+  "sha256": "77ee4176c92afb10a73e2ed5a5acef1de03e7680ecd8e100af2dbe5f390260f4",
+  "en": "For… me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b942b0",
+  "sha256": "990f18ae9479316b0149ae0be53347e25e3e7a243e23ce24382041f8981261cc",
+  "en": "But you left to become a true instrumentalist.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94410",
+  "sha256": "84f20c28798fc9468bdc36fee64b92767cdc298d4794fa1e82418b5745917dd5",
+  "en": "So this world changed. It no longer had to suit you. You understand, don't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b946c0",
+  "sha256": "6210245e94df5a15ec28d3da801db3530e02e61c3deecaa0a5df990322673059",
+  "en": "What… am I?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94760",
+  "sha256": "d1d7bdb44f9724b17a2c0ad45e1c3b79ca56a2f11818843d1f5d312539146f71",
+  "en": "(You're Ollin.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94810",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94840",
+  "sha256": "0f6702fa6b1822801b6ed05f6882cd907989c312282bca43d7975c4f042b0f9e",
+  "en": "Mishima?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94890",
+  "sha256": "28a970cca00585c7c2c1dd9df7dbf69a04267b6dfbc74bd8b803d45e492afe38",
+  "en": "(You are Ollin.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94930",
+  "sha256": "debae84e38f4d19042233ff3778b2a53ff6dfdb2940dc1ae43ff793b9a6c6d18",
+  "en": "Ixtli?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b949b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94a00",
+  "sha256": "511cd655d594a2db43433656e6e360a41fe3296572ba704c61fef1a2389fed78",
+  "en": "What are Mulians?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94ae0",
+  "sha256": "cd2c3169097144fd3984a481c72392a090b28ae06c393e52487e0811b5235367",
+  "en": "Most of them still can't cross over to this side. We've only managed to salvage a few.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b94db0",
+  "sha256": "30024cabe31cbcf8d8d1d90fb12e3406519441d852d396a0e3dcd303ad6359be",
+  "en": "Blue-blooded people who, for now, can only survive by synchronizing with a Dolem or a human…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95000",
+  "sha256": "234b4d270a7063d71ba6f6a9dbeb7bf2fc07ae90122c116b4dad453895f623ad",
+  "en": "Yes, Mulians are people too. Human beings. They're no monsters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b951a0",
+  "sha256": "e4daff425cd2600ae6e3ac0ab0b02a358f00026ce3b84f34059b3c91df97d7ab",
+  "en": "Am I… a Mulian too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95260",
+  "sha256": "796494c554f2fff15c33f6ef0fd8d5a76bdd25cd7532446e0be93d0207dd521e",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b952b0",
+  "sha256": "bf49d49e003187be045901e1627e7001d22e55e136bdd17ad4fe52ad4062aecf",
+  "en": "And Dad? You said he died when I was little.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b953c0",
+  "sha256": "a9f6d4089e6314429e64f4e3e7cabac5ce2c38efa07978b423477059880c995b",
+  "en": "I love you, Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95470",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b954c0",
+  "sha256": "56b7a01dbf51f32aa49755672f9e3486c59ffd45a85d5feec3ab5b5e76e9588c",
+  "en": "Mom… Are you really my mother?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95630",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95680",
+  "sha256": "b6e28ba62164ca87918cfeb5bd1060cc67319cc840875271b791a412bd90a092",
+  "en": "If I could have, I'd have given birth to you myself…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b957f0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95820",
+  "sha256": "7df48d251643f7eddc353c9c1fbd7b05df65814c3b799a657795d7a954a14aa4",
+  "en": "Ugh… Ngh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95890",
+  "sha256": "930d29d454d747956234e88485c3d37762d2866d68d44ca2e872f38732314457",
+  "en": "(Ayato…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b958f0",
+  "sha256": "a99d5a56a5f4ec1e9c2a687a6a626dafedc17671a886f6f917856cfc7e0b2b47",
+  "en": "Hah… hah… hah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b959a0",
+  "sha256": "a08b62cafe03c9784fce949de2a8be1941d646d44b8065eee6ae205cb1c4adc9",
+  "en": "Kamina… Kamina…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95a30",
+  "sha256": "236861a10fa5b514e675bf456d2e27bbc5fee831d8c867dcc503cf57b3de4e98",
+  "en": "Asahina? What's wrong, Asahina? What are you doing here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95bc0",
+  "sha256": "3aa7a7eff6cca26532203094fdca3f7903475967e4711b578cf9e35fb0a22f9a",
+  "en": "Hey! Are you okay?! You're hurt!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95cf0",
+  "sha256": "6c93ac7521d77312f0aaf7c4d11cb7c9260c0ee60472476d91670d94af5173f9",
+  "en": "I was in a panic and fell. Torigai…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95e40",
+  "sha256": "828960b658e8e28f0cd97b53ee6e503fcb768ad9696b9a521b8bb300b229cd46",
+  "en": "Mamoru? What happened to Mamoru?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b95f50",
+  "sha256": "bf6f59c4d5633d8ed608cb8c943fe66969d1d6142d018bed8ae2aa20869c403d",
+  "en": "I don't know… I don't know anything anymore!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96050",
+  "sha256": "15ea80e40091d9c59cbd92332ea895510c93bab615708af12b992a6f27e5172d",
+  "en": "Hey, Kamina. Look… Look at my blood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96170",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b961a0",
+  "sha256": "4feab3a2bfc531c2ee2225163f51e6bfda739beec4980d1759f347b20883b1c3",
+  "en": "It's red, isn't it? Tell me it's red…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b962b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96300",
+  "sha256": "8b797d974ce9be315f9059f48dbff7a2c86034bf3fcdef4122057ccac0140b6e",
+  "en": "Yeah. It's red.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96390",
+  "sha256": "1e389967878763906300d04d8088131f9cd208af4eeaadd0e43e14747148f0cf",
+  "en": "Thank God… Thank God!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96450",
+  "sha256": "5c56e88f8a7832f5762026487e637a5099c7184d1bf57048bfd0b40283bde9d2",
+  "en": "Asahina… I can't stay here anymore. I shouldn't be here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96670",
+  "sha256": "7c2eb5f2224c23380a0476687c435ca5ec7a27d4104953ea6c466a28f84fb424",
+  "en": "Then neither should I!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96750",
+  "sha256": "2b43c1d3289063d912a2e1e36f054373aa252b19d1807708d8794e6be121b0fb",
+  "en": "I'm sorry, Asahina. I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96810",
+  "sha256": "437b6f9a3daf6129015a2825f002ac99d129a31fdb2e72df1e230146a191a5e5",
+  "en": "I… I… I…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96940",
+  "sha256": "91814157c6aca6d4e597561183cd663426b9348346b707e893c791d1aca65334",
+  "en": "Take me with you! Take me with you! Please, take me with you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96ab0",
+  "sha256": "123a02f7d6b082c6ecfab474b010cb2d9157639053020af1c15e82a171d9d712",
+  "en": "Asahina…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96b10",
+  "sha256": "f9d967f4f739cc565d095873061704a2301f20d569c95d35bca6cde583168333",
+  "en": "Don't leave me alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96bb0",
+  "sha256": "21959d48551df8c3fb8b9082d48b3dd17eea386895bc130b395f55d0829e44ae",
+  "en": "Everyone's blood is changing color. They're all going crazy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96d40",
+  "sha256": "3707cc751dd0b141fa5c3e1c0be9f08636d12c61569d802649b644d4d081c62b",
+  "en": "And nobody thinks it's strange. Not even Torigai! I'm scared, Ayato… I'm so scared!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b96fd0",
+  "sha256": "e483ab97a572d5f889eed725679406226eab504b8b8faf454965689981fd37b3",
+  "en": "I think I've been waiting… for you, Kamina…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b97100",
+  "sha256": "3df27df7f2c88835c336627f6d005f0c9873fda3c2b4bec2f0db2e5ee9298f8e",
+  "en": "That someday you'd come and… someday you'd…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b97250",
+  "sha256": "3e7a44f4e5af516a2a48c81eaff1669d44e3fd3dbeddec206ed39da90ab80627",
+  "en": "All right, Asahina. Let's go together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b97380",
+  "sha256": "5d6b8aff6d49659a5a03d4a20ff45f70677e01397e6fb88330d0fd88e1eb09d7",
+  "en": "Kamina…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b973f0",
+  "sha256": "149e749b23b562d7e023c675bcda102d56fe05b2881a8126d80e67ef101b008e",
+  "en": "RahXephoooon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b974d0",
+  "sha256": "969502df51a0ad302fd51bff2436b4804083ed15879f4c5e6efc0e5267e32c61",
+  "en": "My… god…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b97570",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b975a0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b975d0",
+  "sha256": "2e58db2501683c995ae908b1ed69fb33be4407f42e5a146cd63389d3da6f8875",
+  "en": "Reika",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20b97600",
+  "sha256": "9cadf34bfc044a1eabd4b8beaf29ef1f02072538867bd65c9c4f43ab8701057a",
+  "en": "Asahina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

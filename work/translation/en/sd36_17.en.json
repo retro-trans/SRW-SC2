@@ -1,0 +1,583 @@
+[
+ {
+  "id": "03:25444a90",
+  "sha256": "e4dc3ab551eb8d9f67e7b1bf6f60f08c2dcf107243347ed3ab921b9834e83bfa",
+  "en": "Ayato disappeared? He's not back?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25444bb0",
+  "sha256": "d66ae5620d6059810f358ef5b8c8eafe267144cdfd18564ade05f0f9935bf5b1",
+  "en": "You don't think he got caught in that Jupiter phenomenon, do you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25444db0",
+  "sha256": "0a03d29f84010d3bfe8d5b42ba86dee1bc4d1d2324abd69178974721a502e4c0",
+  "en": "No… The RahXephon was a long way from the island when we lost it on radar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445010",
+  "sha256": "8a32066764ca1eddf017b1f9101701eaeaa94f5eb124d583eb96760a6365ab99",
+  "en": "Then maybe… the MU took him away?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254451c0",
+  "sha256": "cd654a089c797ec85c8e46e9982cff8846be1183294c84e9daa4b55a0aae94ed",
+  "en": "No, there were no Dolem readings anywhere near him. He just… vanished.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445410",
+  "sha256": "8cb682ad5e0660f38149b620c114294054afe472064f120cd4ecb28320b1d775",
+  "en": "So 5A is missing again…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445510",
+  "sha256": "97855ccea89d00bfe22978f86034bed0bad97b2021895e8a9dcd35ff12ce71b8",
+  "en": "Still, you defeated the main MU force. You've got nothing to be ashamed of there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254457e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445830",
+  "sha256": "1389e6e767294a220d3b23788704e9fb156edad5379bfb890654a996d7d84fee",
+  "en": "I hate to bring this up at a time like this, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445940",
+  "sha256": "1766f4acc1ef623264a95d9ca974f5ecdce7a11c90ab9ed8fc79a93673400878",
+  "en": "Effective immediately, TERRA will report directly to Unified Forces HQ in Alaska.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445b80",
+  "sha256": "bafa7ba7c93d648b0a39a7c90f81a052230b67f8045649f7814e47d8a516ff3f",
+  "en": "I understand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445c10",
+  "sha256": "d033f90c53b26b8f7c732ffd4c53ec2f3ea8a81ff1b204063cb4f6eeeb04656e",
+  "en": "I'm sorry about Colonel Kunugi…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445d20",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445d70",
+  "sha256": "2b613b1d5fd8c21935a31fd4df7044429a34e16fffd8598b2493a5c71a337705",
+  "en": "But he's still alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445e50",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445e90",
+  "sha256": "efb1d9a9f3653102aca9c7a8c6d396e4d63564bf67ee6851485bdaecc951f7dd",
+  "en": "In you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445f10",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445f60",
+  "sha256": "3b05ea67348422f86b658db728ecc8a31b2c0feb121a4b5f0186b7f93cae5c00",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25445fb0",
+  "sha256": "5ebbb36d0a7aa50a1ae5120fd66fe8dd5218ab3ba3d53065fe921d19c73c3b68",
+  "en": "Well, that was quick.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25446080",
+  "sha256": "ffd5997bb41340179377fe67242545ecc3ac586bab7902d0adedbdecac1831fe",
+  "en": "So you're Lt. Colonel Jumonji. I hear you're pretty sharp.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25446240",
+  "sha256": "9fa6a462af477a5e960ed401525e1c1cbe41f33ec493a8a88835c53b0d88f7e3",
+  "en": "I just specialize in dirty work.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25446360",
+  "sha256": "47567bdd12676e593f7a3d30718b65c0e98876934a8fa7236b8ca0fa3bf203f2",
+  "en": "Have you read the formal request from the Unity Government?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25446500",
+  "sha256": "50405b6e9d7cae58fcf55eaa303b3ac8514dfaed098feb6203548d22555b290a",
+  "en": "Search the Bahbem Foundation's headquarters on Karun Mutiara Island and investigate all the information they hold…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254467c0",
+  "sha256": "b8825631e8cc037cdb22631a347ca37c9ad2fd505c8a97a39783603ea4a8b304",
+  "en": "So this fiasco finally got the Unity Government moving.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254469b0",
+  "sha256": "a59374d0f6a3a63ac96d50a5ed43348704ae7ea18491106857a1fbe76ed70e16",
+  "en": "Even before that, there were rumors Lord Bahbem himself might be a Mulian.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25446c00",
+  "sha256": "8b1e120206db0ad7458fb11127430f8e22b6cc8e491cba82f2d647be3ca3eeba",
+  "en": "For all we know, this operation turned out exactly the way Lord Bahbem intended…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25446e80",
+  "sha256": "a6bde9ad7471b94afc28f2415e03e5029b9a1d65d1470af3ca15edbec74c1ee4",
+  "en": "Seems a reasonable request to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25446f20",
+  "sha256": "e25eaf5e7495a92311393e90a839ec01cbf4bfead14accbc54fd91b6e99b6823",
+  "en": "Huh? Mom? You're back out here again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447070",
+  "sha256": "fac15143fe95a5b3f8624d2ba4b0c10c6317ea3f447d219f8f780419dc7c1f68",
+  "en": "What, my being here a problem for you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447220",
+  "sha256": "88a597b802ad1332625cdef151e69e28ba173950327f3fa9ebf131a76a2effc1",
+  "en": "No, it's just…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447310",
+  "sha256": "4575d6e9e3acfef1c787d7558160601f3e8f25b888dd4e88d3d4ebb70f8f8403",
+  "en": "Oh, right! Mom, there's someone I want you to meet!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447450",
+  "sha256": "d4ee90320c8886a0f28a0e3b4199e00e041e7cb260369f00c573eef9d186d3d9",
+  "en": "This is Father… No, wait. Um, he's the one who saved us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447640",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447690",
+  "sha256": "03576078aa72661e79a6961bd2a36b8bed701c831e4bbf4004c607fb0bf0082a",
+  "en": "Well, well… I thought it might be you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447790",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254477d0",
+  "sha256": "fac1c0bcf705c60d2ecf7a43d746db2f562abcafaceddb1bcb63444b920f51bc",
+  "en": "You know him, Doctor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254478a0",
+  "sha256": "ef77134255595533d4ec572d4ccd4c12e82890bdf8186b92b171c5adf61edd68",
+  "en": "You could say that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447940",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447980",
+  "sha256": "e15034d0d11623d4e164f1a8cb4556cfaff6e5abaab65b81255f5cb27d7ba8e3",
+  "en": "Tacchan! Is that really you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447a90",
+  "sha256": "9174e808a87ebc173250f56ebdc90f59f667524a199e4dab48e6a56150f50874",
+  "en": "It's been a while, Ko.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447b70",
+  "sha256": "5cfcd8451ae227bab4263759994aac530c3e7d11d9f61b2354d0b0e16788c268",
+  "en": "Let me introduce you. A doctor of robotics and the foremost authority on Mimetic Beasts…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25447d60",
+  "sha256": "8c67f295cfe6292314c162640e5d8b1897053a4d32393ac2acde28b50a4bbc4b",
+  "en": "Founder of Dannar Base and creator of the Plasma Drive series… Dr. Tatsuya Aoi.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448000",
+  "sha256": "7894ff8585581183d5d7bdb481656c295f6d13317a19c48438c6958bd230b89c",
+  "en": "What? Then he's…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254480d0",
+  "sha256": "c544ed6cfefb265f2678b3efd1695fed863fd93ba1060e37ba59deaa4fc15007",
+  "en": "That's right. My husband.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448190",
+  "sha256": "602ede1677f30ceb7a9b4e8b77a38b43853eeb6f3f00a7abe1bd61512f1e0ea4",
+  "en": "D-Dad?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448210",
+  "sha256": "a01f62cfd7885ad73465e94eda6daaecb8fb48676be635f912c64e9f5deb4548",
+  "en": "Thank you for looking after my wife and daughter, Ko.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448390",
+  "sha256": "8673ec498109ef90eaf5f466add4fde08a49dfb70195caed5e2c38464ab1ad94",
+  "en": "Oh, I should be thanking them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254484d0",
+  "sha256": "98cfaaf491ef482b2eea73e9a0a262eba68d17d3e18ce2e19c95c862f9949585",
+  "en": "Dad…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448550",
+  "sha256": "73b4c3cd09512c7ba8186b642bb717252278f1d5025d4a2b8b1b56feb6cb2f42",
+  "en": "Anna…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254485a0",
+  "sha256": "be1f5ac6eb52ca49895dccac2f1a90c984a6d321e6be1e069cd2268021e7ebad",
+  "en": "Doesn't feel real, does it? You were so little when I disappeared, and I've been gone ever since.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448830",
+  "sha256": "a26651f2d1a40e82cb35e9a5f62e9b5c219573ee493cf05a7d68f2a5f3d9bb79",
+  "en": "Y-Yeah.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448890",
+  "sha256": "c13a53e18c1841db0009a9b953457ce5bef45835a770f90fa82f329d71f41def",
+  "en": "Anna… I never did a single thing a father should do for his daughter…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448a60",
+  "sha256": "cc05fc17e61ee9256626c303ce69297febd307f1eeae74a7aad90f1ccc3c4b23",
+  "en": "I hope you can forgive me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448b70",
+  "sha256": "fc59c6d34e37c1bb98b28026a9acbf0a8586f5ae379bfa57095af99dacbe9fdc",
+  "en": "No…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448bd0",
+  "sha256": "7dc90086f9890f7f046871f21eb911403c42733365a9916a90a092dd7c9536ba",
+  "en": "Dannar… Okusaer… They were all a part of you, Dad.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448d60",
+  "sha256": "551de8682e2c8b3f865e2bdb75a91fbd303619c549ecfb0b1e8d07c7654721d9",
+  "en": "All that time, you were cheering us on and protecting us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448ef0",
+  "sha256": "e6cb2099950111c898a6078878a81331b90d1657080462af4c2c186827796d4c",
+  "en": "You were always right there with us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25448fe0",
+  "sha256": "73b4c3cd09512c7ba8186b642bb717252278f1d5025d4a2b8b1b56feb6cb2f42",
+  "en": "Anna…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449030",
+  "sha256": "8cafe678f651cbbdae0b7053350912af9b60b8c3c87e5cd058b89f8eedd87f91",
+  "en": "Well, an outsider like me is probably in the way here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:254491a0",
+  "sha256": "c52ef74878b2369cbab906e1b58690d71b9153590aec9471072d2a7f018a6b72",
+  "en": "I'll arrange for the other scientists to join you as soon as possible. I'm counting on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449470",
+  "sha256": "fc7a1c557d585242d327702ae08d8d14d525dba044e693e7d664dbf77bf49a6e",
+  "en": "Hm? You won't be joining us, Colonel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449580",
+  "sha256": "e26fdc3daba65aabed219036cfbf1b67fa902cbb84e27c9c6eb9fbed28128a7c",
+  "en": "No. Got a little dirty work waiting for me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449700",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449750",
+  "sha256": "af09d2206749d505c88c9498899cb4fe7a0a3b052416760e5337e2e413988880",
+  "en": "Shitow… About Kamina…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449800",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449850",
+  "sha256": "f67802998121cbb3fa01241811c4593bb13487739e52f079dd2180942c7eda46",
+  "en": "I'm fine… I'll be fine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449930",
+  "sha256": "6a9236b7a788894a7f21b3752924def730db27830c68aff78d36e3deb3e62dc0",
+  "en": "Because… because he promised me. Ayato promised…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449b50",
+  "sha256": "e09f2ae8b1ca517d9dac4bd9c59b4806d0cb55b84f994b6811338b4821916cf1",
+  "en": "He'd come back. No matter what…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449c40",
+  "sha256": "b58af0822a9f1e3116c019310349867d297339646613754218d577b98629392b",
+  "en": "Shitow…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449cd0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449d10",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449d60",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449dd0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449e10",
+  "sha256": "757b82d91fc22faef7d2e7d3d0ec2d213a93c4c205f02dae5f4827638c75daf7",
+  "en": "Jumonji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449e50",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449e80",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449eb0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449f00",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449f30",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449f70",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449fa0",
+  "sha256": "42d22966c7fb13479ff09dad962b056e948acda2bbc41e57a21f07ab5c4994b2",
+  "en": "Tatsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449fd0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25449ff0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:1fd53510",
+  "sha256": "cd682c1a6b5629cb60a5d326510aa67055f76dce18cdd13a16710a16b35984d1",
+  "en": "Dangel…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd53580",
+  "sha256": "f9e92fbca3cb8d151b47e1aacc532f0bdaa564d7372fb1d0cf9f1b674059eb4c",
+  "en": "Blast it! What a disgrace! What an utter failure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd53760",
+  "sha256": "a2e89d67937a19c4db60c0b181d8aa1cb01363e36f535ebdfb51cb26ed4b8845",
+  "en": "A-Force got most of the relic back after all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd53980",
+  "sha256": "8012135d712d1b6a10edeb91f35938b8f6a0ad8ceacf3e21c06fec30cb75b14a",
+  "en": "Lady Janera! My brother, the greatest general on all of Campbell, has fallen in battle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd53c00",
+  "sha256": "9c6c81917fadfe6d6c3dc8b393d84e276422407bfeabff5418aef002c8a2fcf9",
+  "en": "Can't you spare even a word in his memory?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd53d00",
+  "sha256": "495d91fc6f69dfd41f40e59e093e3bc31bbf88e9f878b226b51b15a3019d1ad8",
+  "en": "Dangel died because he was incompetent! What does it matter now?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd53f50",
+  "sha256": "9fe84ad946bc6da900af5953ba75b0f49a3fcbe55141249db5cf30a2e9ee3f20",
+  "en": "Our first priority is to analyze what little of the relic we recovered!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd54130",
+  "sha256": "74eca551ea7e42b88f9deea5f7fb9bcf12641a151591126f93d9f92833abce17",
+  "en": "You're too much of a coward to be any use in battle. Now's your chance to put that brain of yours to work!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd543c0",
+  "sha256": "49a8cdeb6573c2ffb6fa240978a857e72b2b639cca6c748b5a4f89a52f01faa4",
+  "en": "Ugh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd54410",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fd54480",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ }
+]

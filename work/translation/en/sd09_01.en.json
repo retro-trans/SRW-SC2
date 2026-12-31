@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:0df0da90",
+  "sha256": "bf962069038a99b7f1def859347d7ef1a5d381bdfbde0997a5fa9926b6a6c76b",
+  "en": "Man, what a hangar! Even Raideen fits in here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0dcb0",
+  "sha256": "a875c68168824acf3391bf6c1ba2f675622f9ee9af3d2c58b5354f461dc8d7e2",
+  "en": "Well, A3 has the Cyber Beast Force's Super Robot, Dancouga. Or had, I guess.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0df80",
+  "sha256": "52f97a11d990a1e833d1048955fefe26dc83b4bad48a85d6f27e18bc8e915a4d",
+  "en": "Why use the past tense? Remember what you said, Akira? They'll all come back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0e230",
+  "sha256": "fd7acaa7229b1a5b1b1d860e3019fbc3948141aeb407e603e5fb92fd3997d97f",
+  "en": "Yeah… They'll be back for sure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0e300",
+  "sha256": "29d7a3bed89fa2a2f9a45451a142ed7b3f06c8278e3f65ddfb13a47708409c5f",
+  "en": "By the way… Why'd you tag along, Mari?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0e490",
+  "sha256": "7f9316724cd57ec9bc600efcae8b898c885a1364f242bab9f2855e41a18c4e43",
+  "en": "What, is it a problem for you if I'm here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0e5a0",
+  "sha256": "433285b5df7432f2f804213bf7ec89155525f6655d487ded566854b0e239b7bb",
+  "en": "How rude! I'm a member of the Copelander team now, too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0e7d0",
+  "sha256": "3a5e618b3064b672f804f0faa8517388ca429d746ce8c3936391c2f030b706e3",
+  "en": "Good grief… I can't believe Director Higashiyama gave you permission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0e930",
+  "sha256": "1b5bf24a83b02cbf7b75da643077503e69a010c10a2c05efede19d66cf6e139e",
+  "en": "I'm still the pilot. Mari's just going to be my copilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0eb60",
+  "sha256": "047316bb98452786eb1723c616ea275cdf0207156cb824b1af716dca9620860e",
+  "en": "Bluegar's a multipurpose machine, unlike a fighter. Sometimes I need an extra pair of hands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0ee10",
+  "sha256": "04541db2fbf7c97800ace212ddbf386e83c896c41f8b9a6ac325ae1fa39330d2",
+  "en": "Well, okay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0eeb0",
+  "sha256": "765f30bd959f915770e27701f3d15de3bb7412e051789d1473cce7b1c561b201",
+  "en": "Huh? Back there… Is that…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0ef90",
+  "sha256": "b0b765d8093c5a9120d7bca9d7fb823d1a53c3d92e5c15763f7d2778f866b23a",
+  "en": "Isn't that another Super Robot?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0f060",
+  "sha256": "b7be1d1504e3bbb52dc2e3d698dd352978ab23d8ea4128139a444cad6688b1fb",
+  "en": "Looks like we weren't the only ones they called in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0f230",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0f250",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df0f290",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ }
+]

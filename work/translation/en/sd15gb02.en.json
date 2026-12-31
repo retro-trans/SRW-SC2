@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:03161460",
+  "sha256": "84406f19363a168f606630689a86600c4ef3910f76040b018da2bac131555cbe",
+  "en": "There she is! It's got her in its right hand!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03161520",
+  "sha256": "e44585c5fae610f79593ae77547535cbf4712e6ad037dd50bdcbfd465cd19547",
+  "en": "Shin?! Shin!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031615c0",
+  "sha256": "9f58590755d4cba755818f9a10c74a65192d231f079f86797ef419324709f259",
+  "en": "Maaaaaaaao!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03161680",
+  "sha256": "4b9297591203ac4173a16f4e3826191dce2b2bfbfc6ad404a31b5a36c0f5b083",
+  "en": "Aaaaaaaah!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03161740",
+  "sha256": "f8b2bff07ec32bbf00994a338db9c67dfb676943ee1836d1f1e50a1c93ff4fd8",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031617d0",
+  "sha256": "0d8e452fa4e6ca3f20d4edf48cf57ad128c5de291b6c7a8f3a34a2b005d1ed7a",
+  "en": "Get into the cockpit, Mao!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031618b0",
+  "sha256": "64b213338b293f104822dddadb57c2c9332ecd1462d62a1dc2b09c377ae54c6c",
+  "en": "Shin… You came to save me… I knew you'd come!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03161aa0",
+  "sha256": "b0fca19abbb7c07cb63e06f41faa84492657066af1d0fe4cfae0b43c1df17501",
+  "en": "Clever little pest! Then I'll just take her back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03161be0",
+  "sha256": "919d2a1568976a9533267139e113889f52512f5ac8e6fe9dfdc0297b30652063",
+  "en": "Don't think your puny fighter is any match for Darkron!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03161da0",
+  "sha256": "8525b32a536972c47415e4dbec3c499c4bea3e2cb51f25f86f5793d54308a4a6",
+  "en": "Lieutenant Kudo, reinforcements are almost there! Report your status!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03161f70",
+  "sha256": "d90784bee53d90a777daea484fc3e74a981fff5988882cc72d253df4cf98d74e",
+  "en": "Kudo here! I've got Mao, but the Magma Beast's on my tail! I need cover!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03162180",
+  "sha256": "4b12ccac21eb7a1e0b711e799e5bee9225dcb7e129918771abc32a1c9986a782",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031621e0",
+  "sha256": "e5cbb629909c8852257e4d5df4566ab2e79cf0cc0fbbdf5d6a67a49e5da41c0f",
+  "en": "Let's get out of here, Mao!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03162270",
+  "sha256": "29495beb715e95d3abc931af955960cf71e408cdab313743201e706dc4fa9f30",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031622e0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03162330",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03162360",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031623d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

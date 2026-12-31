@@ -1,0 +1,275 @@
+[
+ {
+  "id": "03:0b6d2170",
+  "sha256": "0f6702fa6b1822801b6ed05f6882cd907989c312282bca43d7975c4f042b0f9e",
+  "en": "Mishima…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d21c0",
+  "sha256": "33b231a2d026d42d5c32ae3b0073bec140ed668461d5595e923b1d1452a9534b",
+  "en": "Where… am I?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2280",
+  "sha256": "83ab72adf62762c36dcad752c91f648f66618938e4739956c5662ed37b3565f4",
+  "en": "Ayato Kamina?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2300",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2330",
+  "sha256": "21c5cd02d344850e1dfb2c7c62863c30db47fb1eccafbed1ac268dece481fb96",
+  "en": "Y-Yes, that's me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2410",
+  "sha256": "680a6e02155deb9c3fc40ad8322a78ebbd4c5a8f3aa573e8840d5c740cb748fa",
+  "en": "We're with the government.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d24c0",
+  "sha256": "cfe2816faf325904eb724fc1f5043b7568def3741da9380902f69e3f1930b337",
+  "en": "The government?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2500",
+  "sha256": "fdab4c6b5784ec3e02839750a9ae5618efce74134584d7e08c9241cf4e87665c",
+  "en": "There's no time to explain. Would you come with us, please?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d26c0",
+  "sha256": "67c1b3beade37582bf2f39dcce21c9b53b24043aafa3ee22c07eff6dc4b6bcb6",
+  "en": "H-Hold on! At least tell me what's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2820",
+  "sha256": "15a0b1085c36662f6a23e8662f2fc7a0ae6285fea635d79dd90cae5c2623e7cc",
+  "en": "Hah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2870",
+  "sha256": "b2ac17dd1807544ff1c937c3c637e248914700cb8c479a2e11b7dc74f953c88c",
+  "en": "Gah…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d28e0",
+  "sha256": "2d1edc4799663f3f4c05c5a81a70398a759c9ac1f51ecf57f4f497478a17140d",
+  "en": "(…! His blood's… blue?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d29a0",
+  "sha256": "8fc827f68af87a60021482628b29aae4e89a8a83e9e410baa6ba7c848f201792",
+  "en": "Hyah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d29f0",
+  "sha256": "582a47cfb296f38e5703f01f66e49dd9bf61b4c139e9e3398489887a2966c6c9",
+  "en": "Ugh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2a50",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2a80",
+  "sha256": "919ff01c7123a27a3180e7eeb62b67f0b221e21db74874c0337ef0892faca28c",
+  "en": "Well, that takes care of that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2b40",
+  "sha256": "63c3f23f505d5c120a152674b9755664d08f106b04afa8b89504b0223e097054",
+  "en": "Who… are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2bd0",
+  "sha256": "50afce6938a14fda4ae639fd57dfd642ac29dd4d867436b626a166abffcfbb4a",
+  "en": "Hmm… A champion of justice, I'd say.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2cf0",
+  "sha256": "13e4a33c45c6d37e4477dbac13a9fa0e1497fe5b7a91f6e18b5b9bd5f7f56533",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2d30",
+  "sha256": "417427747091d40b5f6630c053ca194f9d1cd3805c2f65ddc1794f39e00310ca",
+  "en": "I did just save you, didn't I? A little thank-you would be nice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2f00",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d2f50",
+  "sha256": "c03efd1b4171fd48821802439e6c08f5378d771bd37a2f33ddb493527c675020",
+  "en": "Well then… Thank you ever so much for rescuing me from certain peril.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3190",
+  "sha256": "6b1f86f1f777ba21716dd5e2b913b0b3586b2c2194713d2eccbe35030d26410d",
+  "en": "Now if you'll excuse me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3240",
+  "sha256": "4d0f6db5e9fa096b92bf2eeba0cba665abf815674be6b304102ed24e0934ef1f",
+  "en": "Gee, I wonder why his blood was blue. Something like that going through your head?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3430",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3480",
+  "sha256": "51a3b97de5873bd5d72b329df8853a239dda3c391cdda1800e39e32d8b446865",
+  "en": "Come with me and I'll tell you. About the blue blood… everything about this world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3680",
+  "sha256": "ba70a6795a7c33ea1d2cee2f5a777385ffb402121c2cac73174b54f5b02f7bab",
+  "en": "Come with me… Please.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3730",
+  "sha256": "da62bf7289063749da21c83e05159d6d84c42fa3f62e95ee11c851a1b7363de4",
+  "en": "Even if you say please…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d37d0",
+  "sha256": "b0a7cf9919516080bc38506727d8ab8e0977ab2225f05c9729aa26371e09d43d",
+  "en": "I'm too old to go wandering off with strangers. Besides…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d39e0",
+  "sha256": "b0568dc9d459204fe863632a77c6286a3c8ee754149e2c289bef67b92a0ac4fe",
+  "en": "I've got to help my friends…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3a90",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3ac0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3b10",
+  "sha256": "55637894298b27230b49ddfb170d872e6564925fb8fced4b15dfa98d5734653e",
+  "en": "Mi… shima…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3b70",
+  "sha256": "f9ad2a2a55a772f048aa8f1d96d991eb2326f503142ea4a01cdc57fdbf28fc4e",
+  "en": "Ah! Wait, Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3c40",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3c70",
+  "sha256": "24c3fd723ada040e912e94f3c7cf951df1d281a9b856cae841b49cc5590a53a1",
+  "en": "Man in Black 1",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3cb0",
+  "sha256": "ab670544811e0fb70d67deab7ece2835bb4885f49d05a4b6baae3a7fa998a309",
+  "en": "Man in Black 2",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3cf0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b6d3d10",
+  "sha256": "2e58db2501683c995ae908b1ed69fb33be4407f42e5a146cd63389d3da6f8875",
+  "en": "Reika",
+  "name": true,
+  "status": "reviewed"
+ }
+]

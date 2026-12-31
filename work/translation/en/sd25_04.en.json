@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:18e8b540",
+  "sha256": "2d74a8861cedf0818c41ed23f63ea68acd9f0b2bf7c065c6cb980c8f6e0b08bf",
+  "en": "Heh… Clever. Very clever, Gilbert.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8b690",
+  "sha256": "74959a3bf62f5e54ab6456a322f1427b236eb91daf786238c23b139104704ab8",
+  "en": "The art of deception lies in mixing a little lie into the truth. A little lie, but a decisive one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8b9d0",
+  "sha256": "917cc8381f6b8ea3e7a40afa3a96d80d159a1aa00b04e708b0aab3744bbea72e",
+  "en": "Everything he's saying makes sense. The Federation's gonna catch even more heat for this, and that means the Titans too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8bd30",
+  "sha256": "4592c1209aee7dbe257686213eeae57f611578f49722cc55886d681a868ea406",
+  "en": "You okay with that, Scirocco?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8bdf0",
+  "sha256": "af9506bef0d40f8a037349ad1aba22c279abd9db4dbc88aa5900408b6dae06f2",
+  "en": "Yes. This suits me perfectly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8bec0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8bef0",
+  "sha256": "e3fb0966c48b49a19c45ba95356838ee5c97fbf4e2456011c63ab4b789049c3a",
+  "en": "Why do this? Who says peace is forbidden, that we must fight? And why?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8c1c0",
+  "sha256": "72e36ac8d27c50caa6b56ed3f4500db3b4c39c5dff22a860cd27112aac6a7e28",
+  "en": "Why can we not join hands?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8c330",
+  "sha256": "9ea65653ab7ac18f40c8f356753b8786b31108076f1c527b7150bf9d123390ed",
+  "en": "Hah! What an idiot. We can't because we can't.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8c4b0",
+  "sha256": "691a3736d05b2246f3c4ff20e8fae470babc9d021348fa09c4119c28cf58408d",
+  "en": "There are those who stand in our way. There always have been, since ancient times.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8c690",
+  "sha256": "f76e8d4db4ca2e85ed21625b35e58d221dba43246cf436802823bea71e73432b",
+  "en": "They brand the unwilling cowards and the disobedient traitors. They put weapons in our hands, invent enemies and tell us to strike!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8ca50",
+  "sha256": "6feae0ddf72bf4fd0a1cc6554cdad6946a4b6b64c21b1ed003ddbe40a771fe1a",
+  "en": "They start wars for their own profit and will do anything to keep the world from knowing peace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8ccb0",
+  "sha256": "c35b33201d525fdf85d57f9efa379dc2b7c89741c23d651683420d3ef4e63ba1",
+  "en": "There can be no doubt that this atrocity, too, was their doing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8ce20",
+  "sha256": "47523d776e5b759cf26b65f4cc61b16ef36b15443bff6eeb409835e9c428149d",
+  "en": "Huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8ce60",
+  "sha256": "9085f92ce3bc6ae3480f8608e1210687ebc66e2afb420bcd8ac220fd7fbe0698",
+  "en": "Heh… Gilbert, are you really going to spell it all out for the ignorant masses?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8d030",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8d080",
+  "sha256": "e6b561a7892dfb3d534197d74d058f8e5f8b9894422f6349b52cea8a72c5aaa1",
+  "en": "Yazan",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18e8d0c0",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ }
+]

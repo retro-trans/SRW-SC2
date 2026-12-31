@@ -1,0 +1,30 @@
+[
+ {
+  "id": "03:03326c70",
+  "sha256": "23bb6fc336e43d3889710eb5b0a4d92b4ec35ed2b98b04758bb49d9c91bec287",
+  "en": "Is that… all of them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03326d00",
+  "sha256": "30f3f9dbc57d57875a4204b814a1d3cd9d364d91f1a01800a143a8c861fee435",
+  "en": "Thank you, Tachibana. You saved my life.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03326ea0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03326ee0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:1e1f0020",
+  "sha256": "1c24aae661c83f58b3800772b7e1986517c6db84de9c776d7e5bb6b47128ba5e",
+  "en": "So this is the planet the men's scout ship visited…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0190",
+  "sha256": "1d5f3b1eb1571207e4310826d1f30e25ca25b0738850917ef50df1ff6cff2fa2",
+  "en": "Any sign of the men?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0230",
+  "sha256": "7a6b4a1b1caeddd96e6a6b2a4581ccb8f55f21dc41367592086822e1264fdd52",
+  "en": "None in this star system.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0320",
+  "sha256": "3276f5c3c7bc14c3d9d7ab4d5235c8a8dada3b29f770aac664937f55e8ed490e",
+  "en": "A wasted trip, then…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f03c0",
+  "sha256": "b7644fc46764ae705082c5886a353846a63f3a6e560116ae15ce9d53a6d9a16b",
+  "en": "This planet hardly looks like it could put up a fight. I doubt I'll find anyone here who can give me a challenge.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f06b0",
+  "sha256": "7895896dcbdfd6fe654ab21f2a2889c8aa704fa92e7045bdc03cf33502ef2d5f",
+  "en": "There is one unusual ship, though…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0780",
+  "sha256": "ef5c2df3a2c47f56f0858b8932e79e099d0d27c75d995767fa85b3b262cf363b",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f07c0",
+  "sha256": "a2da80b418427ea2b0450be5f12c665b79fe2b780d4efe91da4dc7b9de715ab4",
+  "en": "Its engine signature matches one of our medium long-range gunships. But that's all that matches.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f09f0",
+  "sha256": "0fd114b70fe13a3cb7963f8f18caa815126768f190b9f12fb8978b99cdf39d39",
+  "en": "You're saying it isn't one of ours?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0aa0",
+  "sha256": "26a0d668582bf8888683d4159117305368ea59b60ba3286e79a56ab8f2ec24be",
+  "en": "Correct. And it appears to carry numerous combat machines with strange energy signatures.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0d00",
+  "sha256": "8f1b562e296df71f402638ee5f65c2676c19e0bc2d7beb5065b3e9f9eecdec59",
+  "en": "Hmm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0d50",
+  "sha256": "4ba51c7ea1c328a5618d326ab533a921646ad7c31923b667854d91cf437e743d",
+  "en": "Very well. Prepare my Queadluun!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0e70",
+  "sha256": "92a43e9d24a5ea2580637c7d9cbffda32de87cf00e404340bb1e686801087371",
+  "en": "Milia 639",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e1f0ee0",
+  "sha256": "a43d0ba0a02f5bab164e107eeb343e7e861acf158a71231301256b356ebbfea8",
+  "en": "Meltrandi Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

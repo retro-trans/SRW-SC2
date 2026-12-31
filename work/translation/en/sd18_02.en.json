@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:146c98c0",
+  "sha256": "aed01f224a4675ea855fe7aeba03f9f9c2afdd8a893049f58d1832b5bcedb2a2",
+  "en": "It's pathetic, really. To think this is the best we can do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146c9aa0",
+  "sha256": "4f3342029f6b3193edbd2b77fc1fce4282a45aaf5099a62d6b584c679609af88",
+  "en": "We don't have a choice. It's the only way…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146c9c40",
+  "sha256": "fa5076cc2a7dd56957e14cc2708b76c8db197f419838a8eb183de32d3bb1edfa",
+  "en": "I hope I live to see those kids again…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146c9e00",
+  "sha256": "b7c461c5c9a043e76ebc789c77f0e0c60c65b829d5973db5c948fec956018808",
+  "en": "That's not like you, Dr. Aoi.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146c9ed0",
+  "sha256": "b556d6246e09e0091194c9029551fcef85aec9b919ac9202974e3aa8244732bb",
+  "en": "Even I have my doubts sometimes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146c9f90",
+  "sha256": "fd1812a8802fe215b856b4fd081b18af3d93cd9bf2f44cc3805a40662ff34f39",
+  "en": "All I can do now is pray those kids make it through this in one piece.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146ca1d0",
+  "sha256": "15ba7f32e3e4623dbd09930fe14494bb2f28361cc1a060152ff32b07c5ce069e",
+  "en": "We'll all be very busy from now on. Them and us alike.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146ca340",
+  "sha256": "aa1068165eddc5d8759b54546c4c7eed4af1caf13041bb8978da9a7083929d99",
+  "en": "Yes, we're in this together now. I'll do everything I can to help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146ca550",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146ca580",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146ca5f0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

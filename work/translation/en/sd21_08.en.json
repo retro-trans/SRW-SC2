@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:167ea600",
+  "sha256": "d0c4909d4d05707fc13936af7cbf0d5e74b6d154c272e25560798aab4b3ae3d3",
+  "en": "Hey! What's wrong?! Answer me, Claudia!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167ea760",
+  "sha256": "dae9f7f3b866edb326b19b7a4c4af78d19f32e1be9fe88c74f2dd62c36c1a4a2",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167ea7c0",
+  "sha256": "96d1ac75f68b6e7b0016cbbfb7811ee2c3a5aff34a8fd5962acfc68caa10728f",
+  "en": "Commander, this is…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167ea850",
+  "sha256": "cad50a8fc838c4b88dae14c4df0c5f78ed834cfdfe3df4c40f3a4b4768c7fea9",
+  "en": "Yeah, something's definitely happened! She said they were hit by a reaction warhead…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eaaa0",
+  "sha256": "fdc3ce2a3bbec98f3b8a1859020f299f1b41121b74e0507aaaf4f56106d19cb6",
+  "en": "Come on, we're going in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eab40",
+  "sha256": "105f560bf2ed61d8e3114ccd3ce2917311a0e8f3885596538ba09326e01f4a2d",
+  "en": "What?! You mean to HQ?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eac30",
+  "sha256": "b32117cfdebe8f97521f55a3ff8e95560fc08fc7ebee14d7092cc34befb28c49",
+  "en": "Where else, genius?! We can't just sit here! To hell with airspace violations!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eaef0",
+  "sha256": "c7067a269a8c6005352608d353bd6fe6155c6fd35f9c0e66b6c8a5b98d86eef2",
+  "en": "At full throttle, we can still make it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eb020",
+  "sha256": "2803e5f92ced9595a3ebae07600bff83cd512e6d368c1c5b938d4018f225868e",
+  "en": "All right! All Skull units, follow me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eb190",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eb1f0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eb240",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:167eb260",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

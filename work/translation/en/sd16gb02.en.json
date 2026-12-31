@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:03451540",
+  "sha256": "cf23bd12367e25e1add2349efc59888a5156dfefe92a44ab6bacbc142c934bbe",
+  "en": "Stop! You can't control an Aura Machine's power on Upper Earth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03451750",
+  "sha256": "03727f682324a906298ebb8a4f2eb73821ddee406f3c440c1321b439f3a1d5aa",
+  "en": "With the Zwarth's capabilities, I can handle anything!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03451890",
+  "sha256": "69a79a25e0f153ea62d3fcda98b4fcd6d34349d6393eaa6ee2597bd4ec029256",
+  "en": "Ghh! Where's he getting all this power?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:034519c0",
+  "sha256": "8715baa5e66809b74393f14d43656aa66d419b50c6e176f66ff94e7373cd9542",
+  "en": "I can do it! You're mine today, Show Zama!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03451b50",
+  "sha256": "a864f35c85c102b1faff638a13125c4ae495a7a0cf700703b471f4812849c72c",
+  "en": "You dare interfere?! Then take this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03451c50",
+  "sha256": "d6db79189bfe782f49430fdd4f10e44f99b10592d3e8941f6b2d24b96fd0d2e7",
+  "en": "Ghh! Is Show Zama's power… still greater than mine…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03451e50",
+  "sha256": "1e5d380aec1f5b5ca85bbf1080a10143c8949d9042635121908cb21e6fa2bd1f",
+  "en": "Damn it! If they hadn't interfered, I could have finished him here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03451f90",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03451fd0",
+  "sha256": "2688f78ca074faf4cd0b0758251ea95bfa93ecc77a04f3b44a11a6aeb6fed651",
+  "en": "Black Knight",
+  "name": true,
+  "status": "reviewed"
+ }
+]

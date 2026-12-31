@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:079b3400",
+  "sha256": "c8c59daa9091756a40b8b4665682604aa4085dfcbe6db70c37b370ba49eb8400",
+  "en": "Miclone fighters have penetrated the flagship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:079b3550",
+  "sha256": "103cedb61747ec3bef62a5723e65b6779c1d23fb17664411975c4085e65a2c21",
+  "en": "Debran! Eliminate them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:079b3610",
+  "sha256": "61d5d903c8babf123946cf2b78c76915b3509b3d551e251c69687e55a83019ab",
+  "en": "Why can't you destroy them?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:079b36b0",
+  "sha256": "e4d51d590f0fde82337ba3754696e809870f297a66b530f9aa85c24be7b7213d",
+  "en": "So this is the power of the Miclones…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:079b37b0",
+  "sha256": "24fa2d34d7d3c446ff15849e8f6f3e1a429d1aebac446775910830353c0f9bc8",
+  "en": "This is… Lynn Minmay's song…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:079b38d0",
+  "sha256": "923262ee422d11260f9ec739fdd64dddcd2df0c2d6b91587d4975baca6a6225c",
+  "en": "Zentradi Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:079b3960",
+  "sha256": "3f2adb2170eadae6e30a33e86a851159ba3587a64e5767c91826918015e14e2b",
+  "en": "Boddole Zer",
+  "name": true,
+  "status": "reviewed"
+ }
+]

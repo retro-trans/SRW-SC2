@@ -1,0 +1,541 @@
+[
+ {
+  "id": "03:0df99000",
+  "sha256": "0b640f6863d9a4090b98ff9d79ccd3cce2ac760851fb9ed14debdf886ec17235",
+  "en": "Whoa… Pretty crowded in here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99170",
+  "sha256": "14c2578df4d195cf6a18bfeb79d73d23dc22c445a8d01e362a40602aae4a8a6e",
+  "en": "Now, where did Jinguji and the others set up camp?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df992d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99320",
+  "sha256": "f719e2b492f99436cb4e73c23449bcc3aa84aea72654cb2dafee509d2c422b80",
+  "en": "What's got you looking all over the place, Hikaru?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99430",
+  "sha256": "9facbf5a75cda04389e7bf9d82cb2f14f4e8e06c16b093d1031fa9f7412fca87",
+  "en": "Oh… Just looking for the Copelander team.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99570",
+  "sha256": "01c609dd7e0857845fb4cab4802965de6e7f363e4f757f4a38fca949dd8db74d",
+  "en": "Sure you are. Scoping out the pretty girls, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99790",
+  "sha256": "b4b2d6bc7ef4a5759b0d093aca0197a8f38156f7ae74a7e45b4198b1ae63ea89",
+  "en": "D-Don't be stupid! It's nothing like that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99880",
+  "sha256": "352b234b26e51026358ed1d9799819dbc0bc86f600dab5ea6dd5d525090023bf",
+  "en": "Of course not. Hikaru only has eyes for Lynn Minmay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99a30",
+  "sha256": "f4c28aad1a1ee04d00a9612ed68f866da155637be61ce02ddb5b6d4dd0d1e442",
+  "en": "Minmay, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99af0",
+  "sha256": "b16bca1c6a290c8b104615eee1487533939160373285310b532b6fe23a934798",
+  "en": "Hey, I heard she's right here on South Ataria Island to help with A3's publicity campaign.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99d80",
+  "sha256": "e7ac3fe5c597865a0f5108ac0de8fd51eb3fe59c4e85c279bd58298ada077cfe",
+  "en": "Is that true?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df99e40",
+  "sha256": "52300ca88759c720ad8ec76d7d4cbe918c69ef39017df8ac45d378173b3c173c",
+  "en": "Yes. A3's taken a beating in the press since Junius Seven. It's a bid to improve our image.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9a160",
+  "sha256": "25f7bd09785a32372f262e68b27ebc04636023cfeafc90c392a448f604c9c9f7",
+  "en": "Wow… Getting a superstar on board? A3's got some pull.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9a310",
+  "sha256": "a31794bc12ec4f0fcb26ee8a5e186a7b8e8fd6f31047ad2424443fd51b0a0c62",
+  "en": "We've got our own experts at shaping public opinion, too. The Preventers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9a500",
+  "sha256": "8db5430a9fec1ccd3f7f1d78f4e8c564f896665d1e1bb1b591389a78522da0ea",
+  "en": "If she's here on the island, I could just run into her by chance. Heh… Now I've got something to look forward to.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9a7f0",
+  "sha256": "bb9af9ef3aca42837cfece6cda545d8da37a60e687e962b4b7d47c05cd83c39c",
+  "en": "Dream on! She's a pop star! She's not just gonna wander around here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9a9f0",
+  "sha256": "e7fb03bdf92a436ce7a431e5d57014f6dae38b65dc77136298ac2248c5cb9e95",
+  "en": "Hey, old man! Over here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9aaf0",
+  "sha256": "481da2165fe7e8f0a7f761b2e9e8a758151634b4fdc7015bead38f01dd001612",
+  "en": "Oh, there you are!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9abb0",
+  "sha256": "c614fcff52a058ed87bb4ddc0dd71b1629c1486efa818fd4cf5524c4eb64e942",
+  "en": "Thanks for your help the other day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9aca0",
+  "sha256": "262db8b0a543ce61433527436c66d27ddcb77e1474c7126366dea0aa6348671c",
+  "en": "Hey, Akira. Sorry to impose, but we'll need your help for a while.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9ae30",
+  "sha256": "3c17b7b7bda0fca039b73e9ae91ee0722520d268da591ad47587fadfdf639341",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9ae70",
+  "sha256": "db5a2983449a642452de154f06f5e2c58746c0d23ca603532b0e451b1e46e795",
+  "en": "That's the spirit! Good voice, too. Just like me when I was young.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9b020",
+  "sha256": "7a7017b3c03a15da7932e8db0a51c551da7eb6e3a1d3e4786125d7b9594d8ecd",
+  "en": "Man, what a crowd. Took us forever to find you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9b220",
+  "sha256": "470771cd5af3e8741a0496482911a95031a0e2cb29cc76cf5e637e9936d91202",
+  "en": "Hey, having more people around has its perks. Sure has brightened up the place.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9b4e0",
+  "sha256": "8bff4d317947d340e07f2e4441b23b959f5e78a28365df89796419ea2e4d7377",
+  "en": "Brightened it up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9b530",
+  "sha256": "d9e00038a29fc9933e23d131d03896116c6fca527b3b8f566376aa58049647d6",
+  "en": "Best of the bunch has to be the team from Dannar Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9b710",
+  "sha256": "b40b788c2eff402a2a308c366dbc0f1d35c30ed1b08b8e4adc3f06d6eab27c77",
+  "en": "Two cute girls on the maintenance crew, and that pilot Shizuru is a real knockout! Ha ha ha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9ba40",
+  "sha256": "7a90a4a3cf465c08b6e68c85acd269f2f10e44cb5bafbeb71e2756764c9b30f9",
+  "en": "Nothing ever gets you down, does it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9bb70",
+  "sha256": "ec2ea86d064c7d39b5987ee716a47e9fc62267a6992f9db84c7b9b9de0825c81",
+  "en": "Nope! That's my best quality!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9bc50",
+  "sha256": "3d21f72e676dd496a4141254b78eca37e9ab218d72246253e83723d7fb15700f",
+  "en": "Oh! Shizuru spotted! Shizuruuu! It's me! Hayao Kakizaki from Skull Squadron!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9bed0",
+  "sha256": "6504763554404774bf35d53b019122a0a303502983d0de233a7cb29b72c3056f",
+  "en": "That guy again… Every damn day, he hits on Shizuru the second he sees her!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9c160",
+  "sha256": "75cd688ab80152ff02a7577645bcb839b22a3e0fe839b07260e82a5ec5eb6a7c",
+  "en": "Want me to go set him straight?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9c2a0",
+  "sha256": "8a05b3559e54cc5ebbb916c0b159cb175f7a3923bd4c5227ef4f2a2988537e11",
+  "en": "Don't bother. Best to let that sort of thing roll right off you. Besides, there's someone else I want to talk to.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9c550",
+  "sha256": "aafc43304d575aee152a21ba217bd77d27388003750398b1af0b743b280ae148",
+  "en": "Huh? S-Someone else? Who…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9c670",
+  "sha256": "ac3f26b78005e80fba33529b43aae59c7755b558273206dc37525a71e8df9394",
+  "en": "Mind if I join you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9c700",
+  "sha256": "c64bf8d79eaa315506377392846892abdc46fc06e9ef7a3c4c7f8864253c01c4",
+  "en": "Suit yourself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9c780",
+  "sha256": "51cd8116bde464bc17f30a6fcb96544ded50079d69ab9e6bdc87e274192fa2ac",
+  "en": "Whoa, whoa, Shizuru! If you're going for a younger guy, at least give me a shot…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9c9b0",
+  "sha256": "2fdcc18e660fe2e98101bd4db8f5a10010077dbeaf1adb03c5e4b5c46bc9e829",
+  "en": "At Jachin Due, there were five soldiers who became as legendary as the Archangel herself…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9cbd0",
+  "sha256": "eb7211df521ecded91ad1f9488abb60d7195cc7f34384a3004cd9ae21dc063de",
+  "en": "Five Gundam pilots who fought for neither the Federation nor the PLANTs, destroyed both sides' strategic weapons and vanished.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9cee0",
+  "sha256": "9375079f47e1e687a21b0afba32e0dc1669edf753cc20e33169205f5eb4816d5",
+  "en": "You're one of them, aren't you, Chang Wufei?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9cff0",
+  "sha256": "b4fb305ae9ae4ad44e90022a1f7c13852ff067111729ef7fa43eebf5b32270a9",
+  "en": "What?! Th-This guy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d0b0",
+  "sha256": "9a90dfc499f9107fe884bfb384b85de2677e9f0094a97be3b604f5d25b54dab1",
+  "en": "Why do you fight? That's what I'd like to know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d240",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d290",
+  "sha256": "9701a13cd8d4a0868e340322827c5aba394d8b3e85c3ebe245e443206f67067c",
+  "en": "Woman, aren't you just like me? One of those who find meaning in their lives only on the battlefield?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d520",
+  "sha256": "d0e58483ad823dbce90dc3c4e549c8f225ab6943ffbe9073f630e11bb1913c75",
+  "en": "I'm a warrior, not a soldier. I believe there's a difference.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d690",
+  "sha256": "0a53c26f764fd0e5b52e7d749c6ff10f33c62ef5dd52ad3b255e218a9b90d9f2",
+  "en": "Is that your whole answer?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d780",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d7d0",
+  "sha256": "637d82241fdeb59594012f2b5f1b710aa0e58f58435c8b0104d703b1d4dbbc24",
+  "en": "This was a long time ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9d840",
+  "sha256": "3367f22f1efbc9188997e487e0637ca5a3a3366c5cc7ccc2ede90aa54c456105",
+  "en": "Defeated and humiliated, I refused to fight. I thought I was unworthy of piloting Nataku.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9dac0",
+  "sha256": "041957a2de1ccaf31f16eb9274c132e8de828c401837792d473e06bfdfc21d0a",
+  "en": "Yet right before my eyes… No, precisely because I stood by and watched, so many of the weak died.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9dd80",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9ddd0",
+  "sha256": "7c95affb279657280078e9f5a00abe7a57b818c2738e16427c22315aeb7ed63f",
+  "en": "I've always believed the weak should stay out of battle. That hasn't changed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9df80",
+  "sha256": "d96e0a18603f40a6e9ebb34729868ef6449baf41b188230ca80f36b1194cf60f",
+  "en": "But if I refuse to fight and leave the weak to die, I might as well kill them myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9e1e0",
+  "sha256": "caaaf0cbfb107a3ccdce9d9e6def079be9ecf4d7f67ca1b5903e2b4a0d722263",
+  "en": "A meddlesome woman I met made me realize that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9e350",
+  "sha256": "7f632ae7bf98397858c0f952f56c1164eb3dcea6d0e53311f68b99f195935542",
+  "en": "The strong have a duty to protect the weak. That's why I joined the Preventers. Nothing more.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9e600",
+  "sha256": "7324f7dfa1303e5382ad3bd362163dbe1a7d9bc5a0ed281176d00709268a9118",
+  "en": "I'm sorry. I just needed to know for myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9e770",
+  "sha256": "dc67301d1e24ce170032f8a6386bf25ca6f620f961176e8822ccb9a5d7e7047a",
+  "en": "The Federation and the PLANTs both call you terrorists. I wanted to know if you really were dangerous.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9ea10",
+  "sha256": "5f042f0c326262fadcf65ac9822c15ce02f8d14f22fd3a2be5000588a5dd1745",
+  "en": "I'm satisfied with your answer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9eb20",
+  "sha256": "ef5480a4f9c466d3684333293cacb82637463d3ff51028523b483d25e46bfb5c",
+  "en": "Fighting to protect others, huh… I know someone else who feels the same way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9ed00",
+  "sha256": "3d5fdd7004a51727a3585a542e00d2c03045dea312c68da8ba8840d15d5629d6",
+  "en": "That man Goh Saruwatari?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9edd0",
+  "sha256": "85e9c83a5fe9e46930e11b41885e1e750a290c8074f6917f6c59921c7b9a7a61",
+  "en": "I hear he's strong. I'd like to test myself against him someday.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9ef40",
+  "sha256": "1a7a32d1a57ef57ca5817c13c0743a6dd98d684150ad558fab619e22bef46942",
+  "en": "Heh… Goh's strong, all right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f010",
+  "sha256": "9a137a122ed0b9ff1f053e1cf734fbc1ef15305225433594f7d22a5b2005a11d",
+  "en": "You believe he's alive, don't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f170",
+  "sha256": "e4b3676941fbf4975c39e784bb9ca9b03c2f1c980e7ae1d918ecc8f4f0490a2c",
+  "en": "You're right. A truly strong man will always make it back alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f320",
+  "sha256": "55a5f57aff999f3d3b86b585dbfc448e21a98955b6ec9eaa712788b0a71d8ffd",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f370",
+  "sha256": "3483ec9f72476ecbbd8139b12a2b29982704544b26a1dd2bb448cb033a8995ea",
+  "en": "Then let's start over. I'm Shizuru Fujimura, pilot of G-Gunner. Good to meet you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f590",
+  "sha256": "7e66665c12b77871964923d324ddd0ee265c73c75521f8a9d5cbd56e1d7dead2",
+  "en": "Very well. Let's see what you can do in tomorrow morning's battle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f720",
+  "sha256": "5611d55c8124bcdd7ec2a58228e80a285a267684fcb27c160990193c6119f8ea",
+  "en": "Um… Is everyone just gonna ignore me…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f870",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f8d0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f8f0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f920",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f970",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f9b0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9f9d0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9fa00",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0df9fa30",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:057d1980",
+  "sha256": "a48362fef18abec4d14314d2b906f2c3aaa5092e22f185fe99bba05b0b6eabb3",
+  "en": "Biological CPU linkage synchronization at 87. All systems green.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d1b90",
+  "sha256": "b26f983e20b8b1b24279009a25a89e24be97fe5f316a8a0cc85ba22753d62d31",
+  "en": "X1 Destroy, standing by for launch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d1cb0",
+  "sha256": "855fe5c9dbe74acb95bc335f6f4e474ba9edd5c272eb555350638a9bbdb73919",
+  "en": "Heh heh heh… Let's go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d1d80",
+  "sha256": "7926aa4107cb86b8beb5973e79d8ef0775333f612dbf1522cf273e9fd561d016",
+  "en": "How are things on your end, Captain Yazan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d1e80",
+  "sha256": "c0596e926457148d8541cd833b2e875ba3abd3e17abfbdfe4de7dd72ab976673",
+  "en": "Heh! A heavy mobile armor and an Extended in a giant mobile suit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d20a0",
+  "sha256": "5281828e7777b1f0a80038d5535f0d96adcef7194cca50c75a2f969fc4bbcbdd",
+  "en": "You always send me the most interesting toys, Scirocco.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2280",
+  "sha256": "5fa4e1115b54f01f916984ffe7291588220040f49db3c447dee1a5b057c9cbd5",
+  "en": "I'd offer to trade places with you, but it looks like we're out of time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2530",
+  "sha256": "f34b00642c86c5aa56df989af1dc22eb624f472b12be025491eeceb2ba6add31",
+  "en": "Yeah, I see them too. A-Force, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2670",
+  "sha256": "1951ecfdf295672000eae5edc9d814cac576836d018284a7d5970e5297f7546a",
+  "en": "I've concentrated our forces at your position. Don't worry about losses. Crush them at any cost.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2980",
+  "sha256": "0b304ed2e68693634cec62cedd9e87469d99f0444839eba7301dd05e94d1af07",
+  "en": "Your instincts, the way you fight… I'm betting on your potential.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2b60",
+  "sha256": "544da06d7960d132344bc3ac5b4ed12dc37fa00ba265e72fd116c3e8c0830653",
+  "en": "Heh heh heh! Paptimus Scirocco, you really are a piece of work! Don't you go dying on me either!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2ea0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2f00",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:057d2f50",
+  "sha256": "e6b561a7892dfb3d534197d74d058f8e5f8b9894422f6349b52cea8a72c5aaa1",
+  "en": "Yazan",
+  "name": true,
+  "status": "reviewed"
+ }
+]

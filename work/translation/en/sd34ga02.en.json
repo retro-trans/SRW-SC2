@@ -1,0 +1,373 @@
+[
+ {
+  "id": "03:0687cce0",
+  "sha256": "829456611a55bd0cdeee9a8f0843fa406c13fdb9963e3ea653c1413af21c363a",
+  "en": "Elvy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687cd60",
+  "sha256": "6571bf7ad9a22973a8dc2dae6d742efb497649a0231ff8abbccf8ff71b6456ad",
+  "en": "Don't worry! It'll take more than this to bring me down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687cec0",
+  "sha256": "b209ec8a9226d914a5b3098f3f6e0385cfeeaedff84fd3ca2a41dac333aa35aa",
+  "en": "Marvel! It's too dangerous to keep going!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687cfc0",
+  "sha256": "a3cc21e3dfa5af60ccfd760e5f489afe02075b6f51e646e3b7da618f56f3ea54",
+  "en": "I know! I'd like to get one more slash in, though!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d1c0",
+  "sha256": "40148db5f579f2cf83cc2f10b796f671b2f9400178eb482a9c3f0fa105c3d576",
+  "en": "Lt. Emma! Your machine won't hold out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d2b0",
+  "sha256": "f0529e5214893b5e5eb878173587ab1c531a8a8617365a3bdd77781b67ab3371",
+  "en": "Yes, I like to think I know when to pull back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d480",
+  "sha256": "fa30aa91bf13af44e26af6a3b2b21333e9652843645819d682590bcd32409611",
+  "en": "Fall back, Four! You're at your limit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d5a0",
+  "sha256": "1786a7d67bf7d740d6ca8369ccb4abc865415e3da9287de4721aa1123745c0a1",
+  "en": "All right… If you say so, Kamille…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d6e0",
+  "sha256": "e7e30aa5065d20d9ff5833af92247ebb6684172b069f7561dd0ff0af0cf44ccc",
+  "en": "Anna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d730",
+  "sha256": "0b18455ce158a9a470419d8bb496b98ea6be78e42e52db8d2b99bacb769ac231",
+  "en": "At this rate, Anna's going to…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d820",
+  "sha256": "8c2ebe55aa0831fdc2511f3927ff3ce376f64304f754011fc8f0fb662e8b73b8",
+  "en": "Shizuru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687d870",
+  "sha256": "bf87253a369d6168eaf64259c210598fd8312c1d12348aa8c60d4ffe83c60ba3",
+  "en": "Shizuru?! Damn it! Let us launch! Right now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687da60",
+  "sha256": "ac2ae4eb261045ff3ac98b83fd422eb06b9d596e467bd42bc453bb2fe5fc2ac0",
+  "en": "Mira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687dab0",
+  "sha256": "b7ebe5090c584572e24262f3405c3bb76a9b8dac98baeaf0fe15411e05d67435",
+  "en": "This is bad! Mira's in real trouble!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687dbf0",
+  "sha256": "b8280042e61f6570b41c971093259b879e4f1988a572502342c7be47844ee1c6",
+  "en": "Director… Doctor… I'm sorry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687dcf0",
+  "sha256": "3cd628abe8cb667677915223b1afd0988afadb435d543cad733bd1e18b82e4b0",
+  "en": "Mr. Saruwatari! Where are you going?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687ddd0",
+  "sha256": "e0d3959642e1bcab4f71c6184ff62a155443dfdbdf8a445cd638282c37885dc3",
+  "en": "Goh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687de40",
+  "sha256": "bc09dce69305ebdbd3356423b93eccfb2932d3253b4ed5bc5688df285fc242db",
+  "en": "Goh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687de90",
+  "sha256": "a9bb66ac6d549097f4a127f8f91b5dc79b9cc0f8a63b22855c1e51742bec83a3",
+  "en": "Why did you come out here, Goh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687df60",
+  "sha256": "90f0e4b9c9ba3ea6b559e8b2d639ed618ee289d7e0b213362d091cc5d00de345",
+  "en": "I'm sorry. I… I can't just run away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e120",
+  "sha256": "0c8ba3762c5fee581b3272f28cd14416d302036f22431908970b49099e0860e7",
+  "en": "That idiot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e190",
+  "sha256": "f0220950a35a3ce1cf4c24a1c04c06e3a2ab659f95797d4031679324e566bf27",
+  "en": "Anna! Stop Goh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e270",
+  "sha256": "c7ef705ca27d8d8b9d540cbbcecdb628593ce227df34e4d7908c79daafcd9dff",
+  "en": "Don't listen, Anna! If you're my wife, stay out of my way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e3a0",
+  "sha256": "90cb0c79752930b84617a0acc365a3d6d78dc2036e56dc7e13b6bff595753ea0",
+  "en": "Stop him, Anna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e490",
+  "sha256": "725d35442f3b5f5972c675e12c5ba1e677c052d28f69744bb172d878c6549103",
+  "en": "Move!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e4f0",
+  "sha256": "0af3c3e6960a23a03735feacbe87f234e1e5d4c566273e96430fe780f63e0816",
+  "en": "Oh, come on! What am I supposed to do?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e5f0",
+  "sha256": "66d871a2f6c10a61fe4b26320c8a9b18866b6b9c4f50ea4f526152b39f09d0ff",
+  "en": "Heh! Doctor, Director… There's no going back now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e7a0",
+  "sha256": "970999891dd8d145d4d181a340dadf1c604baf5fbabd72b42bc66e032fafa31a",
+  "en": "No choice, I suppose. You're cleared to launch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687e8c0",
+  "sha256": "b01768c600cb9739b19c76ee769c128a22a9f57f8996139871ce87aed4f2cf3b",
+  "en": "But if we judge you're in danger, you withdraw, no questions asked. Understood?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687ead0",
+  "sha256": "583b2f430a9610410800fa3892480890068d444d5e3180763685412c84443f23",
+  "en": "Honestly…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687eb40",
+  "sha256": "700e168b9b9c35debec0dbf1f53228c9c5d6ff3e7c5e5953256c57a114f54650",
+  "en": "Listen up! Rabid Syndrome is triggered by the urge to fight. Don't let yourselves get too worked up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687ee80",
+  "sha256": "8c74453e8b1d5c0edd9cc17586f328555f62c56d1bbfb8b699afbc877cd8a76a",
+  "en": "Lt. Leanica! Monitor the men's vital signs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f070",
+  "sha256": "cd1892ec7179984b644ede208cde1c2d89b3a75e78633149923a2f28d43dea3d",
+  "en": "At the first sign of trouble, pull them out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f1e0",
+  "sha256": "7a56ffd67b958bb1e6727e3544160a5b0520270a34b9c16b3178680a3b6b8447",
+  "en": "Y-Yes! Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f2f0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f320",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f370",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f3b0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f400",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f450",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f480",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f4d0",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f510",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f540",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f560",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f590",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f5c0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f630",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f660",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f690",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f6c0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f6f0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0687f730",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:15709620",
+  "sha256": "ca49213264a998390704bdd611a2eb85ed4695a65ac0fb1f70d9540812fc4746",
+  "en": "So you have fallen, Duke Gorgon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15709760",
+  "sha256": "b68a67b41a971682ad891d1af248492790421fa206c7ea26153f79334b18afbd",
+  "en": "Only through your valiant assault were we able to take this place. Your exploits will be remembered for all eternity.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15709a90",
+  "sha256": "8f9d5429b85314898bf9ce6f2642bb8ed5f06b77c0e431c50d25a959c9562236",
+  "en": "Ugh… Uhh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15709b10",
+  "sha256": "96b4cf37b7444284a0a3399221a3e3f6080a60a494cb9cccc5ce78334456da0a",
+  "en": "What… What's happened?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15709bb0",
+  "sha256": "1fa510d0b6ff3aa2be55edcb1f74e421388f5606deb34832d5122f75b10e45cd",
+  "en": "Heh heh heh… Bwahahahaha! Finally awake, Kenzo Kabuto?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15709d50",
+  "sha256": "3730c8918f6d21f69c6b2eeb062a269dae521eddef629ce2dfe523312dad6646",
+  "en": "Yes, that's right! Your Fortress of Science has fallen to me, the Great Dark General!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15709fc0",
+  "sha256": "4b1ecad0015432ddef8992035a1ca5de32d9ce4813b9ea8020007def9fd09fe3",
+  "en": "Ugh… We lost without accomplishing a thing…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570a120",
+  "sha256": "5ea88a3b9f4fcdcbeb3e1c3a98cbf4d272cf46bd937fc80d5ccc9ce5a353e2bb",
+  "en": "Hahahaha! I grant you, you put up a fine fight against my forces without a Mazinger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570a3c0",
+  "sha256": "f7c8fe4ae84c3c1b23696f7d279ade95f08f636692db6e218c2cc6aa77af5053",
+  "en": "But surely even you must admit defeat now, Kenzo Kabuto!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570a5a0",
+  "sha256": "40b69352ddf8ea06bc7d4c6fa5b87ddeda0ec5abbbd147ce1cfaf5d9eae79a64",
+  "en": "Great Dark General, we've taken the entire staff prisoner.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570a750",
+  "sha256": "f048f62cb9937f55eb7219cef594c2711861ec1fb8078ea72326cad23fc6b2aa",
+  "en": "We now have full control of the base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570a940",
+  "sha256": "251319e0cdec05ec633c61cd87c861d191f8ad54efa8ca00a0523bb9fb459bfa",
+  "en": "Excellent! This fortress shall serve as our empire's new base of operations!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570ab20",
+  "sha256": "b3009e620022142ab99b87ef6a22ab221e88ab31209739e51456cf06ce13e859",
+  "en": "With this stronghold in our hands, our conquest of Japan is all but complete.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570ace0",
+  "sha256": "4d3c45ad68bc3f7e5315ab42cf7c490d39d6a494a4051412ad54004c639dc534",
+  "en": "All that remains is to dispose of those accursed Mazingers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570ae70",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570aed0",
+  "sha256": "2c8e564953bf2a0293cd80cfcbb68dce4d29bee9d9295ed81ac5d9a2cd1d69ed",
+  "en": "Great Dark General",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570af30",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1570af70",
+  "sha256": "3d200ea76eec0cf6c1173fc1a98c2073b3b912db4908f45d4f831e69cb4578ee",
+  "en": "Mycenaean Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

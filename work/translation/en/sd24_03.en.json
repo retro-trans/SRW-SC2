@@ -1,0 +1,359 @@
+[
+ {
+  "id": "03:1802e7f0",
+  "sha256": "c0cca81288a1874a5c8e395e5a81978d630e3a9566f2ad52bb77fa9bca4dfcea",
+  "en": "Almost at the next city, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802e8a0",
+  "sha256": "e2bbe2a5e0177b4fb0748478a61e65b35aad528cb2463e1b1c58f89b9008d70a",
+  "en": "Barely any resistance. Hardly even a fight. What a dull mission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802ea50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802eaa0",
+  "sha256": "11ce96afa18fa2a21880e8ab15bd975f5bc7f20150d9571c7c79334156fc33cd",
+  "en": "Say, Neo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802eb60",
+  "sha256": "27d3272f11688570b45db97d6eb9b62c166a24448051a54eea5891575f2b5cb3",
+  "en": "Hmm? What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802ebe0",
+  "sha256": "90e140dc1daaa3f7e9930f7f2223f00e2966797fe8f9b2b4f08262eef70c3d2c",
+  "en": "Didn't somebody used to fly on my right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802ed50",
+  "sha256": "d61862a15f74d7152f5dc56b16cacd502efbf9aa46bdd258c42ea41b16ffe124",
+  "en": "Ah, forget it. Must be imagining things.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802ee90",
+  "sha256": "ccb2765ac4f64f973c2af1694e7a22fcf5af7b53b8cfe398b5974cb2552e7405",
+  "en": "Phantom Pain's always been just me, you and Stella. There couldn't have been anyone else.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f130",
+  "sha256": "046959b8079f0906a739cc4d259a0201433de19ae4fa1305c26afeec652336e7",
+  "en": "Right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f180",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f1d0",
+  "sha256": "eedbb4b4538ed43d6ab7eef548ea6443ea7a1757369dddb7db0dc0d5e82c097b",
+  "en": "Nearly in the target area… You're right, though. This job's no fun.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f3d0",
+  "sha256": "cabe759960391dca6b1b047b07b8ab84494290d07edcb39aa18d943e6d20fa12",
+  "en": "But… we have to do it… Right, Neo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f540",
+  "sha256": "a8d68c2226caa754e5f9e4db48b77ea68f3f3a1eba62e25980fc00c8041b59b7",
+  "en": "That's right. We have to fight. Otherwise the scary things will come and kill us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f710",
+  "sha256": "8ee703993b94c28ef080a5da93e19d1ff65811e4a5ba3a351f51658ca36a74ca",
+  "en": "Kill… Stella too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f7a0",
+  "sha256": "046959b8079f0906a739cc4d259a0201433de19ae4fa1305c26afeec652336e7",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f7f0",
+  "sha256": "fd7291363780a54daffd97cd2eed6eaf1d438b4b7689f26bce5d64189ab460a6",
+  "en": "And Neo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f840",
+  "sha256": "eb43e613b4663117f951093418c39bc9ecbea01607381382c844f53217f9a180",
+  "en": "That's right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f8a0",
+  "sha256": "f7249f749b0bc2888c3e009ac50160788b1e4cf22fbc05085e79f4f119c41879",
+  "en": "No… I don't want that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802f940",
+  "sha256": "5908b164701a243d1c9bdb478a09b024a8eeb6e2b3fb7c6ab753d5ebbd3e90ad",
+  "en": "Then we have to do it. You can do it, can't you, Stella?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802faa0",
+  "sha256": "8fca6489bb88ef087fef75032f1bd488f40146a4a4f1e3ba9fcc18fec5071cba",
+  "en": "We've got to make all the scary things go away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802fc10",
+  "sha256": "e7450fffb8923b816e9bf122ac786be1c15b9d43a4cb4df8c95cd4c8139959a8",
+  "en": "Make the scary things… go away? Okay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802fd00",
+  "sha256": "29d29881cf4d4930f0188492c24a7362e8c41fa6a1d58ccf33472a97b4ecb65d",
+  "en": "Heh. Like babysitting a little kid…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802fe10",
+  "sha256": "51ec51e2c58930f0683edd195337f798ef868209264de87de21f9916b368a36d",
+  "en": "So how come I don't get to pilot that thing? I'd be way better at…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1802fff0",
+  "sha256": "06ea6ed04b635cc7476fc3d71f17933c339447cc6418d4c96141f59e2eda8cf1",
+  "en": "It's a question of compatibility. The data shows Stella's more efficient in it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180301a0",
+  "sha256": "64b51a2ef37a1ace8b4eefa4b593e7f96029350de5f8bf374691d5d4d960568c",
+  "en": "Tch…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180301f0",
+  "sha256": "0f2e401a1e08b48e11394a6ae962ed5f012ac260d72f4e15d204e01ec554cc85",
+  "en": "The Destroy and the Gea Garing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18030300",
+  "sha256": "2c3b38027710c214ccc13c3d14bdf6aaa755b95388dd7ef123c260f224a52640",
+  "en": "With all this firepower on our side, why can't I shake this bad feeling?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18030540",
+  "sha256": "26ca7c02443de619d74d4cc388fb9f7eb22d89f35b7e52abe1a7a6988e4ecafd",
+  "en": "Colonel Neo Roanoke, quite a grand sight, wouldn't you say?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18030720",
+  "sha256": "f6bdd69584b5ec2652a889bacb3c41f736dee9b8e5e028e3d6e3b4740ecf66b3",
+  "en": "How gracious of the Federation to give me free rein.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180308e0",
+  "sha256": "5341cc87c251f0679ebf1deec0c2ee9c76d17a53f43f1bd613250ff81b0e134d",
+  "en": "Ah, His Majesty Bishott Hatta. So you are directing this operation yourself, Your Majesty?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18030b10",
+  "sha256": "23c878c0825e211b1cac87dc4c714dd5ceaed0b6e75c77df44ab952873ae1cb1",
+  "en": "Best to clear away anything in our path, wouldn't you agree? Have your fun in the next city. No need to hold back under my command.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18030e40",
+  "sha256": "bc6707bcc45f3fa8cd508a2a599169f01d95a9d1ab7ad096588dae5557f23651",
+  "en": "Your unit is every bit as impressive as they say. And the power of that new weapon of yours…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180310a0",
+  "sha256": "119d3e87776c666c041f45ba565303f15af06123d549f90972e20823bac9583b",
+  "en": "We simply do the jobs we're given.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180311f0",
+  "sha256": "969d7300843554a994ec2df660960f90adc60e82d939dc7e29c617a4d34ceb13",
+  "en": "A pity. You'd have so much more freedom in my service…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180313c0",
+  "sha256": "22f72a50073f05367b153663460a7d2e676324d8200b8a6e081edb6a49a76a26",
+  "en": "Hmm… By the way…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18031450",
+  "sha256": "e9daf27f122383eebf9e41142d905a69db95087a8d9b8a27f1e5c4a3d000df6d",
+  "en": "We're closing in on the Gran Garan, of course, but my ship has also picked up the aura of the approaching Goraon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180317a0",
+  "sha256": "830fd75d62552aa417a63eb7b85b34f275e1c4168030ba76e882d94680b23c42",
+  "en": "I'm counting on your firepower to crush them in one stroke.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18031970",
+  "sha256": "488e717a9c62016113c059906897cf26e8e57d58dd0413f2a4dccdc87135b26c",
+  "en": "Come, show me the power of this Destroy of yours once more. Heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18031bb0",
+  "sha256": "224f6d625006af702bf712367981fe9b9ba080ee1ccc5e85a437bfdfc33d1f13",
+  "en": "Yes, Your Majesty. Please continue your advance on the Gran Garan as planned.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18031da0",
+  "sha256": "4578f34af9e965442ab2d43c868088b293a815a748607c052cee836418e5e64a",
+  "en": "Even we would have trouble taking on both it and the Goraon at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18031fc0",
+  "sha256": "a7888fb127a776444249a1e0da08fab93472c28cae65dbd9a914ce3b079a7f33",
+  "en": "We'll hold up the Goraon, then return and rejoin you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180321c0",
+  "sha256": "6b0200568ddc8e52b1a1240b5028264139862ba7dc7dbf1504618ede7c11c77f",
+  "en": "Very good. I'm counting on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18032240",
+  "sha256": "275117159a376e299ff2caaedca3d04ecc8c0ed58301b8f9c58076a5c2f747ef",
+  "en": "Bishott Hatta, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18032310",
+  "sha256": "e1987158a33d6a79a61b704cb7c0b30dc79a70a7a9efa3a7dd36463bfd192374",
+  "en": "First Djibril, now this guy. Can't say I enjoy being on the same side as either of them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180325b0",
+  "sha256": "9d6be1d705c81da0b829cbd025e54bae98185ca0f1ec4732764137d99fecbd92",
+  "en": "But maybe that's a fate I can't escape…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180326c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18032710",
+  "sha256": "8bacf55d0c36a306764a6f5b9f4a0b25934752dc9213902741f4d6679b00e3e8",
+  "en": "Gotta destroy them… All the scary things…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18032860",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180328c0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:180328f0",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18032930",
+  "sha256": "e30db7655afc5ae98931426954ebf0f716a7b939ef6f92a8ad65a48b3e62608f",
+  "en": "Bishott",
+  "name": true,
+  "status": "reviewed"
+ }
+]

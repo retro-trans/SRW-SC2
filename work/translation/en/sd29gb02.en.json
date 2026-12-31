@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:05c55ca0",
+  "sha256": "3f176b3412c273d197f5b54c359bc79c5c45c2096c3cf642577ef0b57821b785",
+  "en": "They've stopped sending out reinforcements…? Already?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c55df0",
+  "sha256": "5b400bd8dff24434e799559332e4a006784d749ea0360685c2bf3fa85f6166a9",
+  "en": "Lt. Leanica, we can't let this opportunity slip. Let's go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c55f70",
+  "sha256": "912028f410eb06e0a3d4a2c0352c39fa1be8eaea004abda7b2a7a12618ef9402",
+  "en": "Y-Yes, sir! Team One, keep the perimeter around the enemy ship secure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c560f0",
+  "sha256": "ac428e8ccf9dea7e2782d4d376ae846ac23d88d93ffb324f05dc9e1268915106",
+  "en": "All right, launch A-Force Team Two! Begin the assault inside the ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c562e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c56350",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ }
+]

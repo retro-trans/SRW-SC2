@@ -1,0 +1,184 @@
+[
+ {
+  "id": "03:052279b0",
+  "sha256": "85e4c9239ccb9ba03010739a8c692b4198305daf653325580f9f9a8579555755",
+  "en": "All units on alert! The Will Wipps is entering the combat zone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05227b90",
+  "sha256": "4929d0d968b90dfd171cc5d80384d9c60aea88d4a464692763f23752361f59ea",
+  "en": "Here you are, Drake!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05227c50",
+  "sha256": "5c7ff4a3de14e4826cae1b1054567691772e0c150311d7ab41e52623ebc9fbc2",
+  "en": "At last…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05227cd0",
+  "sha256": "1ded55ddc663710cb58376b6255811df2276b5fb003f9bf50490c75424e16207",
+  "en": "Where's Shot?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05227db0",
+  "sha256": "038c0833802b4d8bdaf9eb44eca143f81e1a94251036edefa370f8cd3d39f07b",
+  "en": "My lord, um… Lord Shot stayed behind on South Ataria Island. I-I thought it was on your orders…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052280a0",
+  "sha256": "a9044a0fb395d27a6be313e51a8d3f9e5034d87987f1e8402fbe3788e937e632",
+  "en": "So Shot has sided with Yukimura.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052281b0",
+  "sha256": "4bb11ac51b51d816eaae2acb025dcbb0c86909f75728a5eaef3622d9fce0445a",
+  "en": "Heh… I suppose that says something about my worth as a leader.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05228330",
+  "sha256": "37ff67169735dafed487a1a4d0e7c60e558fb635a300a5cf8690a23b6a34c790",
+  "en": "What's the Gran Garan doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05228430",
+  "sha256": "2222a243a720313a6355f1ba5244ab85e597e46dddddcc5fa9fe1ff651d553f7",
+  "en": "Heading straight for us at a steady speed, my lord!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052285f0",
+  "sha256": "fe59b2c560a8cf645dc7fee55d33b01b4b80010c2ece551dc624a3476f56bc65",
+  "en": "We've also detected what appear to be A-Force units deployed along our course.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052287e0",
+  "sha256": "b5f33f1bb23af069e0ce81f626e4cb190603c45c8d2625afef0d35d0b13cd867",
+  "en": "So they've come too. Very well. Launch the Aura Battlers in waves!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052289c0",
+  "sha256": "a159dfbe26ed44b36e45c5e1d806c6f2a6ee267989493862dda5c7bb6ce1688f",
+  "en": "Come, Ciela Lapana…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05228aa0",
+  "sha256": "9cb47027f15c923ad5af9b3f0649f0c41b81507fe9dce3cd63b1dd508e255469",
+  "en": "The Gea Garing and Goraon are gone. Only our two flagships remain to draw in the turbulent aura swirling over Upper Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05228de0",
+  "sha256": "a59634d5fb63e5338a34e0d14927769645251885954328bbc63c70d477c3fae7",
+  "en": "Which of us will survive, and which will fall into the abyss of Ka-Os? Let us settle it here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052290a0",
+  "sha256": "53d57fbc3c26fddb1ef2f420ed60e7fdf9aa5ade4aa7beb1cd88eae5ccd56a91",
+  "en": "The Will Wipps is launching another wave of Aura Battlers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229230",
+  "sha256": "68fb47f0a956dd7da1e3c46bdded9178cb3a8c23466cad165283762904bda346",
+  "en": "Damn it! At this rate it'll never end!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229320",
+  "sha256": "f2400687c7cbd20b6dad408afaa2de4f0fe56fbc38e89dc17a5ee7b7e04e5ac4",
+  "en": "The Will Wipps! Concentrate your attack on Drake alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052294b0",
+  "sha256": "c2f99779964912e418c6505eff18c5a370de99f495b087878d2ce824dbdfdae6",
+  "en": "What's taking so long?! Can't you silence the Gran Garan yet?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229660",
+  "sha256": "fea052d3ff2a56dd5be9b6a5e91d9acd58ed108ddf4ecae5332d26c1a1eb597f",
+  "en": "Ciela comes to face me bearing the will of Byston Well itself! She won't turn back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052298c0",
+  "sha256": "630512685d19f064c40cc1fa4d914085cdaa5ebf2639158954ed9318d5debe52",
+  "en": "Fail to stop her and she'll take you down with us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229a10",
+  "sha256": "a31e8838848aa98c819a5725ce488aec2c9982c643e8dc5376c7966f4145a8f3",
+  "en": "Y-Yes, my lord!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229aa0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229b10",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229b50",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229ba0",
+  "sha256": "c204c83e8b2a78af0db6bc4fb4b50590bbdf39311a4feef47bb43e746d6137d9",
+  "en": "Drake Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05229c00",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ }
+]

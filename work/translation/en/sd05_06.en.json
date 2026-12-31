@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:0b234490",
+  "sha256": "340f1e50249d41f1f043016cfc971c748117363f1ef70cc4980cd79f7467fd55",
+  "en": "Sixty seconds to launch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b234540",
+  "sha256": "e58ddcd94c5ab8731279efc24fc9b7894868f513bbe3295095a140a7c8dee95d",
+  "en": "We can't intercept Junius Seven from this position. We'll need a major course correction after liftoff!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b234840",
+  "sha256": "40f606d0b4a175a6a11956ac8bffe0139090343ba20f6430138981d49cf833bb",
+  "en": "Leave that to us! We'll give you a hand from outside!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b2349f0",
+  "sha256": "cbda8004f4927ddad92ea5aee77f0f2baa49caa90e0d91030c74b8f5786d2bd1",
+  "en": "That's what Getter's for! It was built to work in space!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b234bc0",
+  "sha256": "88909fcb27646b955700b5a8849bf704b3fb99c301c8a25b8f2f9f69f99f09a2",
+  "en": "Let's go, Hayato! Benkei!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b234c80",
+  "sha256": "098a77b4469b5d82b7c473f848baeb5a76e00ab26330a2ef206ab34de845ce32",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b234cc0",
+  "sha256": "af4c7cd021406eee0a5817be3d5e8d8a9ba3770837e6ada11e12f0086b8ddf14",
+  "en": "Chaaange Dragon! Switch on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b234e50",
+  "sha256": "b8fc6d8f4b8102cb7597051f445991409c3a24d02a8ba0f74d82f82a067941b8",
+  "en": "Fifteen seconds… Commencing countdown.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b234f80",
+  "sha256": "b0e9f244f26dc08f7d642b1a6ea4164d32401c4e259f8a7e29a203ce22112150",
+  "en": "…Nine… Eight… Seven…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235000",
+  "sha256": "c97c9c862f7a2e4c70bd49a8eaa9ad28c0aef2012166919e20dc550e7283d859",
+  "en": "…Six… Five… Four…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235080",
+  "sha256": "3d094d0661e19c8caa8c43a909996fc47c2fd3d515b3e829fc234a48f109d011",
+  "en": "…Three… Two… One…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235100",
+  "sha256": "78711eecea744db843f2c2e435bea81e0a40953fc632a6a30fb90e362596778a",
+  "en": "HLV launched!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235180",
+  "sha256": "a4f4e6ee618736d87db64aa78bcbeeb7783af719afd56a75c810f8fc328133d5",
+  "en": "I'm counting on you, Shiba… All of you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235280",
+  "sha256": "909c180f9e8c10446bbd5d65317df721fad465e08e326ec2ee3990f1f7d0ab9c",
+  "en": "Please come back safe… Lt. Leanica…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235400",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235470",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b2354a0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b2354d0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b235500",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

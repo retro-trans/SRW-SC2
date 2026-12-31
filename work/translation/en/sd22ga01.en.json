@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:04898b10",
+  "sha256": "363d683675f39d53f1208b62e3127736b8565a11285567bbeacdd6ada8fb8bda",
+  "en": "Look, Akira! That Kyoretsu Beast has Gohrai's face! Don't tell me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04898cf0",
+  "sha256": "2d970cce67a92c3c8f1667f3d30e57ca1137cd619f6151f113ecd16878dff215",
+  "en": "Gohrai turned himself into a giant Kyoretsu Beast?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04898e10",
+  "sha256": "65aaa645d29dc4c0e7d91345cfa288d7f43d216eda479866b516c331234adf8a",
+  "en": "That's Gohrai Kyoretsu! He turned himself into a giant Kyoretsu Beast?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04898fd0",
+  "sha256": "76cabe850a89d1f2f02e6eed47c11fe28040617d0218aa50512eaf5fbfa90c47",
+  "en": "Gohrai! Time to settle this for good!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:048990f0",
+  "sha256": "4a641ccd6b04106bdd7828fdc7b7d9ca2ec6258be036f3c0a676328b5f5216fb",
+  "en": "I'll avenge my brother and the entire Kyoretsu Beast army! Come on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04899250",
+  "sha256": "d892c53b472131c72d1162900e012ceac3c79587e955fb1a222ffe74bbb087ef",
+  "en": "Gaaah! So close! I was so close!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04899400",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04899440",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04899460",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

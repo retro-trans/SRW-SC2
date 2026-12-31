@@ -1,0 +1,268 @@
+[
+ {
+  "id": "03:027db600",
+  "sha256": "06d66e394e2930a8a5e144be98ebe665d68f3bd2109e9408b0b6e4f4e46f25b4",
+  "en": "A Federation ambush?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027db6e0",
+  "sha256": "07a91bc344e4d5226cab65a51a0eaeed87daf664bc98c9e483b0eed8ee0514eb",
+  "en": "Y-Yes, ma'am. As soon as the jamming stopped, both the Archangel and A3 contacted us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027db930",
+  "sha256": "9d46760144b0312f65cf1214fa78c42e252b4f5d19946c2fcbf4c4870715b32a",
+  "en": "First they jam our comms and sensors, now they're feeding us intel? What's their game?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dbad0",
+  "sha256": "aa858ad7e24269c20641255b136363a86931cc64015f6154dcd9ad90d4b459b2",
+  "en": "Apparently it was the Mimetic Beasts jamming us, not A3…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dbcd0",
+  "sha256": "74aa5cdc1f54e9c29e93e05c2acac885e3b302859e7e4cace129c98f7e29a49a",
+  "en": "More movement! The Archangel's pulling ahead of us! Her guns appear to be trained on the Federation fleet!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dbff0",
+  "sha256": "fc8c979d47d468b1d0a6a77128840d959b7eeb40d2deddb9a5e80c41149440dd",
+  "en": "Between us and the Federation? After they shot out our bow cannon first thing? What are they playing at?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dc260",
+  "sha256": "392131e9530bdcc690b8826a619b1b52c9d4cced1427a46c926f31a64b9f43d3",
+  "en": "Don't tell me they really do just want to stop the fighting. Nobody's that naive… are they?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dc4d0",
+  "sha256": "ca800405837efa9cdfdacdd3af8f407194abca20f44bf2c8c44679646db68cfb",
+  "en": "Captain, a message from A3!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dc5c0",
+  "sha256": "bd28a294d2787544a8e4723d8ea30d4e17b4cc333b5a8633ec048afa2132bfab",
+  "en": "What does it say?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dc610",
+  "sha256": "ec5bd1a4641a7768c329d6cd179d65546e8eb74a0b6887ff29a0624a040237c4",
+  "en": "Well, um…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dc670",
+  "sha256": "734279cad7c8497aaaa53a1c06a432b76edc7f289df0cfa15323e7ca426cf328",
+  "en": "While they acknowledge the jamming made contact impossible, they deplore our unauthorized use of force in their waters…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dc900",
+  "sha256": "1dedfe14e3e86b6bd56f284d69c4cd8cd102ec210de23dc1dfb3ac3b626a1b27",
+  "en": "And… they'd like to take the Minerva under temporary protection. We're to disarm and put in at South Ataria Island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dcbf0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dcc40",
+  "sha256": "f63ed9ca15778db6f86db395e2c2010318ab5678d213b685523d1a4f6b5262d9",
+  "en": "We're the ones who drew a sword in someone else's yard. A3 has a point…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dce70",
+  "sha256": "22e6ff887fdbaef877bb0bc0bf86d6982368ea23097bcdcadf8363ace30c8edc",
+  "en": "But if we go, we'll be stuck on that island for quite a while. They might even impound the ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd070",
+  "sha256": "3c7cd4a41fc7ebd408d471f56f1e3f5954bad39cfdb1a79c2aa65069aecac387",
+  "en": "Captain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd0c0",
+  "sha256": "6e786b537d21945b28157546d7cad78df04b49d0e83d88b3ba57f284d1035998",
+  "en": "What about the Impulse and Savior?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd190",
+  "sha256": "0658bbd43fe25fc21b337249e77ed2feabfaf9b88295c85ce780545f0af43b8b",
+  "en": "Both are safely aboard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd280",
+  "sha256": "0fc4df26ebb10c2c276cd9dd4e8d1250301f558008dd6f371a60d15ff5cd65d3",
+  "en": "The Impulse took the worst of it, but I think we can get it back out there with a change of Silhouette.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd4e0",
+  "sha256": "3fc9f34f367aa3628bb263c14cb7241d1eef877f3e6e13e6ed0b03772fd8971a",
+  "en": "Send Athrun to the bridge. Launch Shinn if he's fit to go. Have Rey and Luna stand by for launch too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd750",
+  "sha256": "aae674d167e12ceb27ec322c5425939d5ab352cdb9df2794702bf15067ce1997",
+  "en": "Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd790",
+  "sha256": "635f18aa24762f27eeb3efc22fd610c3b627fa19bd8de2eab8498dd2a579fd14",
+  "en": "Federation mobile suits have entered our waters! They're heading straight for us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dd9d0",
+  "sha256": "9fcc258c104dc3d05e9a09ba9898fecc4e609320174d6266c2113c6ecb8e570a",
+  "en": "They're sailing right in without a second thought?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027ddaf0",
+  "sha256": "b2d636d9b58c25f7f00691175561db5ecbc72920e1290645e53f2b70d17ab8ea",
+  "en": "Just like the last invasion.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027ddbd0",
+  "sha256": "8f495454365124c53f9d443e415bac9720734acac6354fe04c6cdee343421ca1",
+  "en": "I'm afraid we missed the last one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027ddd50",
+  "sha256": "0aadf6abdeef5a3e66f30104afcd8934536027c2168919cae506e32d9ded968b",
+  "en": "In any case, some Federation hardliners openly claim South Ataria Island is Federation property.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de090",
+  "sha256": "fcef2a183f254dbc6e99b90dab3a803e5da6ce1a3e1ed3d39eb621a701e7d131",
+  "en": "So as far as they're concerned, A3's the one occupying these waters illegally.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de2d0",
+  "sha256": "a3c9453dde501b413a0df728ac8c3f14f6a303e07615c648d1b37ae6f11cfc9d",
+  "en": "Hell, I guess that settles whose waters they are…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de3f0",
+  "sha256": "17fe4a35d60645437fb7acb3fe360729c71d13edf2d39613e6129c215d903e72",
+  "en": "So, about that ZAFT ship… Do you think they'll stop if we ask nicely?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de610",
+  "sha256": "dd11b30649697da9890785d88278f38af31dafad0ffd30207282645fcce87fb7",
+  "en": "I doubt it. That captain's got guts. She doesn't strike me as the type to roll over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de8d0",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de910",
+  "sha256": "b45b76c7fb44da70ae1381172590b837958ca248cb7c5db87260f678a293692c",
+  "en": "Arthur",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de960",
+  "sha256": "61c7e3c8bc665111e042ea9dfd24497ece31059faf64836f07601def47d4e550",
+  "en": "Meyrin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027de9b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dea20",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dea50",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027dea80",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027deab0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

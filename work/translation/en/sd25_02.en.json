@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:18c601d0",
+  "sha256": "b0195eb5af7455a16e51cc589a8a8b2bd8896e9eb33199e8674f39d883805455",
+  "en": "Saotome, Yumi, Kabuto…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c602a0",
+  "sha256": "db99284d023887f9df64a0c863fb299f402f263a09952c8d4836fa17ade7e12d",
+  "en": "Yes… This is going to cause an uproar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c603b0",
+  "sha256": "91741a264cab92833918869e0283ad80a3cc1e53a5fd4750cc61aebbcbe6a8d7",
+  "en": "Perhaps we've been too focused on the threat from the Federation…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c605b0",
+  "sha256": "2a9182ad4c44745a8af298f74f33d011209f9a8b232df8ebbf6f2fb7c8cd11ed",
+  "en": "The Federation claims its aim was to liberate these people from the rule of ZAFT and the Gran Garan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c60840",
+  "sha256": "2eb58d35db33777ba778dc99e8a003cf53e6b6cb3da21e9b6c4b439d6c650ee8",
+  "en": "But is this liberation? Burning civilians alive along with their cities?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c60a80",
+  "sha256": "7da783f992a038b9140ba353d2b109de3a770e0729f7d1b19cd792bf025cc049",
+  "en": "Yes, our forces have provided humanitarian aid to those who oppose Federation policies and seek independence.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c60dc0",
+  "sha256": "e34ca7fc11efce4e8f1041fdecfb68a8991a83f62239951dd6d5cb3cd1b794fd",
+  "en": "We wished to end these days of fruitless fighting and restore a life of peace!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c610a0",
+  "sha256": "598c7c164c938e0ba37d2991744177ff22ad7f7947941fbc4361aebf07d054d8",
+  "en": "I knew the PLANTs would make a move eventually, but I never expected this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c61340",
+  "sha256": "e026dcd90d5b5e89a56ff5a79201e5f71837b250ac2c8c5eb5b8b2d10767222d",
+  "en": "Did you all notice something about that battlefield footage just now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c614e0",
+  "sha256": "1e121cb12cac3cf3bedef793ad2da2e1d7a0a16c487de7d70476fcce371b627a",
+  "en": "Yes… It's probably been edited to show the PLANTs in a favorable light.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c61710",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c61770",
+  "sha256": "754d0cf72e2b51283f0b31990ff5805799864337073751b45a8520da16791898",
+  "en": "Dr. Saotome",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c617d0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c61810",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c61880",
+  "sha256": "edf7292b5649db7138cd98816ba254d9697ea9ce497b90d4ec91fe01ac45076c",
+  "en": "Professor Yumi",
+  "name": true,
+  "status": "reviewed"
+ }
+]

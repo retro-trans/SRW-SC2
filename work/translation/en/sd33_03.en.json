@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:20daa8c0",
+  "sha256": "59f97349fbb398760cf0faa805b9dc0b501b51d7b444a0c085c59180107dc88f",
+  "en": "Got it. Right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20daa970",
+  "sha256": "0b907f067a3b035d89de9b6a33cfdccc9bede3621b338ec1b33c6969279ecd23",
+  "en": "Could you keep digging? Yes, sorry for all the trouble. Talk to you later.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20daabe0",
+  "sha256": "7c76232480ea5293aa5ce664e07ed4912f56a576c72de33beaa4335864b5f825",
+  "en": "S and Y Livestock Processing Test Facility?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20daacc0",
+  "sha256": "438c2beac3d0a033483a0a71430efbbaaeb5738616f0ed9d3d76035340fc7f15",
+  "en": "Looks like a pile of rubble to me, Sally. Did that man take us for a ride?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20daaf10",
+  "sha256": "c9144501cfc01da050724095eb58d55c062ebe10b583a590921a3113578006c4",
+  "en": "I wonder. A facility nobody would look twice at makes a perfect cover.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dab160",
+  "sha256": "5f1aa4f5e02ddebaef88b73871ef8fc9e4ee244c05cfc31a439d2e2469a3cbff",
+  "en": "The company's a shell. Only exists on paper. And the land's registered to Japan's Central Bureau.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dab440",
+  "sha256": "4f3658515ede50cd3addc265392cf233a11ab7822dd40adebbcddd218ec4c420",
+  "en": "I just had her check.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dab560",
+  "sha256": "9d3d36d8f65e12d8ee882cbd89041b2b813554651cafdc60059b4b72bcb91e70",
+  "en": "That Coordinator girl they're sheltering at the Saotome Lab?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dab720",
+  "sha256": "33867e8ba4adedc8d171ffd20b88a82976bba26b1aa30a573a031882d1622345",
+  "en": "Yes, Miss Hawke. She was an operator aboard the Minerva. She's first-rate at handling electronic data.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20daba10",
+  "sha256": "47fec6c2db67a27c6fcee7d16491fe6c5e71d3a2520ddf5246058af9fefd15e4",
+  "en": "I'd love to recruit her for the Preventers if she's interested.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dabbe0",
+  "sha256": "8760a8bed1d7d76fe1ce65c58bb9b985a803a149121ab4acfaa66863433002cc",
+  "en": "A secret facility reporting directly to the Central Bureau… We may have hit the jackpot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dabdd0",
+  "sha256": "3a487b8f744dc6d0709189bd6ff2b5bbb6519d27c831b47af503e126e370c8dd",
+  "en": "S and Y… Soga and Yukimura. They do love their little jokes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dabfe0",
+  "sha256": "2458bd6af4d7fd29507b1a36347edec126aba4d4214d2ba313977ee5019ac63b",
+  "en": "You've got your gun, Sally?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dac0c0",
+  "sha256": "a680cf93466c9d2459eaff525116f586acc8eee4525d7560b672ae570a22cf5c",
+  "en": "I don't like using it, but I was a guerrilla once, remember? Let's go in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dac2d0",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20dac310",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ }
+]

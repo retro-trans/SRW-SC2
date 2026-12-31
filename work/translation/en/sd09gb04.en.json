@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:01cf7a40",
+  "sha256": "0132c8bac5c1a35e092af12c84706ce21240b1c414d9d43a4e1a2601d41f0171",
+  "en": "Is it… over…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf7b00",
+  "sha256": "98c18f01a9547b16e6f98928a09416bdd03765e40120b523bb23f36333bea193",
+  "en": "Skies clear! All mobile suit readings have vanished!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf7cd0",
+  "sha256": "86173b576176edc6ce1ba9999849f6286c305b64e555c286bc6f3080d03f2215",
+  "en": "All riiight! Better than okay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf7dc0",
+  "sha256": "0a5d18e457bc159384ab09c8f2a7f7b91c5c375fa24d532ba0acce68edbd59d2",
+  "en": "Whew… There were so many of 'em, even I had a tough time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf7f90",
+  "sha256": "d56a1e1a5b0029400a891cf0bab7adf784059916426894b9a187275e9ad6d647",
+  "en": "We pulled through again…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf8090",
+  "sha256": "8e641cc5053d046965530fed593f452cbce2d5b45b8ffef4bc36889359d7355e",
+  "en": "What a pointless battle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf8130",
+  "sha256": "9b0d2ba373e080d18637651f28d042166cab956999ebaaffb11d083ccac2743c",
+  "en": "But it's far from over. The Federation will keep coming after this place.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf83a0",
+  "sha256": "db0e381386672dd668f125ffeba793d497346721fd37742824139181768d655e",
+  "en": "What's here is worth that much to them…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf8520",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf8550",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf85c0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf85f0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf8630",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf8670",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01cf86a0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

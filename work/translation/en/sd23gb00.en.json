@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:04bff080",
+  "sha256": "9ceb8d9c6e7860940b8a1ba6d6bbe2eeb0b1e55ae95776aa57a7d3228d771c92",
+  "en": "Man, what a lousy job. Couldn't they have given it to Stella?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bff290",
+  "sha256": "25769ea4f2315936f5fd73ceee5de6c0450747c13fe2d4e561ae669413e8c794",
+  "en": "Yeah, right. The Abyss is mine. Guess I drew the short straw…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bff4a0",
+  "sha256": "f14b74edd28d1abf567d0e742b6f92a89964a87a69ffb88d816844b1cc66727d",
+  "en": "Okay, starting the scan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bff580",
+  "sha256": "507357ce13a6aeeccdd37c21a05d720f98c63d809336cfcfa7a64eaa7c5b8921",
+  "en": "Hey, Hayato, Ryo. Are you sure he's down here already?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bff730",
+  "sha256": "51b5b36116efec23e80fdcfa12f2df136e0f9f8489c67b0562ad1e3f22191aa1",
+  "en": "Pretty sure. The transport touched down on the water. Figure he's got a ten-minute head start.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bffa40",
+  "sha256": "9f95daf048d798adda24cfebb87712155d45267c6d78b46183dc5049eaea65a1",
+  "en": "All right, let's search the area! We've gotta find him!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bffc10",
+  "sha256": "b8436bf5c83aacc04f0262be30b6cfc14a77a69d598c8f489101f6a2ff479896",
+  "en": "Huh? No way. I'm actually getting a response?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bffd50",
+  "sha256": "4f73d557f268e1d78b669f0e749b6003656f0a98490d1c09dd11aedbe4f3236d",
+  "en": "Weird. Is there a computer or something in these ruins?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04bfff60",
+  "sha256": "bc4ea705cd910fd8d9f2f460514c916ae6ddcc9de0479860a5a2a6eae10eece5",
+  "en": "Whatever. As long as I bring the data back…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00080",
+  "sha256": "4ac9a4f8262bf4d38e84f18962da09f780fe67c101346e4e5cc413156e306459",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c000c0",
+  "sha256": "32c791b0768e481919b0e93987dd21441a3ab832174a8518f5f55ddfc59555d4",
+  "en": "Hey, found him! That's our guy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c001b0",
+  "sha256": "1ad0a24cc9faab9a3492662e01a2edc9d8ffdaaab5791d34bba9832ea2591915",
+  "en": "Huh? What's he doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00280",
+  "sha256": "f78d14fc52202dae32c9534d2efdd71d31f29628be375e808fcc4a679860aa83",
+  "en": "Benkei! Behind you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00350",
+  "sha256": "81dc85b17ddd235829cbfdeb735f267fa24d131d96f598835f1ff91aa78a3809",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c003c0",
+  "sha256": "c3247ac4cec82e14e9dfd258768caa599ff73ae9bfac32a745194687888fa2a7",
+  "en": "Well, well… That's the Saotome Lab's super robot, right? And the ZAFT boys are here too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00600",
+  "sha256": "a4c85f3ee0e8d141365199a583846bc22aa524a4d4f60744afef3afe76cd12f1",
+  "en": "What's that mean? I get to play?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00760",
+  "sha256": "8ad48eda65fc22774efa9f89c92910466bde50e157272447f455e2870472f4db",
+  "en": "Heh heh… Just give me a minute to finish up here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00920",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00960",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c00990",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c009c0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

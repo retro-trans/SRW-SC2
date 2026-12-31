@@ -1,0 +1,1 @@
+load-sc7,45,5 down,60,5 circle,300,300,300,300,300,save-sc71,45,5 circle,300,300,300,300,300,300,watch-15,save-a71,40,5 circle,40,5 circle,40,5 up,40,5 circle,60,40,5 right,45,5 circle,60,40,5 circle,45,5 circle,45,5 circle,45,80 stick=255/255,48 stick=127/255,20 l2,40,5 circle,45,5 circle,50,5 cross,60,watch-32,watch-33,watch-35,watch-31,watch-6

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:0725dca0",
+  "sha256": "76ccc5e717f9e53e1945eddf03124750c7695c92896b56234588ba90199b2fc6",
+  "en": "How do you feel, Miwa?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725dd50",
+  "sha256": "35e6a344c93e62575a5a0dd51aa8ceee001a96e54dfd414fc25977c1eea600d9",
+  "en": "Wonderful… I feel wonderful!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725de70",
+  "sha256": "ce24ba5c3de5316b3f4b259b2e0ef04dd557a6c24e932f8ebcbd35722edf65e6",
+  "en": "That's her!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725dee0",
+  "sha256": "7b3f6e1e0a08da4617f8d748cf767e36bdc85f822c31646e5533cdbb8122cec3",
+  "en": "I'll never forgive you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725dfa0",
+  "sha256": "18c7f5701db50822f8fd5b4147a5f613109c7c3368061cdf8076f7560cd15be7",
+  "en": "I can see it… I can see it too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725e070",
+  "sha256": "d01f4c94b0d001f4fa8f6e64c9abed32ab9d90717dbed15977fd2d86e7ce841e",
+  "en": "A wonderful world… A beautiful Shangri-La!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725e1e0",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725e210",
+  "sha256": "c9db04d581b6ffa8a211702ac41f05d0f7212a1512910c60375de119c76a9a38",
+  "en": "Miwa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0725e240",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ }
+]

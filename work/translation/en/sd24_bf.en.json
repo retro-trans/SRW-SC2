@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:18921440",
+  "sha256": "bf3656a531c84368168c7b334e77ef88cdbaa313e8a39641a8e933a0c4f875a3",
+  "en": "The Gea Garing seems to have given up chasing the Gran Garan into the canyons. It's heading straight into the city.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:189217c0",
+  "sha256": "92e2812d1f0d832984914886e8be02511255e6ce484445ce94f36d897ae90c34",
+  "en": "But several formations Bishott sent ahead are still closing in on the Gran Garan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18921af0",
+  "sha256": "a3ac59f3af9a2a496773241ab54df6ca3f4bc5999fc0b8401448ffcbaeac7afb",
+  "en": "We'll split into two teams as well. One will escort the Gran Garan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18921cc0",
+  "sha256": "c38fa10902ecb3ff0b5ce39d2552d6964810f546915aab983478c9f65ffeff53",
+  "en": "The other will enter the city and stop the Gea Garing from destroying it at any cost!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18921f70",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

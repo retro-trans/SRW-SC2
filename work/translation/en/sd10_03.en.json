@@ -1,0 +1,499 @@
+[
+ {
+  "id": "03:0f372670",
+  "sha256": "b7ba3c6fab32d082959c2c6df7e0e2e929a4e88b9c7df1619812e8fb40a0156e",
+  "en": "Our spies confirmed it! Drake's on the move. The Will Wipps has launched!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f372930",
+  "sha256": "3f9b779ef6928b4580fb62d1a11293e1dedcd7fe801934a6d8216d42cb3e11a7",
+  "en": "That giant Aura Ship you were talkin' about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f372a50",
+  "sha256": "0738eb0821e97084e628685ae72640a484185e96508f9fbe9e050ede3460135c",
+  "en": "Is it coming after us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f372b70",
+  "sha256": "0a0ea349d99e4e014d2aa64da7668fb3ef338fd55dd1cbe93bef7103c534e139",
+  "en": "No. Drake was preparing to invade Rau.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f372d60",
+  "sha256": "83e20d14783cb35b5f8a1df42eaff84668be3972ce154f4ccd3e7c5b2d79ae73",
+  "en": "He probably expects us to join forces with Rau. And by us, I mean all of you, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f373050",
+  "sha256": "48f3aea6b946b21c4abb65288279dfb6b34440a9b4ecdec056b58ada739e9e7c",
+  "en": "So he wants to storm the castle and take it before we can help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f373270",
+  "sha256": "1eea7ecfee1e1b4283c82b60f423a318683dcd87d64747ef62c4941c35e76790",
+  "en": "All we want is to go home…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3733a0",
+  "sha256": "c7bd53cb1f11ea6aa0a2c1842d3e1bb15e222a33de0f90ab5c0e2cdf022063fe",
+  "en": "But if they're attacking because of us, that's another story. We gave Queen Ciela our word, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3736c0",
+  "sha256": "679e3925813c4fcecf12f25ad9fea58ea16baa0ff7929fd197cee973edd4b9a4",
+  "en": "Right. If we've brought this battle forward and lives are on the line, it's our responsibility to stop it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3739e0",
+  "sha256": "21267db7901707848f44976842ae4436698ff5dc0ba4680f93dc952b2aa8f5bb",
+  "en": "But… Wait. This could be our chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f373b70",
+  "sha256": "a10b882c473a195cbae87ad076f9f81338aa4c99461b18f47a92680f3b2e2851",
+  "en": "Our chance?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f373bd0",
+  "sha256": "8f40ae06008351d049d66275f9f07775e14bd731faf646d1fde57c84e7c726fa",
+  "en": "Yeah. Word is Drake's throwing everything he has at Rau. Probably because he's afraid of you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f373ee0",
+  "sha256": "974bdec00c70d24d197677a8c94dcdf2f1e0706c5b3ed3df82daed613be6bfbd",
+  "en": "Which means right now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f373fb0",
+  "sha256": "ac96d1b826f275d848d05574938740a9718472ca4b8ceda4afb17c1004530f0a",
+  "en": "Laas Wau is wide open.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374100",
+  "sha256": "d9e638d78e879771ba6e8868f66b18e6bf85e3e165c8aa1aa5b22af03c3b104b",
+  "en": "We could rescue that Ferario who can open the Aura Road while they're away… Hey, wait a minute!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374370",
+  "sha256": "094db603cf0773c98c21be5ebfaa91ca69e3f0612a9fe3a2006210777c16ce38",
+  "en": "If we're the reason a battle's about to break out, we can't just run off and look out for ourselves!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374650",
+  "sha256": "d01cdfb43d8f29e560bb39d60203b9205e81bbf48ee014b6a8bf6d4ee716f510",
+  "en": "This isn't your fault. Drake was going to take Rau either way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374900",
+  "sha256": "25cec7d9cb313a5f5f95ba7cce8fe317930ca534e987e5f76770a30817489c4a",
+  "en": "Besides… I'll be the one going to Laas Wau.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374a20",
+  "sha256": "7b72f7327c96ac83f624265920afc53216a38145c413ca2b27117a061f8e26d4",
+  "en": "Show…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374a80",
+  "sha256": "a1aa77eacf011fc2e510e1afec256bce8d5fd1c7b4fa3205d02bcbfd0309d516",
+  "en": "I'm the only one who's been inside that castle. Only I know where they're keeping Silkie.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374ca0",
+  "sha256": "2cd1cc9551543b640d46c588eb7a5168c84dd4c8fdcbd2f4d0991b155d1b54ed",
+  "en": "I'll get Silkie out, I promise. In return, I want you to…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f374e90",
+  "sha256": "34d47e8a42bc3171b8728d0a9a85dffcc2b147064e7ba7311d558c2d48a89c83",
+  "en": "Protect Rau, right? All right. Leave it to us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375040",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375090",
+  "sha256": "e05db663d0a0b13749f4b2fac8716559c56567ad2bc2c12a14765ee046e000aa",
+  "en": "Princess Elle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3750f0",
+  "sha256": "27264b214e391dedd0981e0807472c999fe40bc5978612cb81c7e24eedce2a5f",
+  "en": "Please, everyone. Save the people of Rau.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375260",
+  "sha256": "9bfdc2c71819a6a0aad21400e2fece5d1b398fa0c15440b60f18a468ecd71710",
+  "en": "Drake's shadow isn't the only one I see. A heavy shadow hangs over Rau itself. That's what frightens me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375560",
+  "sha256": "deb7eb986e775dcda7a393c8dec9cc2b9814c4a8396f7dd00894e468452f82a0",
+  "en": "Leave it to us, Princess Elle. None of us wants to see those people suffer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375830",
+  "sha256": "40ccca415e15869f3348b1c6c0b4e1c56eb91edc61261c9087795427fd759daa",
+  "en": "Then let's get a move on, Saruwatari! Everyone, get ready to leave!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375a50",
+  "sha256": "4ac9a4f8262bf4d38e84f18962da09f780fe67c101346e4e5cc413156e306459",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375a90",
+  "sha256": "3a6542de4739d7b5ce9ebfa526b2e371b69e4427140728d5968cd37b1b4dbdd9",
+  "en": "Keiji! Hold it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375b30",
+  "sha256": "b16cc5f3fb74a79cbf55b3608d68fadc1568fd67fff5da42d50af2405ae40db0",
+  "en": "Hey, wait! You're pushing yourself too hard!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375c50",
+  "sha256": "bc9a225795625fab22238c4a66d200fcce9842b862241cf11715051702ad6f85",
+  "en": "You shouldn't be up yet!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375d20",
+  "sha256": "fbe88a0d79450f0764d337c998cd952bdc981fcb21ea8d717549ed25ba8c3916",
+  "en": "Keiji…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375d80",
+  "sha256": "999a8abee9e3c66b238b333d1457c36d4c508facb3b7ed6966f6af775ac554de",
+  "en": "I… I'm coming, too! Please let me join the operation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f375f20",
+  "sha256": "08f61fd4fa0ded557d39dfa0db4d9c3d99c8232e1cd261765f5d1ed9613685fd",
+  "en": "Wh-What are you saying, Keiji?! You barely made it over here! How are you going to fight?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f376240",
+  "sha256": "0d7cb3e37b0db06e221f2cdb33758b7a74ce8304722b75f77be508f7723e25f7",
+  "en": "I'm… fine now. I've had… plenty of rest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3763b0",
+  "sha256": "830e088ba4237e091f9c5b18284765cbde08e1d691cc585b93cedc2fdc1a0806",
+  "en": "Hey, Anna! What's going on here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3764d0",
+  "sha256": "7674bb36e22a5950bfd612f3c990906cb931215d9f9e2e7a9c9cef75972b1fdc",
+  "en": "Beats me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3765d0",
+  "sha256": "971c35215e912af018bfc82fa6b7ffae7d5056a1b78f4ef67609ed7a6dfa239a",
+  "en": "One minute he's dead to the world, the next he jumps up and says he's coming, too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f376840",
+  "sha256": "8d455e7a681210764b6b0958d3638a8390bc2b55b995b2a469df4a592621ea24",
+  "en": "You heard us talking, huh? You're asking too much of yourself, Keiji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f376a40",
+  "sha256": "9a69b884a487834217d71c9662d62cf05f7d8baa6e670e387acb5f0c429cb0a0",
+  "en": "Come on, big guy! If he wants to fight, let him!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f376c40",
+  "sha256": "5e5cc935f9bddc1c030ab2adc5e4af3e45193e9b41186bb676545ed5119cb1c8",
+  "en": "Hyoma! Don't be so irresponsible! Keiji's a wreck!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f376e20",
+  "sha256": "556735127d78be64103b32344fde87378b521bb87311a5a7cf6fc4931ffd5957",
+  "en": "Shut up! I'm not being irresponsible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f376f40",
+  "sha256": "8bf32fe7501b9d675362b77da1076d39ccf149d60396c71aae71bb062f3c1f96",
+  "en": "When I lost the use of both arms… I got through it and came out stronger! Why can't Keiji do the same?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f377260",
+  "sha256": "79eef21d63f7eb4fd9d633b7463c817a43f503d47fb85b01a4777b014845deab",
+  "en": "Hyoma, you…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3772f0",
+  "sha256": "ef132c5ddcda75b2a4de689b457beed056f910466b1751ee3204df0f2af3640a",
+  "en": "Right, I've been there myself. Sometimes a man's gotta do what he's gotta do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f377520",
+  "sha256": "de316163277da949ad1e4eb625a9bd99551c016ce55e850cf3dbb8d687c23785",
+  "en": "What's being a man or a woman got to do with fighting?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f377600",
+  "sha256": "884172230d36a66ae6d9de2fed4d3284fb928601d2cc552e392670f9f72db773",
+  "en": "I know what you're getting at, believe me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3777e0",
+  "sha256": "362f22c24119ea10e12f8082f853ffa4501481676b410df0879354beb040b6b1",
+  "en": "But there's a limit to how reckless you can be!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f377940",
+  "sha256": "66c52dbbe50beeab6a68f366739ad76625504aba3b7f9f685ecf074b6f197e52",
+  "en": "I'm… going! I don't care who tries to stop me! I swear… I won't slow you down…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f377b80",
+  "sha256": "a063ec94ea3960749645b83129438e9eb0b1cfc924b45134e838efee1eec4808",
+  "en": "All right, you're in! But I don't want to hear any whining halfway through.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f377dc0",
+  "sha256": "2b6b0a258e398b1c540d129a57092567888a58d0ac68cdb96ca6d31eebf3e40b",
+  "en": "Who'd… whine…? Even if I did… you wouldn't listen anyway, would you, sir…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378000",
+  "sha256": "7138d367198594788cc547ba980914b1e55f7352e7103934693e5822aaa4374b",
+  "en": "He sure knows you, Shinobu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378100",
+  "sha256": "7459e66d85c1ee5e5d06d9bb541d31b405a340777dbfca13b3ced1570087e873",
+  "en": "Good grief… Looks like he's learned to be reckless from the best.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378280",
+  "sha256": "99ea087876b570d863ce01561b15f15b52bbbbcefabfb8ada8097853b23f4217",
+  "en": "Then hurry, hurry! The enemy won't wait for us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378490",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3784d0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378500",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378530",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378580",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3785b0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3785e0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378610",
+  "sha256": "b233479a383bf6019eebd08af02ffabffd4f674e0c05a16befa5ca21fa245cb8",
+  "en": "Elle",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378640",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378670",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3786a0",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f3786e0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378700",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378740",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378770",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f378790",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:07c85000",
+  "sha256": "b587780ef76bedf9e746eb770265b08ac1245cc77b8bfea43054b410b4eb2b62",
+  "en": "Bad timing! The unit on the other side's making a break for it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c85220",
+  "sha256": "78cf7e158799802a5008c9ff9b80dee6f197b72e8eebab964471f5a41a356b38",
+  "en": "No good… They got away! Mission failed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c85370",
+  "sha256": "a0b082637776598dcf54922dbe91463758a149241e757851ca2b31c659d8b54e",
+  "en": "Good work. Looks like you've engaged both sides. Now just take them out one by one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c85610",
+  "sha256": "727cbad26e6d99b67d3b4279b4b205e62a8886019261735062312f54c6733475",
+  "en": "Hey, what the hell did you guys do?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c85770",
+  "sha256": "991dc998526b5cff09eb2dd2add1be646b31aceb497a4437c715b7ffb9681d28",
+  "en": "Both units are making a run for it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c858c0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

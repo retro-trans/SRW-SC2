@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:00ab5990",
+  "sha256": "b09ca639b6b6d8af411bc25ce7f010abf755ff2529e96fa539a10bc05d2cc38f",
+  "en": "All right, Koji here! I've reached the transport!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab5b00",
+  "sha256": "4f6fa7ec784f1562a2efae63a66272672e702f02f85ba8d4b7f293d5db833040",
+  "en": "You should be able to get in through the loading bay. You know the layout?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab5d10",
+  "sha256": "8da6f01fe26aa613675debcbec69d34f8051349d5ebec9c8ebb219afc92903d2",
+  "en": "Yeah, I've got it memorized! Give me one minute!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab5e70",
+  "sha256": "2a786bc74edf9082ee4cdacdc828e987a7d4b6cd2fcabb164c638c330fe0c369",
+  "en": "One minute, huh? You got it! Keiji, we hold the line till Koji gets out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab6060",
+  "sha256": "4b12ccac21eb7a1e0b711e799e5bee9225dcb7e129918771abc32a1c9986a782",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab60c0",
+  "sha256": "8666ee8273a08188439c917ee59b3995b262d08b23e74e0a197eb545fdda35fe",
+  "en": "Grrr… Koji Kabuto! No matter! Destroy the transport with him in it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab6260",
+  "sha256": "42f73ddcf609d036b102fec550abecc66c59b1a16f0a23b7b557560b4d9ab14d",
+  "en": "That won't be enough to destroy Mazinger! Blow Koji Kabuto to bits along with the ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab6480",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab64b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab6520",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab6540",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ab6580",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:21fb3a10",
+  "sha256": "50a60800d36a49aa7fa832ed1a646496bd2ff049f0d954a9053d7ad1c922d47f",
+  "en": "D-Dad… Ken…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3ad0",
+  "sha256": "03518f02d34c3e5305841fb6b4415792b3e439d8a390cd39da030ed933e0f8db",
+  "en": "No… Please… Don't… leave me… alone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3c10",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3c60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3cb0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3ce0",
+  "sha256": "715652f5a5342428f5414ec485647e94c9d4676ebe0665f3a7f8e06935c6e3d3",
+  "en": "Goh… Anna…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3d60",
+  "sha256": "0c8ae464f3323de6a9cefbd2a2e99682feba99d28d905b099d09c156716b6d3b",
+  "en": "Lou…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3db0",
+  "sha256": "8d2cfca4c07b0ca2809de42f683e59b50e2dead405ecc78c061861977659127e",
+  "en": "Don't talk. Just rest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3e70",
+  "sha256": "803f1bebff680019b0954965e3c8fe29bfc1060ef3a084259b613298c3d4a5c5",
+  "en": "Where's… Ken?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3ee0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3f30",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb3f80",
+  "sha256": "9b915e9907275b01dffc570abe10bac481bbbeb1d658bd7e52783d9faa37f6a6",
+  "en": "I… I… Ugh… Uuugh… Hic…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb4090",
+  "sha256": "6544a3fdce02d7bde37e8625acf58d614ea07c89a940a892f406aff092985902",
+  "en": "I'm going to fight! I'll keep fighting… forever!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb41f0",
+  "sha256": "7d6fb215164deee55b5a57962f05027a11f81c816c026e788f664b91643cb9b4",
+  "en": "Lou?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb4240",
+  "sha256": "518080fdf39fdd1d893e6f6759c67ed41f9949f44fd116729155351bbedb4b98",
+  "en": "Ugh… I have to see… if what Ken said was true!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb43d0",
+  "sha256": "6144288c9652fd7c6d5bbd29876e7cc69db255e6522a4c9ff60ce54d974bb5b6",
+  "en": "I'll see it all through to the end! I'll find out if the way Ken lived was right! I will!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb45f0",
+  "sha256": "046959b8079f0906a739cc4d259a0201433de19ae4fa1305c26afeec652336e7",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb4650",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb4680",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fb46b0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

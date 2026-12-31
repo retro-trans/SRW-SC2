@@ -1,0 +1,289 @@
+[
+ {
+  "id": "03:20761360",
+  "sha256": "c37e5c121f4b3288245d675f27598c90010dbeb4ab4c260fca24f9830d8a1f7f",
+  "en": "Ayato did what? You're kidding, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761430",
+  "sha256": "239cf227c3ee94923554f3160f9e6c6cfafcf34eca124de9cd1f28c17dd02e99",
+  "en": "Our Ayato… defected to the MU?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761560",
+  "sha256": "a917ceaa7e7e6fa8f1590b30fbbdb8c1866b326a183744686ba728ad086b2652",
+  "en": "TERRA asked us to do this? I don't believe it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761740",
+  "sha256": "27f1570f005c82aa5182b9f3f983b9da58a8e13cb0543da9b28b30441dba6908",
+  "en": "But the RahXephon has in fact left Nirai Kanai and is heading northeast…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761900",
+  "sha256": "954bf7c2334712127fa593a8363d87c6389c7593f35b70b99843f4e0f17e254b",
+  "en": "In the direction of Tokyo Jupiter.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761a80",
+  "sha256": "3d149597d5fdc4c219ce3ab6996eabba59d0815de456c8e97eb8098f2b39b732",
+  "en": "There's gotta be a reason! I know there is!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761c00",
+  "sha256": "b2840d791fddf6d10680527d9efb9fd3c13cbfad07b4cf402c7b2bd7b51e8649",
+  "en": "What do you make of this data, Athrun?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761d10",
+  "sha256": "551bde76fae579692e25bef9baae6534ec8a6df5dc0e21c35c58718912e01035",
+  "en": "I haven't been here long, and I hardly know him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20761ec0",
+  "sha256": "f4b33277fd66e4f29ffe54a7aa67b2526beca46364a22a454a06f79234a6575e",
+  "en": "But looking at the data, his course and speed don't sit right with me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207620b0",
+  "sha256": "22e60939866576d9fee9fd5a4119a719b9a1cccdf185b921ddad2c6ae7c491cc",
+  "en": "You think so too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762170",
+  "sha256": "f238edd5ba7f81d19f55b805583dba1010dcfd81167aae28ed11ad95b16d3465",
+  "en": "He certainly isn't taking the shortest route to Tokyo. He's following the coastline…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762420",
+  "sha256": "946aaf44ff5680c05fd88f0a81d303b50682e5c0c6113691a1379741dd9833f1",
+  "en": "And he's flying well below the RahXephon's top speed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762650",
+  "sha256": "33f172ed352fa318cbc850388b5498a140dbc6b08fc7f4abf1c15f64e15b7050",
+  "en": "If Ayato really had gone over to the MU, he'd make a beeline for Tokyo Jupiter at full speed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762960",
+  "sha256": "de3421c9183628d43ab0c379c397bcedbfb77f257281eaffcdb1f21adde693f9",
+  "en": "Wouldn't he? He has to know they'll send someone after him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762b80",
+  "sha256": "34a4db2a146eacc061e41048aa26379621a3e50a2ebca64c49921a757c5de585",
+  "en": "You think Kamina himself is having second thoughts?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762c70",
+  "sha256": "0bf9d336dfbdf321002ebd3bbf5c052d7afad534da53e86f40e0883a50369c7b",
+  "en": "Yeah. It's only a guess, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762d50",
+  "sha256": "c5bf9ea63ea86c65b0f3cdfb9b149590f4197bcb3381ed73cb84f33815a1d959",
+  "en": "Whatever's going on, none of us believes Ayato would betray us. Right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20762f40",
+  "sha256": "445c01a1854083363c65310a5f1c0dd86c471cd2b50fd5f38c68f8bd6e21131c",
+  "en": "Yeah. I don't know what happened, but he fought right by our side. That much I know!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207631c0",
+  "sha256": "e5ed7668e5bfa45efac834901c545cb0d754d07ee7f4ec928b7932523b33b296",
+  "en": "Let's go! There's no time! We might still be able to stop Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207633b0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207633e0",
+  "sha256": "aeedde46616de2746f0e6b5616543a374faca02fac27739659050ea641c5a1e6",
+  "en": "A transmission? TERRA again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207634e0",
+  "sha256": "ea0d26ef5e3f2ad8aa1487192ad60750dfecc1d4e30ad852e8d135c38c25ac2a",
+  "en": "No, it's the Preventers searching for the Ascalon! Something's happening out in the Pacific.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207637a0",
+  "sha256": "3d0208ad0b4491bb4192277b01eefaca00bf49870f359bb87b8d2799d3cc2349",
+  "en": "Something? Did they find Yukimura?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207638e0",
+  "sha256": "5ab92cdeede11e0e283c5a41db8426800d767808825bb4cda207ea19db060fa0",
+  "en": "No… They say the tower's surfaced again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20763ac0",
+  "sha256": "6e4a9b857789733bcd2a0bf9fffcdf0223390f09b63a0e5238236a9133b3234e",
+  "en": "Tower?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20763b00",
+  "sha256": "5ba2c9d5a772a2dbaa2a2e77951cd696685c900cfc05e60400bb929fd96b90da",
+  "en": "You mean that thing that sank to the bottom of the ocean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20763c20",
+  "sha256": "14f19290b7f071def6cd99c51e1b8c74def5baadef5afe335176a45bf8ed576d",
+  "en": "Yes, and that's not all! The Campbells' flying fortress is closing in on the site!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20763f40",
+  "sha256": "567627a082c872ebdb04fad87da36de9c8bf36da3818cb0967d89a7c024fd586",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764010",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764040",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764070",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207640c0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764130",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764160",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764190",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207641e0",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764210",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764250",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20764280",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207642b0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207642e0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

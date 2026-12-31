@@ -1,0 +1,296 @@
+[
+ {
+  "id": "03:2b087df0",
+  "sha256": "915f8f3a7a37cec3016ca74bb57549a87a2957d85bb8c9444240a61b473ef864",
+  "en": "Pops! We're back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b087ec0",
+  "sha256": "40c5e37888f931a2fd201a88a90bece648d0f63335751cfe7293cc788ed3e2f9",
+  "en": "About time! How'd the rescue work go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b0880b0",
+  "sha256": "5786626f3fdebdcffe199441e4b8da0dcafa8f902dc1fa7044290954e853226f",
+  "en": "Like clockwork! We had big Goh and his crew helping out, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b088320",
+  "sha256": "531ee4fc70b8f02910197e5d50cded17052103e5c33513d4b4fc8145d3370934",
+  "en": "It was a big quake, but everyone followed the evacuation orders during the foreshocks. Hardly any casualties.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b088670",
+  "sha256": "731f0f72c47c9fe98eae9ac31743d43123e8559f531d8796af9d4d3447888390",
+  "en": "The town was in ruins… But the people starting to rebuild still had so much life in their faces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b088980",
+  "sha256": "ef0da1c4b840f1b8341e468e21384a92b235ebe81d03d442bddf6f033efd8635",
+  "en": "Best thing is everybody's safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b088aa0",
+  "sha256": "617587db97f3980b84c0d088bf19d35865978d0ea0505126bb8b63780e26cc19",
+  "en": "We delivered supplies, cleared the rubble and left the rest to the Unified Forces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b088d20",
+  "sha256": "190279b6cdce11ed4f0e707d6105c6e06549ce7a0eedce91940da38823978a6e",
+  "en": "Good, good. Well done, all of you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b088e30",
+  "sha256": "9bc11f216e073c6283d23b71e53d3893fef3fb9f65dac8b51bf04ba6dcd00962",
+  "en": "I've got some good news too. Want to hear it? Of course you do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089040",
+  "sha256": "4b1483631e49ec9ba55ed5be1effbbcf5546c2a5eb8d2875b5e9eb0eec13f92f",
+  "en": "You're gonna tell us anyway. What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b0891b0",
+  "sha256": "338a8aa216b108adce17318dca39927ee244c5f6176ac7cee2309375adc711eb",
+  "en": "Well, we've made contact with Planet Campbell.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089350",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089390",
+  "sha256": "850c01e911b8854862effbe337e6614f915e581f4882ffdee3beda8674ca9bfd",
+  "en": "Campbell?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089430",
+  "sha256": "efb20c5be4df2ff96978d14e87c7a62db205d18f002194459b1b848be8d249dd",
+  "en": "What made you try calling them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089500",
+  "sha256": "b0d4b71ce7347846ebd9f5e8886f448e04ef8b5856c1846fc3c08546e68b5a1c",
+  "en": "We used a transmitter on a Zentradi ship that joined us and the coordinates we recovered from Janera's wrecked fortress.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089860",
+  "sha256": "005f4c27a4ab4f6994117731491283df4b394b3a43c3d43a8fe3b61edee2b2d1",
+  "en": "Turns out that while Empress Janera was away, the pacifists on Campbell pulled off a bloodless revolution!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089b50",
+  "sha256": "d59332c133c4a535c576d963b569a72baa062fada0b8a358d71db9b7f95da9af",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089ba0",
+  "sha256": "3e46ef0b9b2792f59cffcdb58b8ca93f54706fc8c4ff5e6c7598064944290665",
+  "en": "Told you it was good news!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089ca0",
+  "sha256": "af8e36b2e58229b814315afac5e4d95f41d5e53ab5558a0b81de23c4016a21fd",
+  "en": "Campbell and Earth are all set to sign a peace treaty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089ea0",
+  "sha256": "20b6cd561cf39a1cca7d8f10e65b65df32bc9c24b3798f02551a40725716089f",
+  "en": "And on top of that, the Megaroad-01…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b089fd0",
+  "sha256": "d51b737367e75e90ef7f7e2699114fc1e6222ec87ef8a8b9dd7d57b00d8930b0",
+  "en": "Megaroad? You mean that one?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08a0d0",
+  "sha256": "046002b95556036b1323e0a9b1c6c36332d9a17838768f5c6a2ad8f582b7d259",
+  "en": "The one the Ichijos are going aboard, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08a1d0",
+  "sha256": "e22a4c3335a1c0da962d2f3d09e899ecf94e891c30f82d3b5e8cf81e67772f8f",
+  "en": "Yes, the second Macross-class ship, still under construction. Humanity's first interstellar vessel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08a3a0",
+  "sha256": "42a331a91e22f210fb366364f072f95d7c4dc0d6ed47a864c5f44f2d8ea55058",
+  "en": "And it's looking very likely she'll be bound for Campbell on her maiden voyage.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08a550",
+  "sha256": "1bba24921f21d674b8cefa172485c1d60c6f5afd716960b43c14b9a3c62bc42e",
+  "en": "Wow! Now that's good news!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08a650",
+  "sha256": "f1af4d8cde061e00556c849f62f6e30f041baa8113e38557f500884221bc1cb3",
+  "en": "I need to discuss this with Hazuki. I was thinking I'd tag along with you to South Ataria Island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08a950",
+  "sha256": "b22a93f91555660e0bc1d486a5788d9cb3b236246e62e914b9d9e64f0dcb3a0b",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08a990",
+  "sha256": "f07e1b479398c81982ad40491fa5f22f6f491ee1ecf2d1534d817411ab63fdd4",
+  "en": "Aaaaaah! Goh! Look what time it is!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08ab10",
+  "sha256": "64664d95f2b30385ef792b8d6b9c0d22f6e2e130f757735e76cc3fa231969a77",
+  "en": "Whoa! Do we have time to get to the base and back?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08ac70",
+  "sha256": "857a18085ecbc9df4a18871334b5576eaf948541145439d5218b39c190544785",
+  "en": "Why don't we just go straight there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08ad60",
+  "sha256": "823aeb6efc75e683908e4711cbd383dab0b8e9ae20aeb1edbb460515456c28ab",
+  "en": "We're getting a flying boat ready for the doctor anyway. You can leave Dannar and Okusaer in the hangar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b050",
+  "sha256": "1eeda5fc678577eb75e459967596cfb9270fdb74558b95ab1c30a4ea5d287fec",
+  "en": "Sounds good to me! Go on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b160",
+  "sha256": "0be99871d447e7f48d51b6060dc9e4577a9e920c80b695a4a5a82f5fdbadc6c1",
+  "en": "What do you think, Goh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b210",
+  "sha256": "d1354a0026d228a6ef14d44a02a252792a5ed7ab982b7d2607de5102a34b8561",
+  "en": "Well… Let's take them up on it. I'll let Shizuru and the others know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b490",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b4c0",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b520",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b550",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b580",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b5b0",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b5f0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b08b620",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ }
+]

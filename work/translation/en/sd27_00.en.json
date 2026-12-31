@@ -1,0 +1,310 @@
+[
+ {
+  "id": "03:1b9731e0",
+  "sha256": "cd5a65b1abd451114335d1ed5e51c7ac179f31e88a86872ab329eccd2cdda09b",
+  "en": "An abandoned closed-type colony… You sure this is the one that moved?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b973410",
+  "sha256": "6e4a950cc6c9b6282c012952e8f6c1641b78b1404c5c2e4df31f6fa54fca6537",
+  "en": "Yes. Looks like a piece of wreckage. Nothing unusual in this sector.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b973600",
+  "sha256": "db43ed63f73e9bf0e2e6aa4f2da7c2f6a470805ea2588f9865037535f145521c",
+  "en": "But its orbit is shifting, little by little. With the Logos situation, our orders are to investigate thoroughly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b9738c0",
+  "sha256": "0905f6c64bb0e5b64dee9b653772c624f9b7eaecede56e198642e7916a8f5fb0",
+  "en": "Logos, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b973940",
+  "sha256": "705c766e4566a2456aad95a2f545ce50b775452a7ecf1bb6fe41b93534e4edeb",
+  "en": "Sure, the Blue Cosmos crowd's still leading the fight against the PLANTs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b973bf0",
+  "sha256": "fff6d767cb96ca807b073e1e24ded3174ec91804687b1ab37bfcd79acb8a1b8b",
+  "en": "But we rounded up all the Logos members who fled to Federation bases, right? Do we still need to be this careful?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b973f10",
+  "sha256": "374d702803e2ed011376900efcbea97a768f0a7c45868fe9b34ec99ec33bae85",
+  "en": "Hmph. Is that head of yours just for decoration?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b973fe0",
+  "sha256": "8646cb88397de59c2768b91f90bf57b5d282dffe12545cc35658e665e7de0523",
+  "en": "Yes, we've captured all the members on Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974150",
+  "sha256": "71246fa003b78fff7f9088a37b80daf5aafb2f30219321d88975e8ef5c6cca4f",
+  "en": "Arrangements have even been made to hand over Melanie Hue Carbine of Anaheim Electronics.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974430",
+  "sha256": "a79a11dbce79ebac70fe5772cd5a90a3e1325315db9529559f4029d0743b3c34",
+  "en": "But one key figure is still unaccounted for. The most dangerous man of all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974650",
+  "sha256": "1d01bf18dee4027352dd1effc6d7a0b7ebc97f902d17c4de123dbeb3d4521d65",
+  "en": "That Lord Djibril guy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974760",
+  "sha256": "ccf13702ff3af498ac19f7bc0fc6c8797bba68a456c6ed0d99a1a6b433fd1137",
+  "en": "Come on, he's one man. Shouldn't we be worrying more about what to do with that alien ship that just turned up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974a70",
+  "sha256": "b9416e9f12aaeb412bec8d832466d2f074836f3308e179824c132405a77b00a0",
+  "en": "Do you think the brass hasn't thought of that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974b90",
+  "sha256": "6c234cb1bc5438b4f8355f993389eccb6ca9b9efbe1c61c6c9d371f258418ddb",
+  "en": "Anyway, let's finish up here and get straight back to…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974d80",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974db0",
+  "sha256": "85876162cf50c8f26de6418ff4cf9637c1a8172b4782ce3249d9cbf70d29cc2f",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974e10",
+  "sha256": "ce5b9dceba2dcd2b488169e962a8d24c3699fa97acbfd413d3e78f428720739f",
+  "en": "Fold-out confirmed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974ee0",
+  "sha256": "2208c8c026afa0696672255d27eab7e4a98de83c5dc595aa19f4ad43f9b30770",
+  "en": "It worked? Where are we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b974fa0",
+  "sha256": "b5d63be240639405f2e9e77e62d55f908bd86834bb0e644615e12eaa465a4402",
+  "en": "Well… A little off target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b9750f0",
+  "sha256": "72fbe53c641582715f8964a4d85f5a9c66d4256fdeaa9605ac92bd266c5050f9",
+  "en": "We're in a debris field, halfway between the moon and Lagrange point L5.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b9752e0",
+  "sha256": "06bd8255b5b4da885f91fd7cd8b7198015daaa09ce8ca8f49902189bdce6de1a",
+  "en": "A debris field?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975350",
+  "sha256": "f165e00e1787c12e65c2429fa5dd4d8febb280cf9e7ec0ce9f14d6ad33595a1f",
+  "en": "Did Earth's gravity throw off our fold coordinates?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975500",
+  "sha256": "d25045f46cc7aaadb1c3059a10650b2ecfb02c5812cb4a8ac97c6bec9cc3e2ca",
+  "en": "Well, we could hardly ask for a better hiding place…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975690",
+  "sha256": "4c6c88f198a850861422744388598a6696cf0b297d0d880a32d51b86ac279479",
+  "en": "C-Captain! We've got trouble!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975740",
+  "sha256": "ec506a9fa050d8c64282a14d51fb3a7d01f64f362c804097574906373c291632",
+  "en": "What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975790",
+  "sha256": "b8948073cbcacececadc2fa3a7b20f214329dbe1bf37be82a38a0634ad75db18",
+  "en": "The fold engines… They're gone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b9758b0",
+  "sha256": "7cfe084096d86818588404cd15ab03551b0b0353214504c832b253de4b746a76",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975910",
+  "sha256": "f791002a0eee9faacd74294292f7708bf345704196270145561c6c9b9007c29e",
+  "en": "G-Gone? What do you mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975a20",
+  "sha256": "9ee6e3e310e6457ddbcd335cf8907ff89f54697980cb7e6584e98be3cb7dd4c7",
+  "en": "It looks like the fold engines went flying off into deep space all by themselves…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975c40",
+  "sha256": "0b240f18f75da46978200d25247d571a0ab8c6d1dc51a4597046a3dc2d08bba7",
+  "en": "Damn… I suppose the dice didn't roll entirely in our favor…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b975e30",
+  "sha256": "d324bd395422faeb30eed4821d3fe6639ace42694908429cfbed8db04d6c11aa",
+  "en": "Is that… the SDF-1? And the AEUG's Argama?! Where'd they come from?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976070",
+  "sha256": "8150cf475965c238a23ff645343d3668d215e90b95769106cf3588f2a78310c3",
+  "en": "Our best hope against the aliens… Speak of the devil.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976260",
+  "sha256": "1370315c7585bd4e8a80baa035c764ef2d57bcb86e62d841717f0819b05df6fd",
+  "en": "But why's it with the Argama? Didn't the Federation take the SDF-1?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976510",
+  "sha256": "b378134b2fcf75059afc36802473b05e32bda21334db0f3daaf12dd06f69688f",
+  "en": "I heard A3… No, A-Force took it back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b9766a0",
+  "sha256": "12d89ee9447577123e9a7a3668291999f8130ff6782f47bb5d1bcdecf58e2b8d",
+  "en": "I see. Hey, Yzak. We'd better report this to HQ…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b9768c0",
+  "sha256": "20f820a111afc0596d8ce1d3ea6b6894054e03cc184fa6c1d192ca7cbd71025f",
+  "en": "Wait! Quiet!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976970",
+  "sha256": "22756fc7a6fbd85178a914a094bf110ae193a3d94ad549dd5d11add2c34e33c5",
+  "en": "H-Hey, Yzak! Those readings…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976a90",
+  "sha256": "6a64d3d70305d36ca062716dd723dd62bea19d527506bf2e743fd5cc7a582910",
+  "en": "Looks like they've finally made their move too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976c20",
+  "sha256": "0c68657e5ccd1a660463122d445d452d05d2fccabf61d4fa24f411048a86aff3",
+  "en": "Dearka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976c80",
+  "sha256": "beaaf8b336b6c77572de82c922e516a7a05be804237bc2075bab6dffc857c365",
+  "en": "Yzak",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976cd0",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976d00",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976d60",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b976dd0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

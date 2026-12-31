@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:00504d70",
+  "sha256": "ff95a19edb0b57d956875fc29c246d8aba066a1965f08d21ca0f584460b53f5f",
+  "en": "Choose a tutorial.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00504ec0",
+  "sha256": "a1e0dc4805bb69ceb55641237ca9c918cf9529aa5c4865bc86418e08d5a116b8",
+  "en": "Basic Orders",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00504f40",
+  "sha256": "239160ce9c9f1e616b08e3e4c603cd1b202de206b49d0bfed9fc6547e9ee0377",
+  "en": "Advanced Tactics",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00504f90",
+  "sha256": "a525eb13ed9ad8a36d3e00732c90c3ffee27bf570b0bf887344bd3622c463a07",
+  "en": "Flight and Specials",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00505020",
+  "sha256": "0696feea4a834155940a4b74fa4347c4ff6e72de94edf5fa26d11c2daca3e7b7",
+  "en": "Pursuit and Tactics",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005050c0",
+  "sha256": "b6eeb89e65b5c29249ee0bbe282a75f4c09255d3a1f1509201ece2f3bef90065",
+  "en": "High-Speed Flight",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00505140",
+  "sha256": "2ba42fff25ef95fa9ea93d4a694248157c5c96f203d0ffbf2e6e090d92ad0cce",
+  "en": "Back to Title",
+  "name": true,
+  "status": "reviewed"
+ }
+]

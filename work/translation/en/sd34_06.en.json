@@ -1,0 +1,184 @@
+[
+ {
+  "id": "03:218b9580",
+  "sha256": "17873c94c5e85d20f77f6776539765c93c5e0cf365c32e64cb6851d242ad81ca",
+  "en": "Hey, Ayato! Seen big Goh around?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218b96b0",
+  "sha256": "ab3e1937ae10bfd46d2475821b9d3979b213fea229bf68ada70cff360255e732",
+  "en": "I'm looking for him too. He seemed really down. I'm a little worried…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218b98f0",
+  "sha256": "f784843e3d8bf78c6dca0e1bfa3d94b68262cb01dcae4e0a5524cf40237b414b",
+  "en": "For such a big bruiser, the old guy sure takes things hard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218b9b40",
+  "sha256": "4fe1c3dd58813b25eebbae864576980727529751c13e56bff40dc5c616f88ade",
+  "en": "I think I know a little of how he feels, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218b9c80",
+  "sha256": "28155169819668588fb232d66034d3c2f05fd692fd94e06774f994a7ebf25f78",
+  "en": "What it feels like to lose sight of your reason for living… How much it hurts, how hard it is to bear…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218b9f30",
+  "sha256": "8b711320a49e08303afd6abb4305268931fa722f789ccc9f670cf6a4a7ff27b5",
+  "en": "Oh… Yeah, I guess you do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218b9ff0",
+  "sha256": "28d68f5df804492af0507b67082d7de08b6b7bc870e132a44332ee1c0d50589f",
+  "en": "By the way, Ayato, I hear you're infected too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218ba150",
+  "sha256": "17628604f9517ca4681895ae415559d1592c58d509b7fc50efb24c8da49bd43c",
+  "en": "Yeah. They said my levels are about the same as everyone else's.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218ba2a0",
+  "sha256": "708c537478da426a53ae1d5e4b043313f24e85256450fa48713bfb439fa2bacf",
+  "en": "Proof that Mulians are just like us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218ba400",
+  "sha256": "0a6e1755bd4039312c73c48e3e885fbd7224c2875046393e0ff57a9091704942",
+  "en": "And unlike people, viruses don't discriminate.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218ba620",
+  "sha256": "fad823ad60007eb4b186ebe1301de66ca7f1bd4cc06188bb8d9c85478a3e3304",
+  "en": "Oh, Anna! Where's Goh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218ba710",
+  "sha256": "4dd984d82f1745af527cb54c11d9a101c22086d20ad2f9bc64f1795f4cf4df7f",
+  "en": "I don't know! He's been clammed up since that meeting. He won't even talk to me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218ba950",
+  "sha256": "5fc0867978bd73579c5a7fed00cd5b86c5bf37fedd8ca61cbc907030bf31eabe",
+  "en": "Just kept staring at the floor, wouldn't even look me in the eye, then wandered off somewhere! Oh, for crying out loud!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218babb0",
+  "sha256": "f4d77084d7fded539123e4e6cd2f815730e14a546149b527ece4cdb3d02035ba",
+  "en": "Goh, you idiot! You idiot! You big, stupid idiot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bad10",
+  "sha256": "1cb9270ab6fc1f731cde7ac7746749c83409de7c3b0f91d7f81e45ac174e988b",
+  "en": "Where's the cool Goh I know?! You dummy! You spineless, wishy-washy wimp! You're no Goh Saruwatari!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb020",
+  "sha256": "d8dda4dc9e3a9603b88b66aa035c7e093cbc4b47783fc0bc6fefffdd61d68bbe",
+  "en": "You're a NO-GOH Saruwatari!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb0f0",
+  "sha256": "33d1551aa5da3e45c6e645a0dc8c12018e01dcb92fa584ea53c8053227dc36eb",
+  "en": "Um… Isn't that taking it a little far?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb240",
+  "sha256": "9ef940999e07134c3569779eab4de7b9a3e4caaa7e725e040bf2031f616da0e8",
+  "en": "Ah, I feel better now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb300",
+  "sha256": "3d988ada7ff4ca660333d773df98b44b33a882a1d35a88d126c2f7237e45be44",
+  "en": "Goh… I'll give it my all. I'll fight hard enough for both of us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb4e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb550",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb580",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb5b0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb5e0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb610",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:218bb650",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

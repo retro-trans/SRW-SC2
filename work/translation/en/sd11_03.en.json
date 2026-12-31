@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:0fe9f810",
+  "sha256": "b00cca3e3652c061a96f31925a8131fe18d41bfc9159e2377fbfb20b3eb5fe57",
+  "en": "Complete bed rest. Is that clear?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe9f920",
+  "sha256": "2dfd98e5c53a4bc514cbbe838c920cb38407f27eccbd353fc5d7a0935f295e95",
+  "en": "Yes, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe9f9a0",
+  "sha256": "00269ac464e885f70e2ece810d270c4fe062c206c56b2acb70633a5c1953c6f7",
+  "en": "No buts, no protests, no going on strike! You push yourself much too hard, Lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe9fbb0",
+  "sha256": "d627ab9ff94f4ffc2d5e1d59fc30fd2133c3c2c43f1018550ef23f04f5707f72",
+  "en": "All I ever hear is how you're fine, you can fly, you can fight… Are you that eager to cut your life short?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe9fe60",
+  "sha256": "673ee8522e690b8c6155b59b1a1950858444986c8cb8dff861fb97e1dd21d221",
+  "en": "Dedication to duty is important, and so is caring for your machine, but you need to take better care of yourself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea0140",
+  "sha256": "ca8dd989155d47ce6a2f662997be6ead8d743707b4acdb29db2b2748d71b1460",
+  "en": "Remember what I told you? Looking after your health is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea02a0",
+  "sha256": "536b18870c79eb4b7bc1cc6b13887da6bec7be806d0d1f4b9798b112fea5c3c3",
+  "en": "…a pilot's duty. Right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea03a0",
+  "sha256": "ac40d25a6e22ee41cb0c8b5fa60b1b3f0d08eca8b826e89339a90056938f9a08",
+  "en": "Then next time, put it into practice!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea04e0",
+  "sha256": "420684da593fa5fa15f924aafd908bab855f018030fb7f0bac95845ac6791233",
+  "en": "Hey, Keiji. Under her thumb already? And you, little lady, you've got the older wife routine down pat!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea0780",
+  "sha256": "4a775d08353bebf4ec4828cde1949ec77c6de8ad511a07b77b7ef1134e180fbd",
+  "en": "Wh-What?! Don't get the wrong idea! I'm simply reminding the lieutenant of his duties as a pilot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea0a20",
+  "sha256": "a96946dedfa9e02adaf66c25d911a2d898bd56719abadf7142ed250ad01abacf",
+  "en": "Besides, we're the same age! It's rude to get a lady's age wrong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea0c30",
+  "sha256": "abbdf33a20c3dd73626532dc60c32a8c856623ffe2d57df33f5ce57dc805b5c4",
+  "en": "Huh? The same age? But you've been with Tactical Command so long… I was sure you were older…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea0ec0",
+  "sha256": "9f469adf205d2a65655ba158ca95022e7dddd5a9450d9c944caf7e0b7b007932",
+  "en": "Oh, right. Command snapped you up before you even graduated from the academy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea1100",
+  "sha256": "86d1bbb5bc3079b86500da911d52e2959363380c11e08d3dea7cc051bde8d453",
+  "en": "That's beside the point! Under my thumb, indeed! I was only…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea12a0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea12d0",
+  "sha256": "30cb6984b8f23d78d165b04fc009c768466e6d051bbefbcce5480fa2b9e2436d",
+  "en": "Hey, what's going on now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea13d0",
+  "sha256": "07e59fd4a8dad717fda7880b25e6ae21f5ca140eef7c25de094460110172a026",
+  "en": "Don't tell me… Are we under attack…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea14c0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea1530",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fea1570",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

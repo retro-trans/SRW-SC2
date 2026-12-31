@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:13abd6b0",
+  "sha256": "514553f88c51c9a14a5d8a8ae9d46346f48b4e35f2359e1112064d23b76b0f59",
+  "en": "All right! So Show's somewhere in that airspace?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abd840",
+  "sha256": "3163497f2dd20d00809c22f1d7becb4468ce47632783b383b7dadcfb208adf1a",
+  "en": "Yes, most likely…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abd8f0",
+  "sha256": "a8fed5d4f63a2a51f866a714911ed9c59af109a328532f04e16e0c6bda72634a",
+  "en": "But we're picking up countless other Aura Battlers in the area too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abdaf0",
+  "sha256": "034d100831a60748eddb68bc5790a274a538486673abd380f5df0e1071f02669",
+  "en": "Let's hope they're friendly forces from Na or Rau. If they belong to Drake or Bishott…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abde20",
+  "sha256": "35f1188dae8a7a142b639b358fc36a265a6c6fa37e55d62538f9c26bef905244",
+  "en": "We'd better be ready for a fight, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abdf30",
+  "sha256": "05e0f1076f57b3ec911d08a7711831a65d01d2d8f2e218314a4d4a06da672d4d",
+  "en": "I'll go. Show did a lot for me back there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abe130",
+  "sha256": "3cf14f8cd6814a85b159474cc64de3c27e538482e9a5cf6a9ce64a4616bb3982",
+  "en": "We've also had a call for help from civilians in a nearby city.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abe300",
+  "sha256": "84257483eae7338b48b5f515dfaec6e1a41daff28c7f158a2b034cc2585bb3da",
+  "en": "It seems they've been caught in the crossfire between Aura Battlers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abe4f0",
+  "sha256": "4d35cfa38db0176d6fc10dfb080aa956ba17b7f8e04f634687b293eb96cb157d",
+  "en": "We'll need a separate team to protect the civilians while the others search for Dunbine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abe730",
+  "sha256": "19bf052100c995932607513bbf43c95e9d83b7ff88d8428cd72727fb08d07a02",
+  "en": "Right. We'll take care of the city, then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abe870",
+  "sha256": "a8d4e78af6f0c13f3abddc9b7c07344c9761ad5759a6b9cc59013e8853bff74a",
+  "en": "Hey… Speaking of which, where's Anna?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abe960",
+  "sha256": "886e2551fc41d7a99b66b5c6f29e7a67a6c2a11ea56e324c7199646253826b9a",
+  "en": "Shizuru and Koji found a note. Looks like she left the ship while we were taking on supplies this morning.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abec70",
+  "sha256": "5aff2486cc85fa1812ab48d7f24435ee45be885f08ed293a7b404cb16189060f",
+  "en": "She left? What for…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abed40",
+  "sha256": "eff954435dc0fa73a121848c2a760637c764b55dc9cafc8b12006083dfe1654f",
+  "en": "Forget about her! She decided to walk out on her duties!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abef20",
+  "sha256": "da1ac5737d6bb4d74c0c405725ac4e451ebbe3461cd4d0ee1091acf30faf6905",
+  "en": "Right now our first duty is to help the people who need us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abf0d0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abf100",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abf170",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abf1a0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abf1e0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abf210",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13abf240",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

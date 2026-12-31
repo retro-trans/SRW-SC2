@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:04a316a0",
+  "sha256": "01736bd8667113ffe748212ad174ad5950a36c6ac0ffb56090c9051b809871bc",
+  "en": "Curse you, A-Force! Then behold my true power!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a318b0",
+  "sha256": "4cb3422ba38e1b61949ae23e487d30867c494479f83df7e1a3915b1d7df15b5b",
+  "en": "Heh heh heh… Ha ha ha ha! Ahahahahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31a40",
+  "sha256": "1b8c7c3953287606d2d5983840ddb96838b3940be8aec7d03b0166fed34a580e",
+  "en": "Pitiful souls who slumber in my universe!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31b60",
+  "sha256": "0500591af09cb045e9d25a88a847e75e527d78a33f194075ee8d3557ce9d58b6",
+  "en": "Answer these foolish humans with your wrath!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31cb0",
+  "sha256": "7a3895b2ca4bae7ae485e6c1f19a9a471c6d68fd6dd0719f93df15cc0ed4c58d",
+  "en": "Shinobu! Enemy behind us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31d60",
+  "sha256": "51fad8e4bb89b43ead525590b3eb05dc683d31fea5d93e7e6889e3a0af22bb5f",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31db0",
+  "sha256": "966b6dab4d6b87eaba3e52a00ca104e8f657fc648cdce7ff8b7674d34b81ff0e",
+  "en": "That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31e10",
+  "sha256": "86183c011c8c49860d5689c60e38e807af4c51f1eb85b51a763662be6bc6049c",
+  "en": "D-Dancouga?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31ea0",
+  "sha256": "1035d17b462cb5475e516007d35ac1eebe0b971ba9b480d8206e8d477062347b",
+  "en": "Damn it! Who the hell's this impostor?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a31fe0",
+  "sha256": "81f96c3abf8322d31b24150b8730414a6d0c3190e387f27077b91e635c05f1b4",
+  "en": "Shinobu! Lose your head and you'll play right into their hands!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a320e0",
+  "sha256": "c74cc0274c045bd983120227409aea2a222fc8640e2f0a20db6904b0503b75af",
+  "en": "It's only a shadow! I think whatever's controlling it is behind it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a32340",
+  "sha256": "afc6c0e15c25d42dc092a7b0ab94c3554e29c33d27e49e560c666cc62bedc7e0",
+  "en": "Then that's what we hit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a32430",
+  "sha256": "955011bb796502735e814e3b03de2051c974c8eced38a8963a22cd81562758c6",
+  "en": "It vanished…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a32490",
+  "sha256": "4ececae797f52448db140d67f118625fd5ba949db6effd674831c60218bba580",
+  "en": "What the hell was that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a325c0",
+  "sha256": "1ce1714791e0b99f993cfd773740c92e48dd09c7d40a0424fd3149310818b52f",
+  "en": "Sayuri",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a32600",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a32620",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a32640",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04a32670",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

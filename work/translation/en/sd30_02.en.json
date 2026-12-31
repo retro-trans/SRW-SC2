@@ -1,0 +1,408 @@
+[
+ {
+  "id": "03:1e95d500",
+  "sha256": "5398659bf11a5e4688132e8fdad2cfc57c4224c8291baaa880cad22aa948cc3d",
+  "en": "Status?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95d550",
+  "sha256": "5b31b552146bd1953dc81cb4a23439e57f74702ac6daf0b3497a8c502803825a",
+  "en": "The life signs inside are definitely growing stronger, but no other significant change yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95d7e0",
+  "sha256": "2e4a5cc171da2a200a7420ca6f5c94536e6f74dcc71b8e7f54791f9f01ec5d47",
+  "en": "Good. Keep going. Hurry up with the activation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95d8e0",
+  "sha256": "a3aef214d22a611e9ee51f3a899ef3b201edfbc176bd008f014bc10bbf22fd1a",
+  "en": "Judging by the report on the Mayan Island incident, this thing packs considerable power.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95dae0",
+  "sha256": "463d46ea1e0719d1f1c1cfd6ff0385486eab82b928e08e4ff6431d4530b26256",
+  "en": "Probably enough to rival the Macross's main gun.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95dc90",
+  "sha256": "2705a9ae54c2363dbf0ffb6e8e0ad26ef280e4647527fc9fa049a7d060f046be",
+  "en": "If Yukimura's to be believed, that gun is out of commission. They have no way to counter us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95df90",
+  "sha256": "f2de1fdf33173bad32b69073ac095512963ec83e2cb60a0cb39d580bdc36064c",
+  "en": "But activating it without a test is dangerous! If we lose control…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95e220",
+  "sha256": "2418c875a084f7431dea34cb1a3e73bd8ec8d4958e143aeffbdbbb490c95d6ce",
+  "en": "We'll deal with that if it happens. If it runs wild like it did two years ago, we'll simply leave it be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95e460",
+  "sha256": "76abd97be1518a7153bf34711cf7132b5d190b8030c6fb94bdeae0946279a67e",
+  "en": "What…? B-But then…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95e550",
+  "sha256": "7defcb670f072f1cb7ffa5c0321abe8e156cd494c30f96a5d5d8feab407bcb77",
+  "en": "That's quite all right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95e5e0",
+  "sha256": "f70a57e49fecb1a0225df73e155ae1dfdfabee5412f1744008ecf654159ee967",
+  "en": "If that happens, A-Force will have to commit every unit it has to stopping it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95e830",
+  "sha256": "21b793834f46eaf7c53ad40086474182f24d8256d053d96b52ffd2366f9f7412",
+  "en": "A small price to pay if it gives us an opening to destroy them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95e990",
+  "sha256": "e82be3768bf3b4b6ed223102c801885d85c8c557a64acbb1b050ad7bf5721a28",
+  "en": "Hmm?! They're here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95ea30",
+  "sha256": "2598c38b373397a1bb31864e073b8305cc84cd1013da88390bccbd1c242f10d8",
+  "en": "Well, damn… I'd never forget that face. That's the real thing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95ebf0",
+  "sha256": "08335bbfdf9a1fdbf64542fcbaa762bd9b5420dd0aa33510f3f59003108974f9",
+  "en": "Sara!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95ec40",
+  "sha256": "ec8feafec03af7240615127280e1863cb455c2dadc6e3c258cf7e4f109aa9685",
+  "en": "Haman!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95ecb0",
+  "sha256": "69929ce679b4af6cef2c0f4abd366d491e313fd5a14752ab433e41dadb147199",
+  "en": "What's this? A change of heart, Char?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95edf0",
+  "sha256": "399e5ae09ccddd70b61fb7fed78123aa7c025a3890beb29a5893a0d0e9ad7b32",
+  "en": "Have you decided to join us on the road to human unity?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95ef80",
+  "sha256": "b151d33be18c52ed1fe1b2fb76fd951b239d8e66359d10a26dc24d16f642bb62",
+  "en": "You're right about one thing. Humanity must unite.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95f130",
+  "sha256": "7ac68cfe50e0344e23f3c882e6dad06e98d74080af279941e7f8741c217f3a25",
+  "en": "But Axis won't lead us there. Nor will the ghosts of Zeon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95f340",
+  "sha256": "d20ae57404fdfa50335b9c18dc77a4df888b170be0bf0bbdb594e1d1dc296532",
+  "en": "And you think you can accomplish it on your own?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95f490",
+  "sha256": "952f029a4e9d3f88755a3b76bd7c9dc51254750120a2f1cec7df7be7214c2784",
+  "en": "The PLANTs are steadily gaining power under the banner of the anti-Logos alliance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95f690",
+  "sha256": "3135052509129ef8c55dc5d28ac0f73586d70157842641a568212b44efe4ffea",
+  "en": "Do you really think you can stand up to them without Axis on your side?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95f890",
+  "sha256": "1cc38e8961b9c9310d528110772125ab43d848c4e85fb1fe2f187de9a987f8bc",
+  "en": "Or will you entrust humanity's dream of unity to those genetically altered beings?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95fa90",
+  "sha256": "509c66347a2e812728450776e0361b8da8724f2b6cbe971b8a1b655f661c465a",
+  "en": "That's not it! We don't want to fight them any more than we want to fight you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95fc90",
+  "sha256": "a19601e625eaaf9f64e27a81446f80913b648b3205db8c1847cb80c87b4ad235",
+  "en": "You're the ones who need to think again! Forget restoring the Zabis and think about humanity as a whole!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95fed0",
+  "sha256": "0e0f6f2ead031137433653ea1192d74cca55513de2e3276cb8ce696fcdb0cedd",
+  "en": "What idiocy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e95ff70",
+  "sha256": "2c5b088831b70377dedd11bf27f8098303d50d856abd9a44179b15191313a991",
+  "en": "Who's the idiot here?! We don't need the Zabis in power! If we all join hands, the war's over!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e960210",
+  "sha256": "97094de7d10481a9e40aefea6955c7ce3bf56a727db735fdb40212d2ca4a17f3",
+  "en": "Heh heh… Fools indeed. Do you really believe that? You're like children.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e960420",
+  "sha256": "f35b1792fb6a146296db0e3e47079f33dd97b27383b5295cfeaaa5ea9b2b7256",
+  "en": "Then answer me this. If not the Zabis, who will rule this united world?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e9606a0",
+  "sha256": "8e173fb66595eb7796a436dea7de78ba6765f41353ad4d5202d1e695b1f95e5a",
+  "en": "Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e960700",
+  "sha256": "5a44589a34aea7a3853540f723ae627bdb30800fc6afbf4b7fb310032e843171",
+  "en": "We don't need a ruler! People can work together and decide their own future!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e960920",
+  "sha256": "e6147a19b745d333b782ed352afe0146898fdc1a7a049a914c323dcb432a8413",
+  "en": "Leave the future to the masses? Those fools? How? Majority rule? A vote?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e960bc0",
+  "sha256": "67d25331b61788f0580aed82d24f62e98d2d53848befd50c92307c0c80d652e2",
+  "en": "You'd build a world where the rare few with revolutionary ideas are trampled underfoot by a majority of fools?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e960e60",
+  "sha256": "6467b3defa9c5e4345942bd6627f1f7f2c3b78697f7b11d186e4f9e2d6d1e401",
+  "en": "History shows us where such societies end up! Mired in corruption, ruled by money alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e961160",
+  "sha256": "022e31bfeeb69a1ab9ec062e0a9f1b507204038d75b5ca6ff24f31321797e102",
+  "en": "And that's what gives rise to the likes of Logos!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e9612d0",
+  "sha256": "92ef13e8750fbdc46aad19b0f17e0322583da0dfcbeef914bffad96cccbfee2a",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e961320",
+  "sha256": "90c21f7a89961220388b9a6b3d088daf85f304a46ee657512abffe9f77013613",
+  "en": "This goes beyond monarchy versus republic. It's time humanity found a new system of government.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e9616a0",
+  "sha256": "8a9a2a733b992696af35ab21d89a45f4a09d0255789cca0e2539d717828478c8",
+  "en": "Char, help me restore the Zabis. Then we can decide the future of the world together!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e9618b0",
+  "sha256": "5c84e3a7470dd7bff1ad1929ec8f89524b27d9564e6d5a29e2a85dcee508befa",
+  "en": "Haman… I just don't want to see the world go down the wrong path.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e961ad0",
+  "sha256": "62eb5f1659f8edd454789f1c13e6a106d9680d63f504ba2629f1e35f0c9a6dba",
+  "en": "Then tell me. Once you've overthrown the Zabis and united all humanity, what exactly do you intend to do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e961dc0",
+  "sha256": "00f7a44a1881483ca71310a5ce80a9c4b1e4f91388bf91a759bfc92f0d040db2",
+  "en": "Humanity will change without my intervention as people awaken as Newtypes. I'll wait for that day!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962020",
+  "sha256": "a40638024152785b1880df39682733563670fe2e49dd365dc30eefc30a35ff5e",
+  "en": "How naive. Humanity won't change so quickly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962190",
+  "sha256": "2e5aad7c79deeefc60239cf784dabe28370c69e28a09871301abc1bebaa4ebec",
+  "en": "If you won't join me, I'll simply remove you. Then I'll restore the Zabis.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e9623c0",
+  "sha256": "43f979be89db0248541ef9a406cca8fe91760c8c3b42c596d3058905a7efef79",
+  "en": "That much is clear and simple. It will show the people a way forward!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962530",
+  "sha256": "6ea2d2d1deb5e74c72e784147bd04983447190cdc0ee10253c1ed38b0faca291",
+  "en": "Can't you see you're making the same mistake all over again?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962670",
+  "sha256": "2c814065adda83f7d3f39405381ba1c35b93c5f229be357820529fbecaa36c7d",
+  "en": "Heh… We're going in circles. Quite a performance, though, Char.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962810",
+  "sha256": "7d9082c459cc0bde7aa6e838e1c29c7ec518d934b78bff64c3dc430a29ecf4da",
+  "en": "If there's nothing left to discuss, this is where you'll die!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962a30",
+  "sha256": "36590f3a6405bfb1513a1fa609eda608d6a59468badd9fc9b88046fab46e2499",
+  "en": "All hands, prepare to attack! Begin the AFOS activation sequence!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962bd0",
+  "sha256": "0e8a2807b543086091d5f8ad785ec4d107fe6dcb00a91d73a1613357194211e8",
+  "en": "Stooooop!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962c90",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962ce0",
+  "sha256": "e8b492790ea6fe833782e4ccc872542e6f930b5b6266d56c237d2b17676cbfc9",
+  "en": "Axis Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962d40",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962da0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962df0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962e40",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962e70",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e962ea0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

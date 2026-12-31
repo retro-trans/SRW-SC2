@@ -1,0 +1,191 @@
+[
+ {
+  "id": "03:141565a0",
+  "sha256": "3df699e1f7d6bebaca0b6a3bdfb70873808b1a481033c006a1ee7c1e4e4a26af",
+  "en": "A mysterious monster… in Japan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14156650",
+  "sha256": "59af4501febc3e0b5cad07cd42f29615ccb01ace971079d5881a97c18d51637a",
+  "en": "Yes… Good thing we left the super robot team back there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14156800",
+  "sha256": "102daad4b0718613721d21d3e4cf8589ea3f35ba87e952ab857c0c4fd1708c47",
+  "en": "I hear they've run into some trouble with the Japanese government, though. Things aren't looking too good…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14156b40",
+  "sha256": "5dc164866b266567c72cccb02541f09baed85af0c9fed1b3b2ef9d4e26a4ba95",
+  "en": "Things aren't looking too good here either.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14156c60",
+  "sha256": "662ec02e60e93741440e68b6342e5ae3354b12b835e340b3549959aee6fa4ad2",
+  "en": "True…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14156cd0",
+  "sha256": "d11367907cd13c58191a4ac6690e0e8731261b1d1fc085769700084b0891bda5",
+  "en": "There's a swarm of Aura Battlers headed this way. Probably the main body of Drake's and Bishott's armies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14156fc0",
+  "sha256": "6faf61fbcb31699f6ecc734286be83e16372bfcc91b402b9b116d5315fc428f1",
+  "en": "They're moving in formation. Looks like the enemy regrouped quickly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157160",
+  "sha256": "a7804dde996b7949791861e35eb47e68fe004cdc311c046c0647875533c382de",
+  "en": "Is it the Goraon they're after?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157290",
+  "sha256": "44c5efdc76dfd44265292b4da5e7f2db35c0326870644338ff3bfafccd1da33c",
+  "en": "Yeah, I'd say so.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157370",
+  "sha256": "6a9836475094835bef5f66b747281720f762a0b9fa6fd4a025005bd9a4800a2d",
+  "en": "Lady Elle says the Goraon's engines are damaged. She won't be able to take off for a while…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:141575e0",
+  "sha256": "f4f93c6317597cc33d98a52d18a82f0d53849a4b9a5fc1ca48ec917df85d82ba",
+  "en": "Then we'll have to defend her ourselves.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157710",
+  "sha256": "486e7d4f4c584c29c3b620c1b6581951916320298ca5b4eaa1f91ccdd342556b",
+  "en": "With the Goraon's guns covering the skies, they'll probably come in low.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157950",
+  "sha256": "55cea5d17bfc72ff4631356c95bfbc3d7018b8162c8a7cbc3b7d431c91efee4e",
+  "en": "They're highly maneuverable, though. We'll need machines that can match them in the air.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157c20",
+  "sha256": "846b7c2acd537d03a2f26e33435ca584ecf6b4aae1081b77112a53b5fbdc7a79",
+  "en": "Everyone, take up positions alongside Show and Marvel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157dd0",
+  "sha256": "94cc146b3cc1b853b9fa38087cfc8aedd8de7ce78e80eaf36bd3b535b5901407",
+  "en": "Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157e60",
+  "sha256": "e515036bece10f766a21cdcb47722ebfae10b37aa6cca112588241f1bf66f776",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157ef0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157f20",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157f60",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157fa0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14157fd0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14158010",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14158050",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14158090",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:141580d0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14158120",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14158170",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

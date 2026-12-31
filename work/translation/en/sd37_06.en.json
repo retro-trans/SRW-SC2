@@ -1,0 +1,233 @@
+[
+ {
+  "id": "03:2629d6b0",
+  "sha256": "ebb85829da3b049cce290477e76313bf5ea0885605fa13354d19291fd272ce63",
+  "en": "Where am I?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629d710",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629d760",
+  "sha256": "090ed1deb4e70ef011c71a4db87cfdc66a40a2af1546eed06dc811ec966b8736",
+  "en": "You!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629d7b0",
+  "sha256": "92552a49cc8c77233e57f100b3a13d8922e9665a1591f5fdb37331dbe496682a",
+  "en": "This is the passage through which the people called the MU send the instrumentalist who will join with Xephon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629da20",
+  "sha256": "05b319b3cf59007266e005c123c0644b8ca4289f0e0c6a9f94c1b2cac535c844",
+  "en": "Instrumentalist?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629da70",
+  "sha256": "cb91cb11240110ec9308c1600bac6dfa2a0abb5851b6b802240adfcacbfcbe2e",
+  "en": "Ollin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629db00",
+  "sha256": "f38b4a7d26297f42b438b5bb245e502724738ae0133c8af4126349de6aae35ad",
+  "en": "The original Ollins came through here too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629dc60",
+  "sha256": "c1a5ff561f5cbeb839ca257c1c3c9a87cd0709abc87279aac4db393d7082b67e",
+  "en": "Mishima… No, wait… Aren't you Mishima?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629ddf0",
+  "sha256": "fdaff5b6ac4510e3c56f50afe4d36764757ab827c716b0adb93549d583549d44",
+  "en": "That's right. I'm a vision only you can see. There never was a person named Reika Mishima.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629e060",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629e0a0",
+  "sha256": "03d9112b46a9e60d24cc91d9343e60dc067cd536e410b2fa83fcc9059e916c15",
+  "en": "Reika Mishima is a false name for a true face…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629e1c0",
+  "sha256": "e7cac04442ed6ada6005790e646388c0d0f09f3dedff01ba134b943a2ea8b57a",
+  "en": "I take the shape you see in me. The one your true heart desires. I am Xephon's song, something very much like love…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629e510",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629e560",
+  "sha256": "e2d479b67fb6373038fd4fcf8ae5f0573bd2d5f96c9d9d87681a4c0ed75bc070",
+  "en": "Are you… the RahXephon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629e640",
+  "sha256": "f15b178248e9d70d9b7233249bdf97769c38a9a7b2146fb9d69e87825d77af09",
+  "en": "Yes. I'm Xephon's soul. If a lost Ollin finds me at the appointed age of seventeen…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629e8c0",
+  "sha256": "ca8981d5910946bac19a2c11206f9ecdf9ec4254d4b4d3160b493128d547e10f",
+  "en": "He learns that his true face is Ixtli, becomes Yolteotl, the true heart, and performs the tuning.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629eb30",
+  "sha256": "b1928e271c49a8d41da591ee10b39a550c6e28cf694028b65e6fc4693b04ef77",
+  "en": "Tuning? Tuning what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629ebf0",
+  "sha256": "2fa2fb763a475bcbabd6d6b77eee61f98e6f36c6057c8b1c4d269a1d166705e8",
+  "en": "The world…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629ec60",
+  "sha256": "8a3a485da26d38f978d1cafd978254735392b3366f429e425657b0e95207be4f",
+  "en": "So please… wish for me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629ed40",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629ed90",
+  "sha256": "32f3e106b69d68e6f7999ae8196e9c3479354e67856203b6d8c0259982f5ea04",
+  "en": "You look like you're afraid of something.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629eea0",
+  "sha256": "de5d01e7beca0f3d47e94a4e912565ef5ffa7cfcc854d8e19d63c870f4883932",
+  "en": "I am afraid…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629ef00",
+  "sha256": "b547a032554985b03ac8c74a7e880ff3a056db4e40bdde6d3a3cf19cb24eaae8",
+  "en": "That's funny. You almost seem… human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f050",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f0a0",
+  "sha256": "4a2902685ced6db99ab1df0a8d3b0d034f92d53e115a6c7c735ab9920e49246b",
+  "en": "Funny… It is funny, isn't it? But I'm scared.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f1f0",
+  "sha256": "68bc4394a2cbbbc458a19525783bf15ed2bf71dbc8613275e740f670296c48d2",
+  "en": "Just like me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f270",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f2c0",
+  "sha256": "4dd581c9f88c8cd8ab921b7bfecaacb229040061af96bd363916a785f38410f8",
+  "en": "You've always been there, protecting me, haven't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f410",
+  "sha256": "1882868310217995f1d2d1dc75a19334b5bfe3ee8339db989c7e9373678d51eb",
+  "en": "Now there's someone I want to protect too. It took me so long to realize it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f630",
+  "sha256": "64e1fcc981376dbadbbfc4e417416f0cf1e37e8b26bca6641faf738b17de2346",
+  "en": "Ollin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f690",
+  "sha256": "2d04f539b5586d0e08c84b853352a2ed7f642c5416c86eb1cbbae29917361597",
+  "en": "My name… is Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f730",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2629f760",
+  "sha256": "2e58db2501683c995ae908b1ed69fb33be4407f42e5a146cd63389d3da6f8875",
+  "en": "Reika",
+  "name": true,
+  "status": "reviewed"
+ }
+]

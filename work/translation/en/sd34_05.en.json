@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:2189f5e0",
+  "sha256": "7e8b3090a1d8a1a3ca51326f91234a221bcadd8e77305f819e4a938349900522",
+  "en": "You're not the one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189f670",
+  "sha256": "e5b5b9a81292c198cf343cc099332d0dedd43b430b9cc1890b12707803686a46",
+  "en": "That's the last of them, Ken.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189f720",
+  "sha256": "1c503b333fe8ab3ae0738916dba181a7edb6b04fe0048b61efa5f02033d31cc6",
+  "en": "Not yet… I'm fighting every last Mimetic Beast on Earth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189f890",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189f8c0",
+  "sha256": "1a778fab57d123da1477bf31c24cde15cb3cb6656983b3a088dfa542ffd41822",
+  "en": "What's wrong, Ken?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189f960",
+  "sha256": "0228e84c3e6f727fb3f6d651249b8109b07a914e37561945495a9807fabc34d4",
+  "en": "Nothing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189f9e0",
+  "sha256": "869e0e8a28996a5eaa01f884e733329af0d5bc49df1c2f08353f92a3730b1422",
+  "en": "We've cleared out the Mimetic Beasts around here. Let's move on to the next sector.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189fbc0",
+  "sha256": "283ba064c849296d7ba6e3fdf96497bae2351cb89ef65033c6c937ffbdb96fb8",
+  "en": "Yeah… Okay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189fc60",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2189fc80",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

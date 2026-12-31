@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:21160390",
+  "sha256": "bbb32434bf2fecc565084f76575c6af069b88ef80fad63bb2b4acc805cf72c33",
+  "en": "I see… So they're with A-Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21160470",
+  "sha256": "61cf674fab70fffcc45d1b714231239f401d3ee06dcac27f913412a964371638",
+  "en": "What happens to Kunugi?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21160520",
+  "sha256": "12c9fd5810cbc449e3e686749854567a128cd88138973944290a1fba605bcfbf",
+  "en": "They called his leadership into question and relieved him of command. He's confined to his home for now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:211606f0",
+  "sha256": "d0b134c547df79edcaf73161060681596a42124600b8094adb76d7190a0bcb6f",
+  "en": "I see… We really gave him the short end of the stick.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21160840",
+  "sha256": "64b9a0f52c26471f49219c40a519ed927d0cbc04e46f4127db7f1b76af56012f",
+  "en": "Now Isshiki commands TERRA. That'll make things harder for you too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21160a40",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21160a90",
+  "sha256": "d0d1656199a9b4bbd0183ea8236b38d6421e1a34e33227238d39c6ad5e30f52d",
+  "en": "Anyway, I'm glad Haruka and Ayato are both safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21160c50",
+  "sha256": "04162db1603b9d2e0c59fcb5fdaeedb93bb266a899950093dfa1c01ace15ba4c",
+  "en": "I can't speak for Isshiki, but I doubt the head of the Foundation will try to force the issue any further.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21160e50",
+  "sha256": "df2b9382bbd3a70695f515889af638b56432a4df8e2d2314ad12a72845ab1f31",
+  "en": "All that matters to him is that the instrumentalist reaches Yolteotl.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:211610c0",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21161110",
+  "sha256": "3653a24b37801eeea6e7ee482156bf87de7f800c77c46344460b6ecadb53e79b",
+  "en": "But will they ever be able to come back to this island? Haruka… and Ayato too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21161360",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:211613b0",
+  "sha256": "88682ff3f45a2b1129747d02e88c9081c95780b23eb83a47a51424f3190f8664",
+  "en": "Was it right to let him go without telling him anything, Shiro?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21161510",
+  "sha256": "6e1db202e90d3254ea865894af4a255d0ed27554509df26bafe30bcb6f7a16ec",
+  "en": "I don't know…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21161590",
+  "sha256": "004cb25728a435df782eac040016f6afe77fe362ca249ece4f509ad9fde773f6",
+  "en": "He's old enough to hear it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21161690",
+  "sha256": "d20e075e62cd0f60e49262eacaa5a924b418189fabb14fedc08a2344f5301528",
+  "en": "At least… at least for now, I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:211617b0",
+  "sha256": "09e277ea957aabb5def06c7ceb4bc8326a0e6ee3dffdaba709bbadaf9c948977",
+  "en": "I have no right to tell him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21161890",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:211618f0",
+  "sha256": "93127419d30dd55b63ee7478b9d2bd40f572c93280862b9e157c3b95fb24cdf5",
+  "en": "Rikudoh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21161920",
+  "sha256": "df730fc013418771e35159f524c3452938b3b3a2b6709df56488447eabe60c39",
+  "en": "Watari",
+  "name": true,
+  "status": "reviewed"
+ }
+]

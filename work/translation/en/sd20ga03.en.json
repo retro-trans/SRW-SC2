@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:04212130",
+  "sha256": "b478c621bec42a302b165bd31c075bc3e1e2f78b6b16de11e7b3676c32e0ed80",
+  "en": "Damn! We were too slow!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04212240",
+  "sha256": "5371725a4b2ab16b14cc9faf21e3fcbbecd578bea66ef69c87f396959ca5a0e5",
+  "en": "It's no good! We're out of time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04212310",
+  "sha256": "ea1ca5f453b0770c0961ed68cf7ca907b2ae9f2f911f18c83103f6e89566f086",
+  "en": "What?! How did you get here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04212410",
+  "sha256": "e3f8f2cc2bbcbb2ca6313835c5dfdf66352033db85b10e619671143671a3f1d8",
+  "en": "I see you care nothing for Kenzo Kabuto's life! So be it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04212620",
+  "sha256": "1b0084bd5b31437febddf9c8d628d1c2b31bff5b90958eca126585ff06730e77",
+  "en": "Watch closely! Savor Kenzo Kabuto's final moments!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042127b0",
+  "sha256": "bcc973752eaf5608976b0f34d3df34a044d0e45d69f432575a1935c71aa4912f",
+  "en": "Director!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04212870",
+  "sha256": "336dde12f7a91a21f7177b8ca2b21bd972a4d5ad9f7192606666fec1b3c85e54",
+  "en": "D-Daaaad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04212950",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04212980",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042129b0",
+  "sha256": "2c8e564953bf2a0293cd80cfcbb68dce4d29bee9d9295ed81ac5d9a2cd1d69ed",
+  "en": "Great Dark General",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:21954200",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954250",
+  "sha256": "446632df9df9032a62ded926fe9112bd182b198706bacf9466b076fbdace4196",
+  "en": "If you're looking for Goh, he went back to his room a little while ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:219543f0",
+  "sha256": "1c5a1bd4a6d43576e71de4dc6b0f12a27d6de7ad8d1cd04ba5d80d0314721eec",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954470",
+  "sha256": "b4f99cd085d7e25bd5b21901094034a5286cfc26e6c0a86fec41fada0951d7b9",
+  "en": "Seeing him now takes me back five years.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:219545f0",
+  "sha256": "3192b22f0e9286f3eb21217f8cb74cf68f1ce6f15e1bfd6f335fa4de31e873e6",
+  "en": "After he lost you, he was like that all the time. No… worse.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954820",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954860",
+  "sha256": "9c7a8968fe7a5971ef91db589de301bbb7da20677c1536bff8ce315a149bc1cf",
+  "en": "He'd lost his reason to live. Wake up, eat, sleep, repeat. He was as good as dead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954b30",
+  "sha256": "305f4d857e65017e6520b5c4747153951a8500d426e443d4506ec964b84745e8",
+  "en": "I'm jealous… He really did love you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954cb0",
+  "sha256": "5bc2a30af9862f9bfd254c443f60daaf91ecdad86be8b0ca791933a9da24cacd",
+  "en": "Goh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954d00",
+  "sha256": "2c5c3674818ee76df74f887f315149d7ba5d33169c7a7f10c5f7aeedd17dd1fe",
+  "en": "It's amazing how far he's come since then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954e00",
+  "sha256": "83d45d0f47371000e1001aa678430fca797d7553d094176ecaa22c52ca3dfb41",
+  "en": "There's a whole five years of Goh's life I know nothing about…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954f80",
+  "sha256": "9217d8bb56cd26c069aa0e04203535d329aaf82172a4340bd4df8ebf8468fd56",
+  "en": "Mira?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21954fd0",
+  "sha256": "bb646505895cb0386b31a7eb07b49f15e4fe6130b91f517793c673f804d3b444",
+  "en": "Is that when… I lost to her?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:219550c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21955120",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21955150",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

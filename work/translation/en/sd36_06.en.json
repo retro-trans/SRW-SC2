@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:24867890",
+  "sha256": "059be8352bdfb77636eacc7c6a646b96d0ee73c5fc1b3a05db5655b9e0f9ef73",
+  "en": "A MU city floating over New York?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:248679e0",
+  "sha256": "d1570c5488ddcca82c6e98dbf00c57db4e9fc8992c69eb98b35e766581d87f08",
+  "en": "Yes, the Argama and Macross reported it from orbit. They say it appeared out of nowhere…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24867c40",
+  "sha256": "f9aad1214b9d086174d7abe728f05b73266a701a0066143f4b741d156b1722bb",
+  "en": "Another reading over Moscow?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24867d20",
+  "sha256": "4d9d91e13f31a46a3bea9f39b7c4ffc038c61f0e46f1bfa97ed727d4257cc64f",
+  "en": "Ah! Captain Hayato, straight ahead!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24867e00",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24867e30",
+  "sha256": "baffae8d912833a50c8511e87d3f60a4f539a19f270931e4399c09ca3142f3fb",
+  "en": "Full evasive thrust! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24867ef0",
+  "sha256": "d4204c4038cebf9b21e2680f0e92c93dce0425ce41a20c422282abe487987bf7",
+  "en": "More than two… Could they be all over the world?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24868040",
+  "sha256": "58ecaebacb4e5df24e52212240bceb4c30029d5e3872ba46701bcb74f1bbccc6",
+  "en": "How is that possible?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:248680d0",
+  "sha256": "ae1982401f08f7a3d112763ae600bcecd036dabb15481946e16842901afc302f",
+  "en": "The MU are multiplying?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:248681f0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24868230",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:248682a0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

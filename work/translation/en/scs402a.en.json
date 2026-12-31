@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:0062a790",
+  "sha256": "c64586428451b5cd8c63463079fa1207d9222dae3a84c984f5ac1eb8a425b1fc",
+  "en": "★ Finding Enemies",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062a7f0",
+  "sha256": "4cb099fe302d49b3b527d987da302391d59fc036d3f1978d27da8dd2d6e0366f",
+  "en": "Flashing red lights usually give you a rough idea of where distant enemies are.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062aa60",
+  "sha256": "a6c4978788a6e1c5529bca1897bd705cec951b23d4d2f6d1f7f75aed6698ac42",
+  "en": "In some stages, bad weather or radar jamming can hide distant enemies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062ad60",
+  "sha256": "a1a89d5c1961fae0c40f4305f7d7c0d1b070cb828f4076e9fcf09c230d6c4fa5",
+  "en": "Send your units out to bring enemies within sight range, then destroy them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062b0e0",
+  "sha256": "ef4ac6c6b1a13bb94d6dd37e1e6924d93fa9e535295b352197b45968bf8552c1",
+  "en": "Spread several units over a wide area to cover more ground.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062b390",
+  "sha256": "ddf18574b7b05bb8c8397e6342e7fee2ba1228fd589a3d10b8b7afd5bb787412",
+  "en": "Some units can see farther than others. Put their extra sight range to good use.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062b760",
+  "sha256": "7b284d9f6fd4ab3aea2e19ce7234a25bca87902de86cd8a673de2186c686d92e",
+  "en": "Want to try scouting for hidden enemies?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062b940",
+  "sha256": "55c85d150a0d1c6cfcb7abc01cc07df46eb44a9a802326d687e8843b93412032",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062ba10",
+  "sha256": "49a673336beebdb9a82ea9fd5fd5824202e30916d4f8ee05f181cdde84e15fde",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062baf0",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062bbf0",
+  "sha256": "b853309429bfe9d1ebf8d0a0c1a6076ce33cde8a2b9325f5665ed1768191e856",
+  "en": "Four enemies are out there. Find them and take them down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0062be00",
+  "sha256": "4bbe184bd5496387e864f3da842499f5ccbbc682584538daec68bc3152043031",
+  "en": "You found and defeated every enemy! That covers Finding Enemies.",
+  "name": false,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,331 @@
+[
+ {
+  "id": "03:0bbe6aa0",
+  "sha256": "f308c6ebdeca2b76f50ab559a4176d7d37ede9196f21c2ee4fcd9ffd5908a01a",
+  "en": "Wait a minute! Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe6bb0",
+  "sha256": "1e37ae77a92a70a1e5bf7729cfdc69fbe4ff112818af30214c36d4bdaa2e5145",
+  "en": "Where…? The sky? But we're underground…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe6cb0",
+  "sha256": "966b6dab4d6b87eaba3e52a00ca104e8f657fc648cdce7ff8b7674d34b81ff0e",
+  "en": "What's that…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe6d10",
+  "sha256": "0fb826fbdefe71de05999ca960a1946e8e7b5ec0d8579f2f8501e51e5d4ffed2",
+  "en": "An egg…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe6d50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe6da0",
+  "sha256": "d49e491d938ea8788980be4baf2c26a87893cbe67e776d05748bc6b8b62de4af",
+  "en": "Mishima…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe6de0",
+  "sha256": "84b23e96addea860156c5d1777510ebbe1983a1d11481fdfb75ea7bb9ef44532",
+  "en": "(What does he keep talking about? Mishima… Could he mean…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe6f80",
+  "sha256": "20141dd779391d98cf67033317b27aa8e3883396b9e1566136c881a3f21fb20f",
+  "en": "It is a mirror that reflects the truth… That which tunes the world…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe70d0",
+  "sha256": "0f6702fa6b1822801b6ed05f6882cd907989c312282bca43d7975c4f042b0f9e",
+  "en": "Mishima…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7120",
+  "sha256": "893589b590b4f699a48fb69fe3188706cdb90d1bbe8e2213a165d141d001c295",
+  "en": "Laaaaaaaaa…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7220",
+  "sha256": "67c791b79d7113618d298072b6ec5bc3c099c5f770faac062df6a46eca92e672",
+  "en": "…! Ugh… Uhhhh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7300",
+  "sha256": "543c8ac9faf7799808b41d0d285be74b2f778caf5cb57d0af29524cafc9a0fdb",
+  "en": "Ayato! Stay with me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe73e0",
+  "sha256": "b2ba765772a1c6d8273c5880c3a8ff6e870e472636cf4ef60052269a6767eb81",
+  "en": "Awaken… Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7480",
+  "sha256": "1b69a3fd84595e6be78dafcbc9098bb2f3d0eb70ede3ea3ede71f1000651d4a4",
+  "en": "Awaken…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7510",
+  "sha256": "faf316e2b5aad056809693e74e728b6ec112a713069a16a721ed270ccae9fbc2",
+  "en": "Rah… Xephon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe75b0",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe75f0",
+  "sha256": "95e0a16053fc127ee01d0c6b4778adedf58f52bb942c0bca71d76b5e335d97eb",
+  "en": "What's… happening…? What is this…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7730",
+  "sha256": "83176f8ef31a5efaff52d6de9d33cb0facef89aa7e2812c4d6649a33d6236bcb",
+  "en": "Am I…? Am I…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe77b0",
+  "sha256": "48410e8025c023b10c5a3d6425265b4cb6a6ec74a078b9d846474a9dbb37a324",
+  "en": "…Huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7800",
+  "sha256": "579e89e1121474a632c5d3508dc8d2d4ccf6bd6a2abb8d7dde6d34b9274cdf02",
+  "en": "Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7840",
+  "sha256": "0205dc008e0f68b0705ff7302d80fae82ccd2bc34f54aa5c2ca8dd94eb41a7d6",
+  "en": "M-Mom…? Mom, what are you doing here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7980",
+  "sha256": "cbd151c1ff66e5d51998a1548ea62230b59e9b40e0367b8807dae388f22cd7ae",
+  "en": "Aaaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7a30",
+  "sha256": "5d0efc2775924aca787a7dbde0abf35cc62418a02606261a674f0257227c4626",
+  "en": "Look out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7a90",
+  "sha256": "ec595cd3d960595245aadee6414f572d929d65191f7b496b7a7402e1466da2ad",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7af0",
+  "sha256": "a7e172ea0601de67a175db398374ef6ae5a6dbe058b7d3034cfac3ae1b6f1dc7",
+  "en": "…! Wh-Where's Mom?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7ba0",
+  "sha256": "2ab0e6880a1e734f6b901147d4ff0bb549cf42ed93881b3ef676f0479fff65e4",
+  "en": "Lady Maya…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7c10",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7c60",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7c90",
+  "sha256": "837c900dc2909771eebe01a682b5e71a57ec18e73ad034ab67630952778cab58",
+  "en": "Why…? Why is Mom's blood…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7da0",
+  "sha256": "403aa6a92ab6dcdae084fe6e883629194299750d729fbf23a76590f98704e865",
+  "en": "You've awakened, Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7e50",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7e80",
+  "sha256": "31386b210d6ed076cefbf4039521c5c852578a11152473704fed6ed12967fa2f",
+  "en": "It's been so long… And we've lost so much…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe7fd0",
+  "sha256": "cbfdfdd6ac8110da98ff84a35df18e0d195ce13850bd212eb5c4cc7cc92bdd67",
+  "en": "What? What did you say, Mom?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8120",
+  "sha256": "90d2918cc96b51b9c0282cffb8744d010fc70764b8f221a008799d5a689c57be",
+  "en": "I've been waiting… for your blood to awaken within you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe82e0",
+  "sha256": "f79fdc1907f268fbe049d1ce57fb8a1cc32bea53ed78978efa260b2c023445d2",
+  "en": "Mom…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8340",
+  "sha256": "7a833d4456c39a16f93a1a056e223763c39620b1bd5993aa89afc87cb33fa8e8",
+  "en": "Come, Ayato… My…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe83e0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8410",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8460",
+  "sha256": "e7644198c02f6f1c205492c76713c765c3c938ee97c4e89bfd5615b61f778bf7",
+  "en": "Are you… the Ixtli?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8510",
+  "sha256": "308a0ebbe0c215f1bbec978fbe07079aae49d2ec1a84a333b4611a45aa4a96f9",
+  "en": "Sing, RahXephon. Sing your song… the forbidden song…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe86e0",
+  "sha256": "91473b9e6b459f1b60dbb71ec23633e19b6a4589bcde2ab725ec6bf0af720733",
+  "en": "Sing, RahXephon. That one day… all may be one…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe88e0",
+  "sha256": "179df1c8d8774660896390c89f7e786c99679ff6ee42492ecbd33990987a9111",
+  "en": "Mishima…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8950",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8970",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe89a0",
+  "sha256": "2e58db2501683c995ae908b1ed69fb33be4407f42e5a146cd63389d3da6f8875",
+  "en": "Reika",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe89d0",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bbe8a00",
+  "sha256": "cd980fd1ea23aabdcf0f2e9c5df66f82746c6eab13e59fadd4f72fca931f5f88",
+  "en": "Man in Black",
+  "name": true,
+  "status": "reviewed"
+ }
+]

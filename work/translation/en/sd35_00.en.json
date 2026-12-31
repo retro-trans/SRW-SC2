@@ -1,0 +1,219 @@
+[
+ {
+  "id": "03:221a4e90",
+  "sha256": "fd24ea1905df4d41f7b999d934c2663692b10e6b6f530e923609a9a0f055432c",
+  "en": "The Chairman?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a4ef0",
+  "sha256": "0dd44e4224d928c52316531f5a72793302c735a075287524b89748d4a44adcd8",
+  "en": "Yes. Whatever happens from now on, whatever anyone tells you, trust the Chairman.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a50e0",
+  "sha256": "e5d09e3bd314b3de7ea81261b96d0fd2a3253fd5da05c5fc310c69b32c0f3f73",
+  "en": "The world is going to change. We're going to change it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a51f0",
+  "sha256": "ab09c788152eebf53562ffe22422ec1f19c1dcd205f051bb0a2e934d2716fa36",
+  "en": "But in the confusion, we may have to make decisions we'd never have made before.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a54a0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a54d0",
+  "sha256": "e3268c2202f880d1a2b7d6e9b46b29b63b4c269756ba992b5e0b98f37a7ce6ac",
+  "en": "As long as you trust the Chairman, you'll be all right. He's the one who's right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a56d0",
+  "sha256": "568cca9173f35a3eb14c120cf38eeeb412106dccb689c557d819c137b7d5a319",
+  "en": "Yeah, sure… But why are you telling me this all of a sudden?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a58b0",
+  "sha256": "c1e9978ba5d3d6443c7200fa875e502177d8c1ee1be563698d89f282f0b4214a",
+  "en": "You sound like some dying dad in a TV drama. Cut it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a5ad0",
+  "sha256": "32b6f157fc07f536c35cfefe21cc8fd0ab2bb2484400739dde3ca74b17176266",
+  "en": "Heh. As a matter of fact, I don't have much of a future left.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a5c10",
+  "sha256": "5b0727f7669c59d9cea9caf52b75da8e83ae6c7895ef066178b1e2df16af105d",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a5c40",
+  "sha256": "db07595e340254191855e6082acc4c04682325fec754a60c9ffbc888f916385c",
+  "en": "I was born with short telomeres. I'm… a clone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a5e10",
+  "sha256": "2ee0bd7a16dd105ce3f809dfd59061c062d30014c96272fcc0ee8a6223bc3760",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a5e70",
+  "sha256": "27f560a397b98fd78221af7c45a557b682bf818fe14ed59dcca096972c421663",
+  "en": "A clone?! But… hasn't that been illegal for ages?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6090",
+  "sha256": "c92f58ddaa954ecf40dcc9b10a51f4d2683bef1e0f53bfe81c98561b259c71c0",
+  "en": "Yes, it's illegal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6110",
+  "sha256": "9f3a02b142d1842a8a48a1e1221484e731445f28935a11f20c15cbd023b1a49b",
+  "en": "But in the end, laws are made by men. They change to suit whoever stands to gain fame, money or power.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6460",
+  "sha256": "27f87a85d29770932f1bf884c7c6af3d5fa703735931a956ce9a2c0883087c72",
+  "en": "Kira Yamato, the Coordinator of their dreams. We were created to raise the funds to make that one boy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6730",
+  "sha256": "99c2761adb44d007bc2892758c9d944f68f7435362414a939e054018c0fa1851",
+  "en": "Probably just because they could…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6890",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a68c0",
+  "sha256": "9032842495d7f4e2c0a2662c1e160ff2e168e311014898bfb37dbe3c197ebba2",
+  "en": "But where does that leave me, the product of it all? Heh… What am I supposed to do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6a30",
+  "sha256": "fe5cf15cf0506f46e8047fdff8779c774ca05cd4258750534242efc4d8511098",
+  "en": "I have no father, no mother. I know nothing of the dreams of the man who made me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6bc0",
+  "sha256": "e633d430e905f39181c99229d6566656bae8928f467a24c148a78a41b0b1db60",
+  "en": "I age faster than other people. I'll be dead before long. Forgive me if I don't see myself as a triumph of science.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6ec0",
+  "sha256": "b2134feb168da747dfb7674f5ec634d12499e4ce940d94ea3db77bda722e98d3",
+  "en": "Rey…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6f10",
+  "sha256": "a27e4a98ed51ace4c88995775bd70df2754335c81ec3ae33321d19f1c0b1ef42",
+  "en": "There was another me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a6fc0",
+  "sha256": "ee63ba2d724d3f5e4ece107629be6c8fc02ba41898cf9ad6ba6e817b859fde73",
+  "en": "He cursed our fate, fought to destroy everything and died.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a71a0",
+  "sha256": "d970ecf965b5ab7a2728190d0ecb2ca29fc32a77db79c2cf959d09e157cd95b3",
+  "en": "But who's to blame? Whose fault was it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a72d0",
+  "sha256": "90529a0caabfd5b5cf4b7561a07767c8ba2182f181c6a5fb14221ab43e1ac8c1",
+  "en": "We're all children of this world's flaws. That's why we're going to put an end to it all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a7510",
+  "sha256": "c3d01a282c494df4bb87ed175afd4e5f5c7dbe83e6ae11e8d1512a3ee01766bc",
+  "en": "So no more children like us will ever be born.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a76a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a76f0",
+  "sha256": "fc8533e63f695c2eb9a1f1790e4dabce581df5a1c3d4e15a2f98bac8619ea804",
+  "en": "That's the future… I want you to protect.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a7800",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:221a7830",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ }
+]

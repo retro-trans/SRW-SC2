@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:03f49d20",
+  "sha256": "560100c7313f22034b28e41ca64ec1ca385e6ae31572b62414cf37e9f8cb2bf7",
+  "en": "Koji Kabuto! It's your blood I want most, and I'll have it today!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f49f00",
+  "sha256": "2bb7882f558a4c1ff77def4f6038cb355112c2c5eac340af738e651eb1ac5d6e",
+  "en": "That voice… Duke Gorgon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f49fd0",
+  "sha256": "ee47188ea00da781289cfafb3b8d04de2e5c62e42fe0223ea79cb1140f0c2b21",
+  "en": "Heh! I'd like to see you try!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4a120",
+  "sha256": "3348aa3ea57a6dca588dd83858c00af37952e007177467f9cf417f0185f3fa07",
+  "en": "Sorry, Tetsuya, but this goes all the way back to Dr. Hell. I'm settling the score with him myself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4a410",
+  "sha256": "bd0af271a66dd841fc2c0756c7f9558655b78eff5f7753a7830b9ebce695fc34",
+  "en": "Such bravado! Let's see how long you can keep that up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4a5e0",
+  "sha256": "99b36904a77c60614dd8aa21e2bd26ba730ae948cf09c1cd1ead3fcc09fdfa8b",
+  "en": "Mechanical Beasts! Warrior Beasts! Change targets!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4a770",
+  "sha256": "e74951a19ef48364ed3d3d7fe5a9603b6a7e29d90c9dc547a74be5b5e29f5a78",
+  "en": "All of you, tear that accursed Koji Kabuto apart! Slowly!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4a900",
+  "sha256": "1ab5e4d94953c8fb286929106ed029a89a5b7be836f8da8a3e8d657cbfcc608b",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4a960",
+  "sha256": "bd2b0545ba2792c80409e017757ed3c4b0917201f56eae5816799e8fa2e3b3fa",
+  "en": "Kabuto, are you all right?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4aa20",
+  "sha256": "0f63411d7c81b4f65e07e03ee4a3e50921682651e8b8ba464ed9c78a49ced061",
+  "en": "Even I can't take this many at once! But if they're all after me, I can play decoy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4ad00",
+  "sha256": "1a923c5e4cc7a2a0f31ba77d719dea2fff45c879a4d915660b0c21e689fd02a2",
+  "en": "I'll lead 'em where I want 'em! You guys take 'em out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4aec0",
+  "sha256": "d9cfbe379fc5b20a88646301f78819b93978eeed6e9eb5a1dc25157a48d4eb08",
+  "en": "Careful! You're approaching an area where the evacuation is still underway!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4b0b0",
+  "sha256": "1ab5e4d94953c8fb286929106ed029a89a5b7be836f8da8a3e8d657cbfcc608b",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4b110",
+  "sha256": "166bc32b61ddb93f74f7f37b075ff15d28db02355e0e380e91662a35e1790e32",
+  "en": "Oh no! The enemy's entered a restricted zone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4b200",
+  "sha256": "45c9a53ec3a88e74b56bbda68590b318b0e815654b5b728ec1f3888d91d8a305",
+  "en": "Stop! There are still people in there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4b300",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4b370",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f4b3a0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

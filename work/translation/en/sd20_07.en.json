@@ -1,0 +1,240 @@
+[
+ {
+  "id": "03:15b81db0",
+  "sha256": "8284c867c52a7b1c2514e3c9b295308c864a17228e956739ca946f84ee40b2be",
+  "en": "How are you feeling?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b81e80",
+  "sha256": "f357aac931d7edef89b3407f71052bc55709a59f9a58461e8caffa1a61487462",
+  "en": "A little better… Sorry for all the trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b81fa0",
+  "sha256": "428d50f452cbf344de215410dd967bbe5237f52ab75469d40707af1dd848cae6",
+  "en": "I still feel uneasy, though. It's hard to believe the Psycho Gundam's gone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82190",
+  "sha256": "431cedc34e337c67061d849451d2f4fd9677f09ebaf5eb4f0d208543c0dc6e17",
+  "en": "I think it was hurting you, Four. Doing something to your mind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82360",
+  "sha256": "f05d57789a578f2fa2ee214043b112db45ec3707c75f2ece93be97734904ea8b",
+  "en": "You never have to get in that machine again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b824b0",
+  "sha256": "6b90aeaefb15a6663ad69a79183a58e92df44ebea74bac438b7aade1db24437d",
+  "en": "I don't have to…? That's what scares me, Kamille.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82650",
+  "sha256": "69d0ac360ea3d13457e7e34907a6e08b44584e8482e02aaf22a995f108e9c2a5",
+  "en": "I have no memories of my past. Piloting the Psycho Gundam was the only way I knew to survive. How will I manage now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82950",
+  "sha256": "9233e9237b37b30e678274e0aacf134cf22a35f6373bd40bff7743b7c9a4b125",
+  "en": "You'll be all right. You've got everyone here. And I'll be here for you too, Four.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82b30",
+  "sha256": "26994192acdc97f48249360436f308605591a4a8d9ce017749e142e7d50ba629",
+  "en": "Kamille…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82ba0",
+  "sha256": "0d373ae5c3e0d138b8d335728e835d14d36ad648a8f3b5bda86e81732f65a28a",
+  "en": "Lacus, is there any way to restore Four's memories? Even with Coordinator technology?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82e50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b82ea0",
+  "sha256": "5313630cb5234feaadae1f9c09b80ce239e9edf0ffcd50346901d98e05d86a61",
+  "en": "Memories aren't something you can simply erase and bring back at will.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b830f0",
+  "sha256": "e03c9e07be9f646e45f50efeb71f2efee5ca10526d00619100b0090182849b6d",
+  "en": "I can't say for certain, but I'm afraid it would be very difficult.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b83340",
+  "sha256": "354fa3b9b221571c51fc8fe46689a67a60de12c1e9ebaba1ed11889281802a91",
+  "en": "I see… I'm sorry, Four.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b83430",
+  "sha256": "61845f9de445351cdb8b17f11905a42c15fd5541d803cc0fe8b19c6c6aa2b5f7",
+  "en": "It's all right, Kamille.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b834f0",
+  "sha256": "d27b94eccaac5f1193f5f005e4cba4e0325b3ffacf65a267d8034753fdc51493",
+  "en": "You told me every day I live from now on will become part of my past, remember?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b836f0",
+  "sha256": "1d9df3b5c8c89ae89b61e557a009177b002dce0ceb1564ed27bb247b73ef99c6",
+  "en": "And that's… that's enough for me. I think.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b837f0",
+  "sha256": "b399e2d6e4a4f9efe0c0366dce64f17165e5b37e19418127e4b1a1204a689a98",
+  "en": "Um, Mira… I mean, Miss Mira! I-I'm sorry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b839d0",
+  "sha256": "3ae54786b7a9dada00e08e8e404046231184290f245f83edd970240f59c508ee",
+  "en": "What's wrong, Anna? You've got nothing to apologize for.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b83b60",
+  "sha256": "c4248d3a0a1adae9a43752e02a5e82fa49505ed22e59a17e364db473a99a81a0",
+  "en": "I didn't know what you were going through. And then I went and ran off, leaving you to pick up the slack, and…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b83ee0",
+  "sha256": "1f0e2e7afa1be87564e8b2fa1ec52755cc68537b32008d398e617d1a6e26eca0",
+  "en": "I… I just… I'm so sorry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84000",
+  "sha256": "501b76135c18440d11b9ff9cce7745162acb830bef26fdfefbd36633bf384320",
+  "en": "But you came back, Anna. For everyone here, for Goh, and for yourself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84290",
+  "sha256": "a239d5adfef4ff2ab61d9f9b74c576542e9b2ac87a24056dd2ac4ef5d6d5931d",
+  "en": "Didn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84300",
+  "sha256": "c693212920afce1cfb35b44bf378b68e3bcb51dae938601402d448966f68a549",
+  "en": "Well, yes, but I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b843b0",
+  "sha256": "8ac4cf20b2929c142277cc54eed8e44e07da34e20c585790e143ad463a1335b6",
+  "en": "Actually, I'm the one who has something to say to you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84540",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "Huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84580",
+  "sha256": "59950c00700a3120cebdf7d15d9dcc974b6beb6b28991438b538c97fea629641",
+  "en": "Congratulations, Anna. Take good care of Goh for me, won't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84770",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b847a0",
+  "sha256": "e9126a1a0301a6c59f3e1fb12100cdfc9ec6fc13bd6dc96a3f39719f83a4d810",
+  "en": "M-Miss Mira…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84860",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b848a0",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b848e0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84930",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b84960",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

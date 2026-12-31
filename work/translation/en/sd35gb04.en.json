@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:06fa3fd0",
+  "sha256": "459272f092e31235ea01d8121f07c6830a8e775c082584e345405390905e506a",
+  "en": "The Justice?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4090",
+  "sha256": "5784c5ed230c3238a26a5d5f4b8dd0fa39e7486eaed1198af5b3ac744ae21516",
+  "en": "(Athrun…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4110",
+  "sha256": "57fc817cf84e99ab43071b0d09c1634c9f57edd07bc68fc9bef6b731dcd7c110",
+  "en": "(Captain Talia…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa41a0",
+  "sha256": "063975e1622d0ab8b952e0cea35f2b195de4088d67df237d620cfdd645363de4",
+  "en": "Th-That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4220",
+  "sha256": "d7ed8eb82466d0ece23b7cead0b181a67cf6585632a46c710441f61ba2ea3aa8",
+  "en": "Tch! I really don't want to fight you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa43d0",
+  "sha256": "cf007cbabb2736601c675de472bf3991c28f3e3f0645d9a145d35ddfe1927488",
+  "en": "Too soft… That soft heart of yours could get you killed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4550",
+  "sha256": "08de822edfa278708ff0d48305357b5d12f4b9ae3d147128a4a86fcaf74fe74a",
+  "en": "C-Captain! We've lost control of the ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4690",
+  "sha256": "1f53e8b5ad8e02d97c3a686e2ae148c8c252db26e9f26418d55855f75177d507",
+  "en": "Looks like this is it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4780",
+  "sha256": "4488abf39c62db6e00f60d6df18de55a9530c7b75e19a1a8a3cda46cbee2fb06",
+  "en": "We're making a crash landing! All hands, brace for impact!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa48d0",
+  "sha256": "b45b76c7fb44da70ae1381172590b837958ca248cb7c5db87260f678a293692c",
+  "en": "Arthur",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4920",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa4960",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fa49b0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

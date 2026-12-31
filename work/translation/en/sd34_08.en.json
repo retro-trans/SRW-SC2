@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:21a9f040",
+  "sha256": "74495a6963df41c3c31c5e60c1bffc210e29c3bfdb31b9fd1c7d0bc645983ae9",
+  "en": "Hey, Ken…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f0b0",
+  "sha256": "fc1e41df6509a93685ef67ba0b3d93e3ec4acd341027421647d2229ca336e047",
+  "en": "Are you going to keep fighting till every last Mimetic Beast is gone?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f240",
+  "sha256": "aa956978641113de3cfdc9589b0f9c5bc5acc080c3ca18b90ab1b7e5f491806e",
+  "en": "Maybe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f290",
+  "sha256": "5618e57ddd9edbda6611d977d95bbd4f1eafbba7af64cd0e1d5faafa7ebabd60",
+  "en": "What'll you do when they're all gone and you've got no reason left to fight?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f440",
+  "sha256": "a9c7b6b11295ff621b51536318d05b95089cd19955d9f61d4bb5bb6ab7e0fe37",
+  "en": "Well… Then I'll die.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f520",
+  "sha256": "7ecbbefaa12b51789e3a3f509bdb3a373145e0ceb65006e33da724e5620b04bf",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f560",
+  "sha256": "56822aa4763126e69d58c46d3a20d506f8eae6cda91bc39aeba0bbc3ec9d67d4",
+  "en": "When it's all over, the man I am now will die.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f6c0",
+  "sha256": "bac4b66a1f3eb0406ee9ca7bfc971f13ed8a28ef7f3d02706647202a550bc3e8",
+  "en": "What comes after that, I don't know. This is the only life I know…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f860",
+  "sha256": "1be80694177721a5dc888c2f8200a61884231a70a7f8bb4af09d6f47fbf44dd2",
+  "en": "Ken…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9f8b0",
+  "sha256": "40abb0c67869151a3bd8c60ba32aa57fdb3b456cc44ee7ff93d86cea2d8847b1",
+  "en": "Lou… If anything should happen to me before I finish what I set out to do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9fa80",
+  "sha256": "356fd7691aea9d4c1baccbb3557b26ed2285cc256835deed6067e726995774b3",
+  "en": "You're not going to die, Ken!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9fb30",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9fb80",
+  "sha256": "c11edd7a07471ba7c729fa5ae365c17c0f9922c485bca3fa27eb33d98359e508",
+  "en": "Live the way you believe you should, Ken.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9fcb0",
+  "sha256": "81b6436b2576173e1bae17a224f722ad7ab039ff2f0a2440b83813ad4498264a",
+  "en": "I'll keep living the way I believe I should. Right or wrong, I know I won't regret it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21a9ffb0",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21aa0000",
+  "sha256": "2d362c9eb8ff8554301ca592b1909968fdbc18001bb29b222b47e51d82453247",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21aa0040",
+  "sha256": "cdf7fb32b823d7c48382a340eaebe86265e3aaad35e989aa198b2be7b0ddb60d",
+  "en": "What's going on? Why's the sensor making that noise?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21aa0140",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21aa0170",
+  "sha256": "c6a4d4bd2c04fc27944f99d1f19e7ce8cbdd0676a12c48d047c52f3dbb96d7c5",
+  "en": "That can't be…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21aa0230",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21aa0260",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:013c5a00",
+  "sha256": "068fb1f0e7d2650c1bab63069cf9613f5acb7b1a9b33a9df0402ef75c5921ef9",
+  "en": "Is that the last of them…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c5aa0",
+  "sha256": "157c3c784c531518ef90bb3d3d28eff994dcce8c144179c8abaf26c3b85cde79",
+  "en": "We didn't get them all. Countless small fragments took other paths…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c5d60",
+  "sha256": "41146a1eafb29f64d99d1f5aebe2b3120668f295989cea9f505e6d6733e61faf",
+  "en": "But we're definitely past the worst of it. Good work, everyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c5f30",
+  "sha256": "f169e3fc4f3b93014c9c1784156eee6b12e05e8ecadaa3bc399ddd76fa45d6d6",
+  "en": "Whew… I'm beat. I keep telling you, punching and kicking's more our style.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c6150",
+  "sha256": "df6decc5112784718e5fa0422e984f9909734e13e9b7dcbdf5d9d2895d2bb793",
+  "en": "Shut up! We managed to protect the people down there. Show a little enthusiasm!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c6320",
+  "sha256": "0cffb2859b0d8df3c51afcfce3684c3fea16315d589af2c0763da45b959cb478",
+  "en": "Hey, come to think of it, where'd that guy go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c6460",
+  "sha256": "fb3761a2a17e386e1c94f64ca83de3c473171e0e8f00badbba41998649cad2f5",
+  "en": "He vanished… down there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c6510",
+  "sha256": "6eb02d9c895ee1f196fdf13344b5478cb9eb4c4101917131bdf99fbdf2eb1dda",
+  "en": "What?! A lone mobile suit making reentry?! No way…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c66e0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c6700",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c6770",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013c67a0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

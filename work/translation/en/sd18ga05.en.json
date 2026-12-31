@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:03b671a0",
+  "sha256": "338dcc44050d0fbb82d2d21e5fcdb7c8f654d268804c0f3cebc30722e2ef8f72",
+  "en": "Captain Ramius! There's movement in the Federation blockade.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67330",
+  "sha256": "7b2b1c6e2e458ac2222efb08470dce14792a81afe5cd34a0488ac6841dc98ef1",
+  "en": "Movement?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67370",
+  "sha256": "7beaa73bc8952b643437303e3aeb4a6fc8b61b99532bab69769d618fa4886e8c",
+  "en": "I picked up their transmissions too! Sounds like a Mimetic Beast's turned up. Right in the middle of their formation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67600",
+  "sha256": "8d36b56e1ad33db5c67d22089d29b314f3111f6277a5375e3db8591da1230111",
+  "en": "A Mimetic Beast… out here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b676c0",
+  "sha256": "beaaa9c47fd822277fa66fc8d78ba7defc26b9274e4f539ba7818e7d60e231db",
+  "en": "Just one, from the sound of it. But it's opened a hole in the blockade.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b678a0",
+  "sha256": "8e989b81015aa7d147a749930e1884215ca786642c45ce819b3b87bd6553b8d1",
+  "en": "If you ask me, it's now or never. This is our chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67a00",
+  "sha256": "35afbbef00ce37f9deae3f8f56245e538986703e83dbefa59961981eeced80ad",
+  "en": "Is that the Desert Tiger's intuition talking?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67ac0",
+  "sha256": "2e30edc38a8817b96e269550fac6685c959eca340f73795840a0d8f074441bd9",
+  "en": "Well, I can't vouch for how good my instincts are at sea.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67cb0",
+  "sha256": "8ef9161d260b1041d9b5129cdd733b1542eb4f04888b02e9ec41c2643c2f22b0",
+  "en": "All right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67d30",
+  "sha256": "8475bad661a3efaeea446a50a359ead4d84af537f72b4e00faa9d9b9a1ab7220",
+  "en": "Thirty degrees to port! Full speed ahead! We're breaking through the Federation lines!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67ed0",
+  "sha256": "2c91396d2cc3fdd1702efeaedb61e5c0c2fc4c20339f0f50fe8d9a6a8a731c43",
+  "en": "Is that… a Murasame?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b67fa0",
+  "sha256": "9c974524b15c5265d746fe339d22474e0e48a63ded526a67ada8d4784d86c20e",
+  "en": "What's an Orb unit doing here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68090",
+  "sha256": "07de3f59d19c5463d321049a1ab9bbff34a894c34e86dd8585f8f1dd9c4e8413",
+  "en": "Come on, crush them in one fell swoop! It's payback for last time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68260",
+  "sha256": "44d9e9f067cfef573192185fef905d9cec56c653837e4e8a5f7e4a6e67d50db4",
+  "en": "But… Lord Yuna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68310",
+  "sha256": "0757ccfe32a609077c17a1b3f6c7529ca797021fc3db64a58b6970de00c521b6",
+  "en": "That ship's the biggest reason our country's in such a mess in the first place! Every time, over and over and over again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b685a0",
+  "sha256": "a777e2ca00cc6c67954853178ffd16efa58c3c01f4105f4a6587ca54414cb5d0",
+  "en": "So hurry up and finish them off! We need to put on a decent show for that masked man, don't we?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68810",
+  "sha256": "ae57b90cd56954ca4489e9354c475e74b241dba5d449eb393325a14ee926c90b",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68870",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b688b0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68900",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68980",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b689c0",
+  "sha256": "36783de1d5d743fa7a557d96d8b3dfea1ff7acea4d555f9d3dc70ea7f6950b5b",
+  "en": "Yuna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03b68a00",
+  "sha256": "5edb2ad087026b16390754710f9cadd71dfa12ed639afea4a3965cbaf8f5816e",
+  "en": "Todaka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

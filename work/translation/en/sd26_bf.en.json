@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:1b4cb5c0",
+  "sha256": "22185f8989bb9a2e104877db1f5537b5a9bfafd69b2ea6a1e9411369780f7834",
+  "en": "We'll use the mass driver to launch the shuttle beyond the atmosphere, then descend on the Macross from above.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cb8b0",
+  "sha256": "98daaca75998b9dd1ec1ca880e8dee054440a85b5fdc113f72f6d79c09fce6f2",
+  "en": "The enemy still has those super robots called Ascalon, but we should have the edge in overall strength.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cbba0",
+  "sha256": "3f71f2f25e204e83eff67feb92ec2f95441ba81c028b143ae02a80a3470c13c6",
+  "en": "We can win this. Don't forget that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cbd00",
+  "sha256": "d0d7e54c1ff9def0dd8e530492894e5b0092fc6d0dc2ccfcc831937d0cb50dda",
+  "en": "Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cbd50",
+  "sha256": "6dc0d43190ea9e52b43b9467365439263044d44439cf33cf34c45d7dc1abc53d",
+  "en": "Kira's team will take the second launch out of Earth's gravity well and head straight for the Eternal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cbf90",
+  "sha256": "15e0963d6a1b4b482b9c62e1ec82654cd104c31b15516cdc5c41cebaa91e3783",
+  "en": "The ZAFT force surrounding the Eternal is considerable. Please… Make sure you all come back alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cc240",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "We will.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cc290",
+  "sha256": "176311ca314290e51b32998be1cceb16e62bb23b9b55c0dfb899034e199a64c1",
+  "en": "Lt. Leanica, I have a favor to ask.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cc3a0",
+  "sha256": "4e1da5b889c748db23b861b3bee85b63452f9ba4721e19a08d2474fc2b68dfed",
+  "en": "Put me in the first wave of the operation to retake the Macross.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cc510",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cc550",
+  "sha256": "f267eafb0477733292651f708ef39dffac88121d71063adb59a4f7399e91277d",
+  "en": "He's there. The Black Knight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cc650",
+  "sha256": "684c0c7d22e1b2d8e03e57ec3699767da408e39b9c1f903f984e6ece4d7b8b23",
+  "en": "Lady Ciela told me he's a threat to the world. And that I'm the only one who can stop him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cc960",
+  "sha256": "4f80248cc321960c757a7aebbc8ec16152456401cdabda54433e1cdf72a67fdc",
+  "en": "I don't mean to sound arrogant, but I believe her. Please, Lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4ccb90",
+  "sha256": "a0935687d00e1de0b6c23a4ef63f111cb8b5355ec7f8884db6d9f7247c22dc3d",
+  "en": "Pressure up there is less than one percent of sea level. Almost a vacuum. Can the Billbine maneuver in that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cce40",
+  "sha256": "3bd635b6314043a35773b8ec8ec181e05bc993bf5fc9a48d2887ab2b30b9fa08",
+  "en": "The aura barrier will keep the air in. Please, let me settle this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cd090",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cd100",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cd140",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cd190",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4cd1d0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:0393e570",
+  "sha256": "618efa6bacb79c58056c85f4534444a0adf5f1525433f43edaa5b27eab853dee",
+  "en": "How do things look?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393e5f0",
+  "sha256": "92924857a08f4d2c1f14bba793133918536b8b167c6b814eaca90c282e131710",
+  "en": "Well, let's see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393e6b0",
+  "sha256": "a7f5603de37a7371f603445efdfb87ba4f7a2d1885155a599954623b16f1fcf7",
+  "en": "We managed to clear a way out for the Audhumla, but it looks like we've got ourselves completely cornered.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393e9d0",
+  "sha256": "17971548f1a3041822c298d283f01ec8cec6698ac9099681356ea42d3330589a",
+  "en": "A strait with no way out… We can't escape by air either?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393eb60",
+  "sha256": "9eae2d0d58dcd42b438745f33a98b551142fb184169b4e03095c9a774a3aa095",
+  "en": "No chance. We're right in the middle of the Federation's surface-to-air missile net. Gain altitude and they'll shoot us down in seconds.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393ede0",
+  "sha256": "0b77ca28297e167237b46422f1e48e3bf3a4895f45e58be1899fb85fcb6ff613",
+  "en": "The Federation fleet's sealed off the strait behind us, and ZAFT's task force is up ahead. A tiger in front and a wolf at our backs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393f190",
+  "sha256": "841af5441e423719ea4a512de896f22f4477d8214469cff445505672d81871ac",
+  "en": "What about going over land on either side? If we can dodge the missiles, the rest of the blockade should be pretty thin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393f440",
+  "sha256": "969d6552ea3bdeba66b2428ecfd33f6bdf768a6a52b237a985931c1fb25dc23a",
+  "en": "We can't, Cagalli. On both shores, there are towns scattered among the military installations.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393f6c0",
+  "sha256": "d8863c35fc75294cf96e08aa4f60d195ef98ca2b6630a8250c401a5d09ffb0aa",
+  "en": "I see… Either way we'd just spread the fighting and cause needless casualties…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393f930",
+  "sha256": "2fb104b49e2f2299a26d4a21f4274b17844c6c1e531956212bafe6a270fdc146",
+  "en": "I should've written a death poem. Oh, and I'd love one last cup of my special blend before I die…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393fc90",
+  "sha256": "249acce2048db737b28989f4e8f895d9d85719c25469daf51685f5466e9736e6",
+  "en": "It's too soon to give up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0393fd50",
+  "sha256": "d154ae48d655ec4d1b861a086695a6ac1a040b1ebed7ed434bd69610654600cd",
+  "en": "I'm kidding. I'm pretty stubborn myself. I haven't even perfected my blend yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03940060",
+  "sha256": "05475b9e03d0101bf24c70e56f2104ad9d5c498f9d3cda2d09b8db65fd22bb37",
+  "en": "Well, I guess it's up to the folks outside now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03940210",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03940260",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:039402e0",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03940320",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ }
+]

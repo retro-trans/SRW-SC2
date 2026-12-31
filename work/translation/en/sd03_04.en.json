@@ -1,0 +1,268 @@
+[
+ {
+  "id": "03:0a750c20",
+  "sha256": "27545477b9ac2802f624965e2c6e6b6715d3934c7f267912222a3485ba359aa6",
+  "en": "Aw, man. I thought we'd get to Dannar Base today.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a750e10",
+  "sha256": "2aa976d2dc2e1fa2cb4fae134d7df3fc6b00500db19e88b08419ed1ee266b422",
+  "en": "Now thanks to those Magma Beasts, we're stuck at the Connection overnight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a750fd0",
+  "sha256": "1cb063f17617d4d294574e478fbeb72e8670f10d40104d369178c1ef67cd55eb",
+  "en": "What's that, Hyoma?! Don't like living here, do you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a751180",
+  "sha256": "5342c1e88d86f286ca348d02de1b4467ce27d7ba89a3dfe946aadfab6b19702d",
+  "en": "It's not that, Pops. This place is practically home to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7513b0",
+  "sha256": "abbbf49c5d8ada91001486858b9cd87bfea45056e4d4e1d3802e4c7fd7f4f8a1",
+  "en": "You know how it is. Hyoma's got a real thing for ol' Saruwatari.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7515a0",
+  "sha256": "8520bceea5f996ecc9c901de8a9bb8a91e633c43ed2391b9f45bada2a403965a",
+  "en": "He sure does. Watching him makes me jeal… I mean, it's embarrassing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7517c0",
+  "sha256": "28221e53a596694f5288531fb3272915bd957e4d8df4e7a9d626f51f62ec471e",
+  "en": "So what?! Goh Saruwatari's a genuine hero!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a751990",
+  "sha256": "933d40bf7d91b67d68b030abd590c15d289ab2ade245d437418927460f0cb5ab",
+  "en": "Settle down. You'll see him tomorrow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a751ac0",
+  "sha256": "f969ed89d20ce03c4449402e3cb79772cda148da0a761eb85704e44dee191f7a",
+  "en": "More importantly, Hyoma, didn't you just call this place home? Then see to our guests!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a751d60",
+  "sha256": "815b0ad62284f5ca505edada2edefd98f8e1a6d34b2983550b6380f69dde6940",
+  "en": "…Oh, and bring a couple of glasses for Hazuki and me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a751e80",
+  "sha256": "89db710cbf6c26dfc1aca6835bea33408e8852572bb02bfdf637edb4fb8100c6",
+  "en": "Tch! Every time… Chizuru, where's the coffee again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752050",
+  "sha256": "bb3b7a351e4e991d38c9849bf5b774f6f0a6e943f2fcd52b9326d19af14fbb23",
+  "en": "Top shelf. Oh, come on, not that one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752170",
+  "sha256": "aa2d62c0db1384bf56e6d633c4e64e67bb22c12781188b45e077b678563b5d62",
+  "en": "(Home… huh?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7521e0",
+  "sha256": "85cfdd38ce4b3475925ab4e294e95663a4fdd3244786aece7d340a2316ceb57e",
+  "en": "Hm? Something up, Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7522a0",
+  "sha256": "dea965b08c414abb56013f6756aff63648fd970d17e4c8f600daa31a04989936",
+  "en": "No, I just thought I'd get some air.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7523c0",
+  "sha256": "ff85d5711b7e0b1986092aa54614c455f9d2b5a339bd07800f534164a87f1f0a",
+  "en": "I'm going for a walk. I hear the ocean's beautiful around here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7525a0",
+  "sha256": "f04c901b59a93482b80d7b455c07c0af85cdfa774abcb795fbf59adca6cc90f3",
+  "en": "There's a great spot for a view just up the road.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752700",
+  "sha256": "789c60777ce38f266feae2a4216fb58e4ce6c45e4a7be47da5e5a8c2c8ebea9a",
+  "en": "Want me to show ya?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7527f0",
+  "sha256": "a3fa7bc5038a386d6a74d8d16e2a13d363f13da80a1bdcc8e270cf5c5db8f7f2",
+  "en": "No, thanks. I just want to wander around a bit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752960",
+  "sha256": "dd7bcc5f0b88d383c0bda9c4b7319b2153c8211a6ae1339d3ed6a5ecfa009ea0",
+  "en": "All right. Be back by dinner.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752a80",
+  "sha256": "9392067147e6e7d18e0db63eef2e7d73f1279759f68d7fc7793fe23a1fd4f393",
+  "en": "Huh? Where's Keiji? Aw, man, I just made him coffee!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752c60",
+  "sha256": "acb68f1a81db489d1bfbb854e548e6b6a35a311699fbef80bdaf6a49ac99dac2",
+  "en": "By the way, Dr. Yotsuya… About that machine…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752df0",
+  "sha256": "2244dd81822b9a78420bc5dc1d0ad0c5b1fdf00a9925be3a30344d2df9034268",
+  "en": "Yes, I had a look at it earlier.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752f10",
+  "sha256": "9fd3fc31e2c1ee46167d0814f330e8de3945fbe77e7e4b8b5c174ea34dbf6e7f",
+  "en": "Professor Soga… eh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a752f90",
+  "sha256": "469d9dbef53e7ecf907fd25fbd7ff527960467332210bab17b1859f8ef7beb05",
+  "en": "You think so too, Doctor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753070",
+  "sha256": "7247e81b19a685003b2fb3782bcea4a0eb52efbe5872e50a575663e2846c76e3",
+  "en": "The resemblance is… uncanny. I feel as if I've seen a ghost.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753210",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753260",
+  "sha256": "e9e2cfcac49846f5b74ea648e716368bc1dc2d1dd698b3e0f16ecf05265476ab",
+  "en": "(Home… Family…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753300",
+  "sha256": "5495b2657e249da61e321351395fce248ada5be86bf5c41eb8e9ccf1eeed4d15",
+  "en": "(No. Put it out of your mind… Tomorrow… Tomorrow I'll finally meet Goh Saruwatari…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753580",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7535b0",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753610",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753640",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753680",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7536c0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7536e0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753710",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a753740",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

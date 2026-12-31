@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:19007a00",
+  "sha256": "68f71e19b61386be2ee4c717ea0e6b0f49ace0b76c60b6302f68124941c1f30f",
+  "en": "This is going to be a disaster! Captain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19007b10",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19007b60",
+  "sha256": "45d74c432c9ed1d9c785620e4bd33ae85a1862d29c2a22d4e705389371b6e0b6",
+  "en": "But most people will believe him. He's offered them a cause everyone can get behind. Peace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19007e80",
+  "sha256": "fff194bb7587cadaf6f029ed331e64101b8aab71508f0499ae23a9d4651f0298",
+  "en": "But for all Chairman Durandal's pretty words, what he's calling for is still war! War on a global scale!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190081c0",
+  "sha256": "abfe394fabcb8576a26e1b6eb46b35c2f0883584c2e695cbce8c7d2d95a9ede4",
+  "en": "Fighting to end the fighting… We're doing the same thing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190083a0",
+  "sha256": "30600bc56a48a7d0d1be983e7247a821a7767bdca3cfcb28594d51f3a92ca64a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190083e0",
+  "sha256": "f4cbd1ba242f163a9449a3d0660b3f1183b50c3cceb1aa9261444ded43bfe2c5",
+  "en": "Is that just human nature? Were the ideals Orb once stood for pointless from the start?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19008700",
+  "sha256": "f1586d877ed05b2083bb7ae91d48877eff88e4b5accaff5dc47acc6a546a055c",
+  "en": "Tell me, Captain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190087b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19008800",
+  "sha256": "fe48c8580faca382f057755305a466187e7580a80c790232df844c878ea44be0",
+  "en": "That's one question I can't answer, Cagalli.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19008950",
+  "sha256": "5ff7dff20c8aae3f772ff699713ffd8fc341b0fbbcbc37a2ba7627fcebcb32dd",
+  "en": "Logos… So that's the name of the merchants of death who set us up. Never thought we'd hear it from the PLANTs.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19008c20",
+  "sha256": "7a4a41626039d26ae13cce308e81f05892a33e3d4f98fd9a48ba2f57cb584fd4",
+  "en": "So we have a common enemy. But I don't think the PLANTs have any intention of working with us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19008eb0",
+  "sha256": "27a30f27f5f02d1f8a1b07f0b8cd90b5b00e49940a550e0578c797faa8543bdd",
+  "en": "No. They went so far as to erase every trace of us from that footage.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19009050",
+  "sha256": "817eb9df15eedfef7fa3786601730cd720dd637d83cd1ce932837f81475240a4",
+  "en": "Damn it! Even so…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19009180",
+  "sha256": "2ec3563811702bde6eae4840bc4aa64c598dfe77280e4b75d25f396fa02c346f",
+  "en": "Yeah. The PLANTs taking all the credit like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190092d0",
+  "sha256": "d0ce06219d2443f9246e532a651f1f05d2cf1cbd7a70b0ab8facb9dc168aa563",
+  "en": "Elle gave her life to sink the Gea Garing. I'll never forgive them for trampling on her sacrifice!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190095a0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190095e0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19009630",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19009650",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19009680",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190096a0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190096d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:0595b0d0",
+  "sha256": "9c03631519a27a810d90c7c022ea2f692c9d5a45dd52e19b17b530a6fad4decd",
+  "en": "Damn it! Aren't you ready yet?! The enemy's practically here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595b260",
+  "sha256": "d197968fd9db662ecffe1e2f0052042c682c148f4538ac090bf28b539798a25a",
+  "en": "We can manage a shot once the charge passes 60 percent…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595b3f0",
+  "sha256": "f7632205756921a30e4370bb5bb3befa4b84f11bf075d4705ff5ad96bf2b689c",
+  "en": "How many minutes? How long till we reach that level?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595b530",
+  "sha256": "ea90f24b9557d20946da11125ec6864c3720bfd6382b1cfcb662c2f5182ebb69",
+  "en": "Sir, about five more minutes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595b600",
+  "sha256": "2ce77dd50b26dee44e46ae1e10f1309196231a84118938026e9c8d7641d12bc8",
+  "en": "Good! Fire the instant we pass 60 percent! Forget full power! This time, sweep them all away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595b8f0",
+  "sha256": "f5d90831fc85fb6a6695c503ba85af62d887c1262873e358d167cb4fdae76b66",
+  "en": "Oh dear. This won't do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595b9e0",
+  "sha256": "60423ff1b2b8f4f840bcfc1466a15d205cfaefed107eee99678428e3b40f478d",
+  "en": "I won't let you get away! You can't even see what's right in front of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595bb20",
+  "sha256": "cfb5dfa0718d70283fad8481a455f34458624609fd01451056ff7c3caed91ace",
+  "en": "Big words from a clever little brat!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595bc10",
+  "sha256": "74e371e385caab3a2461d5e6d1c8647453cf5a23f60acdece4701f525b8002c2",
+  "en": "Don't you see? The masses themselves crave inequality and war! They're the ones plunging the world into chaos!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595bf50",
+  "sha256": "8ffbc98b3205ce975548077061ccfe4100ae2764e6ae650c8ff963c68aefafe1",
+  "en": "Only geniuses like him and me can guide humanity down the right path! By sweeping the world clean of mediocrity!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595c210",
+  "sha256": "1787b7c2360d06af9c766f826aeeb8c68adf32202ad4bc976d14f5ec3e519ac4",
+  "en": "Him…? You mean the head of Logos?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595c330",
+  "sha256": "86547a6e24821ac756025530930b6965d3f9b92937ed461ced0deb6daf631ec7",
+  "en": "Djibril? Hahaha! That man is the king of mediocrities!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595c4c0",
+  "sha256": "a292b201c182b181912a636f7cae15ae024389fcb8a22379d110d76f98dcd155",
+  "en": "I care nothing for his life, but I still need this base. I can't let you destroy it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595c7a0",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595c800",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595c880",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0595c8d0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

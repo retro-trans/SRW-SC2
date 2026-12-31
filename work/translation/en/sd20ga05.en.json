@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:042b6a70",
+  "sha256": "eb43a42abdf87de8c3acf8cf601566735d9b52c3c09a3e922b832da3452958bc",
+  "en": "Bwahahaha! Take one last look at your beloved Fortress of Science!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b6c90",
+  "sha256": "e21dd5a8bc6f74be35cfc26c7dd19c1d210c4b4cb198678f4485cd6f9c780235",
+  "en": "Are you ready to die, Tetsuya Tsurugi?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b6d70",
+  "sha256": "1706b6e25607c4c11345bc891300fc4f956ce72da44c0c1cb6219976c4a8bdf3",
+  "en": "That's my line! You'll never make it back to your empire!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b6f40",
+  "sha256": "763ce1e3c77c7bfc886a34524661e881eaf23d91f1205bd74d977ae19a0da617",
+  "en": "Come on, Great Dark General!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b6ff0",
+  "sha256": "aa121188b7beefd9044ebbb87f1d434fa071a0b21aba123ea5c4c9c08d49815e",
+  "en": "Koji Kabuto! Very well, you'll make a fine warm-up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b7170",
+  "sha256": "2e3d5c88412d60e29ec200781e9b386cc66ec464318d613d914dab0f070cc556",
+  "en": "Koji?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b71d0",
+  "sha256": "481221b2668c3b1c2d502f8bb316fca04927e8fb4a2e46d37e159e4efae386f6",
+  "en": "Sorry, Tetsuya! I can't just stand by and watch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b7390",
+  "sha256": "c05062632ed50bdaf511563b158415ca3ce16a235712ec1784d8faed971613ca",
+  "en": "So you come at me together after all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b7480",
+  "sha256": "fe41fdb5ba89d00f3060cfd47629cc1301bb9c9584951bb19c5d14ce17fb346b",
+  "en": "Very well! If that's how you want it, I'll hold nothing back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b7670",
+  "sha256": "2c8e564953bf2a0293cd80cfcbb68dce4d29bee9d9295ed81ac5d9a2cd1d69ed",
+  "en": "Great Dark General",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b76d0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042b7700",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

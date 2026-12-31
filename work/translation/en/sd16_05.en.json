@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:1363bb40",
+  "sha256": "d70b5c2cc27347dae0c0521542b7d6515720a0c9c330eb3126cb414bec725db6",
+  "en": "Then you're saying we have no way home?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363bc70",
+  "sha256": "49c0f2ca1b3b56760e77ebd3450da41cf367c87c848c7efb2edccda88855a1c2",
+  "en": "I wouldn't rule it out entirely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363bd60",
+  "sha256": "3409f89ffc7216fb09375cc14723e6225a3f00499d38d0ebd17c1fefbd949413",
+  "en": "That said, it will take time to find a way to open the Aura Road from Upper Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363c010",
+  "sha256": "db10b4181a8b425c632b6c7f49ca8496c92dd0ca22999d942b6a5b8595e201c2",
+  "en": "If only we hadn't lost Silkie Mau…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363c180",
+  "sha256": "4d722751f6da6dc0d970332b2a7aa176bbb4e4ee9c0213b1736d77d84d7b22bd",
+  "en": "I should have moved her aboard the Will Wipps from the start.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363c380",
+  "sha256": "b409b4456cce5653a0e6b07258fc083f5fb9b19e613c8112aea987e5fcbe98ac",
+  "en": "And my lord… For all this ship's unrivaled might, it would be unwise to make enemies of every nation on Upper Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363c6b0",
+  "sha256": "403d378c9ffcd7bbee7d38791e32ec7bcd0efe298ec3e6eac23727282bea1b35",
+  "en": "Fortunately, we're over the largest nation on Upper Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363c860",
+  "sha256": "dc9451c5b9d57534e7efea2c9a5c1b1950c6d6532b09e1b161bd0d79cd912b5a",
+  "en": "I believe our first priority should be to secure an alliance with this Atlantic Federation as quickly as possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363ca60",
+  "sha256": "8f1b562e296df71f402638ee5f65c2676c19e0bc2d7beb5065b3e9f9eecdec59",
+  "en": "Hmm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363cab0",
+  "sha256": "28ca9666a2ef1f5a84f8c9e2d9766df0c9df115ac377a576a55c77ed7a837b15",
+  "en": "Very well. I'll leave negotiations with the Upper Earthers to you. Arrange an audience with this country's king.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363ccb0",
+  "sha256": "ed50a9aa037b5755c72879f9046ef974268991432a8f8e4d98c2248227c65259",
+  "en": "Now, you said our forces have been scattered across Upper Earth?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363cee0",
+  "sha256": "18000985dcd0c4621cc0246af182e19361046d046712162d5e94ea6fee4ef0fa",
+  "en": "Gather them here at once. Use whatever means you must.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363d090",
+  "sha256": "001be7cb6ea210f2128a60037fd54b7fa43d0b5d68bc4520ea5126a9124ad0a0",
+  "en": "Yes, my lord.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363d0d0",
+  "sha256": "a612d86a68b719bc1b9b5ed78dbaa0f664378c9ccdb3cd4d9ebd71b28de5ebca",
+  "en": "(If only I could return to Upper Earth… How many nights did I dream of it?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363d2b0",
+  "sha256": "bac5fd254786f83723c13c60aa65bb307b2c6942b027b8848ea4939062f784fa",
+  "en": "(And now here I am… I've come home!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363d400",
+  "sha256": "df8d3fb3393d400b86ec219a796d3889c1122006d328c75b060a520013932cca",
+  "en": "(To think I'd see the day my Aura Machines swept across Upper Earth… Heh heh…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363d660",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1363d6b0",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ }
+]

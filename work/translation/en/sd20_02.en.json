@@ -1,0 +1,184 @@
+[
+ {
+  "id": "03:1592d5e0",
+  "sha256": "4c715312b848fdcb703e261df306d7b689c9d705b7e6be504d1e5f1197c29864",
+  "en": "Are the ground forces ready?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592d700",
+  "sha256": "ce3fc5648e435af4a5a3c6db8692c4ac8e4d02ce48af85f7ad2e102993708a75",
+  "en": "Sir! Three companies are rushing to the scene as we speak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592d870",
+  "sha256": "a25dab00d63f0835f162369ee865aea9417a7f3a0633ff76875f4d254ed24560",
+  "en": "However, A-Force appears to be dispatching a relief force from the Archangel as well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592dad0",
+  "sha256": "1990be618bb9a31caafb4f4ec152bd2e347d71f70e3452c5bf06dd021aaee3c3",
+  "en": "Three companies… Thirty-six units. Enough in numbers, but so slow to deploy. What a waste of a golden opportunity…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592ddc0",
+  "sha256": "c7564c9a44c61bbded9ee4593bde4ef26c341adc371f093a72cf8811e4566f8c",
+  "en": "A-Force can move faster. So we'll be facing them again…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592dff0",
+  "sha256": "2d362c9eb8ff8554301ca592b1909968fdbc18001bb29b222b47e51d82453247",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e030",
+  "sha256": "26030a470db9ef0390cd9f9893fe97532e3423ab4ed2ad310dc86633a4c3fbd0",
+  "en": "How are you feeling, Lt. Four?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e110",
+  "sha256": "cfa4fc739cf04cd403481485bb3ed530a6a86aca4a29a5d55f756ea43e1203d5",
+  "en": "I hear you're refusing to launch. You haven't been yourself since Hong Kong, have you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e350",
+  "sha256": "6e4f68950f47172c01cc8c5f9b7de36c39c5dc20fac929036c5e9e2e96b0a64b",
+  "en": "I don't feel like it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e400",
+  "sha256": "7cda7a0c6acb171a1b5495e40f4c29f70fe838346303d8b8189a080e9c6eeceb",
+  "en": "When I get in that thing… that Psycho Gundam… I start losing myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e5d0",
+  "sha256": "40617cf0067250b97321c3fff314042efc0fa3ea11bee351eb7feb195bfc8736",
+  "en": "You want your memories back, don't you, Lieutenant?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e700",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e730",
+  "sha256": "f3726328457ec080775113d12f1da54ff4ef67e5681e151607471424887c7f0f",
+  "en": "I'm not asking you to bring it down. Just hold them there until our ground forces can take control.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592e8f0",
+  "sha256": "ef406193c662c0f26d905dc0e0c7b26d006eb4a7e3f42e842cde3930bc90c033",
+  "en": "Otherwise, we may well let this opportunity slip through our fingers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592eb30",
+  "sha256": "4a3d68fa1017171224d2f8032465142cbe170dc49f10c2b03139d6c0d2b5d2cd",
+  "en": "If they lose any more faith in us, they might even shut down the Newtype Lab.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592ed60",
+  "sha256": "f3e5488dfc1e60870389ca7d032d4d79fc9c7c8d5aa9d23eac636fc66bb948aa",
+  "en": "Shut it down…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592edb0",
+  "sha256": "6834541a39ade2dd2603639425772a541a0f68ddb8de21ee9918eca459ffb6e8",
+  "en": "Then your memories would be lost forever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592ef30",
+  "sha256": "3072d2bf4c53b3c36151fbc5bbda55c6e8fc386d004c2e1a0bac3b48a3fbe0b3",
+  "en": "No… They can't!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592efb0",
+  "sha256": "88e6beb23b548fef7b765e7a2a2788e19bab731363dde1f672c392ca828437d4",
+  "en": "Results are all that matter.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592f050",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592f080",
+  "sha256": "312a09d3d28de1c61def26b00fafb42b5de662de36553a081a1b40427a6de0f7",
+  "en": "Fine… I'll go. I'll go out there and destroy them! A-Force! That's what you want, isn't it?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592f2c0",
+  "sha256": "a7870e2909bff91c790690c558cc806c2feffa7ba325103e0f28e9bd61f74345",
+  "en": "Heh… That's the spirit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592f360",
+  "sha256": "a47e54b0e37d6d366af1cd18b5cf61f3cdea67e36216abe6ed39381caf11ecd0",
+  "en": "We'll deploy our entire Asshimar squadron as well. I'm counting on you, Lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592f540",
+  "sha256": "53f3c9b981c14a2de25ea1df1207b2a807f0200f0fff4563018657e3b8e84736",
+  "en": "Wooder",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592f590",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1592f610",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ }
+]

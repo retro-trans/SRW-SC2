@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:1c06b400",
+  "sha256": "0f59407de8a2c3db694419240c80f65c0228e69020886d7edb41b857df1b7af5",
+  "en": "We can launch?! You mean it, Chief?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06b540",
+  "sha256": "356734b1e136967e03a619c141bb79cb93e75483dab876b4dceb116bae2557f5",
+  "en": "Yeah. We threw something together using spare parts from the Macross.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06b760",
+  "sha256": "3687cb41c052810185f6d326f4b6f4ca6db7eb31ebf841e56c7880cffde68f28",
+  "en": "It's a temporary fix. We fitted propellant tanks and thrusters in the gaps between your armor plates.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06b9e0",
+  "sha256": "af31154019dc4737dab0f3ed434a5189b0e2af5a2a11745e7f5cbd8b6aa5d017",
+  "en": "Handling's nothing like it is on the ground or with Jet Boy. Be extra careful out there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06bca0",
+  "sha256": "1d955941e2af5afb77c0cd90aafcb64b1d6dcd95555db9e78eb750678a14186f",
+  "en": "And don't expect to keep up with units designed for space from the start.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06bec0",
+  "sha256": "df5ce23ba5ef9235cc7688c087797a19bfae4c1ad7b840ef80fde1bc1234b59d",
+  "en": "Just being able to fight is enough. Right, Goh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c020",
+  "sha256": "984201304ada46bb863c8d500a681b06d1b3065328b0a175f58721324de76a29",
+  "en": "Yeah. We can't be the only ones holding everyone else back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c230",
+  "sha256": "ebae009c95cd10737174bfd95e3198d189b63a7141050afabdc43ceaca3bcf59",
+  "en": "We owe you one, Chief!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c310",
+  "sha256": "8465ec0590a87269b68ab720c6fe1fd919e747af0aae20b0b775ba50bdfdbfbb",
+  "en": "Ah, forget it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c3d0",
+  "sha256": "b5d80b081c60daeac3ea89b56fabc397567aede3999b926592dd7f2bc15c804b",
+  "en": "Leanica to all A-Force personnel. Fifteen minutes to mission start. Launch as soon as you're ready.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c6c0",
+  "sha256": "c63fe8b1d358b4e15c2d05c47c1247a2ef8932cea58ced235814f31ef6cb151e",
+  "en": "All right! Let's get out there too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c810",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c840",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c870",
+  "sha256": "150b94cc13c00de2f8ccb69cf3c3db1d0d1356e7a29d9debd8885eafa2d9b775",
+  "en": "Sugiyama",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c8a0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c8d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c06c940",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

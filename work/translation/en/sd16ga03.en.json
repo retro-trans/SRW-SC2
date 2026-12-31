@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:032e7a60",
+  "sha256": "b7ff27fda84dc4ae641c22f9c81738b65d57f65f304c47b0739d0e6be051331e",
+  "en": "What's that? Dunbine… and a whole force of Upper Earth machines?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e7bd0",
+  "sha256": "1be2d7848384d4faf1859a71dd108ea9ebb8f52d46ec84cfe5ec377e3b96b3e9",
+  "en": "Finding Dunbine here is fortunate, but with those others around…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e7d80",
+  "sha256": "0546e6976247b4cd5d083fd1a292ef4f0db5475b08bd88e41a051e240c90ae24",
+  "en": "No! I promised Lord Shot I'd bring Dunbine down myself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e7f70",
+  "sha256": "389f5444d676322ac8515af016587ff6a3ee5099753a3179475aec03510badc9",
+  "en": "I must have something to show for my efforts before I rejoin the Will Wipps!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e8130",
+  "sha256": "f6159eb4db439c0a4e28c2d381a7af24614d3e45379fd4fe4572e21077fb05cd",
+  "en": "This is where you fall, Dunbine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e8220",
+  "sha256": "42573ecc1f9e49111d558a676c818d9b567fa0acf343c933af7e454afb0d6204",
+  "en": "A Zwarth?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e82a0",
+  "sha256": "5afe6dd4e497423c9b5ecaff2b749d5e997fc154d8555f8df6c2e5abef6a0b65",
+  "en": "That aura power… Is the pilot an Upper Earther?! No… That's not it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e8490",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e84e0",
+  "sha256": "aef01b90da8f67ca2a985d57d69518f4b2f15c8d9ea1812f0dd302a18734bd69",
+  "en": "I can feel the power! The Zwarth's stronger too… Could it be my body's not used to Upper Earth yet?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e87f0",
+  "sha256": "6fb98387efd61d8a1e6bd5c7401b68eb7b5f67d03c72272039af18ec32ccf1f8",
+  "en": "Forgive me, Lord Shot! For now, I'll concentrate on getting back to you alive!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e8ad0",
+  "sha256": "a49a690c942e881bccfb1fc9d68341cbc9031ceab171a00c66e2c9ed56097019",
+  "en": "Musy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032e8b30",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

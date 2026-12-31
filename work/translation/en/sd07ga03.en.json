@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:0177c170",
+  "sha256": "0c476410f2bd9ed7b9e21eb51e8c885977f316408e7e81558e3320a75e8aa217",
+  "en": "Impressive, Raideen! Even an enemy must admire your skill!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0177c2f0",
+  "sha256": "acedabab58eb409494e4fd261881597b5d1cc16b490bbf25b13e7858134dff34",
+  "en": "But those Fossil Beasts were merely a test of your strength!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0177c4e0",
+  "sha256": "b687794d661c1d1ac15eefad25e6d1cb407815cad177430f0514c9b92458da7d",
+  "en": "Now for the main event! Come forth, my champion! Kyoretsu Beast Kokatsu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0177c6b0",
+  "sha256": "e5ca77e565b9b3397ad386f05b2af87fd9f5ecd29cfb8f8f0ae8ec4889fef4c2",
+  "en": "Another one?! What is that thing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0177c7a0",
+  "sha256": "6a8325b514c5ca31095115b9a11b3d10211ef543b368f1894c1397fa8167c531",
+  "en": "Don't mistake this one for a Fossil Beast! Attack, Kokatsu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0177c910",
+  "sha256": "2df1c069aaafb96442227a15ffc862c49dfeaa975a78a4cf31ee80bdf832b756",
+  "en": "Ha ha ha! You still have much to learn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0177ca10",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0177ca60",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

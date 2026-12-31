@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:07e07ee0",
+  "sha256": "ef2aea667e30327c068669db1aced27e28733d426194f8c5659a71f926c045ec",
+  "en": "Is this… the last nesting ground?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e07fa0",
+  "sha256": "a0a323c2b506ffb6bfb5438687bc9bbb4518c1f6723b29d02bd51c5622e0680b",
+  "en": "Probably. But some of them are still alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08120",
+  "sha256": "7f8f25ca533632066d4292af873a0fc1874d392eee92e341537eff0a859528b6",
+  "en": "Leave even one alive and it'll lay more eggs. Let's wipe them all out while we can!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08330",
+  "sha256": "01bbcc1bb8204ef829e836e9eb947df22df5e72d2e84c9e0e910eead814b775a",
+  "en": "Got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e083a0",
+  "sha256": "514707fe8817d0e4a8f4069071cb492ce0d85a893523af14f42260e75a8f4135",
+  "en": "I don't care how many of you there are! You're ten years too early to take on Ken!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08540",
+  "sha256": "632ebfca02fc26b191ee61e1906bf6185604b955884ac55178e6edf3b59561ef",
+  "en": "Just the eggs left now. Crush them all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08670",
+  "sha256": "459cc96432a0dd04fc40ddab56affd03dd3d7e2d5c41b9588845ffb3dabced6c",
+  "en": "Is that… Is that all of them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08750",
+  "sha256": "1b55691c50fd342d3ad2ed2f9942b884d9f17af00c6791607528e2507b00acec",
+  "en": "Yeah, that's it, Lou. You've improved.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08890",
+  "sha256": "bd3d7be6950aeb07c404a91a9cefb2916bdc1287de7dc1c26ff4c2dc9c1f6e31",
+  "en": "Still not enough.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08920",
+  "sha256": "25b838c8eb44de9cfe79d0418b8562f1953a2c669436a1fe1e35eb4bf0b44374",
+  "en": "Good answer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e089c0",
+  "sha256": "04420a9d6e95f2d615fefa4de12fe9a706cd9572c1af957584fd94bea9a9c611",
+  "en": "My instincts were right. You've got… a pilot's instincts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08b80",
+  "sha256": "58bac0c888c3b184ade2d4fcc5bb721a4b046798a3ddeba026b0a9bd91f0fa84",
+  "en": "A pilot's… instincts?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08c50",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07e08c80",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ }
+]

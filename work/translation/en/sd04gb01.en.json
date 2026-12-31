@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:00ebfce0",
+  "sha256": "c2469ba3eddd35cf171fd3e53bab1e043af7addc6ca875c68f9114e79b41eb0a",
+  "en": "Doctor! The old Dannar Base's emergency defense system just kicked in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ebfec0",
+  "sha256": "55b10a4edd8d511cefef9215ac315e6d3c4bdc31d4d412e4cc9d7aafaf2c73ff",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ebff30",
+  "sha256": "9c309e2929ac1151876021218fae425e5cdf41f063ec74eb05a83771d720398b",
+  "en": "It can't be…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ebff90",
+  "sha256": "241472ee0b0108afd5fa91f6ee14e81e4802234ee988b8da6498bb2fb7f2cddf",
+  "en": "Neo Okusaer, prepare for launch. Neo Okusaer, prepare for launch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0140",
+  "sha256": "1a368418e26714f1940f4f2b3e7b223b58b33113c923b5e85ac39ffb3dd6c221",
+  "en": "Neo Okusaer?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec01c0",
+  "sha256": "95ad9dda7353723921313908e1da10f7bfd9825a7a42fb8c566d38c5b2c2c45c",
+  "en": "We think a stray shot triggered it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0310",
+  "sha256": "7dba12956504a443b7421ebb9c110535bd2390fb4bfbe5624b3ce9fca09a0c77",
+  "en": "Wait, there's an intruder!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec03a0",
+  "sha256": "9e8b9839d68159d1ed77c630e7970ce2259f864a42b263ddaf6e51137d579e29",
+  "en": "An intruder? Don't tell me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0450",
+  "sha256": "d9106b7a7a59490e9238ddd87cb5bf8d442be5fc06a808da9232c61c8876515a",
+  "en": "Get me audio!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec04d0",
+  "sha256": "4f330046a80aca5355131d462e14b969a5e4b7454145b4640ba56a5c28ddfaf4",
+  "en": "Come on, please! Let me in! You can move, can't you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0660",
+  "sha256": "90662c9bc761c784041bb05b4706fe080f45ef47fdbc6f7e3f32bf742fd0f6a1",
+  "en": "A girl…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec06c0",
+  "sha256": "fc6c3d867b2a8adb07084a9528dc73638eb12d375efc4666c21aeecc96704a92",
+  "en": "You're Neo Okusaer, right?! Please open up! You said you were ready!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0910",
+  "sha256": "6fc79be635ea0c4b487a9944670b18351a00d583abc45d0f544d4e6e26f0c314",
+  "en": "You want to pilot it that badly?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec09c0",
+  "sha256": "12a589aa0dfb3158865ee234d0659fb2913550530f2b27b5bf718675befe808f",
+  "en": "Huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0a00",
+  "sha256": "bf6f00ece346f97f231c785d66949031cd9b4ea169acc9cabc45c1d8cea57aab",
+  "en": "I've been watching you. I know how you feel, and I know you've made up your mind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0c50",
+  "sha256": "c47ac8dcbfa4492cdf446ba7d0509538cf8d3abc6118afc6af2d90157b9fd0be",
+  "en": "Go on. Get in Neo Okusaer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0d20",
+  "sha256": "0cb0c22ce3b27b3cea47d2525e68836c9bf9d459491f41bd6791076650f1e498",
+  "en": "Thank you… Mom!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0de0",
+  "sha256": "de980e66d4127f8900493e53f137594531921ed59d3dae67549cd8319213d812",
+  "en": "I've drilled the basics into you. The rest is up to you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0fa0",
+  "sha256": "1f163bb2ae225ffa4c64d9d9c6485d5fbdaf26b52d43583216dc72c60e4d0c99",
+  "en": "Doctor…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec0ff0",
+  "sha256": "6e9692d68df6aca364dfbfd6c2fa96ac8fa7ffa49ed7d0c010d4e5a8f824118e",
+  "en": "I'll take responsibility. She's just the right age for her first time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec11c0",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec11f0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec1220",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ec1250",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

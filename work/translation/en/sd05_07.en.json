@@ -1,0 +1,254 @@
+[
+ {
+  "id": "03:0b461ad0",
+  "sha256": "fee379eb5c646059046a33ec2944b8f409e72c7da810eb052b93bc6369fc47db",
+  "en": "Approaching Super Robots and HLV, please respond.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b461bf0",
+  "sha256": "fbaf65f68443b9501ec7754250c16cfa8d1c739450a4beecd55ededbb5c75255",
+  "en": "ZAFT, huh…? Hey! Battle Team here! We're here to clean up your mess!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b461e60",
+  "sha256": "db38a74fc38bd467099c053884ee4a5b923eeaa61f4b78e3403a2024976744e7",
+  "en": "Butt out, Hyoma. You'll only make things worse. Take it away, miss.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462090",
+  "sha256": "4352445400a678d8dfa8ff4202c2db25299d868ab5db4e83855cddf90eb21f42",
+  "en": "This is the joint Super Robot team from A3 and its partner organizations.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462220",
+  "sha256": "6fa0346662be42e2455aceb136ca57cacc8bcb7996f15a892d0d5a0e5a2a0792",
+  "en": "We're joining your ship to assist with the demolition of Junius Seven.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462430",
+  "sha256": "4a5e765c0756db1297c0607467692615e396a7960a944380fb99289ef941f97e",
+  "en": "This is Talia Gladys, captain of the ZAFT battleship Minerva. To whom am I speaking?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462670",
+  "sha256": "c0a4993a1db9d0d4b0c66f6e8f89035f6148b166b84c9c1b9eb249049d7b9d10",
+  "en": "Lieutenant Valentina Leanica, A3 Tactical Defense Command.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462810",
+  "sha256": "1eab29ac7bb5baf52c14a0e113aaaa1e8342fc122101d2e7c814f9dbdb17af35",
+  "en": "Lieutenant…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462860",
+  "sha256": "319c329754bcdf2b82e91aa3c9f29496612f9449f3de73af8c23e0b3b400b8d0",
+  "en": "Is a mere lieutenant unsatisfactory?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462970",
+  "sha256": "59b47983014eced48f98233085cf12d3720df7d5858bb95b337be7de6c51efa1",
+  "en": "No, that's not what I meant. My apologies. Let's get down to business.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462b80",
+  "sha256": "1a13aad2d602d3eef622b9215826871285fc3e1b322d684d1bdcfa5f04eb4423",
+  "en": "Installation of the Meteor Breakers is proceeding on schedule.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b462d70",
+  "sha256": "0f8dfdc6d5a07ac96df8620cd033b6291ea65438c53e7ff8f94de62d9d753d85",
+  "en": "Once we've broken up the colony, we'd like you to stop the debris from falling to Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463000",
+  "sha256": "abe11d5c0896676eb736b7ebac337e1b5971991ed568c74e21af5cadedf10a2b",
+  "en": "Cleanup duty, you mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b4630d0",
+  "sha256": "35318f9e7f0077c1b15d61d35839cc1ab84c4faf0fdcee7b0d56be7c6e5de6c3",
+  "en": "We can't guarantee a clean break. Whatever we do, some smaller fragments will end up on a collision course with Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463410",
+  "sha256": "ea190e44b466910ad74cf006f47fd250c4eebd163a8f3f81d1c2ebdb1ad85986",
+  "en": "And even small fragments will pose a serious threat to the people below.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b4636b0",
+  "sha256": "56c55f63f44301cec98cfd88bfa3af92e4eaa3948253e825a9b0deba66dbf97d",
+  "en": "That's true…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463740",
+  "sha256": "6fb3e77ce0fcc645f1c552ff99ddae2b5f936e1bbb7e06a9baf0fa212f5bf5ae",
+  "en": "Our mobile suits lack the firepower to destroy the individual fragments.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463970",
+  "sha256": "1c1bc141d52dd3bc3753a35a419d9bbb138bd9260389b206724284e25a84e183",
+  "en": "I believe our only hope is to put our faith in the power of your Super Robots.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463af0",
+  "sha256": "dff95b4395c9bbe3ae2d5a8048d466fd314de3ba66f4303223e2f5393c7e71c4",
+  "en": "Captain! Heat signatures on Junius Seven suggest combat! Mobile suits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463d40",
+  "sha256": "8b8b319c0ab49b1f583e155f6228e5acf8d9a410242088c160f95ff55e451fb3",
+  "en": "Unknowns engaging the demolition team!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463e40",
+  "sha256": "3764456149f96496ead09eba6cc9cb321288b052526a42c5f3e7ee8ef494499a",
+  "en": "What did you say?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463ef0",
+  "sha256": "d8e85fdf5b6eb15ef1f04ab23dc016e6bb6f651f3a82bfcf1ff782f8afa8896a",
+  "en": "Minerva, is something wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b463ff0",
+  "sha256": "035f39fcccf6ca56d3cd4c432658a830d90b66b36cffc293fc7afa5011b996d9",
+  "en": "It seems the situation has changed. An unidentified force is attacking our demolition team.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b4642c0",
+  "sha256": "8015ec54281a323680c08dcc2727a51b5a94fc754e87489ba56b28a81959b462",
+  "en": "Attacking?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464300",
+  "sha256": "bd25cfea352c5f96d9974a185ff409411c3e447f8c925ea57e93b8c1fbd9101e",
+  "en": "Understood! We'll divert some of our forces to guard the Meteor Breakers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464520",
+  "sha256": "7d330ffd0b015c7e5878ac63f2da7227344df1d508549628882aeac719f034b6",
+  "en": "Could someone have deliberately changed its orbit?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464610",
+  "sha256": "06ddb75c675cef85a0e86ade0a781c489efe62dc05cf739673834e1e4db8b615",
+  "en": "What are the unknowns piloting?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b4646d0",
+  "sha256": "d7d3c887446cfacc1fd95fb255afc42216f12d73ae8e13b17f71ca993ec8d652",
+  "en": "Well, they're…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464720",
+  "sha256": "b90bd4973fa12d44ff7a4a24a98b44fefb8ab3d3fbf0fde028b89a338595888a",
+  "en": "GINN High Maneuver Type Twos… Th-They're PLANT mobile suits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464900",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464950",
+  "sha256": "68535b9592c615d5303ea495866282df6f24ddd6f6e8bd391dfd17f4c3534462",
+  "en": "Comms",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464980",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b4649b0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b4649e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464a50",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b464a90",
+  "sha256": "61c7e3c8bc665111e042ea9dfd24497ece31059faf64836f07601def47d4e550",
+  "en": "Meyrin",
+  "name": true,
+  "status": "reviewed"
+ }
+]

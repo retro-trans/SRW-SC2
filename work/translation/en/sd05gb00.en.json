@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:0117fdd0",
+  "sha256": "59233a7e8f50784ce0ef0e260ff33514879bb861d239db8114386d32f002127d",
+  "en": "Junius Seven has been broken up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0117ff00",
+  "sha256": "8e9665dc84e1a15946471358293e8ea8c9f81d6c10b241c679e2a9d4fc9f1691",
+  "en": "All right! Our turn! Everything okay over there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180090",
+  "sha256": "a79a6472f8910a7c3c0e5d47a5ffd66c502720890d8105477314e2beedeefab7",
+  "en": "Yes. We had a little trouble, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011801c0",
+  "sha256": "aa802d066cd889f82f127970c42051fbf1757f8d9b9ad94c0f59bade28b8fa70",
+  "en": "H-Hey, Shinobu… This is bad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011802f0",
+  "sha256": "7d93864b86a49f70f30c3cd7c82953b84e17b004adf7f411b997c1eb330a54c6",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180350",
+  "sha256": "fcd8bfa9342c5ca5247332273ae20b8a671989f92878193781ff518309db5cd9",
+  "en": "One fragment dwarfs all the others. And it's on a slightly different trajectory.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011805c0",
+  "sha256": "e03bc01b521835505e58ba1220b1c2ca886de0082ed82f8f1afae83b2231830d",
+  "en": "The rest will get past us while we're busy taking that one out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180780",
+  "sha256": "6579bf04cbc997fe92dd1a9f2aa1b89542cf61766844f8ddbfd8e355129fea6d",
+  "en": "We'll handle it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180870",
+  "sha256": "1569ebbd34a4f0b189f0d53d3d9a893f59b928d116bd2542c42815b13891e354",
+  "en": "Captain Gladys?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180900",
+  "sha256": "c4e40711de165b94d349b20607a9fb88c459ad20ce3518d7724594cb7cf86a22",
+  "en": "The Minerva can't maintain this altitude. We'll destroy the fragment with our positron cannon during reentry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180b80",
+  "sha256": "fc2eca994c06a8992a7baf3380d95ecc58f5abaa7de82de0e0597dda3065e884",
+  "en": "During reentry…? Heh. You've got guts, Captain. I bet we'd have a hell of a time over drinks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180dd0",
+  "sha256": "34d263ac160dad3c8e7e71ee87b1eb537dc878b84fb35217ca7cf3c9072bc1cf",
+  "en": "Perhaps someday, if we meet again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01180f00",
+  "sha256": "d4da439d85c914dfad91b9e9864b3f00c8258c48fe5c6f04175751ab680c9609",
+  "en": "We couldn't have broken up the colony without you. I only wish we could stay to see this through…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011811b0",
+  "sha256": "ae8db34e45fe94b517d4cd3e6e1e2775fa31026403f03d3e1b8e5d5a46be64b5",
+  "en": "Leave it to us, Captain! We'll shoot 'em down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01181340",
+  "sha256": "f94adfe6534753128388225c2111190846565e0b5b3b11f61e91a3ac8ff0a476",
+  "en": "First wave of debris incoming!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01181400",
+  "sha256": "b5f0ead626eb2b08d135c8b350b4549cd3d72ade7b3b2aae5eb4f0d64c7a09d6",
+  "en": "All right! Let's do it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011814f0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01181560",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01181580",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011815b0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011815d0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01181600",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ }
+]

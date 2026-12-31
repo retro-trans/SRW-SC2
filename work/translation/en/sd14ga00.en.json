@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:02a2a000",
+  "sha256": "e791cd62ac7fb5f10b7458728f453b109b577cbc84ea5ed9db0e93fa943294c6",
+  "en": "The MU Dolem isn't here yet…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a130",
+  "sha256": "8202a2b0849a1ceb8b580c17c8e3ee0c2e7c8e3c56aac1005b884cd9b28ce7a7",
+  "en": "I hate to borrow a page from my brother's book, but let's test the waters with a few Fossil Beasts. Heh heh heh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a3a0",
+  "sha256": "c82a26ac4a6b97ef83451b920eb436f70276e223a8c2b224d5f8904e00ff51b4",
+  "en": "Attack, my Fossil Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a470",
+  "sha256": "d0d1ea00aeb27c8ef04ba65e70010b506a0861b5801e2b9133b796158587d9cf",
+  "en": "Just Fossil Beasts…? That Kyoretsu Beast hasn't shown itself yet?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a650",
+  "sha256": "23eac1ce113efd7da635308c8a61b4e718982672ee83cec11bd22b0bd011180a",
+  "en": "Fine by me! I'll mow you all down in one go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a800",
+  "sha256": "a71bf5261f203d5f649e9a9854b5f9e328ce566f6d27e9c0c55158606e08c6b7",
+  "en": "Watch this, you demon lackeys!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a8e0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a910",
+  "sha256": "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47",
+  "en": "Gekido Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a2a960",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

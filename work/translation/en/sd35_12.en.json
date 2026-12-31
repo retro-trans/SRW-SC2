@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:22ee5720",
+  "sha256": "bceab8da6a8abf438d0162b890874a39533564da86f9e96a10ba45bec74f094a",
+  "en": "Status?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee5780",
+  "sha256": "8929fc4cdfb642176a03751f15bdcef3c29c19b986ae4ab312aa5de6dbd576e7",
+  "en": "Estimated time until Requiem fires, eighty-five minutes, plus or minus ten!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee5950",
+  "sha256": "25d4e4f66093754653e656f9142e6aa36a19461db8aaced0afb3f573784fe86b",
+  "en": "The Archangel and Eternal are both under sixty minutes from Daedalus Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee5b90",
+  "sha256": "bfab6a2856139994d1187a3d75fec744bd09aac857f39c24f3c6cbc92f9a38f7",
+  "en": "That leaves precious little margin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee5ca0",
+  "sha256": "08bbe66838782a68e67b8565587e54fd9c003b36b7291acf1ed82398b34a0093",
+  "en": "How pathetic. Here we are in the middle of a crisis and there's nothing we can do for them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee5ef0",
+  "sha256": "ad051b85347be80bc9cc11460f7c0ab05ceb180e4ef3c31ffc5fc6869e433a03",
+  "en": "If only we could provide fire support from here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee6090",
+  "sha256": "c603d4d56c0361874db07734b9a0d69e9949e4c1fcd83bade43f9425f57d1c5c",
+  "en": "Rock and dust thrown up from Arzachel have blanketed the entire area in a dense debris field.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee63a0",
+  "sha256": "9ed60c8ad904da3aed921944096b5a3c78d61263209a526b56e4b4a77aab3c40",
+  "en": "Even with reaction warheads, our missiles would never get through. If only we could use the main gun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee66e0",
+  "sha256": "2db95b964e2c788b21f4a8577b7f126b490f891d77fc9006d791151c1a3550f2",
+  "en": "The main gun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee6730",
+  "sha256": "86f4936c151b5d63105c4ec110897e78e26aa7bd8dbee22667e3dafcb3c28060",
+  "en": "Captain, you said the main gun's out of action because the power conduits disappeared, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee6960",
+  "sha256": "60565b55890216166b229c2f7f34beee6e78b312719ae2a5532edb988f21bdde",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee69a0",
+  "sha256": "670bcb337cff4c4254e35c0c75a8299a3b128e02cd6f4f763c61c028313ac0e7",
+  "en": "Then I have an idea! We might just be able to turn this battle around!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee6c00",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee6c60",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22ee6cd0",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

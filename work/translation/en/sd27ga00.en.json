@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:0566c3c0",
+  "sha256": "a8789ea02937d5d149c177b43dbd6eb925f568e142115574843af9cf8e4c2bda",
+  "en": "Lt. Leanica, what's Axis doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566c4e0",
+  "sha256": "f3bbe1510dacf7b4685052581c35b73fe91a1cf00b89868c867326697caeb712",
+  "en": "They're spreading out as they approach.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566c5d0",
+  "sha256": "c048a032bfe1becc96badba5e99ab283a737fa0c4305f5b94aee23a07f194d2a",
+  "en": "Their Gaza-C mobile suits have a mobile armor mode with considerable range. Everyone, be very careful.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566c920",
+  "sha256": "1649ca74ea627e175e3f9843278be7e5a4b2ebb4324ece29ff782879a5e75336",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566c980",
+  "sha256": "75d9fabeb75a5440b648d1e9dd5778292b45c1c5f923b298f83c85711f01957e",
+  "en": "Haman Karn said the Axis fleet has us in its sights from outside the combat zone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566cc60",
+  "sha256": "1f49d90734ca32abbf1681ab9e2eb9af4f28efe0876857b368199d43f527cb9f",
+  "en": "I'll try to pick up the energy signature of their guns firing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566ce10",
+  "sha256": "83da6fc6a13c28d3a693f63da5c14952811aa48baac7f38acaa1ecabee1e577e",
+  "en": "As soon as the bombardment starts, take cover behind the large rocks. Understood?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566d030",
+  "sha256": "6b9f02f379013b4fc38ae3664f7b245e51d35507106cce666e0ed21b4de9a39e",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566d080",
+  "sha256": "70d2dd3fca69b945cff8f705cf4509c154e7ba8a0a74217723b7f6d75a312554",
+  "en": "Into a hail of arrows, then… So be it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566d1c0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566d210",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0566d280",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

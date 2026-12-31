@@ -1,0 +1,506 @@
+[
+ {
+  "id": "03:15807510",
+  "sha256": "9437819a03a35c24afc7bf4136b267a360bd7cb285e767a640a1f9df134c87e2",
+  "en": "You're kidding, right? You're telling me the Fortress of Science fell to the Mycenaean Empire?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15807760",
+  "sha256": "cf4b3411e354fcd4c90620b4aaaeb66319774742631ea1e4f6c10209eb190559",
+  "en": "I'm afraid so. I don't want to believe it either.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:158078c0",
+  "sha256": "35c29e4a5394bdd7b3c5abe6e18c38cf2236895d76b19a9d6f9c18d1f8a2e5a3",
+  "en": "They struck at the heart of our defenses under cover of the invasion. Was that the plan all along?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15807af0",
+  "sha256": "6087eec1b14d76a122c78e5ab14f29c486c15be08a409d3aed2c1e5778557331",
+  "en": "Hard to say. Those attacks were too big for a diversion. Maybe they were running two operations at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15807e20",
+  "sha256": "eb86ef67bab5399ccb75b1ea1a6f5c840dbfe5b4a8830750664278e6a3219b86",
+  "en": "We stopped one… and walked right into the other.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:158080b0",
+  "sha256": "f15c20ceb17d57c0b70eaf254cf9c5044406b7afbf9092582a606ec723abd4e4",
+  "en": "What about the director?! Is Dr. Kabuto safe?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15808230",
+  "sha256": "bd32366d5c4b2a94086befa950a0d4ba162bd78f357811a7349e992222571c79",
+  "en": "Yeah, what about Dad?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:158082f0",
+  "sha256": "e666af8d26c62deef848065e94083eb988ce89b3c6c753d47935a4995758939e",
+  "en": "He's alive, for now. But the Mycenaean Empire's holding him hostage. They've sent us their demands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:158085d0",
+  "sha256": "72b670485f5a0875f267f74ba612d6c4c13feb431fabec49e150eaebdab81069",
+  "en": "What demands?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15808610",
+  "sha256": "794be89d6a1dd11f1058b8e7c78c75ce827220d463ad885213be021df55120ff",
+  "en": "They want us to hand over Great Mazinger and Mazinger Z.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15808860",
+  "sha256": "b50feb9f25f9591ba4b96bdfad0d2ad8330e8a9f9c777bd4546de41f27f0b497",
+  "en": "They WHAT?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:158088e0",
+  "sha256": "c5943f1b80b4591ec3168f3a37e53c8e85663fd7207f63919c2938d3acc57ae0",
+  "en": "Tetsuya's Great and Koji's Z have always been their worst enemies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15808ac0",
+  "sha256": "b9da3b12ba8e5171b38bc43ec3113b07976e248a1dea48789fb9c6d12e96cd59",
+  "en": "If they can get their worst enemies fighting on their side, they'll kill two birds with one stone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15808cd0",
+  "sha256": "9352e6226aa6ee3335c8baad65014182a54cc5850613b1463d294bdb1de61d0d",
+  "en": "Like TERRA seizing the RahXephon in Operation Overlord and using it against the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15808fa0",
+  "sha256": "fe5f5dd60a9953cb84ae594fed14d2c804c3ce7495825637338e254f0eb8239d",
+  "en": "The Mazingers would certainly be formidable weapons in their hands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:158091c0",
+  "sha256": "71647d9404c6ca28177b00c98f2dae9b639f7b14e87c48bd438338108b6c61ba",
+  "en": "The Great Dark General says he'll kill Dr. Kenzo Kabuto if we refuse.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15809430",
+  "sha256": "7e1aba6c87534c12785f012643b52f3fd9927a562abbe4bb49e5b3f99e9f3187",
+  "en": "Damn him! What a dirty trick!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15809540",
+  "sha256": "faea86f5b0b0994e7e247f3e0bb34b5a65c719ac896f2b23f58d3566df2beef8",
+  "en": "Even so, we can't let them get their hands on your machines.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15809710",
+  "sha256": "32214e522d3b6dea9c45e5a06ec72f58d656665c095bf0ed1d43329749999248",
+  "en": "And that goes for more than just the Mazingers. Think of the devastation they could wreak with even one super robot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:158099c0",
+  "sha256": "d8f912a41f0ac363bcf259334511f4d7cc261207b023c953d14d48cc4ee0532a",
+  "en": "Yeah, but we can't just leave Dr. Kabuto to die, can we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15809bc0",
+  "sha256": "8a6d088f2ec1921df216f8a23f0a21203983ccc6cee47eea1d8776d54a0e9b5b",
+  "en": "Let's go alone, Koji. Just you and me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15809ca0",
+  "sha256": "cfe85de95c7ad8e769ea8c2a397e8b960951c280fe5ffd3e10d938450d887b5f",
+  "en": "Yeah. Let's do it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15809d30",
+  "sha256": "9a149d53db562454ea8348553aa8b89e0dfa523f8b011749baf9d38dd60a4ddc",
+  "en": "You're not seriously considering giving in to their demands?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15809e70",
+  "sha256": "9374af25cab6787ae36879df84442c3484963c05181ea801e629a2f2a2c2967a",
+  "en": "Relax. We'll find a way to rescue the director and take down the Great Dark General.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580a100",
+  "sha256": "60cdfbfe8fc1d49e13c8b6944871de9185a39f3831fe2fa32dfc83781e03515f",
+  "en": "But how? The Great Dark General isn't the only one occupying the fortress.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580a3c0",
+  "sha256": "61ab4169e43859148996fa088eea9dd44c1c69b839129f247cc7b3a14416b120",
+  "en": "He'll have plenty of Warrior Beasts there. He may even have set a trap.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580a5e0",
+  "sha256": "35417a860ee760cb57332be9c22474c2b1e5f44dc29ac38fc8fa8c8eef4cab10",
+  "en": "Going in with just two Mazingers would be reckless.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580a790",
+  "sha256": "870bd82dac37d0cd470074de87f47f6e996f346adbedf2dbfa29f2d019d60036",
+  "en": "Agreed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580a800",
+  "sha256": "b16c2976cdbe5b0503996d1893d9d7b86ab6e02c1daa10188ad067e1df3b9c5d",
+  "en": "Oh, come on… You two are the very definition of reckless!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580a9f0",
+  "sha256": "76e40d02fe1c676c07bc05f282357caf1c33711c201b994b56295586e2da6152",
+  "en": "It's the only way. If we go in with too many people, we could put the director's life at risk.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580ac60",
+  "sha256": "390b5aa4a0176ec46cfb2e793d9b51286d4e2924c3990ad40a7bb0ebfbc07232",
+  "en": "That's right. Besides, you guys have a job of your own, don't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580ae10",
+  "sha256": "ffbba669e2f6fbf4cdc0e2186e83076759e6620f6f92f933fa577c4139a9bc82",
+  "en": "Unfortunately, yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580aec0",
+  "sha256": "91e6bfbe6f5cac423d5cb4376e0e15376a5d530dd84c86cd73309f93bb0a6381",
+  "en": "The Federation and the Titans have formed a new force to hunt us down. It's closing in on the downed Audhumla.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580b200",
+  "sha256": "9f1aee6ddc1e5e4e6d319bd36081b64b797a80d17c2cd9d6790a61b5605e2f41",
+  "en": "I'm sure Captain Hayato's rushing the engine repairs, but there's no guarantee he'll finish in time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580b460",
+  "sha256": "4da3d1b5d5041648c435187afd430ec0e5566dbadc7057438e2e0aca8bcd0496",
+  "en": "We're cutting it close here, too. Looks like we'll have to leave the fortress to those two.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580b760",
+  "sha256": "d516d0790935cea62a783cdf9a99ddd255128db5c4c657416b98afc35c968f4c",
+  "en": "Without the Audhumla, we're dead in the water.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580b8e0",
+  "sha256": "0e321be2ce43b83e84bf7d745f85ffe380c1e2dfc076851506adbbd3f538a86a",
+  "en": "I wish we could lend Tsurugi and Kabuto a hand…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580ba60",
+  "sha256": "be629ffbc9a413744a00876b27305ed1b40202fca7f12ae2320976f21de6d78d",
+  "en": "Captain Hayato and his whole crew are in danger. Haruka's aboard too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580bce0",
+  "sha256": "a545ada0aabd5149d85f9f8629c94b5630bcb2575c8945b030f63d3633e1558b",
+  "en": "Mira's on board too, right, Goh? I can't let it end like this! I still haven't told her I'm sorry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580bf90",
+  "sha256": "29fc308a15ced3f203b8f3fe2e07911bbe551fe7a97d9cc097612513a9f7913c",
+  "en": "And we'll make sure you get the chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580c090",
+  "sha256": "fff20c1c2f95925d239daf4da6e48aa975400e7f4f14a4ca58af243cad6a6476",
+  "en": "We've got to save them both. The Audhumla and Dr. Kabuto…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580c200",
+  "sha256": "5d510a318f20adb3e13aa8d85b743168871826ce95fedd0069cb0760f8c5b275",
+  "en": "You two… I know you've heard it a thousand times, but don't you dare die out there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580c430",
+  "sha256": "2c50f2a43ad51a032ce13b6069e24c2586dab435c312ec775f455642626df4ff",
+  "en": "You heard him! You two better get back here in one piece, or we'll have a problem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580c600",
+  "sha256": "468625f76bdf55aa2ce7ae31398bcaa9efc95538851350df3bd0120e6dc7d72f",
+  "en": "That's the plan. Don't worry, neither of us has any intention of throwing his life away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580c8c0",
+  "sha256": "fb7e9297a7693622b225c550a8378711027bf31004716c42ce367b97c08e83b6",
+  "en": "I was an orphan. The director raised me. He's as much a father to me as anyone could be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580cad0",
+  "sha256": "eb84806f3d6916a10e42ee68c5ae7b06a8426e6201bc35c47e38074339a795e4",
+  "en": "I'll save him from the Great Dark General. I swear it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580cc70",
+  "sha256": "fac75e8e98dc763e5a120ec8d64cc5c0bf2fc7ff0d395745195b50b5e9f4a67c",
+  "en": "So you guys make sure the Audhumla comes through this too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580ce10",
+  "sha256": "005f3cff46cf5d8d9b2dec004b017cb79d979990ab1fcd304c17141d4813b3bd",
+  "en": "We will! You can count on us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580cf50",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580cf80",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580cfc0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580cff0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d030",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d060",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d0b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d120",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d140",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d190",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d1c0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d1f0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d220",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d260",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d2a0",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d2e0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d320",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d370",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d3a0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d3e0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d410",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d440",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d470",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1580d4a0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

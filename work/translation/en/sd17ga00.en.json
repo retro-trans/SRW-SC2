@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:03553f80",
+  "sha256": "de9fbe70e1210500bc225a1db3e29787a3bf769102a06f78d19f3a952f66f0b1",
+  "en": "Looks like we made it! The monster hasn't reached the city yet. There's still time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03554230",
+  "sha256": "cfdcee6a2d68dc8f657933495c563e322f62662467969e4bc25c3e273ce8b5a2",
+  "en": "All right, ugly! I'll just slip on ahead of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035543b0",
+  "sha256": "aeeba227a14afa77a2f059f2ee3cef8b9813fff24e56d1354d22bd3b7aeb6ce9",
+  "en": "We've gotta turn it away from the city! Got that, everyone?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035544f0",
+  "sha256": "038961152289f356b7ff5102cda0b9d5076bfa0af1555fe6743e890801086cb7",
+  "en": "That way…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03554580",
+  "sha256": "45d58d1e0f8fb073acee41827b13e26ba7192e6159ff31d427650d5c26c5222d",
+  "en": "No! Don't go that way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03554640",
+  "sha256": "51fad8e4bb89b43ead525590b3eb05dc683d31fea5d93e7e6889e3a0af22bb5f",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03554690",
+  "sha256": "780b76ead4703b39fd4e0cd91221e21fa9fd804f540cd0431a11fa777d5141c6",
+  "en": "Is that Masato's dad's villa?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035547f0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03554860",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03554880",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

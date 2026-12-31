@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:0fa71c40",
+  "sha256": "c4a973113188ee79c61a59de4d39abcc3831e59ddf664ea1f653ec2268df4e63",
+  "en": "Show… Talk about reckless! You can't go in alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa71db0",
+  "sha256": "c275ff5ec10db6fda314df2f33758e3460c56744a51b494a5a70b80283247064",
+  "en": "I wish I could help… Of all the times to be without a machine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa71fb0",
+  "sha256": "75ae2d0047ea46b7167b2e8afb58a65f54e43bfe7c22bffa7c5e4a8d8e7bffc2",
+  "en": "Marvel, go with the others. They'll need someone to contact Rau.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72220",
+  "sha256": "9102fccd0ba73905e5e51c2587f54d7c7ef0f8a093d28a122749f391b6bb9d9f",
+  "en": "I only need one person to back me up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72350",
+  "sha256": "0135b29a8fb8853d4af86aad793dd2da0e12903f437b15d5d81eb1e97c8ece21",
+  "en": "Then… let me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa723d0",
+  "sha256": "f41aa467530e29984b308b6405964592ea451a889780f387f36127bcb6249dbf",
+  "en": "Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72420",
+  "sha256": "3561d4af06403a6dbdd56244f937cec0caad2ef3b6a8601352b73921f9eb5a46",
+  "en": "Habakiri's built for close combat. I think it's better suited… to a mission like this… than a large-scale battle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72710",
+  "sha256": "56aced80561f5cb1250521bc2e3d402ddaf82b115dfedf8c75f28d9523e0c5e8",
+  "en": "Don't worry… I won't slow you down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72840",
+  "sha256": "4d0c115434407dcd4cb4155fffe638f9d4f5c7ff069211bbe9303d1dff4a85e1",
+  "en": "I see… Okay, Show. Look after Keiji for me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa729d0",
+  "sha256": "0eb5dd62e38c91802826a679e5d41d625e1028ef9b965a272dfe07d989937da2",
+  "en": "Will do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72a80",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72ad0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72b10",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa72b50",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

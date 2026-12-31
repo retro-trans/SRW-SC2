@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:201b3490",
+  "sha256": "6f5eefbc107aa34624ed0180cca00e1f090cd4ed24a3b6f7bfa0913af425e75e",
+  "en": "I'm sorry I'm late!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b3590",
+  "sha256": "e00a1feaf39214f320a6ab3f4ef6d53cf6e93df59b32b829be5202675588fdca",
+  "en": "You all right, kiddo? You look pale.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b36c0",
+  "sha256": "e515c63f7f613769535403c518d3e9c58b6a96bcbf22878e95aa701d8e9d9108",
+  "en": "Probably the reentry. I'd gotten used to zero gravity…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b38b0",
+  "sha256": "8981514566ba676f1a2ca8ff4d2be1f14f74f380cbb46b76dc98ec74968c5ba4",
+  "en": "Don't fib, Valentina. You've been helping the medical team. You haven't slept, have you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b3b00",
+  "sha256": "9224242aee4f5a2a8d29ddb41188066a160d98872d1d5cdd629ff4d7b5404735",
+  "en": "We'll handle it ourselves this time. Get some rest, Lt. Leanica.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b3d10",
+  "sha256": "baccba113a4018fa6d9c1132d9f9b47be31424d559e173a87e9efe748f6530e6",
+  "en": "I can't do that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b3dc0",
+  "sha256": "07edd287da446e0b89640215423b84190502e184e9276d4fa49f75be779efa23",
+  "en": "Helping the medical team was my choice. If I let it interfere with my duties, I'm no soldier!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b4070",
+  "sha256": "1f598195b2e435e70a884a87f4edcd5fa37243ee1536cebe784278d4d12efff5",
+  "en": "Heh, so that's how it is! Then give us the usual send-off to get us fired up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b4250",
+  "sha256": "7e0e2b434ec6d75311906c4aa4698724aa00319af5fde1e08b3de8f4c9bd18a8",
+  "en": "Right! Everyone ready?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b4370",
+  "sha256": "c18229bc5345b96845958c29956da7a24cbe349265ac1f433de6ae2ab9213a3f",
+  "en": "A-Force, launch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b4440",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b44b0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b44e0",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b4520",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:201b4550",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

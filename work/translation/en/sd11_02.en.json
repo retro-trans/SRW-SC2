@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:0fe375d0",
+  "sha256": "a9d5dd56b8286701db7952dc49ac48014fa9c3f77586ddf2527a3def90f3f460",
+  "en": "Well… It's been a while since I set foot on this island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37700",
+  "sha256": "3df8a78a78360ff28e4389fee148f376d6fccd80928cab3974c98cb889cc2ac0",
+  "en": "M-Mom?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37780",
+  "sha256": "2259ddc4f2c4bc9e83a6e8c8aeaead5083e334da193ff0c15b3f71282452eb7b",
+  "en": "Doctor?! Wh-What brings you here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37880",
+  "sha256": "f3fad9efbb70c22b37f5e93228979e835a418eba4ea2495b8724a169c2fdb229",
+  "en": "Why? Is there some reason I shouldn't be here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37a10",
+  "sha256": "a26ad030a254b5fa9293b44adefc15c28a8398018e680f92c5c38928e6219b1f",
+  "en": "No, of course not… But can you leave the base unattended?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37c10",
+  "sha256": "fdd4a070a2faeb591b5abac179c13ea66673aed9f05474ae7e28413099c51b45",
+  "en": "I left Kagemaru in charge. If anything should come up…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37db0",
+  "sha256": "20ccd5ddd1b019e6c0e9a0da3f028863173ba2e5831a808fa962c82cc7d7c00d",
+  "en": "What is it, Doctor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37e50",
+  "sha256": "b76de72dc814211cdee49df91c578b23b7b2eea87d10ab798cc9f86c10daa7d7",
+  "en": "See? I can reach him just like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe37f40",
+  "sha256": "503d34492efe5d688fb884d4eceb598afaf5fece3b7637e51f09c839a17c7130",
+  "en": "D-Doctor… Please don't tell me you called me for no reason…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe380c0",
+  "sha256": "d5be2878848f0b71ad42c4c4bd1ae198982311c4c365aa3c868988c8800c4baa",
+  "en": "Ouch… Poor Captain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe381c0",
+  "sha256": "c58594a21c76d1476d4f1eddb0c924e2862b8aa8a2b540ed53914b5df17abac4",
+  "en": "Anyway, I heard all about your adventures in another world. Sounds like you had your hands full.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe38480",
+  "sha256": "70205fd0ff6def8546ad0d740438f1464ff21dc425de0fd739793901573e26e2",
+  "en": "Yeah… It hasn't let up since we got back, either. I've got a mountain of reports to file…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe38710",
+  "sha256": "686b66329582779a5a6dcab37f139184aecc89fe46bcf96a4cb68ac0cee696f9",
+  "en": "The minute we got back, everyone mobbed us and started hugging us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe38930",
+  "sha256": "2b8b4e400d5ffc126f61b6a39032e23d3701fd3a88b8415c8529ea06bbcfed75",
+  "en": "Shizuru and Koji made me buy dinner, Lieutenant Leanica burst into tears… and then Lieutenant Tachibana collapsed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe38c40",
+  "sha256": "eb1407a594d43b2c710e514d8484385ec6f2dc5f4a849226cbd97148c7d32a17",
+  "en": "It's Lieutenant Tachibana I've come to see.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe38d90",
+  "sha256": "f63699f72d8292f96b3c3532cc6dc99992a5fdbccec52e871c9a9cd871d2f46f",
+  "en": "Oh… About those symptoms he was having?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe38ea0",
+  "sha256": "f19357258296fbfa6d0393aa3324e05667689f7d95543022ba5ee45d54858dd4",
+  "en": "Yes. I want to cross-check his vital signs against Kagemaru's old readings.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe39090",
+  "sha256": "6bb304bb45a1e844733338ab260cfc326b05220253d40e372b7b17ce4dc03cfc",
+  "en": "He's the only other case we have to go on. That's why I came in person.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe392b0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe392e0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe39310",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fe39340",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

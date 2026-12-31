@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:049dece0",
+  "sha256": "ea68a0d9df01195706bf748f75a8615965deab3c73753519aad6d1c54650a507",
+  "en": "Finally! This the place?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dee00",
+  "sha256": "c871b96ec833074107ab9fb77b55f0d317696db28b44478ebbcdf95627d4a427",
+  "en": "Who knew there was a facility this big under the Central Bureau?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049defc0",
+  "sha256": "07cc170216a349c2c8149c22ce80dd389e3ebd0747956691360901eb6fc24cf3",
+  "en": "The Bureau's main computer is on the lowest level of this facility.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049df1d0",
+  "sha256": "777095bc00a3a56fc7c9e8801b2862022e80d0b60ea25f0b264519e0d9a10b91",
+  "en": "It's the most heavily guarded section. There's a good chance that's where they're holding the scientists.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049df420",
+  "sha256": "eb16b16514a3e256d9c752c0cd42008dc8d3985cf2ac8e903fee277ed957bb97",
+  "en": "Let's hope we find them soon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049df580",
+  "sha256": "c14f57e41df5614d01b1a04312d7fc2d0a37a8d54831938d318d70c44dc33ee3",
+  "en": "Once you go any farther, you'll be cut off from all outside communication.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049df720",
+  "sha256": "90090a0a2a9282fcdf99a384b9dbf035b9b106e0a43d369988d828561cdf4998",
+  "en": "We'll handle the enemies out here. From here on in, the assault team's going to have to make its own calls.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dfa00",
+  "sha256": "54949f6d8c4e59a0dc221f37504187d5e59d8b2a3cf5dacf293b340228fe0de0",
+  "en": "Please… Come back alive, all of you. Understood?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dfb70",
+  "sha256": "a1afb54739949e82ec9742158d1bc6ddc427a6e17deb7759d654d1c615e563ea",
+  "en": "Yeah, count on it! All right, let's make a break for the center!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dfd40",
+  "sha256": "098a77b4469b5d82b7c473f848baeb5a76e00ab26330a2ef206ab34de845ce32",
+  "en": "Yeah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dfd80",
+  "sha256": "3b042250b87a34f5e1a6dd2aa5a8702b6d651749f776e78771cb17e7f6a62a51",
+  "en": "So, A-Force, you've come… Let's see what you're made of.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dff70",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dff90",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049dffc0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049e0030",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049e0060",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049e0080",
+  "sha256": "1ce1714791e0b99f993cfd773740c92e48dd09c7d40a0424fd3149310818b52f",
+  "en": "Sayuri",
+  "name": true,
+  "status": "reviewed"
+ }
+]

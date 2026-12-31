@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:123710d0",
+  "sha256": "002138ca8560e77de64024d1fa4738f5103f8850e01673f11e3617ae4f13a8a8",
+  "en": "Well, she sure let her feelings show today for a change.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12371280",
+  "sha256": "d601381ae6a5eccd087ea5ae28d6c6977b19860583b82f8cc4da6af7adac1d1b",
+  "en": "You mean Lieutenant Leanica? She really laid into those people from TERRA.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12371500",
+  "sha256": "c5deebc9e9e5632529de8fe49917754765d8e95505ae3a410f9e8af067cdf69d",
+  "en": "Maybe she's still holding a grudge over the incident that sent us to Byston Well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12371780",
+  "sha256": "a9a49bbf38808aa81415c5c306a11de037e9d60196963ba1727095eb7b97ab03",
+  "en": "We were over in that other world, so we don't know all the details…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12371920",
+  "sha256": "3a84cff8cf0370be59987e83b8b287b9a1dad86b1e5d607c8cb590236d9baa76",
+  "en": "But I heard TERRA refused to help us back then…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12371ae0",
+  "sha256": "39b99ddee8d39265b1145635158d3de9612a927ba67b7d62449875f76f19c1f9",
+  "en": "Anyway, even I could tell she went too far. Keiji, you've gotta have a word with the lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12371db0",
+  "sha256": "0bcdf1b414515e049d947728399fcabdebad23a2947aaf041c96e52417f92563",
+  "en": "Huh…? Why me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12371e80",
+  "sha256": "c440d6e21818321ec2d312350d0305bc0dd655841107a0b69c06fd0227d53065",
+  "en": "Who else do you think can talk her around?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372030",
+  "sha256": "52f630d7b8e0d433f01fb7e6309e8c1d1d5c2eaf7ca7e488374125d2111f3c6f",
+  "en": "Me…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372080",
+  "sha256": "6e8f2f2fd474aa74244ea43fa866704d9be142d6ca25406d26f3378051436c3b",
+  "en": "That girl's always hiding behind a mask, playing the perfect, proper officer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372310",
+  "sha256": "3e3eeb4078a3518a684d4d97780b6a5f20ac81595127a921851dd176ae85f760",
+  "en": "It's like she's always taking the weight of duty and responsibility on her own shoulders…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372530",
+  "sha256": "839dcdb4925049fa5c0cbbf2d4bdf07a6f72438a03853756485b1a9d8a5019c1",
+  "en": "Far as I can tell, the only time she takes that mask off is when she's with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372790",
+  "sha256": "4a2c5ce41724227b0a09ccc6b071c0dcaafb68bdc76c0c0db8a0212f8226e07b",
+  "en": "Huh? But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372800",
+  "sha256": "9fe1ac0804f6ad3b17c408ee605dce7a7185252b26f0dd10940813c864ea3d5b",
+  "en": "Jeez, you're dense… You give Shinobu a run for his money.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123729e0",
+  "sha256": "7d228c4ba991244abd50e8240546184c889bc776c74853927d81f24c143b5526",
+  "en": "Really, you're as bad as Hyoma.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372aa0",
+  "sha256": "c9a5b1d83bd7db391b88779733f175f86e90e219bce266fd278c0113bef60383",
+  "en": "Go on, get moving!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372bc0",
+  "sha256": "f7012056566df47d53e87f0f9e3b084491ae4874e8c3d739dfc3bab63a5b8f8e",
+  "en": "Y-Yes, ma'am…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372c50",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372c80",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372cc0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372cf0",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12372d30",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:018ad7d0",
+  "sha256": "809af3147a293acd1319c37cae24c14df96b335e6d822952a732cd68a6b6ff13",
+  "en": "What are these things?! They're so small, but they hit so hard…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ad990",
+  "sha256": "d99ed18e4315cfa6d4ce49ebc6a6b12263798bcb7a0f897fad90eacbfdd4ecf2",
+  "en": "These pilots know what they're doing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ada80",
+  "sha256": "848d969434dd67133481b432449680ef7300e49880152345a45498ed638c9764",
+  "en": "A pilot's aura can multiply an Aura Machine's power many times over! Don't let their size fool you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018add70",
+  "sha256": "32f15f3a60d578662968a5d231b8ddc008e068c2f255cda0f69df3b79ffea5b0",
+  "en": "Ghh…! That's one down… Barely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ade50",
+  "sha256": "5b33a88ab3f4f26d57265d216854e7198406ef6779051fa78be832a5bae72751",
+  "en": "I can't… My head…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018adee0",
+  "sha256": "74b64332873d91433a4e1b790534bc23c7e04f080ae573df8a8f95c28f52212d",
+  "en": "What's wrong, Keiji?! You're wide open! Get it together!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ae090",
+  "sha256": "f90c3fa33bb054378baf6099c93f9c741a2bd92a5843a4d513c61054f432040e",
+  "en": "S-Sorry…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ae140",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ae180",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ae1c0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:1a5fc610",
+  "sha256": "57bf73ef16771f4b8eea3828c5d3cf35e6305917d54da54619e808a7f870f5f0",
+  "en": "Understood. Dismissed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fc6f0",
+  "sha256": "70a7810673d7f58ecc907e095bc58412e588840b427f0179be3ef05164c21e76",
+  "en": "Sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fc730",
+  "sha256": "5dfd1f5cc9c196bf37523024f3f4859ba928232f19ebc21b04d8c2ae38f5784c",
+  "en": "A-Force… They'll take some handling, just as I thought.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fc8d0",
+  "sha256": "209b7d9b2a90166c3febbc43627ea9e782a3e056715a0d2852c2ce1eea9ae0be",
+  "en": "It's me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fc910",
+  "sha256": "1c40f93c26bf13e5acc462b4599100641bfa8ee88d3a41a2f3be83f93bc913a9",
+  "en": "Gilbert, I'm afraid we failed to seize the ship. It seems we had a few unexpected guests…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fcbc0",
+  "sha256": "addee8acf71edb39ff97074372a825b82ff9db8925ebb31fd288000b5afe09c6",
+  "en": "Aliens… Of all times for them to appear. I hope we can carry out the plan in time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fce40",
+  "sha256": "edabf188eb77e034a081cfb4046d11113e6a9bd43ac43907952d2860bd0f0939",
+  "en": "We failed on our end too. Our songstress seems to have the devil's own luck.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fd020",
+  "sha256": "c0d623bb951993f48e795d97a6c34255e8fd27ae66b86545df260cd5eaf4af60",
+  "en": "That woman…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fd090",
+  "sha256": "bddc1bd0e8ae52670a3c12220741bc4e36da1af8881a808919870a3e1489a95a",
+  "en": "Gilbert, I've always believed that after this war, it will be a woman who rules Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fd320",
+  "sha256": "583f26aa2b2958cd7d6d43fc9d83686cb2bcdac9669f15d141cd60b132fd7d53",
+  "en": "Coming from you, that hardly sounds like a joke.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fd410",
+  "sha256": "64fe825a70d3e38c2a6656b30968b97d58d3df595937b7a551d1ff937b048b63",
+  "en": "If I were joking, I'd say something funny. Get rid of that woman soon. That's my advice to you, Gilbert.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fd6d0",
+  "sha256": "d4d44583fc4ba4c2350226bb977145dfbe4dd4ec0d82d68bbd4ce51784b19cd2",
+  "en": "I'll bear it in mind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fd760",
+  "sha256": "158b7f02b235a02551a6bf46b020f431a6389d9e592f488bc5e65019a58ae8ae",
+  "en": "Oh, it seems our guest has arrived. We proceed as planned here, then?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fd9b0",
+  "sha256": "1b518ec38218194a4975cffb620574b1e9e86b9ec36771435029ae2fd41ff279",
+  "en": "Yes. I'm counting on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fda30",
+  "sha256": "712ef2b7722ebcc1c0649c1fb0ef5dfa37b4717bf76d542e14605de95d65a142",
+  "en": "Captain Scirocco, Mr. Djibril has arrived at the spaceport.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fdbb0",
+  "sha256": "9ad64341233dc7845debbfa8f90a0ea5d3fa97b09f8af15c124aa5b47a516f8f",
+  "en": "I'll be right there. Heh heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fdcc0",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fdd10",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5fdd90",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ }
+]

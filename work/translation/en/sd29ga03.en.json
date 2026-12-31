@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:05b1f790",
+  "sha256": "6d40f083c46d9bf33a3b5c7d729c10b4f0b78c44f0dc7715708939ca98c4879e",
+  "en": "Commander, Hikaru, I'm glad you're all right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b1f8b0",
+  "sha256": "0cff1a03e1ee0bcce5f1699cd25c02283aa0eedd8cb7e3df91b2b8b9515222ec",
+  "en": "Yeah, but don't celebrate yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b1f9c0",
+  "sha256": "901b2ebd398fc98d0b1022fda94fa050d4074daca881997105999d95d15fba46",
+  "en": "We're okay, but the giants took Minmay and her cousin away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b1fc70",
+  "sha256": "e67752f6104664fbc2fd8c03756f0920fe7ec2ab625879682fa80121d85b831a",
+  "en": "We've gotta find them. Give us a hand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b1fdd0",
+  "sha256": "f423b409ed01cebd70d292bc9ac38281c4450271aeef3606b92d579276086782",
+  "en": "What? But… That's impossible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b1fed0",
+  "sha256": "f698df0c5627b86b0185decd4635c684c0b20f73eeac0bec4e02f3c2d74f664d",
+  "en": "The hell it is, Max! We can't go home without Minmay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20120",
+  "sha256": "8b87ae43f4de51a64e18cc2218cbfa4d00925e21e78b20307ad25e7dc691a11b",
+  "en": "But there's nothing we can do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20230",
+  "sha256": "c89489d3c51fded08aaa41b2fcd2308103eefa6a7a25bbdad67c77b6006c7e04",
+  "en": "You and the commander have emergency beacons in your helmets. Those two are civilians.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b204f0",
+  "sha256": "576cd762a506a2deccbfb6fc066db7cfaa5664bb8df2650a15b2bef70619a56d",
+  "en": "If we don't know where they are, we're stuck.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20620",
+  "sha256": "74e99e5fed9217a034419183f62653fc701f37174634edd687e580d8576b7b30",
+  "en": "Damn it! I know, but…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20700",
+  "sha256": "e85f949eb1a002559278c812a18358636f11b3754943922d54d2a2b97f511e12",
+  "en": "We're about out of time, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20810",
+  "sha256": "5e3769d6482b83444550a606cdaf65a8946075920bce6ebde3cc51ddfe8ca8a6",
+  "en": "The guys outside won't be able to hold them off much longer…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b209f0",
+  "sha256": "8c7dd30b33d0c459dd3e033557d3c84be141d923af133ba0677ec5cbf13deeea",
+  "en": "All right. Let's get out of here for now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20af0",
+  "sha256": "a6615d7f01d539f7257456314a6bc84d89b2473695e42affc8e5233bf5da22bb",
+  "en": "Commander!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20b50",
+  "sha256": "757dcd270cfe6ff4004b71e45299eb46e1656e6bb648783c80f6282bea805809",
+  "en": "Don't get me wrong, Hikaru. We're not giving up on them. We'll gather our forces, get more intel and try again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20de0",
+  "sha256": "6e07d182fb092ce209ceaa7c197c812b55ab8d14343f192d508536f85ef02077",
+  "en": "All right! Lead us to the exit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20f00",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20f50",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20fb0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05b20fd0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

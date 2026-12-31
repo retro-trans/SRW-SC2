@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:12f1fee0",
+  "sha256": "7cf81d58039e958d9684f0fc3e3080991d641fd4b0bcfe7771e7adf767d85d80",
+  "en": "A Magma Beast?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f1ff70",
+  "sha256": "3c6374b433699b5168a4b60d1994f887ae1d8295917d19ccc5a03e1a7ff218ed",
+  "en": "And why's Lieutenant Kudo already airborne?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f200e0",
+  "sha256": "c7146c6ec765db180545a0dcef715c9a9b22d37d437b31cee97cc4ee22b0a6ae",
+  "en": "A few minutes ago, a Magma Beast abducted a local girl on Mayan's main island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20300",
+  "sha256": "5aa2c46ce5a69bfb78134587347358efb27db17d9d7c4535855761c712cc4588",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20380",
+  "sha256": "9606c0fc4a7fe8f5cd69b28124bbee3eea3eb563929893db3cdd7f1483c0f1cd",
+  "en": "So Kudo went after it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20490",
+  "sha256": "82b040e4918ff4ac4e0ad660a52db83ddd6475f9600ed10e36d3bc4e1807ed5b",
+  "en": "The Campbells… How did we miss their approach?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20620",
+  "sha256": "51ff7ca9cf3120eb6767810db9c2651d221df22bc0941a9b548f6e6b448ee450",
+  "en": "Well… Another group of Magma Beasts and a swarm of Mimetic Beasts are coming in over the water from the southwest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20870",
+  "sha256": "b3e5e8769822c066ad24c6d49479dcdbbe4c541bb6bd4853032f6ad471f14aa0",
+  "en": "Our surveillance system was focused entirely on them…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20a00",
+  "sha256": "9cb2669e04723c602a2bf279434cc15f69c5550642c3e7cc377d65abfbd46496",
+  "en": "They used the Mimetic Beasts' advance as a diversion… But why take the girl?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20c10",
+  "sha256": "de7d5b35101621ad13459f8eba7fa1ff6ef246d66d8b01a056b05ca9c5c14fff",
+  "en": "We don't know. We're out of time! All airborne units, follow Lieutenant Kudo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f20e90",
+  "sha256": "681c199d62e98d1c86e286ac445a1f7422ad5b0c095e325603b59a2da2d9a06a",
+  "en": "Dannar team and all remaining units, prepare to intercept the Mimetic Beasts and Magma Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f21070",
+  "sha256": "53a223244b99b73d55d8f9a9a9965982e7ab997cb16cb069bce4703b52f7211a",
+  "en": "Right, we're on it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f210f0",
+  "sha256": "9bd5541766a784bbc8920650e89035e1ff279f88864a68727797c83fe2dc94ba",
+  "en": "Leave those guys to us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f211e0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f21210",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f21230",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f212a0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f21300",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f21340",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12f21390",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

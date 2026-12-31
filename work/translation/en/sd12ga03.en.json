@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:024f36d0",
+  "sha256": "4ed70c5cda88724357e78ad9e446fae363e0117e350951a3f4e77e5b16f270ad",
+  "en": "The Gundam… Mk-II…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f37a0",
+  "sha256": "24d1d200a47a45cbc68ae7c6b552a0c65c86b15d457bb78518a39b6290c96daa",
+  "en": "Ugh…! What's this feeling?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f3880",
+  "sha256": "8f4e997a85b1b34ef7e44c0efb93d592888fc8d72a3f333c06f10c716e204f1b",
+  "en": "What a machine…! Something that huge can walk?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f3a10",
+  "sha256": "25fbb964b0f9ea0fcbb0099bed6cfb876168489b50013887a782d13bc5e371b6",
+  "en": "You… Are you even human?! Firing on civilians like that…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f3ba0",
+  "sha256": "ca6041930c52247ec9180788e9da0b69c56e96bbce25492249df24923d4cde79",
+  "en": "My enemy's giving me orders?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f3c60",
+  "sha256": "a0527c3bb88e83ee8096ef98b95f3378022e5f9aba6970715ec5959793e929ed",
+  "en": "If it's a fight you want, we can fight anywhere! Why here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f3e20",
+  "sha256": "a16cdbd1382d74ab8c49efa7fd17e1e01c594e67844a32d4df89602ea88342f2",
+  "en": "This is war…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f3eb0",
+  "sha256": "7192a5e008bfc7c2ad511d2964842ee9c3e4769bf5f894cd4fce774b56793320",
+  "en": "Stop it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f3f20",
+  "sha256": "6dd3d0926ce7cae4426e0ea98307c8473639995b31528b2ad17412ab3beff3cd",
+  "en": "I said don't give me orders!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f4000",
+  "sha256": "d201a1c0fff361bba57a326699ff3d915fd33c1d04934f26481b31ba9256dbe8",
+  "en": "Ha ha ha ha! Some mobile suit! Some Mk-II! That thing's just a doll!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f42c0",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f4300",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024f4350",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

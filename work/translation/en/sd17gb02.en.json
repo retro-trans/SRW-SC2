@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:037bf1d0",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf220",
+  "sha256": "eebcf5aab0c4f3b54469e0033a6df1f8f391ae06b2a9cd860bb192de1640edda",
+  "en": "Don't underestimate me!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf2c0",
+  "sha256": "934fdb3cfc4d31584e560ef43a2fe04f36b5951a31fee6863c6ac10d6c09a48c",
+  "en": "What?! That aura light\u2026!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf390",
+  "sha256": "79308bdb443df583e184e3ebbeb72bc2a320582d268af2f18eb7548542641803",
+  "en": "Wh-What's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf420",
+  "sha256": "de3cb40b7fd62bec46a246d4e7efad6494fd4c458ff0a50c357387fe531e8482",
+  "en": "Jeryl! What did you do?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf4f0",
+  "sha256": "d8b9661d533b9a3ad99cbc7da88dc7006f51ad17346fbac79597d75db0e2744d",
+  "en": "Hahahahaha! If my enemies look this tiny, it means\u2026!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf670",
+  "sha256": "18f5b2fb02dfa36b784a13ca10190654683dbafd9afdd63ede08bc04598bea03",
+  "en": "Dunbine and Billbine\u2026\nI'll beat them both!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf840",
+  "sha256": "9838f0cd4c9dc7c0fcaeaa69d105c4518e6978984a905721550451f87e4b3d77",
+  "en": "Jeryl\u2026?! Hey, what the hell\u2026?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bf980",
+  "sha256": "98999934be9732afbdb9d9ee3c5240ee545c561f8a1749131d65ee8d3f8ccc55",
+  "en": "Can aura power make even a machine grow that big?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bfb30",
+  "sha256": "b973ef1796b30f4585c202571fc444207f2f0c0188da3756e03e7551cf1eb791",
+  "en": "Jeryl",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bfb80",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bfbd0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bfc10",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037bfc50",
+  "sha256": "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660",
+  "en": "Todd",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,548 @@
+[
+ {
+  "id": "03:1acd47a0",
+  "sha256": "c8ebeded36db43290eaba424411abdf2186f5ef8078ca0497ea10849ff570789",
+  "en": "Docking complete with ARMD 1 and ARMD 2. Energy lines and connection ports normal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd4a40",
+  "sha256": "416d12ae8288783cac6249d8bd1e2562899272c41165a611b2a269b796ec3961",
+  "en": "Whew… Feels like we've been on a long, long voyage…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd4bb0",
+  "sha256": "4130b1f0a962bf4fc6eefe5dd04a0dfd2ada09027f322cc238f3ba7ca0235b79",
+  "en": "Well done, Captain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd4c60",
+  "sha256": "6b06fd29c180ef6c4ccd8808e88b0f74da49845955c23bba149dd542940b70fc",
+  "en": "The credit goes to you. You held up admirably under terrible conditions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd4e00",
+  "sha256": "2d664a14670607965f6bdc70c88c8012e62e3339cb33c4d9537bc6b34614f9fb",
+  "en": "Still, I never dreamed this was how we'd make our maiden voyage…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd4ff0",
+  "sha256": "4e9094011b46610bfa1d2cf524048b50769c34e9b4e83dcc9960e1085ed2dc81",
+  "en": "Um, Captain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5060",
+  "sha256": "b7c1e8ac575db4b2cb6278706279cf683545a9b2ec65d103691d81a2ba0f757b",
+  "en": "Hmm? What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5100",
+  "sha256": "46beb48fe032fbc5a9860d3469d1789b54e30bbc274266af3c36a7323bf02974",
+  "en": "No smoking on the bridge.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd51b0",
+  "sha256": "fd365e745bb985b17dcac39272fcf62ed5ee16d2f1c70b25a6ee681a62dfd375",
+  "en": "I know, I know! I'm just holding it in my mouth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5340",
+  "sha256": "1917e6d5dc4496e26fbf2f55dd70542590bdd99d84388dba2ba5c4dcdd23a760",
+  "en": "Now, what have we got on the aliens?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5460",
+  "sha256": "9cde98dce2863af28bc45107b8800a0d12ee587cd875d8e1e9b5efb1be71654f",
+  "en": "Far beyond lunar orbit, but we've definitely got a contact that looks like a mothership.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5670",
+  "sha256": "7f7a1f987ef5cf913394c7e9c894e025c2f50c09649b5301a5b761f0f33d9728",
+  "en": "With the sun behind it and a debris field in the way, we can't get a good scan from here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5940",
+  "sha256": "344c80e126991915fd76278fd825f0543d2f6192df3cb9dec055458e8d03e8a7",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd59a0",
+  "sha256": "6f84675fe2664e37501d736981f67493ec5c5313fbbe30e70a16b8c650baae36",
+  "en": "For ten years, ever since the day this ship fell to Earth, humanity has lived in fear of this moment.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5c30",
+  "sha256": "f723fd74820d42f2e12b82ef4e08dae458194b257b239e89f49ebbfe859a26e9",
+  "en": "We refitted the Macross as a warship humans could crew for one reason. To fight these aliens.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd5f40",
+  "sha256": "70f5c4a5a3e0b340e917da1b3f571f95e81fe7dbe66637be2223f26456ab048b",
+  "en": "And now the enemy is right before us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6060",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd60b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6100",
+  "sha256": "1cae5fd93e30e440c9d10a06035163a64903fb1bed28d77ed2a1294506d19504",
+  "en": "What's up, Dr. Hazuki? We just got you out of there. Why the long face?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6390",
+  "sha256": "31b0dfbe98a227ed12c241fb4599ff931fb48b85724ff474971c5c3d89a84311",
+  "en": "You too, Mom… Did something happen?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6470",
+  "sha256": "0f546eb64de3a005918d3b1947c16fc686aa6c83b36293ec87986a0905360df5",
+  "en": "Oh, sorry. I was thinking about that man.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd65d0",
+  "sha256": "54e3a662748088336f898aa038ee7fe0e754e3f99b133cd6922264459fa16d67",
+  "en": "The one who took over the Macross?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd66f0",
+  "sha256": "42a6b25c63913354a11d2fc6fab60d029dce0adc660a65337aadd4241b8979db",
+  "en": "Yes. Apparently his name's Yukimura…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6810",
+  "sha256": "015632c675f441495781e46104d53cf3e218e5bdf610340a7cedfb539d6e7865",
+  "en": "Yukimura?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6870",
+  "sha256": "422ee88daaf044f26ee643b086d2fcfab4f08a5c903f026d3594aafeb1a2809f",
+  "en": "Captain Roanoke, do you know him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6960",
+  "sha256": "127c0c1093bdfa5b5306537bf54e3c6b6bc51ad5cc0d679f298e92d9469e07f9",
+  "en": "Yeah. Seems he reported directly to Logos, same as I did.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6b00",
+  "sha256": "e16544eb0014e430a80df77de6584ae31edfb56df3aa5a22df3f949e0a6177e9",
+  "en": "So that's Yukimura…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6c00",
+  "sha256": "639fea5ad2e974e5efc78655febc68d4e87a4470ac74759b82dfc33e5693e1b3",
+  "en": "Anything else?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6c70",
+  "sha256": "5dad029a8aba9b078d00b378350ba292352c5097dabcfa451c86185795c81d08",
+  "en": "Not much. I had my reasons for looking into him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd6e50",
+  "sha256": "a8ab5eba4c30e699a2ef8ea1752b9e8b5c4212ca4b997e5e61eef3fcce96a123",
+  "en": "Shuichiro Yukimura. Couldn't tell you if that's his real name. He's probably Japanese…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7100",
+  "sha256": "ecaf4c192d449f8dd90d9baefa0b94e320aba1b6d7cc6ec33ff2c41ef0514ee9",
+  "en": "Age, blood type, his entire history… Unknown. Or more precisely, erased from the Federation database. Every last bit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7400",
+  "sha256": "bb75a37cffae642e79ad923eab31406fd0a5f0128fbd96d8c73e6ca5ebf9855b",
+  "en": "So he's like us. Officially, he doesn't exist. That's a pain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7610",
+  "sha256": "2a5ba773c0d7e439d4fc8bcaa5adf1343b57d3a1cbbac7e5aef6ea8006334d45",
+  "en": "Yeah, but I found a few scraps of data left on a local network.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7870",
+  "sha256": "f38bdfc6a55add69557e0403795a90889bad168136960b6332607a7991cdc008",
+  "en": "Looks like he's a former Federation military doctor with a doctorate in brain physiology.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7a50",
+  "sha256": "a8d134627df2257be42c77f00bdc0c29dc88473d9e1dffad14c8f5f52763a0f7",
+  "en": "A military doctor…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7aa0",
+  "sha256": "d90db596c1d6f21cbc7bf96b2384ac000ea93a45408fb5640fc616045c84d587",
+  "en": "We might be able to trace his identity from those records.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7cb0",
+  "sha256": "73f1909a9dd28dcdc4825372948971d78011882e9f523076df24aa9dba289b2a",
+  "en": "We can't do it here, but Sally and Noin are heading back to Japan. I'll have them look into him and Professor Soga's movements.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd7fd0",
+  "sha256": "d0462796e4c8f87e8388fa0f6d99059e8647e5f730b852495cb0150eca6c2f7e",
+  "en": "Yes, good idea…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd8060",
+  "sha256": "52f03f6ac09e95c534d2e2b35e05e43b5d601aa2df9f93754732539c13d3c3ea",
+  "en": "Kira Yamato… And you must be Athrun Zala.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd81e0",
+  "sha256": "b175da0cc4777e4226cdacf95daa483784c0ef7468e34e3c4d52031373bf3523",
+  "en": "Yes, sir. Thank you for letting us land aboard your ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd8370",
+  "sha256": "0f23a7e84ba62a2c1b4030f50cc32cb723542173e61da31e45607744a5f39c0e",
+  "en": "Your reputation precedes you, Captain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd84b0",
+  "sha256": "bec1c4d3178feae7bff7601deada9aea4a55967899fb250a5e1542ce72997662",
+  "en": "Hardly as much as yours. You're the heroes who brought the Battle of Jachin Due to an end.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd8720",
+  "sha256": "beec40e32a7472b0e582d3833490f5d5aff82f74c45321d2ff3d86602e253a5d",
+  "en": "First Amuro, now you two. I seem destined to play a supporting role to heroes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd8980",
+  "sha256": "ce55bae7c087643432b4dfa5c53085c316543516fe63e3d7176ef9c269bfa9fd",
+  "en": "Supporting role? If it weren't for you, Captain Bright, my life would've ended seven years ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd8bc0",
+  "sha256": "bb68f81a705e7b1e5a28f293aaffc3c6d45b34b7ce8a03396c36965763067963",
+  "en": "Seven years… A long time, Amuro.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd8cd0",
+  "sha256": "f5a267d326914f6924ae3b0a8835315af17fad04ea33599390a5653b577ff170",
+  "en": "You under house arrest in Cheyenne, me demoted to a transport running the frontier routes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd8f10",
+  "sha256": "48fe5e1594edc7eb350f5dd611668b9a9558a824382ee03f5202fd53e5ddf1e5",
+  "en": "I hope neither of us has strayed too far from the path we chose.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd9050",
+  "sha256": "6511dbf86a24e19640e1daa22003b73e826521731053f9c9a84eb57bbc9f4f12",
+  "en": "Well, I like to think I haven't given you cause to hit me again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd9250",
+  "sha256": "4554a184a7899445a4018352d8d12285bf9ef52e7147a47e5edb73576250402a",
+  "en": "Heh… By the way, where's the Eternal? I don't see her with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd9460",
+  "sha256": "eae73a4cb24435ddf0b29ce4549fca25ab23e51e26ee72f948ac9ee9e5818e4b",
+  "en": "She's gone back into hiding to keep gathering intelligence. Apparently they still have a few safe havens left.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd97c0",
+  "sha256": "0eabd39e91b30a5c03ec53a02b95cd4e2155deee06c625fe71410874cb5c48f3",
+  "en": "I see. I'd have liked to fight alongside her just once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd9950",
+  "sha256": "e6d5b23541c96682674f1d7509c98c3f3e9ca63dd9ecdc8377e10fed0b016d73",
+  "en": "What's the situation in space, Captain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd9aa0",
+  "sha256": "b569a403a9c8d480a5ae4862d98b9f2021c4d5e4e107029fe9cfd978c79faf1d",
+  "en": "Grim, to put it mildly. The unexpected arrival of the Macross and the aliens has put a temporary halt to the fighting…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd9dc0",
+  "sha256": "5c6f8c49a6e3af799f0579188bd27d41cb8476c4cbb31df56a6b632e86141b1c",
+  "en": "The PLANTs and the Federation are still at war?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acd9f50",
+  "sha256": "c1c875b3b0c7c6b12392f462418d50fc2cff4e7e3ac6bd6d4035e9d313f1b6f4",
+  "en": "Yes. Neither the pro-Logos Federation Space Force nor the ZAFT-led anti-Logos alliance shows any sign of withdrawing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acda250",
+  "sha256": "49c5c97991b594cf493c7e5172b48e441d17ce1b29e8a94fcaa43ca962665c31",
+  "en": "Good grief… Can't humanity pull together even now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acda430",
+  "sha256": "d48ba7916da974642245907161b51daf7d58044702800fcf53496511d1ac8d62",
+  "en": "They've only detected one alien ship. They're probably assuming it can't do much on its own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acda6a0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acda6d0",
+  "sha256": "12a5a3dc419a2334c3b4a9902c0ad236d9c96af1d327297fd3c0285394608577",
+  "en": "Captain Bright, look at the monitor! Movement in the direction of the sun!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acda8e0",
+  "sha256": "4c2c5fdd63f79602af80e2d054e8c811cd13fdf8d888b024409503d0ea57e6b2",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acda930",
+  "sha256": "0701f3e4aef601a0ae0fad55ed00367590883837162875b5b82f55cc7a07af8a",
+  "en": "So they've made their move! Contact Captain Global!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdaad0",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdab00",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdab60",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdabd0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdac20",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdac50",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdac70",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdaca0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdacc0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdacf0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdad30",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdad60",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdadb0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdade0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdae30",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdae70",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1acdaec0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

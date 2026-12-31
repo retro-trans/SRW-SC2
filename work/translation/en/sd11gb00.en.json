@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:02267f80",
+  "sha256": "1df15c12e5f34f42748bcc40337770d0211bb7c7185c260a14789ad4cad40fd9",
+  "en": "Sorry for the delay! The entrance we planned to use was blocked…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02268150",
+  "sha256": "25ccc5f646102456565fbfbf9e81e99966e07d872941681eccad8c8e39937dab",
+  "en": "We just got inside Cosmo Base through the cargo bay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022682f0",
+  "sha256": "02fb435a8ef812bc4398c1a4b13a01d65fc33266fbaab3da9812d548a69d48ab",
+  "en": "That's a long way from the reactor section.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022684b0",
+  "sha256": "b6dbf7b936b3a5c0c56086e27d3c29094d31ff6ffb0a32b244f8224eb66b0116",
+  "en": "In about ten minutes, it'll be too late to change course! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02268750",
+  "sha256": "1c8a5a32f8932d42aa7f94f976a408b73302613e3d2a31546a047ce154b726fc",
+  "en": "Roger! Let's go, Lou!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02268820",
+  "sha256": "0d483822ee2c70c24899e108e2a5235fbf7254055c972a7f0387c53594e20b8d",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02268870",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022688a0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02268910",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

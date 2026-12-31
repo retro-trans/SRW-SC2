@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:1284ff40",
+  "sha256": "b34cfbf2b918795fcf465143df0b4f7fb3a170290eb892df4ac048eb3bbdc6ae",
+  "en": "Mayan Island…? You mean THAT Mayan Island, sir?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128500b0",
+  "sha256": "6f4cfafee70a36b683e4fd0f1158d719b78977bd02613987f4efc36be8905af3",
+  "en": "Yes. You have quite a history with the place.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128501d0",
+  "sha256": "3bab699364ab5eaba95fda75752a495d42240d1eeeb48df677148c6afebf235b",
+  "en": "There's a huge offshore oil complex off the coast of Mayan Island now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12850420",
+  "sha256": "595e54d250b18964c9cbf0441dee7e1476a6a09b997b74b489ce7e5bc96b488b",
+  "en": "They built something like that… in those waters?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12850520",
+  "sha256": "9b0ce44642a377022dbf248660d25a288bf230491cdb5db1e7af2e4421cb01fb",
+  "en": "Just before dawn today, we received word that a swarm of Mimetic Beasts had suddenly appeared at the complex.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128507c0",
+  "sha256": "c11d93410051ab985ef67cbb3c132d311e573a637ab77c35f4ad65b609303839",
+  "en": "Then we lost contact, right after a report that an unidentified machine had engaged the Mimetic Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12850ad0",
+  "sha256": "c0b92eb3d0071ce2b94c8d732a67b71909ae8c34d1f4c51f4e769024b37fa4a1",
+  "en": "An unidentified machine…? Could that be what Dr. Aoi mentioned before…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12850d10",
+  "sha256": "2888c045c30e1e002360e90c664cb025d981e4011263f6a38fce0854fe842255",
+  "en": "Yes, it's most likely our mystery fighter. Someone besides us has been killing Mimetic Beasts all over the place lately…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12850fd0",
+  "sha256": "efc4d5dfca46957eb6c090b8f799db32cd6d37b4f14c7b4557ecea2c44cd0672",
+  "en": "Who could it be…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851080",
+  "sha256": "ef3ccdc799ef67b688ea1fe687b1f6709068f09d37407f2ee55a61438896ac63",
+  "en": "In any case, if Mimetic Beasts are involved, this falls to A3 and Dannar Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128512c0",
+  "sha256": "fda24585f52bfa21640103f17958d7515e1ee4627663dffa9e5f07b0148b5fdb",
+  "en": "Both the Mayan Island authorities and the company that owns the complex have requested our help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128514d0",
+  "sha256": "ac2648f3ff5c04574ba4519be069385bfbc0c33e8658327a7b3499a29f29e41d",
+  "en": "I want you to leave for Mayan Island at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851650",
+  "sha256": "dbd10fbf81fb459277892f0438cba76b367443e3d295ae321812d1ff6b287651",
+  "en": "Find out what brought the Mimetic Beasts there and what that mystery machine is. Investigate everything. Valentina, you're in command.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851920",
+  "sha256": "1649ca74ea627e175e3f9843278be7e5a4b2ebb4324ece29ff782879a5e75336",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851980",
+  "sha256": "a6b1728d312442f52e006d350f678a35f9ba15bd7b9a8daf66e1879cbacc19d0",
+  "en": "I'm coming with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851a70",
+  "sha256": "54c5c1fb36b678832699f2d44b637e40823f9b6bf4293111f0123cf6863f2db1",
+  "en": "Doctor…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851ac0",
+  "sha256": "947162893b09d5b295d756470fa37ee61796090715b89cf67d5cf67aeb5a9626",
+  "en": "Some things you can only learn on the scene. And those unusual outbreaks have been bothering me for some time…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851df0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851e50",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851ea0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851ef0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851f60",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851fa0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12851fd0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

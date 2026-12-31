@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:0049a370",
+  "sha256": "ff6172329ff9e4c3f07c9ebbc850401d8c8f31a5e914d2c10ccefdd8c21f532b",
+  "en": "★ Basic Tactics",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049a400",
+  "sha256": "f994d5acd31e12a946a3415963ff07228ccfef2f8a9ebee86d10d808d61b16bc",
+  "en": "Let's go over combat and how to set basic tactics.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049a5e0",
+  "sha256": "7651459e0c3b755d514c59f2665869cb87b8b69b9ef909fef4013f28521286bf",
+  "en": "In wide view, a circle around each ally shows its sight range. Combat begins when an enemy enters that circle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049aa40",
+  "sha256": "d887239dcca5edd912acc2d6e515d8303a129abd94c2da0618a14120d9b9aa58",
+  "en": "Flashing red markers show roughly where enemies are beyond sight range.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049ac90",
+  "sha256": "04671c2ecb82af4ae146f9b1867e05a8398ec532c3cb0d294753f775663b3e36",
+  "en": "Move either unit close enough to the enemy to start a fight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049aeb0",
+  "sha256": "87add0d9cbc6ce29ef98ced889237fa76397815287d64d7be4a4112dac579f9b",
+  "en": "Combat has begun. Each pilot fights automatically.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049b180",
+  "sha256": "5434bfc26b2576e02e65aed8bf9c7a86b5c44ee9d2c90a427b7d47a2e2b56c0f",
+  "en": "Use Tactics to tell each unit how to fight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049b410",
+  "sha256": "ea83e6c0dbd487343073a3b3b6cd57c3639701cf65b039be066fa644cb65c82a",
+  "en": "The three basic tactics are Attack, Defend and Avoid Combat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049b680",
+  "sha256": "0aee3e4e1fa620826e8c346826a9ced47166ac7511866c8d4ae337b9715694fe",
+  "en": "Attack is the standard tactic. The unit fights with its normal attack and defense stats.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049b950",
+  "sha256": "eba3e05edf8c01a0a06c06191a3eba5b6418a716af45aa772defd58d86f9ddb5",
+  "en": "With Attack, you can set the distance to keep from the enemy. Slide right for long range or left for close range.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049bd80",
+  "sha256": "2c6229e0ba315d0b3f4b8de103f5ee73ff045ffc702b388bb5cc336c21479b46",
+  "en": "The unit automatically picks a weapon for the range you set and attacks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049c020",
+  "sha256": "6240278e2cb68de48f1d5e39f32120aea2aa17a3b2b3c95c50a0051cea20be65",
+  "en": "Defend trades some attack power for better defense and evasion.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049c300",
+  "sha256": "53369f0b0c27a71fbc3ac78a6e451482718ecbfdfa65f2d49e1f312ac341a2ec",
+  "en": "You can set the range just as you would with Attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049c570",
+  "sha256": "6cec5605a62dc59e84180ee1202bf04c30ae9e22368c1394bc752697fe75babc",
+  "en": "With Avoid Combat, units keep moving without fighting, even when enemies come into view.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049c960",
+  "sha256": "fb2717797490700b42d6032439adf67bcdda87f9ed2920f3d93857af5649ad51",
+  "en": "Route (Move First) in the Move menu combines movement with Avoid Combat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049cc10",
+  "sha256": "6953ada401517d1ceee8254100c6782d4eced27a2a1da0e4e3de88e1c644f33e",
+  "en": "The unit automatically uses Avoid Combat until it reaches its destination.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049cee0",
+  "sha256": "4725e1cc7d12c4e21e6b930393ff223bb0c9bc4b95ddd60d5888ad3d9159f2d6",
+  "en": "Review basic tactics?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049d020",
+  "sha256": "4d2e4030a3b311217b29aa46250d96cf944122b4e03b1e2ba09e9ff3826c66ad",
+  "en": "Yes, review them",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049d110",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049d150",
+  "sha256": "abfa98c0eea99ab9aab92b0cceb63c6d7b7633a53aa2fd034b61d39eac5da961",
+  "en": "That covers basic tactics. Now choose a tactic and defeat the enemy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049d3b0",
+  "sha256": "6b9d58e9848b2e814c42f4a67e172f6047d0c1c74963855d3aac84a59b2da0fa",
+  "en": "You chose Avoid Combat. You can move freely past enemies, but you can't defeat them with this tactic.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049d7c0",
+  "sha256": "4c03df91c0965087b083125e47e4b3a78121aee12ede070b18b144a989ac00b4",
+  "en": "Well done! You defeated the enemy. Fight again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049d970",
+  "sha256": "7baaae43eefd8009d52ae29cc0b762ab5486fa461d26769846471352abc9b6e4",
+  "en": "Yes, fight again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0049da60",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ }
+]

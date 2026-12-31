@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:029ac800",
+  "sha256": "f3f36ef98afed6b677452f8073db8f391a2b50e4b838ba6875e838c088cf96a4",
+  "en": "Now it's way over there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029ac8d0",
+  "sha256": "f9cf5c33ba208cc5f7c7d2d680e81c959726a9fbc4466d5bfdffba39dc00cdca",
+  "en": "It burrowed all the way over there?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029ac9b0",
+  "sha256": "010e34d5401d92de8ec680ee729a00cb6d5b8e1595412b4b9a69ea7afdd97859",
+  "en": "For something that big, you sure know how to run away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029acaf0",
+  "sha256": "759af160091d348f72077559f88ba8296ce1f63e5621b403a44fdf488381744f",
+  "en": "Huh? Now it's over there?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029acbf0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029acc20",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029acc50",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:029acc80",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

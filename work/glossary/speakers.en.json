@@ -1,0 +1,1142 @@
+{
+ "忍": {
+  "en": "Shinobu",
+  "first": "sd01_00",
+  "count": 135
+ },
+ "ケイジ": {
+  "en": "Keiji",
+  "first": "sd01_00",
+  "count": 148
+ },
+ "沙羅": {
+  "en": "Sara",
+  "first": "sd01_00",
+  "count": 68
+ },
+ "雅人": {
+  "en": "Masato",
+  "first": "sd01_00",
+  "count": 66
+ },
+ "亮": {
+  "en": "Ryo",
+  "first": "sd01_00",
+  "count": 58
+ },
+ "バレンティナ": {
+  "en": "Valentina",
+  "first": "sd01_00",
+  "count": 214
+ },
+ "？？？": {
+  "en": "???",
+  "first": "sd01_03",
+  "count": 19
+ },
+ "甲児": {
+  "en": "Koji",
+  "first": "sd02_01",
+  "count": 115
+ },
+ "葉月博士": {
+  "en": "Dr. Hazuki",
+  "first": "sd02_01",
+  "count": 62
+ },
+ "ゴーゴン大公": {
+  "en": "Duke Gorgon",
+  "first": "sd02_02",
+  "count": 11
+ },
+ "ミケーネス兵": {
+  "en": "Mycenaean Soldier",
+  "first": "sd02_02",
+  "count": 5
+ },
+ "メカニック": {
+  "en": "Mechanic",
+  "first": "sd02_04",
+  "count": 2
+ },
+ "科学者": {
+  "en": "Scientist",
+  "first": "sd02_04",
+  "count": 2
+ },
+ "医学者": {
+  "en": "Physician",
+  "first": "sd02_04",
+  "count": 1
+ },
+ "藤原忍": {
+  "en": "Shinobu Fujiwara",
+  "first": "sd02ga00",
+  "count": 1
+ },
+ "バレンンティナ": {
+  "en": "Valentina",
+  "first": "sd02ga07",
+  "count": 1
+ },
+ "豹馬": {
+  "en": "Hyoma",
+  "first": "sd03_01",
+  "count": 106
+ },
+ "十三": {
+  "en": "Juzo",
+  "first": "sd03_01",
+  "count": 38
+ },
+ "小介": {
+  "en": "Kosuke",
+  "first": "sd03_01",
+  "count": 36
+ },
+ "大作": {
+  "en": "Daisaku",
+  "first": "sd03_01",
+  "count": 18
+ },
+ "ちずる": {
+  "en": "Chizuru",
+  "first": "sd03_01",
+  "count": 35
+ },
+ "ジャネラ": {
+  "en": "Janera",
+  "first": "sd03_03",
+  "count": 13
+ },
+ "ダンゲル": {
+  "en": "Dangel",
+  "first": "sd03_03",
+  "count": 10
+ },
+ "ワルキメデス": {
+  "en": "Warchimedes",
+  "first": "sd03_03",
+  "count": 15
+ },
+ "四ッ含博士": {
+  "en": "Dr. Yotsuya",
+  "first": "sd03_04",
+  "count": 16
+ },
+ "ゴオ": {
+  "en": "Goh",
+  "first": "sd04_01",
+  "count": 140
+ },
+ "神父": {
+  "en": "Priest",
+  "first": "sd04_01",
+  "count": 3
+ },
+ "杏奈": {
+  "en": "Anna",
+  "first": "sd04_02",
+  "count": 113
+ },
+ "霧子": {
+  "en": "Kiriko",
+  "first": "sd04_02",
+  "count": 64
+ },
+ "小波": {
+  "en": "Konami",
+  "first": "sd04_03",
+  "count": 12
+ },
+ "桃園": {
+  "en": "Momozono",
+  "first": "sd04_03",
+  "count": 16
+ },
+ "影丸": {
+  "en": "Kagemaru",
+  "first": "sd04_03",
+  "count": 13
+ },
+ "鉄也": {
+  "en": "Tetsuya",
+  "first": "sd04_04",
+  "count": 99
+ },
+ "司馬": {
+  "en": "Shiba",
+  "first": "sd04_04",
+  "count": 1
+ },
+ "林": {
+  "en": "Hayashi",
+  "first": "sd04_05",
+  "count": 9
+ },
+ "芝草": {
+  "en": "Shibakusa",
+  "first": "sd04_05",
+  "count": 17
+ },
+ "森本": {
+  "en": "Morimoto",
+  "first": "sd04_05",
+  "count": 9
+ },
+ "柳沢": {
+  "en": "Yanagisawa",
+  "first": "sd04_05",
+  "count": 8
+ },
+ "四ッ含": {
+  "en": "Yotsuya",
+  "first": "sd04_05",
+  "count": 1
+ },
+ "兜博士": {
+  "en": "Dr. Kabuto",
+  "first": "sd04ga00",
+  "count": 15
+ },
+ "静流": {
+  "en": "Shizuru",
+  "first": "sd04gb00",
+  "count": 62
+ },
+ "光司": {
+  "en": "Koji",
+  "first": "sd04gb00",
+  "count": 55
+ },
+ "カガリ": {
+  "en": "Cagalli",
+  "first": "sd05_01",
+  "count": 56
+ },
+ "デュランダル": {
+  "en": "Durandal",
+  "first": "sd05_01",
+  "count": 26
+ },
+ "タリア": {
+  "en": "Talia",
+  "first": "sd05_01",
+  "count": 21
+ },
+ "アスラン": {
+  "en": "Athrun",
+  "first": "sd05_01",
+  "count": 84
+ },
+ "弁慶": {
+  "en": "Benkei",
+  "first": "sd05_03",
+  "count": 53
+ },
+ "早乙女博士": {
+  "en": "Dr. Saotome",
+  "first": "sd05_03",
+  "count": 11
+ },
+ "竜馬": {
+  "en": "Ryoma",
+  "first": "sd05_03",
+  "count": 90
+ },
+ "隼人": {
+  "en": "Hayato",
+  "first": "sd05_03",
+  "count": 72
+ },
+ "ディアッカ": {
+  "en": "Dearka",
+  "first": "sd05_04",
+  "count": 8
+ },
+ "イザーク": {
+  "en": "Yzak",
+  "first": "sd05_04",
+  "count": 8
+ },
+ "通信": {
+  "en": "Comms",
+  "first": "sd05_07",
+  "count": 4
+ },
+ "メイリン": {
+  "en": "Meyrin",
+  "first": "sd05_07",
+  "count": 12
+ },
+ "シン": {
+  "en": "Shinn",
+  "first": "sd05_08",
+  "count": 58
+ },
+ "レイ": {
+  "en": "Rey",
+  "first": "sd05_08",
+  "count": 39
+ },
+ "ミチル": {
+  "en": "Michiru",
+  "first": "sd05_09",
+  "count": 2
+ },
+ "TV音声": {
+  "en": "TV News",
+  "first": "sd05_09",
+  "count": 1
+ },
+ "ルナマリア": {
+  "en": "Lunamaria",
+  "first": "sd05ga00",
+  "count": 42
+ },
+ "スティング": {
+  "en": "Sting",
+  "first": "sd05ga01",
+  "count": 18
+ },
+ "アウル": {
+  "en": "Auel",
+  "first": "sd05ga01",
+  "count": 13
+ },
+ "ステラ": {
+  "en": "Stella",
+  "first": "sd05ga01",
+  "count": 15
+ },
+ "ＺＡＦＴ兵（テロリスト）": {
+  "en": "ZAFT Terrorist",
+  "first": "sd05ga03",
+  "count": 2
+ },
+ "サトー（テロリスト）": {
+  "en": "Sato (Terrorist)",
+  "first": "sd05ga03",
+  "count": 1
+ },
+ "ヒイロ": {
+  "en": "Heero",
+  "first": "sd05gb02",
+  "count": 52
+ },
+ "久遠": {
+  "en": "Quon",
+  "first": "sd06_00",
+  "count": 8
+ },
+ "朝比奈": {
+  "en": "Asahina",
+  "first": "sd06_01",
+  "count": 9
+ },
+ "綾人": {
+  "en": "Ayato",
+  "first": "sd06_01",
+  "count": 91
+ },
+ "易飼": {
+  "en": "Torigai",
+  "first": "sd06_01",
+  "count": 2
+ },
+ "少女": {
+  "en": "Girl",
+  "first": "sd06_01",
+  "count": 1
+ },
+ "拾香": {
+  "en": "Reika",
+  "first": "sd06_01",
+  "count": 8
+ },
+ "黒服1": {
+  "en": "Man in Black 1",
+  "first": "sd06_01b",
+  "count": 1
+ },
+ "黒服2": {
+  "en": "Man in Black 2",
+  "first": "sd06_01b",
+  "count": 1
+ },
+ "逢": {
+  "en": "Haruka",
+  "first": "sd06_01b",
+  "count": 64
+ },
+ "麻弥": {
+  "en": "Maya",
+  "first": "sd06_03",
+  "count": 12
+ },
+ "黒服": {
+  "en": "Man in Black",
+  "first": "sd06_03",
+  "count": 1
+ },
+ "エルフィ": {
+  "en": "Elvy",
+  "first": "sd06_04",
+  "count": 76
+ },
+ "三輪": {
+  "en": "Miwa",
+  "first": "sd06_05",
+  "count": 5
+ },
+ "九鬼": {
+  "en": "Kuki",
+  "first": "sd06_05",
+  "count": 7
+ },
+ "バーベム": {
+  "en": "Bahbem",
+  "first": "sd06_06",
+  "count": 11
+ },
+ "一色": {
+  "en": "Isshiki",
+  "first": "sd06_06",
+  "count": 15
+ },
+ "八雲": {
+  "en": "Yakumo",
+  "first": "sd06_07",
+  "count": 17
+ },
+ "流": {
+  "en": "Akira",
+  "first": "sd07_00",
+  "count": 78
+ },
+ "マリ": {
+  "en": "Mari",
+  "first": "sd07_00",
+  "count": 18
+ },
+ "サリィ": {
+  "en": "Sally",
+  "first": "sd07_01",
+  "count": 15
+ },
+ "東山所長": {
+  "en": "Dir. Higashiyama",
+  "first": "sd07_01",
+  "count": 6
+ },
+ "ひびき博士": {
+  "en": "Dr. Hibiki",
+  "first": "sd07_01",
+  "count": 12
+ },
+ "神吾寺": {
+  "en": "Jinguji",
+  "first": "sd07_01",
+  "count": 61
+ },
+ "猿丸": {
+  "en": "Sarumaru",
+  "first": "sd07_01",
+  "count": 9
+ },
+ "ノイン": {
+  "en": "Noin",
+  "first": "sd07_01",
+  "count": 14
+ },
+ "ベロスタン": {
+  "en": "Belostan",
+  "first": "sd07_02",
+  "count": 1
+ },
+ "バラオ": {
+  "en": "Barao",
+  "first": "sd07_02c",
+  "count": 8
+ },
+ "豪雷巨烈": {
+  "en": "Gohrai Kyoretsu",
+  "first": "sd07_02c",
+  "count": 13
+ },
+ "激怒巨烈": {
+  "en": "Gekido Kyoretsu",
+  "first": "sd07_02c",
+  "count": 9
+ },
+ "フォッカー": {
+  "en": "Focker",
+  "first": "sd07_04",
+  "count": 99
+ },
+ "輝": {
+  "en": "Hikaru",
+  "first": "sd07_04",
+  "count": 100
+ },
+ "柿崎": {
+  "en": "Kakizaki",
+  "first": "sd07_04",
+  "count": 68
+ },
+ "マックス": {
+  "en": "Max",
+  "first": "sd07_04",
+  "count": 60
+ },
+ "チャム": {
+  "en": "Cham",
+  "first": "sd08_00",
+  "count": 28
+ },
+ "ショウ": {
+  "en": "Show",
+  "first": "sd08_00",
+  "count": 96
+ },
+ "シーラ": {
+  "en": "Ciela",
+  "first": "sd08_00",
+  "count": 22
+ },
+ "ドレイク兵": {
+  "en": "Drake Soldier",
+  "first": "sd08_00",
+  "count": 7
+ },
+ "トッド": {
+  "en": "Todd",
+  "first": "sd08_02",
+  "count": 9
+ },
+ "功刀": {
+  "en": "Kunugi",
+  "first": "sd09_00",
+  "count": 12
+ },
+ "レディ": {
+  "en": "Lady Une",
+  "first": "sd09_02",
+  "count": 2
+ },
+ "ゼクス": {
+  "en": "Zechs",
+  "first": "sd09_02",
+  "count": 60
+ },
+ "五飛": {
+  "en": "Wufei",
+  "first": "sd09_03",
+  "count": 53
+ },
+ "デュオ": {
+  "en": "Duo",
+  "first": "sd09_04",
+  "count": 61
+ },
+ "カトル": {
+  "en": "Quatre",
+  "first": "sd09_04",
+  "count": 60
+ },
+ "クローディア": {
+  "en": "Claudia",
+  "first": "sd09_05",
+  "count": 30
+ },
+ "未沙": {
+  "en": "Misa",
+  "first": "sd09_05",
+  "count": 41
+ },
+ "ジブリール": {
+  "en": "Djibril",
+  "first": "sd09_06",
+  "count": 14
+ },
+ "ネオ": {
+  "en": "Neo",
+  "first": "sd09_06",
+  "count": 56
+ },
+ "兵士": {
+  "en": "Soldier",
+  "first": "sd09ga03",
+  "count": 3
+ },
+ "ミンメイ": {
+  "en": "Minmay",
+  "first": "sd09gb03",
+  "count": 12
+ },
+ "ドレイク": {
+  "en": "Drake",
+  "first": "sd10_00",
+  "count": 10
+ },
+ "ショット": {
+  "en": "Shot",
+  "first": "sd10_00",
+  "count": 10
+ },
+ "エレ": {
+  "en": "Elle",
+  "first": "sd10_01",
+  "count": 9
+ },
+ "マーベル": {
+  "en": "Marvel",
+  "first": "sd10_01",
+  "count": 68
+ },
+ "シルキー": {
+  "en": "Silkie",
+  "first": "sd10_04",
+  "count": 3
+ },
+ "ジャコバ": {
+  "en": "Jacoba",
+  "first": "sd10_05",
+  "count": 1
+ },
+ "フェイ": {
+  "en": "Fey",
+  "first": "sd10ga01",
+  "count": 1
+ },
+ "アレン": {
+  "en": "Allen",
+  "first": "sd10ga01",
+  "count": 2
+ },
+ "ジェリル": {
+  "en": "Jeryl",
+  "first": "sd10gb01",
+  "count": 8
+ },
+ "黒騎士": {
+  "en": "Black Knight",
+  "first": "sd10gb02",
+  "count": 4
+ },
+ "ルウ": {
+  "en": "Lou",
+  "first": "sd11_00",
+  "count": 52
+ },
+ "ロウ": {
+  "en": "Lowe",
+  "first": "sd11_00",
+  "count": 1
+ },
+ "レディ・アン": {
+  "en": "Lady Une",
+  "first": "sd11_04",
+  "count": 16
+ },
+ "杉山": {
+  "en": "Sugiyama",
+  "first": "sd11_07",
+  "count": 12
+ },
+ "怪": {
+  "en": "Hiiragi",
+  "first": "sd11_09",
+  "count": 11
+ },
+ "グローバル": {
+  "en": "Global",
+  "first": "sd11_12",
+  "count": 34
+ },
+ "樹": {
+  "en": "Itsuki",
+  "first": "sd11_13",
+  "count": 10
+ },
+ "六道": {
+  "en": "Rikudoh",
+  "first": "sd11_14",
+  "count": 6
+ },
+ "恵": {
+  "en": "Megumi",
+  "first": "sd11_14",
+  "count": 10
+ },
+ "ヤザン": {
+  "en": "Yazan",
+  "first": "sd11ga04",
+  "count": 4
+ },
+ "ティターンズ兵": {
+  "en": "Titans Soldier",
+  "first": "sd11ga04",
+  "count": 12
+ },
+ "ウッダー": {
+  "en": "Wooder",
+  "first": "sd12_01",
+  "count": 7
+ },
+ "フォウ": {
+  "en": "Four",
+  "first": "sd12_01",
+  "count": 38
+ },
+ "ブラン": {
+  "en": "Buran",
+  "first": "sd12_01",
+  "count": 3
+ },
+ "クワトロ": {
+  "en": "Quattro",
+  "first": "sd12_02",
+  "count": 71
+ },
+ "ハヤト": {
+  "en": "Hayato",
+  "first": "sd12_02",
+  "count": 29
+ },
+ "マリュー": {
+  "en": "Murrue",
+  "first": "sd12_03",
+  "count": 40
+ },
+ "キラ": {
+  "en": "Kira",
+  "first": "sd12_03",
+  "count": 85
+ },
+ "バルトフェルド": {
+  "en": "Waltfeld",
+  "first": "sd12_03",
+  "count": 24
+ },
+ "ラクス": {
+  "en": "Lacus",
+  "first": "sd12_03",
+  "count": 27
+ },
+ "特殊部隊員": {
+  "en": "Commando",
+  "first": "sd12_03",
+  "count": 3
+ },
+ "工藤シン": {
+  "en": "Shin Kudo",
+  "first": "sd12_04",
+  "count": 62
+ },
+ "カミーユ": {
+  "en": "Kamille",
+  "first": "sd12_05",
+  "count": 85
+ },
+ "アムロ": {
+  "en": "Amuro",
+  "first": "sd12_06",
+  "count": 69
+ },
+ "アクシズ兵": {
+  "en": "Axis Soldier",
+  "first": "sd12_07",
+  "count": 5
+ },
+ "ハマーン": {
+  "en": "Haman",
+  "first": "sd12_07",
+  "count": 13
+ },
+ "医師": {
+  "en": "Doctor",
+  "first": "sd12_08",
+  "count": 1
+ },
+ "カラバ兵": {
+  "en": "Karaba Soldier",
+  "first": "sd12ga01",
+  "count": 2
+ },
+ "トロワ": {
+  "en": "Trowa",
+  "first": "sd12ga01",
+  "count": 40
+ },
+ "アーサー": {
+  "en": "Arthur",
+  "first": "sd13_04",
+  "count": 10
+ },
+ "ミラ": {
+  "en": "Mira",
+  "first": "sd13_09",
+  "count": 47
+ },
+ "ユウナ": {
+  "en": "Yuna",
+  "first": "sd13ga00",
+  "count": 5
+ },
+ "トダカ": {
+  "en": "Todaka",
+  "first": "sd13ga00",
+  "count": 4
+ },
+ "オーブ兵士": {
+  "en": "Orb Soldier",
+  "first": "sd13ga01",
+  "count": 1
+ },
+ "旦理": {
+  "en": "Watari",
+  "first": "sd14_02",
+  "count": 7
+ },
+ "式神": {
+  "en": "Futagami",
+  "first": "sd14_03",
+  "count": 10
+ },
+ "東山": {
+  "en": "Higashiyama",
+  "first": "sd14_11",
+  "count": 1
+ },
+ "ヘレナ": {
+  "en": "Helena",
+  "first": "sd14_13",
+  "count": 7
+ },
+ "コンビナート施設管制": {
+  "en": "Platform Control",
+  "first": "sd15_01",
+  "count": 1
+ },
+ "マオ": {
+  "en": "Mao",
+  "first": "sd15_04",
+  "count": 16
+ },
+ "声": {
+  "en": "Voice",
+  "first": "sd15_04",
+  "count": 3
+ },
+ "剣": {
+  "en": "Ken",
+  "first": "sd15_08",
+  "count": 40
+ },
+ "エマ": {
+  "en": "Emma",
+  "first": "sd15ga03",
+  "count": 41
+ },
+ "ムウ": {
+  "en": "Mu",
+  "first": "sd15ga03",
+  "count": 29
+ },
+ "ミリア639": {
+  "en": "Milia 639",
+  "first": "sd15ga03",
+  "count": 30
+ },
+ "小百合": {
+  "en": "Sayuri",
+  "first": "sd16_00",
+  "count": 7
+ },
+ "ニュースキャスター": {
+  "en": "Newscaster",
+  "first": "sd16_07",
+  "count": 2
+ },
+ "ソガ教授": {
+  "en": "Professor Soga",
+  "first": "sd16_09",
+  "count": 10
+ },
+ "ユキムラ": {
+  "en": "Yukimura",
+  "first": "sd16_09",
+  "count": 28
+ },
+ "ガラミティ": {
+  "en": "Galamity",
+  "first": "sd16ga02",
+  "count": 4
+ },
+ "ニェット": {
+  "en": "Niette",
+  "first": "sd16ga02",
+  "count": 2
+ },
+ "ダー": {
+  "en": "Dar",
+  "first": "sd16ga02",
+  "count": 2
+ },
+ "ミュージィ": {
+  "en": "Musy",
+  "first": "sd16ga03",
+  "count": 2
+ },
+ "雅人の父": {
+  "en": "Masato's Dad",
+  "first": "sd17_00",
+  "count": 3
+ },
+ "報道ヘリ": {
+  "en": "News Chopper",
+  "first": "sd17_08",
+  "count": 1
+ },
+ "ハイネ": {
+  "en": "Heine",
+  "first": "sd18_05",
+  "count": 4
+ },
+ "闇の帝王": {
+  "en": "Emperor of Darkness",
+  "first": "sd19_02",
+  "count": 1
+ },
+ "暗黒大将軍": {
+  "en": "Great Dark General",
+  "first": "sd19_02",
+  "count": 7
+ },
+ "レムリア": {
+  "en": "Lemuria",
+  "first": "sd21_09",
+  "count": 8
+ },
+ "ネメシス兵": {
+  "en": "Nemesis Pilot",
+  "first": "sd21ga03",
+  "count": 6
+ },
+ "神吾司": {
+  "en": "Jinguji",
+  "first": "sd22_04",
+  "count": 2
+ },
+ "音声": {
+  "en": "Recording",
+  "first": "sd23_03",
+  "count": 1
+ },
+ "弓教授": {
+  "en": "Professor Yumi",
+  "first": "sd23_09",
+  "count": 6
+ },
+ "研究員": {
+  "en": "Researcher",
+  "first": "sd23_10",
+  "count": 1
+ },
+ "小百合（ムゲ）": {
+  "en": "Sayuri (Muge)",
+  "first": "sd23ga02",
+  "count": 2
+ },
+ "ネメシス兵（ムゲ）": {
+  "en": "Pilot (Muge)",
+  "first": "sd23ga04",
+  "count": 2
+ },
+ "ビショット": {
+  "en": "Bishott",
+  "first": "sd24_03",
+  "count": 4
+ },
+ "ネメシス兵A": {
+  "en": "Nemesis Pilot A",
+  "first": "sd24gb02",
+  "count": 1
+ },
+ "ネメシス兵B": {
+  "en": "Nemesis Pilot B",
+  "first": "sd24gb02",
+  "count": 1
+ },
+ "シロッコ": {
+  "en": "Scirocco",
+  "first": "sd25_04",
+  "count": 13
+ },
+ "コンピューター": {
+  "en": "Computer",
+  "first": "sd25_07",
+  "count": 1
+ },
+ "オーブ兵": {
+  "en": "Orb Soldier",
+  "first": "sd26_03",
+  "count": 1
+ },
+ "バーン": {
+  "en": "Bern",
+  "first": "sd26_04",
+  "count": 2
+ },
+ "キサカ": {
+  "en": "Kisaka",
+  "first": "sd26_05",
+  "count": 1
+ },
+ "ウズミの声": {
+  "en": "Uzumi's Voice",
+  "first": "sd26_05",
+  "count": 1
+ },
+ "ブライト": {
+  "en": "Bright",
+  "first": "sd26_08",
+  "count": 12
+ },
+ "エキセドル4970": {
+  "en": "Exsedol 4970",
+  "first": "sd26_13",
+  "count": 9
+ },
+ "ブリタイ7018": {
+  "en": "Britai 7018",
+  "first": "sd26_13",
+  "count": 8
+ },
+ "ＺＡＦＴ兵": {
+  "en": "ZAFT Soldier",
+  "first": "sd26gb01",
+  "count": 5
+ },
+ "ミンメイ人形": {
+  "en": "Minmay Doll",
+  "first": "sd29_01",
+  "count": 2
+ },
+ "カイフン": {
+  "en": "Kaifun",
+  "first": "sd29_01",
+  "count": 3
+ },
+ "ゼントラーディ兵": {
+  "en": "Zentradi Soldier",
+  "first": "sd29_03",
+  "count": 3
+ },
+ "メルトランディ兵": {
+  "en": "Meltrandi Soldier",
+  "first": "sd30_00",
+  "count": 2
+ },
+ "サラ": {
+  "en": "Sara",
+  "first": "sd30_06",
+  "count": 11
+ },
+ "易の人": {
+  "en": "Bird Human",
+  "first": "sd30ga05",
+  "count": 1
+ },
+ "ボドルザー": {
+  "en": "Boddole Zer",
+  "first": "sd31_08",
+  "count": 4
+ },
+ "ムーリアン・アレグレット": {
+  "en": "Mulian Allegretto",
+  "first": "sd32ga04",
+  "count": 2
+ },
+ "ムーリアン・ヴィブラート": {
+  "en": "Mulian Vibrato",
+  "first": "sd33_05",
+  "count": 2
+ },
+ "助団員": {
+  "en": "Foundation Agent",
+  "first": "sd33_10",
+  "count": 1
+ },
+ "葉月長官": {
+  "en": "Dir. Hazuki",
+  "first": "sd34_09",
+  "count": 1
+ },
+ "ＺＡＦＴ管制員": {
+  "en": "ZAFT Control",
+  "first": "sd35_07",
+  "count": 4
+ },
+ "アナウンサー": {
+  "en": "Announcer",
+  "first": "sd36_01",
+  "count": 1
+ },
+ "統合軍兵士": {
+  "en": "Unified Soldier",
+  "first": "sd36_02",
+  "count": 1
+ },
+ "十交字": {
+  "en": "Jumonji",
+  "first": "sd36_12",
+  "count": 6
+ },
+ "シノン": {
+  "en": "Shinon",
+  "first": "sd36_13",
+  "count": 3
+ },
+ "コンピューター音声": {
+  "en": "Computer",
+  "first": "sd36_15",
+  "count": 1
+ },
+ "竜也": {
+  "en": "Tatsuya",
+  "first": "sd36_17",
+  "count": 5
+ },
+ "ゴルグ・ボドルザー": {
+  "en": "Golg Boddole Zer",
+  "first": "sd37_02b",
+  "count": 1
+ },
+ "ラプラミズ": {
+  "en": "Laplamiz",
+  "first": "sd37_08",
+  "count": 1
+ },
+ "真聖綾人": {
+  "en": "True Ayato",
+  "first": "sd37ga01",
+  "count": 3
+ },
+ "真聖久遠": {
+  "en": "True Quon",
+  "first": "sd38_10",
+  "count": 1
+ },
+ "ミリア": {
+  "en": "Milia",
+  "first": "sd38_18",
+  "count": 1
+ },
+ "時の観測者": {
+  "en": "Watcher of Time",
+  "first": "sd38_29",
+  "count": 1
+ }
+}

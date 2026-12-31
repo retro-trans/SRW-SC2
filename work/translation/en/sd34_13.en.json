@@ -1,0 +1,261 @@
+[
+ {
+  "id": "03:21f96f30",
+  "sha256": "bcb76040602222c03b0f85695d889014b9ec17f6c7e7d54db8abecc5614e913b",
+  "en": "You're awake?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f96fc0",
+  "sha256": "b33b5dc6eaa9b46c77c798e34fdb49922edc15259132d9e54a4df0900717ebec",
+  "en": "Who are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97020",
+  "sha256": "559b7dbd47a695a5e51727ecc9b429de8cd93d41c59ca5259ea8a45c142a8121",
+  "en": "Goh Saruwatari. I pilot Godannar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97160",
+  "sha256": "1f9b9d129a691fc1fc21222f9815a6d61cf4e8c90c998a4cbbb626597000022c",
+  "en": "I ought to have this one strapped to a bed for a while too, but he wouldn't stop pestering me to let him see you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97470",
+  "sha256": "0a581dec8160658a6045120f1dfc27616d8c13502177396e6351c63f47a43b2c",
+  "en": "I survived?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97520",
+  "sha256": "58785783e854fffa8794d848e02ed3aca724b816745ce6c40cc36ad60f4d9bf8",
+  "en": "Yeah… They say you're over the worst of it. All that time Lou spent nursing you paid off.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97700",
+  "sha256": "145d562e28fc96b7a609a7f3223c0aa280ad0a8f63ba6f81d4b8ac2420c7f034",
+  "en": "I see… Lou…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f977a0",
+  "sha256": "dde5c2533e2cf6dd61dd4c312bf4d48a0e8be5f3e22bd92a858289becbc58461",
+  "en": "Yeah. She's resting next door now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97880",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f978d0",
+  "sha256": "a2d4bbce897860876270ba4cefe94a28bd496ada9b006e472aa52070844427ec",
+  "en": "Listen, how about joining us from here on out?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97a50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97aa0",
+  "sha256": "b1bc8ea2c47e980f3c32aa45885c766296d23d876979bb1f9d84a27c8af45407",
+  "en": "We know why you kept fighting now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97cc0",
+  "sha256": "8e918e24bb90ca1dc06680a6e1e04c57bd66601d168eac03101f39b4a6e83f5f",
+  "en": "I'm a criminal. A pathetic man who lived only for revenge. I doubt I deserve a place among you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f97ed0",
+  "sha256": "5759ce8dba66589fad985ca90192ea74ffc719fb86545b46fdd418d09b997c73",
+  "en": "Besides, I broke the Super Robot Act. You can't very well take in a man under Menage Zero…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f981c0",
+  "sha256": "77f175214cddf30f04443d8d175bf50362ba36bec5038145d17382013fe967e3",
+  "en": "We're used to Menage Zero. We were under it ourselves.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f98390",
+  "sha256": "39fcb2db07f95e2c9f9717ee4d20a170eb27ebe4fc9a547da5df7a0e4497b814",
+  "en": "And lately, people have started asking questions about the Super Robot Act itself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f985a0",
+  "sha256": "582bc8b03cc4132e3c87c957f5439d58809f113045c9ff04c975a1ac033aa5d7",
+  "en": "Logos pushed that law through in the first place. They hated the idea of super robots outclassing conventional weapons.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f98900",
+  "sha256": "1b458740e2d877812cd36a715fa5767a78c916cd2c30a5ad0075d0cb635e5da0",
+  "en": "Then somebody used that very law to drag the whole world into a conspiracy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f98b40",
+  "sha256": "b12e7762469e7dff1a32af81f7d09d5fb1aba1b1a4aa088b4d2b6f6b331090b5",
+  "en": "Now there's talk of relaxing the restrictions, even scrapping the law altogether.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f98d60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f98db0",
+  "sha256": "5dddc5620bb648f32e8ddfae72df6aaad96d33f68015e7eac788dcb7918cbcea",
+  "en": "You've done a hell of a lot of property damage in your battles. But you haven't caused a single casualty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99060",
+  "sha256": "20e0370018c4c34ef4944cc811db6af2c904d15965867e554a0ed2a5ad22aded",
+  "en": "The docs say they'll bring that up with the authorities and see about getting your Menage Zero order lifted.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99330",
+  "sha256": "b9a0e4b6c02b07352e11a2c88c54bf8e7860793be1771e3cbc8fce284a51d76c",
+  "en": "Of course, they're hoping you'll help us wipe out the Mimetic Beasts in return.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99520",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99570",
+  "sha256": "e2ca6aec4e5145db2cfc3dd8e82791089dee2f7d3bea441a8bb074b6642c5663",
+  "en": "Well, that's the official line. Personally, I've got another reason for wanting you on our side.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99870",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f998a0",
+  "sha256": "26a8c1ef17c791bb81b370b64418e3355733803782ce7c4175b4785356617393",
+  "en": "If you want to live in the shadows, fine. I understand wanting to accept your punishment too. But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99ad0",
+  "sha256": "f9f63ed41113b2d24207c9305d46b44cc65df3a316336d4e4fb5c88fe981c02d",
+  "en": "There's someone who looks up to you. A kid we couldn't be there for…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99cd0",
+  "sha256": "f936d5fa670c62294dcebddde79bcb3a88274fe308e0d85738d4eedc443b92b4",
+  "en": "Lou…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99d30",
+  "sha256": "21fc67681b9df28d2f806f87023f2775798c887186ab3e0e88fc33c96af52640",
+  "en": "After she lost her father, she finally found someone she could lean on. You. We can't take that away from her.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f99fe0",
+  "sha256": "71f9f29c553ed167cf06d90346e9de55519791d0455e0eca30f6a4aea12567d6",
+  "en": "There's still time. Just think about it, all right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f9a160",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f9a1b0",
+  "sha256": "67ad8830c0b5ef62f489581e68b8ddfdc945ec750d12c410714119ac7bc5dcbc",
+  "en": "Rosa…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f9a200",
+  "sha256": "4a36c64a4e0911968d710afc29d41d6901ccfea36409531c31b2de3332f1cb14",
+  "en": "Could you forgive me… if I chose a new path?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f9a3f0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f9a420",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f9a440",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

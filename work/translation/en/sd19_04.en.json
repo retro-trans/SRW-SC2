@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:15358170",
+  "sha256": "2231d74b2dee47f6742296144a1fa9562364b7435b6c4c1600353bdf80688599",
+  "en": "Looks like we pulled it off.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358270",
+  "sha256": "2370b7442e2134012e4f26f02f80ea88adc6d42d802f0325a914ce0ee8372370",
+  "en": "Yes, ma'am. I'll start bringing our units back in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358390",
+  "sha256": "57938f095107c250b5cb47bc959487e538ee808c0b5bc3c8eebe5db33e51d04d",
+  "en": "If it weren't for the Federation troops, we could help with rescue efforts and repairs in the city and at the plant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358640",
+  "sha256": "fba474992731c1fdfd5737b49cd93d46b18bb90d1b4c33b9ad500acece5e69dc",
+  "en": "We're fugitives. We don't have a choice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358750",
+  "sha256": "e93e39139416a0f21cf1557eddbc87847616f6a2b6097f04757869266a0f8ccf",
+  "en": "We'll have to leave the rescue work to the Japanese government. Even that Central Bureau can't be that incompetent.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358a00",
+  "sha256": "a194b4dbfb3d938254bcbdafc9c5efb0631b81862daddc1fc91bc191ff806da0",
+  "en": "Captain! We've got trouble! Look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358b30",
+  "sha256": "075c24c3b991afa7ef314da8edb00e1c1d1b1f0c0e52b974b0e9ee2e9ad0c4f7",
+  "en": "The Audhumla… The Audhumla's under attack!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358cf0",
+  "sha256": "09ed557f22273fa6fc65a62f6cd2e3e8284d6d7ebec81e9b2dce3683a1155244",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358da0",
+  "sha256": "9f6585e720959ac62e34ff19693e461a42d7903e7fcdcd4803d7e0317ca23c44",
+  "en": "This is Hayato aboard the Audhumla!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15358ea0",
+  "sha256": "635276913578093ab731b807460178ce4022a7bfe5eb23d8984f9ed21378ec2b",
+  "en": "The Titans ambushed us! We're returning fire! Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15359060",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:153590b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15359120",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15359160",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

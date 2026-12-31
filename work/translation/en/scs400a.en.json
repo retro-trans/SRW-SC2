@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:005c9100",
+  "sha256": "7a3d0198cceda94d8865b9201c626941853ea43663c86e5cce54b471e33fd45d",
+  "en": "Welcome to Tutorial 3! Practice flying in the air and in space, finding enemies and using special attacks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9450",
+  "sha256": "b9aa38d8d0b945f146d0cc11ec85529ea29b8847136696051c97642bd4d74398",
+  "en": "Air and Space Flight",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9510",
+  "sha256": "d414fddf7e7010d58207c599eaf95d3beea4bb5e1586208d664efba5fef2c8e3",
+  "en": "Finding Enemies",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9560",
+  "sha256": "09f899e63f01299943ee624ec0864d1310102200c5fb89b4b15c28bebfd6ea9c",
+  "en": "Special Attacks",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c95a0",
+  "sha256": "1537503286027170e83ec487cbace3634e0ac80b5581382fca59118a39140940",
+  "en": "End Tutorial",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9690",
+  "sha256": "e961b62fb65fb9076a9ed3d822a8b976ec866ff17725c131bff19e59aeead2f5",
+  "en": "End the Flight and Specials tutorial?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9820",
+  "sha256": "3b342f8e5ca084ac4a8e12febcc6fd24eff845d8ada801892e44209c9cb18e2f",
+  "en": "Yes",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9850",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9890",
+  "sha256": "4143964f5e52dcc3cd78262dc4ea921d084f451eda7451b66cd5c3b1b2bfe168",
+  "en": "You haven't finished Air and Space Flight yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9b10",
+  "sha256": "6d4aa7b0bcf83660ad165f0b0f0bb7163d4490c473e976ad3ed0579b0593cb50",
+  "en": "You haven't finished Finding Enemies yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9d20",
+  "sha256": "926652f5d639021fbc8c5bcdc8f1d66b803f53c3b202620ce0e35556fab45bca",
+  "en": "Yes, start this lesson",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005c9e00",
+  "sha256": "16421959ffda5cd5bae1d048256ff8b83b09fb67a70a81cdc3f445d60f8952e3",
+  "en": "No, go in order",
+  "name": false,
+  "status": "reviewed"
+ }
+]

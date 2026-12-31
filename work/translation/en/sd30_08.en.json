@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:1f1fd3b0",
+  "sha256": "d4f29fdc25356162a09bbbf0b2b59cf071d48cc238a9c0e665ddb45b0ab34984",
+  "en": "Lady Haman! You're safe!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fd480",
+  "sha256": "7fd37ff4d31668faee6580a7e64d9855b668d0b5e5d4451793aaf220abd5a524",
+  "en": "As if they could shoot me down. Spare me your concern.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fd600",
+  "sha256": "101fc64fa9b522d22a9552f687d7dab4a9b0c9ac3566bd5359a5b1d83e10d680",
+  "en": "So they managed to destroy even AFOS in the end…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fd750",
+  "sha256": "425cd4b0b2d4a756ca8e1d32e473d3cfb76c480c020117ff02afef64f9ea22f9",
+  "en": "They grow stronger with every battle. It seems I underestimated them this time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fd9a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fd9f0",
+  "sha256": "a32bfd633d7159a47e4238cf259b6d5c72c73c1daf6b71ed886701b0cc423da1",
+  "en": "(Can you really do it, Char…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fdb90",
+  "sha256": "e2adb1f8a8a84614e15e2adbf15273d54a8d9b9b877d98ca540fb9521b6e6b69",
+  "en": "(Stand against the threat from the stars… Defend the Earth Sphere… And unite humanity…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fddf0",
+  "sha256": "e8b492790ea6fe833782e4ccc872542e6f930b5b6266d56c237d2b17676cbfc9",
+  "en": "Axis Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f1fde50",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ }
+]

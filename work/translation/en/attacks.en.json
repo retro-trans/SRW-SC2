@@ -1,0 +1,1697 @@
+{
+ "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e": {
+  "en": "Koji",
+  "example": "08:0b611600",
+  "name": true
+ },
+ "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d": {
+  "en": "Tetsuya",
+  "example": "08:0b611630",
+  "name": true
+ },
+ "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0": {
+  "en": "Ryoma",
+  "example": "08:0b611660",
+  "name": true
+ },
+ "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69": {
+  "en": "Hayato",
+  "example": "08:0b611690",
+  "name": true
+ },
+ "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5": {
+  "en": "Benkei",
+  "example": "08:0b6116c0",
+  "name": true
+ },
+ "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc": {
+  "en": "Akira",
+  "example": "08:0b6116f0",
+  "name": true
+ },
+ "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e": {
+  "en": "Jinguji",
+  "example": "08:0b611710",
+  "name": true
+ },
+ "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242": {
+  "en": "Hyoma",
+  "example": "08:0b611750",
+  "name": true
+ },
+ "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927": {
+  "en": "Shinobu",
+  "example": "08:0b611780",
+  "name": true
+ },
+ "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0": {
+  "en": "Show",
+  "example": "08:0b6117a0",
+  "name": true
+ },
+ "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29": {
+  "en": "Marvel",
+  "example": "08:0b6117e0",
+  "name": true
+ },
+ "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a": {
+  "en": "Kamille",
+  "example": "08:0b611830",
+  "name": true
+ },
+ "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a": {
+  "en": "Quattro",
+  "example": "08:0b611880",
+  "name": true
+ },
+ "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7": {
+  "en": "Amuro",
+  "example": "08:0b6118d0",
+  "name": true
+ },
+ "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513": {
+  "en": "Emma",
+  "example": "08:0b611910",
+  "name": true
+ },
+ "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b": {
+  "en": "Four",
+  "example": "08:0b611940",
+  "name": true
+ },
+ "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8": {
+  "en": "Heero",
+  "example": "08:0b611980",
+  "name": true
+ },
+ "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8": {
+  "en": "Duo",
+  "example": "08:0b6119c0",
+  "name": true
+ },
+ "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671": {
+  "en": "Trowa",
+  "example": "08:0b611a00",
+  "name": true
+ },
+ "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286": {
+  "en": "Quatre",
+  "example": "08:0b611a40",
+  "name": true
+ },
+ "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0": {
+  "en": "Wufei",
+  "example": "08:0b611a80",
+  "name": true
+ },
+ "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb": {
+  "en": "Zechs",
+  "example": "08:0b611ab0",
+  "name": true
+ },
+ "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d": {
+  "en": "Kira",
+  "example": "08:0b611af0",
+  "name": true
+ },
+ "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73": {
+  "en": "Athrun",
+  "example": "08:0b611b20",
+  "name": true
+ },
+ "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67": {
+  "en": "Shinn",
+  "example": "08:0b611b70",
+  "name": true
+ },
+ "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa": {
+  "en": "Lunamaria",
+  "example": "08:0b611ba0",
+  "name": true
+ },
+ "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d": {
+  "en": "Cagalli",
+  "example": "08:0b611c00",
+  "name": true
+ },
+ "85e3fe23bf80e2b7af62d0621b93c9edce281047a6fb4ea4650d7265d6d78ede": {
+  "en": "Mu",
+  "example": "08:0b611c40",
+  "name": true
+ },
+ "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4": {
+  "en": "Rey",
+  "example": "08:0b611c70",
+  "name": true
+ },
+ "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2": {
+  "en": "Hikaru",
+  "example": "08:0b611ca0",
+  "name": true
+ },
+ "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252": {
+  "en": "Focker",
+  "example": "08:0b611cc0",
+  "name": true
+ },
+ "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5": {
+  "en": "Max",
+  "example": "08:0b611d20",
+  "name": true
+ },
+ "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954": {
+  "en": "Kakizaki",
+  "example": "08:0b611d70",
+  "name": true
+ },
+ "92a43e9d24a5ea2580637c7d9cbffda32de87cf00e404340bb1e686801087371": {
+  "en": "Milia 639",
+  "example": "08:0b611da0",
+  "name": true
+ },
+ "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70": {
+  "en": "Goh",
+  "example": "08:0b611e10",
+  "name": true
+ },
+ "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2": {
+  "en": "Anna",
+  "example": "08:0b611e40",
+  "name": true
+ },
+ "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24": {
+  "en": "Mira",
+  "example": "08:0b611e70",
+  "name": true
+ },
+ "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb": {
+  "en": "Shizuru",
+  "example": "08:0b611ea0",
+  "name": true
+ },
+ "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881": {
+  "en": "Koji",
+  "example": "08:0b611ed0",
+  "name": true
+ },
+ "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba": {
+  "en": "Lou",
+  "example": "08:0b611f00",
+  "name": true
+ },
+ "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b": {
+  "en": "Ken",
+  "example": "08:0b611f30",
+  "name": true
+ },
+ "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c": {
+  "en": "Elvy",
+  "example": "08:0b611f50",
+  "name": true
+ },
+ "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676": {
+  "en": "Keiji",
+  "example": "08:0b611fa0",
+  "name": true
+ },
+ "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa": {
+  "en": "Neo",
+  "example": "08:0b611fe0",
+  "name": true
+ },
+ "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1": {
+  "en": "Ayato",
+  "example": "08:0b612010",
+  "name": true
+ },
+ "0504a96bdf6771b36a699e4ef1bb5d1b5b668146963bac9600843cf4f09263cc": {
+  "en": "Koji and Shizuru",
+  "example": "08:0b612040",
+  "name": true
+ },
+ "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35": {
+  "en": "Duke Gorgon",
+  "example": "08:0b6120a0",
+  "name": true
+ },
+ "2c8e564953bf2a0293cd80cfcbb68dce4d29bee9d9295ed81ac5d9a2cd1d69ed": {
+  "en": "Great Dark General",
+  "example": "08:0b612110",
+  "name": true
+ },
+ "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730": {
+  "en": "Dangel",
+  "example": "08:0b612170",
+  "name": true
+ },
+ "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6": {
+  "en": "Warchimedes",
+  "example": "08:0b6121c0",
+  "name": true
+ },
+ "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a": {
+  "en": "Sting",
+  "example": "08:0b612230",
+  "name": true
+ },
+ "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d": {
+  "en": "Stella",
+  "example": "08:0b612290",
+  "name": true
+ },
+ "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f": {
+  "en": "Auel",
+  "example": "08:0b6122d0",
+  "name": true
+ },
+ "beaaf8b336b6c77572de82c922e516a7a05be804237bc2075bab6dffc857c365": {
+  "en": "Yzak",
+  "example": "08:0b612310",
+  "name": true
+ },
+ "0c68657e5ccd1a660463122d445d452d05d2fccabf61d4fa24f411048a86aff3": {
+  "en": "Dearka",
+  "example": "08:0b612360",
+  "name": true
+ },
+ "354ceaba097c25450c0773220c0c803c78378486425302217d43d4bef9a0217f": {
+  "en": "Demon Emperor Barao",
+  "example": "08:0b6123c0",
+  "name": true
+ },
+ "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802": {
+  "en": "Gohrai Kyoretsu",
+  "example": "08:0b612440",
+  "name": true
+ },
+ "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47": {
+  "en": "Gekido Kyoretsu",
+  "example": "08:0b612490",
+  "name": true
+ },
+ "2688f78ca074faf4cd0b0758251ea95bfa93ecc77a04f3b44a11a6aeb6fed651": {
+  "en": "Black Knight",
+  "example": "08:0b6124e0",
+  "name": true
+ },
+ "909a807de6e4341b1551b0750b70ddc8a1ea0f2d62b7871ad96c7751f9c8c7b3": {
+  "en": "Bern",
+  "example": "08:0b612520",
+  "name": true
+ },
+ "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660": {
+  "en": "Todd",
+  "example": "08:0b612560",
+  "name": true
+ },
+ "a49a690c942e881bccfb1fc9d68341cbc9031ceab171a00c66e2c9ed56097019": {
+  "en": "Musy",
+  "example": "08:0b6125a0",
+  "name": true
+ },
+ "b973ef1796b30f4585c202571fc444207f2f0c0188da3756e03e7551cf1eb791": {
+  "en": "Jeryl",
+  "example": "08:0b612600",
+  "name": true
+ },
+ "3f802748d7f4c49395c6051827db24ad7f5e909d0d6a63d0df872a91ef3ad639": {
+  "en": "Allen",
+  "example": "08:0b612650",
+  "name": true
+ },
+ "756e6ad35b308178918c4f25451c295578c8a00f2524109adcb769fad62cbd49": {
+  "en": "Fey",
+  "example": "08:0b612690",
+  "name": true
+ },
+ "e151f0c766b992a535b496b850451a98397d32625806f92b94889962e952809f": {
+  "en": "Galamity",
+  "example": "08:0b6126d0",
+  "name": true
+ },
+ "52a957cb5693511097f044e606a8b7988c2b49616d3cc1cfb6b717fa40cb6ffa": {
+  "en": "Dar",
+  "example": "08:0b612730",
+  "name": true
+ },
+ "fe27690188b238144d92d8c414036bd36a4d379f4601220d3d9661e7fc2b0066": {
+  "en": "Niette",
+  "example": "08:0b612760",
+  "name": true
+ },
+ "e6b561a7892dfb3d534197d74d058f8e5f8b9894422f6349b52cea8a72c5aaa1": {
+  "en": "Yazan",
+  "example": "08:0b6127b0",
+  "name": true
+ },
+ "485d9b6d040c5822bea6278e685a39440fc6ff1a25fa8a1ecfc186e0f7b32cf2": {
+  "en": "Buran",
+  "example": "08:0b6127f0",
+  "name": true
+ },
+ "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7": {
+  "en": "Scirocco",
+  "example": "08:0b612830",
+  "name": true
+ },
+ "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90": {
+  "en": "Haman",
+  "example": "08:0b612880",
+  "name": true
+ },
+ "76c31cfdbed1f22f6722daaa2a5072cf7827b2207a74f99ea5301e46dc7dffa9": {
+  "en": "Mamoru",
+  "example": "08:0b6128d0",
+  "name": true
+ },
+ "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78": {
+  "en": "Yukimura",
+  "example": "08:0b6128f0",
+  "name": true
+ },
+ "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10": {
+  "en": "Ryo",
+  "example": "08:02947dc0",
+  "name": true
+ },
+ "fc5b159888890107cc6da093718270d2ed1df4ebfdabc21f70c35672f79e0407": {
+  "en": "Goh and Anna",
+  "example": "08:0a6e12e0",
+  "name": true
+ },
+ "b2329bf3092781f6394e873a1dc76a5f903e2fc0db7760723ea768c9f4303ca0": {
+  "en": "Goh and Mira",
+  "example": "08:0a6e1340",
+  "name": true
+ },
+ "22b443ab20c05c59c563fa3bc6a88869afeeded87761db64f77cd4abcc86658c": {
+  "en": "Ken and Lou",
+  "example": "08:0aa86290",
+  "name": true
+ },
+ "fe06508554ed3f107e4adbd6a6c1514d3e35c40815d05fec819931f9d3ee1496": {
+  "en": "True Ayato",
+  "example": "08:06510d10",
+  "name": true
+ },
+ "435252eb943097e5f94e34ebd1141fbad864c066deb9ffb6346459cfd4785fff": {
+  "en": "Placeholder. This robot's special attack is unfinished.",
+  "example": "08:08bcc760",
+  "name": false
+ },
+ "9683c961f4ce458b65eaa5f2236146e625093fa7843a5f5a4bfc671b9106bb5f": {
+  "en": "Open Get!",
+  "example": "08:0986a740",
+  "name": false
+ },
+ "f12de8144893d75dfc230b86144235fd751dc23c040d093f32a43f60d2e45b7c": {
+  "en": "Change Dragon! Switch on!",
+  "example": "08:08ff0bc0",
+  "name": false
+ },
+ "0c0e838755706cd560e0206ac8231232d052080b29511f4febc44ca542433041": {
+  "en": "Change Liger! Switch on!",
+  "example": "08:09410030",
+  "name": false
+ },
+ "1d4ec43b498a07ac6050a8e187ddb0971c68ebc04ce1244e2f9eb6402d5f8c7f": {
+  "en": "Change Poseidon! Switch on!",
+  "example": "08:0986a7e0",
+  "name": false
+ },
+ "c1d4ba0c801ebd013133ace11a9b9ad464a53789862de7fbd5a5b94ee06a0f70": {
+  "en": "I have to do this…!",
+  "example": "08:0a891e70",
+  "name": false
+ },
+ "a0ebbe6229d1e3f988ef6e5c70bd3291b65dddf8c06130ae15b77ee787e2683a": {
+  "en": "Lohengrin, fire!",
+  "example": "08:0b149c40",
+  "name": false
+ },
+ "8a71e114fd0211fdfae751a71719174a218be3fbd0eac33dfa00ec3ba7ebbc92": {
+  "en": "Lohengrins one and two, fire!",
+  "example": "08:0b149d20",
+  "name": false
+ },
+ "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de": {
+  "en": "Murrue",
+  "example": "08:0b14b2c0",
+  "name": true
+ },
+ "4254bf3ac2f3040f9499fbfb55a91a99c57e4590f27f27ceb30e2dc46e1f4abf": {
+  "en": "Tannhauser, safety off… Fire!",
+  "example": "08:0b2f4970",
+  "name": false
+ },
+ "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905": {
+  "en": "Talia",
+  "example": "08:0b2f5f20",
+  "name": true
+ },
+ "5779b94d8282da72add7b1c640a8d08b35c57f20aa64d7ddbe57420bcb7509ab": {
+  "en": "Placeholder. This sequence is unfinished.",
+  "example": "08:0b654240",
+  "name": false
+ },
+ "ec579f9c9cae0151d71d1e6ad27745a7f6605243fa964afa1a6d77672e7c2a22": {
+  "en": "Target confirmed! Strong Buster, set!",
+  "example": "08:05747130",
+  "name": false
+ },
+ "3c518063d5723f8235943852b2d549f6dbf7d2f39e371019e7b3c4f26bbfefcb": {
+  "en": "Maka Milia Holto Geltz! (You can't escape me!)",
+  "example": "08:02b0bb40",
+  "name": false
+ },
+ "fbe1e1d0fd759f6cd49201fa921f999653087da76265220099a50188a35abc32": {
+  "en": "I'll take it down! Go!",
+  "example": "08:042bd790",
+  "name": false
+ },
+ "481d67962bc5ba02445d5f707f77ab060f86f7f88bdeb03aa3c3ae4a2e24b80a": {
+  "en": "All right! Finish it now!",
+  "example": "08:042bd8a0",
+  "name": false
+ },
+ "e4dd3977acc1b36e73e28ad3c4da2d81210e56472ba50314eafd1f896d115fde": {
+  "en": "Target confirmed… Commencing elimination.",
+  "example": "08:004c8610",
+  "name": false
+ },
+ "63a37d4e91b2d0eccadf0e598c406181a775067e86fd6faf4fd5cd06ac89330f": {
+  "en": "Target confirmed… Destroying it.",
+  "example": "08:004c86f0",
+  "name": false
+ },
+ "afa0c1d4fea9f7e8a4dddc006e0da95f85f95df74458bc0a8d3829e4d99d3b41": {
+  "en": "Target confirmed… This ends now!",
+  "example": "08:004c87a0",
+  "name": false
+ },
+ "94d8c52353ce6d44ff595b087308ae8a72934751decd967d66a0a4b4f1bf2416": {
+  "en": "You're in my way… Move!",
+  "example": "08:004c88b0",
+  "name": false
+ },
+ "ec87fc03e1e65c7b67e2ae8c1cf3e0563500a4862977cf26400c7dcdcfa0ef95": {
+  "en": "Anyone who interferes with my mission… dies.",
+  "example": "08:004c8940",
+  "name": false
+ },
+ "521b78222b6efb801d2cedb8495276817657cf80eca4afe89ecea0fe569e9eef": {
+  "en": "…Ready for this?",
+  "example": "08:004c8a60",
+  "name": false
+ },
+ "815876af7f53178403c2a265870d1cdea8a47a03a3b05149aecc6e297c7837bb": {
+  "en": "Heads up! The God of Death's coming through!",
+  "example": "08:005d2140",
+  "name": false
+ },
+ "a7c4930e53827e8244ac093dd4755b79040624c5c5acc1ee3fb5a7284bf4d833": {
+  "en": "Come to hell with me!",
+  "example": "08:005d2260",
+  "name": false
+ },
+ "7735863faa58cf3db94e2f17201fd8347cbe5888a3232a2b3fa5cf15b4710888": {
+  "en": "Charge! That's our only option!",
+  "example": "08:005d2360",
+  "name": false
+ },
+ "f2964d7ce484cfb7902efbc192e052dcf28af8c5f085cd50bd39a8867df761df": {
+  "en": "Hyaaaaah!",
+  "example": "08:005d23e0",
+  "name": false
+ },
+ "c58e0a93c39d44763594d9f4c787afde99ca0680aeca91e21c9621d69b96a14c": {
+  "en": "Target acquired! Let's go, Nataku!",
+  "example": "08:00750460",
+  "name": false
+ },
+ "914672fc107fdb0aa3b0bbacba88bf5a0be1e3fd354215e5918001d76dd7048c": {
+  "en": "I'll wipe out all who harbor evil in their hearts!",
+  "example": "08:00750550",
+  "name": false
+ },
+ "068e43f58a3d62214f39662b69a3288d7a18f3616ef583d21b81dbd7eb85b11b": {
+  "en": "Out of my way!",
+  "example": "08:007506a0",
+  "name": false
+ },
+ "03fc68ae21c8116fdec456fe2fe4e68fbd3ede9ed93303c3ba3f8a7c26c32713": {
+  "en": "Get out of my sight!",
+  "example": "08:00750740",
+  "name": false
+ },
+ "3b745ca351f46728e0d7ab9ee8b374914d993084dead16dc4ebfdc9bb0a56b6f": {
+  "en": "You're going no farther!",
+  "example": "08:0086f6d0",
+  "name": false
+ },
+ "855fbfe8f644c9f3b14a12500edca6121d3e2dd4600ebcde3f52e354b1f6ca2e": {
+  "en": "I'll break through!",
+  "example": "08:0086f7c0",
+  "name": false
+ },
+ "94973c0b0a3db7004d523789448ed014775b9ffc950c4d8fc744f8aaba287a79": {
+  "en": "Are you ready…?",
+  "example": "08:0086f880",
+  "name": false
+ },
+ "9dabf0a9c751aeb5000bbfb4c34b20da2a7e14d5674ee22350aeed51014e90e8": {
+  "en": "Get in my way and I won't hold back!",
+  "example": "08:0086f930",
+  "name": false
+ },
+ "28fd5960f83267e1620895ecd9532ddd0191d5a4bb4d3a65a4fd67734bc4b746": {
+  "en": "Destroy every enemy…!",
+  "example": "08:0098cf90",
+  "name": false
+ },
+ "779b7af05b69c1443d89205ecaa73035070d53a189d6d8fc22131bf4e8facd98": {
+  "en": "Bunching up was your last mistake.",
+  "example": "08:0098d040",
+  "name": false
+ },
+ "fcebae6f41b18346f0d78351f34610e4b3362224d77cf23a60cf3108fda16ccf": {
+  "en": "I'll wipe you all out at once…!",
+  "example": "08:0098d120",
+  "name": false
+ },
+ "d5da019a05c52635e2fd54ee7035bccdc3772ee3cff9cc0136dcb1d953fa835d": {
+  "en": "Target acquired… Destroying it.",
+  "example": "08:0098d1d0",
+  "name": false
+ },
+ "9fd83c82ee98e9a4d26c5073f41dc0952ca8a190a99159a8bc019dd457cabb4c": {
+  "en": "All targets locked.",
+  "example": "08:0098d270",
+  "name": false
+ },
+ "45b4d89eafd997421d1c4f0bb39f9690530c791a90bfb3ce974a34e3499dbdfa": {
+  "en": "Hit it!",
+  "example": "08:07b18470",
+  "name": false
+ },
+ "6dd62bfea6edc7994eaf012b356674066e5567f935b25877304961a604ac3a1f": {
+  "en": "I won't let that last spark of hope go out!",
+  "example": "08:07b186a0",
+  "name": false
+ },
+ "2d947788a9c9fe649ea6ce90b7b169b1104875156ebdf83d10987c2fc4493171": {
+  "en": "I… I'll fight!",
+  "example": "08:07b187e0",
+  "name": false
+ },
+ "2b94b1bed2177525142a02d3eff7e34526dfadee1bdce15c15549158e5de3780": {
+  "en": "Target locked! Got you!",
+  "example": "08:00e07f00",
+  "name": false
+ },
+ "7c443ccca5511f4faa4a865ea02c2943905b326e0ff7c8dff077e8e400a2dfc7": {
+  "en": "All right, let's finish this!",
+  "example": "08:07e89530",
+  "name": false
+ },
+ "6670bf8d6e17d074075858fdcc6f61073a90acb0071d436d94c5344c754dbf9c": {
+  "en": "I'm going straight in!",
+  "example": "08:07e895e0",
+  "name": false
+ },
+ "5d85a43d1cf25aaf4de1326cfeb2bc147ba292aef09f2596ce2c11f65bb7a6be": {
+  "en": "Target locked! Take this!",
+  "example": "08:07e89680",
+  "name": false
+ },
+ "4aef303e41362418642beb25056aa6fe1f70ef6f33ea5c5b8097fbcdf2242af2": {
+  "en": "Target confirmed! Here I go!",
+  "example": "08:07e89760",
+  "name": false
+ },
+ "a48ca1e80f8c7d469e8402b147b09243bef6c4fb65319565597f105015bcdf4d": {
+  "en": "One shot… That's all it'll take!",
+  "example": "08:012882f0",
+  "name": false
+ },
+ "041b0df60bf5ede4c7dacd43ced460c9b866d731749add18a546ecf5c885e353": {
+  "en": "Haaaah! Go down!",
+  "example": "08:012883b0",
+  "name": false
+ },
+ "51afbc8d2a2cb74188eedf826dde854b9da073385ee10c456f8eafdc2ba25025": {
+  "en": "Got you! Sink!",
+  "example": "08:012884b0",
+  "name": false
+ },
+ "d880a291f2f97731391020a48c95be90e2a0bbf1d511a3875da03488c8415b52": {
+  "en": "Feel my Aura Power!",
+  "example": "08:012885a0",
+  "name": false
+ },
+ "0cd5ab65b6785c3313d10edb16fe95603d3c960012dc914886fb7a93be90e337": {
+  "en": "I'll sink you right here!",
+  "example": "08:00f78260",
+  "name": false
+ },
+ "7e184fdd282d52812ee6fe53c0f7faa31d53f64c96d85355d8c1275a17dc4788": {
+  "en": "Take this!",
+  "example": "08:00f78320",
+  "name": false
+ },
+ "2de77fe0ee9db115a88a8c3af1da8553a572286011f08b24bea0efbe39dc36fe": {
+  "en": "One strike is all I need!",
+  "example": "08:00f783a0",
+  "name": false
+ },
+ "438fcabfe2bddc519f6bac621b995e66221a790f541a05737641ce99e968e0d1": {
+  "en": "I won't let you!",
+  "example": "08:00f78420",
+  "name": false
+ },
+ "29262d8d11dcbd77cd110a2109508df197d690331c1d17af08b8c1b45a7410b9": {
+  "en": "All at once!",
+  "example": "08:00f784c0",
+  "name": false
+ },
+ "b9f9c02e932551b93fe3662a2483429245bd1a34ab9bc98fd1f36e9368ff0a45": {
+  "en": "Getter Shine!",
+  "example": "08:01a41670",
+  "name": false
+ },
+ "9bd44bb060bde3a38d341bde732128802162277ab3aeba653f3b4ba4087f889a": {
+  "en": "All right, here goes! Hah!",
+  "example": "08:01db7860",
+  "name": false
+ },
+ "773f39edd72128b62d2424f2de2e9384dac9a99d0404bb11b2d6c7ad3736c933": {
+  "en": "Let's go, everyone!",
+  "example": "08:01f68da0",
+  "name": false
+ },
+ "5b3349c71474b6e1bfa3770ce6872dde2e1b471ff4744bc43928f4d6870ffaf0": {
+  "en": "Everyone ready?",
+  "example": "08:01f68e40",
+  "name": false
+ },
+ "5d3de5d4da1cd60acbd50f7b51cc89328b76500b6c85b55dc1baf4f1271cb627": {
+  "en": "I see you! There!",
+  "example": "08:023514d0",
+  "name": false
+ },
+ "76bf9839108b9039575142d2dbdb444f820fc738ea7ef67045585df01f7a0684": {
+  "en": "Full power! This'll finish you! Dancouhou!",
+  "example": "08:026d6490",
+  "name": false
+ },
+ "0618a47092873c95d321c9a63037bd3531be2103381119d3234591520b9eea2f": {
+  "en": "Dancouhou! Maximum level! Fire!",
+  "example": "08:026d6640",
+  "name": false
+ },
+ "7cc85e2866542199ac9583e73a2ad1967c05c821ef4fabfcd577286b384a0a30": {
+  "en": "With my spirit, I cleave the darkness! I call it… Dancouken!",
+  "example": "08:028173e0",
+  "name": false
+ },
+ "0399532f362e510985b8c96fe36958e19dc7476511fe7b04363f8e481e46e272": {
+  "en": "Ryo, don't miss!",
+  "example": "08:02946720",
+  "name": false
+ },
+ "88eb1450a4be3b03cedb3c199444d1ba9395322eea19e78693786358d692f31e": {
+  "en": "Got it, Shinobu!",
+  "example": "08:029467e0",
+  "name": false
+ },
+ "26ba3458f019dcc6b60676d8116529fa6ca2bfc26ff525324592594e90d60ccc": {
+  "en": "I see right through you!",
+  "example": "08:02946850",
+  "name": false
+ },
+ "2a5db0c8d7f4e111c511b097dd812200f2724e430ecb737049934cee80027862": {
+  "en": "You misjudged the distance!",
+  "example": "08:029468c0",
+  "name": false
+ },
+ "a85a771d6f0b5941780f7a9491b1b2c0e8dcd65e78a12b5083be8d9dc15e426d": {
+  "en": "You think you can escape me?",
+  "example": "08:02b0b270",
+  "name": false
+ },
+ "6d01e2fabe15c66e466849500487c6beee8478962e0697b90fb916932ba77405": {
+  "en": "Target locked… Take this!",
+  "example": "08:02b0b370",
+  "name": false
+ },
+ "aedc2f10d693076f75201767f92e6be7f53587c073e1e1790506caed4c04b29e": {
+  "en": "Milia here! Engaging the enemy!",
+  "example": "08:02b0b470",
+  "name": false
+ },
+ "67fae333e9cd3dae78221ac058a2d0b675d2cc8adeb707ed0e050a9e31860cc0": {
+  "en": "Now you'll learn to fear me!",
+  "example": "08:02b0b5b0",
+  "name": false
+ },
+ "7dccf94147a8d8e188ba1bc311d7d015cb3d3828efd29f477f6237d3167eaf02": {
+  "en": "Target locked! You're not getting away!",
+  "example": "08:02b0b6f0",
+  "name": false
+ },
+ "468943f894aed640045908c04a3ffd9636b0088b53d18aac939c5c6324e50709": {
+  "en": "Heh… Let's put on a show!",
+  "example": "08:07e89ab0",
+  "name": false
+ },
+ "f64a6ce1d86327d3e93a10f552efd1c97a1e138907ee7f1bea84ba9685141473": {
+  "en": "Too bad for you I caught you!",
+  "example": "08:07e89b60",
+  "name": false
+ },
+ "14fbea2b6e30a914f1e3621a57d1c7e243190d66d72dcf02f2c4efc3cdc3f28e": {
+  "en": "Now then… Think you can dodge my shot?",
+  "example": "08:07e89c70",
+  "name": false
+ },
+ "c67c7787506806a4768b4e8e505a902928ed359f5800eb8300c9a3828be27f7c": {
+  "en": "Sorry… Time for you to die!",
+  "example": "08:02ca24f0",
+  "name": false
+ },
+ "25810ddcb9242c11998847cf303d6ce2e7a9a4ce1ba63e0d1fe6dfcf5ea54af0": {
+  "en": "You really want me to get serious?",
+  "example": "08:02ca25d0",
+  "name": false
+ },
+ "3f9f039aba65075f644e00ba3b8c9412a25e35e9c2074fc572fd530544331b94": {
+  "en": "Why, you… Don't get cocky!",
+  "example": "08:035f8180",
+  "name": false
+ },
+ "84aae68621ffaf0b91742729921831f050b52a2b2ee7ce0adc327f798d1bd28c": {
+  "en": "I can protect people too!",
+  "example": "08:035f82c0",
+  "name": false
+ },
+ "c3e9904e981d343a3b76ea1784c546244937dfd3a9b5c6922fdbf4cab01066c3": {
+  "en": "Forget something? I wear red too!",
+  "example": "08:02e6b780",
+  "name": false
+ },
+ "cc486bc47bc4242cfdba137d903f7da0de970e72fb806ce0798b8dcb7ad6e11d": {
+  "en": "I'll make sure you're finished…!",
+  "example": "08:074fd650",
+  "name": false
+ },
+ "71c506d8157486f796ed88790a38971d2b4f233e328d2351af75bd57e5c3d194": {
+  "en": "I won't just let you kill me!",
+  "example": "08:074fd6f0",
+  "name": false
+ },
+ "46a00cb314c0664c2516912875467e2d8505554a9321c21a504248751fa2602b": {
+  "en": "This'll do it!",
+  "example": "08:074fd810",
+  "name": false
+ },
+ "ca08c5016bcd14db3befe47846b790e9d30dde828ae5ac1c6b5fad3127366799": {
+  "en": "I'll fight my own way!",
+  "example": "08:074fd890",
+  "name": false
+ },
+ "b26ee83d3f73a0ff8f7ec21d0c5f936e577a84f320b67a60579a963a2654b20d": {
+  "en": "Here I go!",
+  "example": "08:02e6bb50",
+  "name": false
+ },
+ "16f55f99a7a7b30340c680d83059411da4e61a7983508fa9b7f0c019f3dcb0db": {
+  "en": "Time to line up my shot!",
+  "example": "08:02e6bbf0",
+  "name": false
+ },
+ "4f5922086488e532499b6ed9a256183186b78e17260aad2128f18d01f6c4a81d": {
+  "en": "Great! Now that's a target worth taking down!",
+  "example": "08:02e6bce0",
+  "name": false
+ },
+ "5a85fd1daf36e9ddef641c76f915a88285e6df4e3cca715131301ce3bae5cea4": {
+  "en": "Got you!",
+  "example": "08:02fbd870",
+  "name": false
+ },
+ "4e3bf44d08495455f183cc4414e051885c2b6540c726d408ac49085bcfe11f92": {
+  "en": "Taking aim… You're not getting away!",
+  "example": "08:02fbd8e0",
+  "name": false
+ },
+ "95228ebbe6dccdb8a84033ceb6eeeba4719f47dca005af525ebafb82cc6a9881": {
+  "en": "Dodge this if you can!",
+  "example": "08:02fbd9a0",
+  "name": false
+ },
+ "6d85fdcab8071423d9d3e6127e9ebfc858703bcc20118a986bebdbdf0d4ca87e": {
+  "en": "You're mine!",
+  "example": "08:030fc480",
+  "name": false
+ },
+ "98068d03ee15ad3678d1a66a2f254622d2a54b091b1cfa217b82a894b077ac89": {
+  "en": "This is as far as you go!",
+  "example": "08:030fc500",
+  "name": false
+ },
+ "4a9c677664dfa7b091c80f9db01a9da9c2101c480d754707b753903d30f7c51d": {
+  "en": "Careless fool! Go down!",
+  "example": "08:030fc590",
+  "name": false
+ },
+ "7240a1b49de9726dd84301b866baa007af47905d590019f10fc18a85b789dd49": {
+  "en": "Think you can take me?",
+  "example": "08:03987e50",
+  "name": false
+ },
+ "61457e41f197c6a21175c1b7a3f32e46cc15c7ccb9c445074de577584d054f4d": {
+  "en": "I'll do it! Raaaagh!",
+  "example": "08:03987f00",
+  "name": false
+ },
+ "0ef47c006dc5fea9add59215b76a3360ce24d12e2a0bd36e1ae235625318e910": {
+  "en": "You too… Even you! Damn it all!",
+  "example": "08:03987ff0",
+  "name": false
+ },
+ "03a04ad342787afe61825db88b3331dc624326ee97ef637339b9f2f353771711": {
+  "en": "I'll end it! All of it!",
+  "example": "08:03b757a0",
+  "name": false
+ },
+ "a19813243db66a23d0d9b0ce6fdbe50f560a42a4a87e997b9f00ff26b135ea32": {
+  "en": "Vanish! Let this world be reborn!",
+  "example": "08:03b75870",
+  "name": false
+ },
+ "00946e86334688c2d777df8af7b333c760adc34b010c71d5d476f14ad00cb491": {
+  "en": "Careless of you!",
+  "example": "08:041181a0",
+  "name": false
+ },
+ "0bb7097f2fa0f80c3e4fc1e44bfff2473eea726cf3cb38a31d462f837191e840": {
+  "en": "There!",
+  "example": "08:04118230",
+  "name": false
+ },
+ "73b2263977e57f41f91e38421de0c53a497fd2f1d1c8ef89fff54cb9436f49e1": {
+  "en": "…You can't hide from me!",
+  "example": "08:04118290",
+  "name": false
+ },
+ "9f9de374ad0c2d5cbbdeb559093d600284a206d58071f0f0bdae48d0655e8921": {
+  "en": "…I can see you!",
+  "example": "08:04118360",
+  "name": false
+ },
+ "89d8b8cc100b75b59471e532dec084223d4fbd5891c867b03b048fbda6207044": {
+  "en": "Taking aim… This should do it!",
+  "example": "08:042bd980",
+  "name": false
+ },
+ "bf96a078b9b2d7b3f73d72498027548c64d286eb8fe4f1f737c13f52034e4995": {
+  "en": "Got you… Go!",
+  "example": "08:042bda40",
+  "name": false
+ },
+ "6ec8991d3dab23740888352a3cbbb5b00a412022b1e899daf32a4a0584a3d244": {
+  "en": "Sink!",
+  "example": "08:042bdb10",
+  "name": false
+ },
+ "e9aa062fc8d87d2dc911462de4d821111fff9a235b13278546d9b19443fff7db": {
+  "en": "You can't escape! Funnels!",
+  "example": "08:043cb410",
+  "name": false
+ },
+ "bb0540f290b26696982402faeb0c7ae30d782e02f1b706e0e90086a2fb4b0b33": {
+  "en": "I'll put an end to this…!",
+  "example": "08:043cb510",
+  "name": false
+ },
+ "1ac445bad7e877be68cb805cce48904132ed2d5b5c09c71d2b7f83ea0beaa721": {
+  "en": "Your fate is sealed…!",
+  "example": "08:043cb5f0",
+  "name": false
+ },
+ "f364e23ff035c85baa07416d8ea778e300defc121e03d5265fa0b0994ef42392": {
+  "en": "Begone! You're an eyesore!",
+  "example": "08:043cb6f0",
+  "name": false
+ },
+ "e6c39a561d13fa727ceb065b0418218d4480dd7d3d937a38cf3baae153669a70": {
+  "en": "I won't let you have your way any longer!",
+  "example": "08:04736340",
+  "name": false
+ },
+ "6abf05d5b04d9ae7340bda70ceaeb0388e4b9d15624506c4ef4bebdcc676e787": {
+  "en": "You're not getting away! Go!",
+  "example": "08:04736440",
+  "name": false
+ },
+ "2456c60ab53829e8945b968daba2b9b009bdb32ab117091f513b01287881b69c": {
+  "en": "This should work!",
+  "example": "08:04736530",
+  "name": false
+ },
+ "897f7e6cc4b83898264050bb16e6f9f2bd858d60c6cb8da09476e5e4587dae2a": {
+  "en": "Burn! All of you!",
+  "example": "08:045a4c00",
+  "name": false
+ },
+ "6fa3f2d096f533b437a24bae408d10b2978126dc118611cc5868f9702f18dc5e": {
+  "en": "I'll shoot you down!",
+  "example": "08:048c8dd0",
+  "name": false
+ },
+ "5612f3df5e62d81eaa471f11327cfb307f059593c03284c4684dea6fd368a771": {
+  "en": "A direct hit! I know I can do it!",
+  "example": "08:048c8e70",
+  "name": false
+ },
+ "521c52aff6b22dfa27a995382f1e83ea11c70289f6979829dc5e3beb55cff895": {
+  "en": "With this one shot!",
+  "example": "08:048c8ef0",
+  "name": false
+ },
+ "b34aa6904ead248e08cdc34825b2e7da91f6cd923056c1c3cea53833ccacf992": {
+  "en": "Go! Fin Funnels!",
+  "example": "08:048c8f60",
+  "name": false
+ },
+ "3c75e215051525f16480e48d0a9740138c310e3815b708c889c91ec4e2ff7ead": {
+  "en": "Heart Breaker!",
+  "example": "08:04d95a10",
+  "name": false
+ },
+ "9241e048fba840ac30ebcdeba1fcedfe125e4e5b55c4ca8c085bcd1144d00f4c": {
+  "en": "Hell's Wind!",
+  "example": "08:04f67d80",
+  "name": false
+ },
+ "6ed5eb2a28284cb7b7acdfc57b2c6b9b447b93235c5c4138fe3432d6ff668b7b": {
+  "en": "Goh! Take hold of me!",
+  "example": "08:051f3210",
+  "name": false
+ },
+ "e724b24e5c99b89cc844e4d9bd1c2084cebb54d498d72dfa84417df2667bef1d": {
+  "en": "Change! Celeblade!",
+  "example": "08:05440460",
+  "name": false
+ },
+ "157c2879e3226617c737f9239c0983e0470a4ac16cdfe50800df45fd1dc4a6f8": {
+  "en": "Ken! Take hold of me!",
+  "example": "08:05440580",
+  "name": false
+ },
+ "dcafc4b05461b936574c34fbbb9faf266ab01f17ba39f005d40e4d1ea9d4d3fc": {
+  "en": "Just like Ken taught me…!",
+  "example": "08:055635a0",
+  "name": false
+ },
+ "0ac11d4142b129a9969c2615437fa5cfef064ff24fae6147be080fbd86a142a3": {
+  "en": "Okay! Strong Buster! Set up!",
+  "example": "08:05747270",
+  "name": false
+ },
+ "40387262ed37bf251a26964bdb9f86853ba74c96a86591131f4bf223dffed90c": {
+  "en": "Can you do it in one shot?",
+  "example": "08:057474f0",
+  "name": false
+ },
+ "9df053949915897f40fa44f493a561b022dbdf6519c1be6ea0e8b4ac72cc7492": {
+  "en": "Okay! Target locked!",
+  "example": "08:05747570",
+  "name": false
+ },
+ "e9d2dc731e4665639cda35d7747b84b46e2ade13708e3ba4f3bc5336b628f7bf": {
+  "en": "Three! Two! One! Fire!",
+  "example": "08:057479a0",
+  "name": false
+ },
+ "d9a058ea775296c829b1f5b0f81df37a988bc0a24b88f7a31a717032e47c2488": {
+  "en": "Fire on my count! Three…",
+  "example": "08:057478d0",
+  "name": false
+ },
+ "ea419898d07a9a6343669946c9ad5acd0d493e399a606db91a6765fb42f27bb7": {
+  "en": "Listen up! There's just one thing it takes to be a hero!",
+  "example": "08:058b57a0",
+  "name": false
+ },
+ "375243cd4abf105b370838b2ad789751a0946a8d36a6df78019c6dd6fcffb812": {
+  "en": "I won't miss this shot!",
+  "example": "08:05a187f0",
+  "name": false
+ },
+ "89a5cfa39f9d6088d3a847ceeffb316eba3fca954c46a943ef3a41ded1e6c571": {
+  "en": "Underestimate me and you'll regret it!",
+  "example": "08:05a188b0",
+  "name": false
+ },
+ "1a8e407c340aea9bd56c96471b9ad4f01d13f0b19327f2015c4a3ed7dc108ba9": {
+  "en": "I could hit you blindfolded!",
+  "example": "08:05a189b0",
+  "name": false
+ },
+ "02f81eb887f3d28e42102f8e094308b9ed585760fe7ce078d8c85fe2b1a6c26f": {
+  "en": "Your weak point… There!",
+  "example": "08:05a18ac0",
+  "name": false
+ },
+ "c4d9294aae44ef785a97d1550fcf162a4aceeb535399233babfa2ea37777fe94": {
+  "en": "You won't escape… Got you!",
+  "example": "08:05d19ac0",
+  "name": false
+ },
+ "4284031318552f6baf9aefc4dac5e67798c2584dd5cc258790bcbea5ccbda8f5": {
+  "en": "Target locked! Go!",
+  "example": "08:05d19b90",
+  "name": false
+ },
+ "b42bd91c58c5da0a8e03bc0fa38d2614d2ea2360ae88e70e7c0a388c3c707f55": {
+  "en": "Got you! Take this!",
+  "example": "08:05d19cb0",
+  "name": false
+ },
+ "382ab43edde0c726aa6a56bf5a59e390518cbb77acded4a3bb07a4b7adc56943": {
+  "en": "Raaaaah!",
+  "example": "08:05d19d90",
+  "name": false
+ },
+ "6514974ae80a55ad6c3faae798ff20e877bbd9d6c3a1dfcf847417503a97de22": {
+  "en": "Urgh…!",
+  "example": "08:06240cf0",
+  "name": false
+ },
+ "08aab6df043c0d222d29d4e2dc965c41e197847879ecc5107f520f3e79a49db4": {
+  "en": "I'll protect them! All of them!",
+  "example": "08:062409b0",
+  "name": false
+ },
+ "9a412befe3e6ce3bcf02848cf5645445c5335026509e73d4e2fcbaf49e0c0d9b": {
+  "en": "I… I…!",
+  "example": "08:06240a70",
+  "name": false
+ },
+ "2a7bb4503144dd849a91663693dedac308f51dcb224b8a6870f6f19f07476c9c": {
+  "en": "I'll protect them… Everyone…!",
+  "example": "08:06240b10",
+  "name": false
+ },
+ "96d6da6cc57c2e66aced7c53b21b18ae88de73658e34921d7ac94eb60fd425ef": {
+  "en": "Target locked!",
+  "example": "08:063aba40",
+  "name": false
+ },
+ "fcb5d4ab37333062039da5632f886306bc8a9faf0afc512eedfb701c83295dc5": {
+  "en": "You're not getting away!",
+  "example": "08:063abb10",
+  "name": false
+ },
+ "a7f95e6c725421d10c512efc3ae7dc3d5156fb995b261512de56eaba4b8e2b96": {
+  "en": "Baus Gazar, mode change…!",
+  "example": "08:063abba0",
+  "name": false
+ },
+ "548cf4a7f9ae5b590e85e27612fbc9ed0e323783113822472f6398a476d48abf": {
+  "en": "Vanish!",
+  "example": "08:063abcb0",
+  "name": false
+ },
+ "e198cd49f8dd1c92911969dfd27d3dd1d87315d7b1302ed2ec8e166752ea7cd1": {
+  "en": "Go down!",
+  "example": "08:063abd30",
+  "name": false
+ },
+ "b8735e6c83536a1ff6402ca3130c3e2c7da308188cf39a5afe888831637f1d02": {
+  "en": "Get blown away!",
+  "example": "08:063abdb0",
+  "name": false
+ },
+ "92e67c3b77aa5973edd03ad790c4e858c38ee5f2a4b284551d20fc2339ca007a": {
+  "en": "Eat missiles!",
+  "example": "08:0664e4e0",
+  "name": false
+ },
+ "eb9ba72e4d076c865ae9d2ae2dad013295c00547970a2a2a85368bb83f02ac38": {
+  "en": "Missiles away!",
+  "example": "08:0664e5c0",
+  "name": false
+ },
+ "c09b04a6843c7e7154341a2b929c3e64395e619b570aa5bbe374576b288b14df": {
+  "en": "I have to… I have to do this!",
+  "example": "08:07b18170",
+  "name": false
+ },
+ "a176e9033913500c6ff80a6c20f420dc481235a73a42687fd8abe69bd1606a65": {
+  "en": "To put an end to this fighting!",
+  "example": "08:07b18290",
+  "name": false
+ },
+ "1fdeb67f86785ec3df3cda3f866210c8118e1eff2afa5b635c7f36edb20f8da3": {
+  "en": "With the Akatsuki my father left me!",
+  "example": "08:07700f60",
+  "name": false
+ },
+ "b8c8fde607bf257975b5b74fda2f63a16d2f9925c5b04459e8830755fdfddc10": {
+  "en": "I'll take you down in one go!",
+  "example": "08:07b18850",
+  "name": false
+ },
+ "56eb8bf4bad2852ed711aa9f418ba7ddaaceb43ba4d483c80c72ddcfb2d3ab66": {
+  "en": "All right… Go down!",
+  "example": "08:07b18900",
+  "name": false
+ },
+ "bb298db53ffd3941a85cbc765e615750a4c26e2da4f9388ad6f232060736ae18": {
+  "en": "Don't think you can get away!",
+  "example": "08:07b189b0",
+  "name": false
+ },
+ "d95c298fb87a688d44cf7f44b5650d69d5b38fe3f477bdf77491e204cd9185b5": {
+  "en": "Guess I haven't lost my touch!",
+  "example": "08:078d9620",
+  "name": false
+ },
+ "7621253696a197b95f51ce867c874eb7d31c342f9520e2178ae55d6142e153d4": {
+  "en": "This is my specialty!",
+  "example": "08:078d96e0",
+  "name": false
+ },
+ "58eef73722ffe0db75f456d1f3b3a13cc0ee73c8056665225e909e4382debffc": {
+  "en": "With the Rouge, I can do it!",
+  "example": "08:07b183b0",
+  "name": false
+ },
+ "0fab3d2fd30255acc411f16ae1326ebf0aa22d9424238f4c9aa8b4d498648f1d": {
+  "en": "Skull 13 here! Commencing attack!",
+  "example": "08:07e89810",
+  "name": false
+ },
+ "4ecff2f999ed999c7da7ef60d338fac45a565385f659a2312e5ca3e3d74b5e79": {
+  "en": "Target locked! Eat this, this and this!",
+  "example": "08:07e89da0",
+  "name": false
+ },
+ "ea57b16bf761037c3cdcfdb06ea00bb54de4c89b622ac11aff704daadf9c2e4a": {
+  "en": "Nobody gets away from Kakizaki!",
+  "example": "08:07e89ee0",
+  "name": false
+ },
+ "39c3aa8f666e5c2aefe3654e83d654725a0c08767fdafb97d4f3df9fbf51ffec": {
+  "en": "I'll crush you all at once!",
+  "example": "08:07e8a010",
+  "name": false
+ },
+ "bd51259f266361a545ad2753782d049e23ea93da02d2718701fe677e4722e410": {
+  "en": "Hell's Hurricane!",
+  "example": "08:08085590",
+  "name": false
+ },
+ "15515bb15b53b974b1e6d461c7fe49846d8abaffee571e77ed37341e8170ec0a": {
+  "en": "You won't escape!",
+  "example": "08:08085640",
+  "name": false
+ },
+ "84c91b70d9150906af841bada5c03e50efa1a232282a856fcf9fe5003137afc1": {
+  "en": "Celestial Reactor, release energy…!",
+  "example": "08:087f7e00",
+  "name": false
+ },
+ "6528aba2f78af5b21289a67fc132d706b774af94b231340709b93d81602e3286": {
+  "en": "My compatibility with this reactor is… a full hundred percent!",
+  "example": "08:087f7f70",
+  "name": false
+ },
+ "8270a8315c77066cdc3564d8ce457835ca52393264eca853c4128458c39960b1": {
+  "en": "Sing with me… Sing the song that returns all to nothing!",
+  "example": "08:089838d0",
+  "name": false
+ },
+ "b3e4c3d5cd6a1dd5f8da9f5083dc8e02ec5f63acac7d627b120712dee44e89c9": {
+  "en": "Now vanish into the abyss!",
+  "example": "08:08983a60",
+  "name": false
+ },
+ "626d351b364c420e79fa91ff58c8158ea0fbd3ee3a3c6659fd5368f32676303b": {
+  "en": "Disappear! Disappear! Disappear! Disappear! Just go away!",
+  "example": "08:08983b70",
+  "name": false
+ },
+ "90771505fbf3e67905861887c107963aa7456d2cdedabe18b99b11c42ab94676": {
+  "en": "Fall into the abyss of nothingness!",
+  "example": "08:08983d20",
+  "name": false
+ },
+ "aba7193fa086f1aa8b45f5404b51d1098a59c338175a218620abbb00e271b1b6": {
+  "en": "Wipe these insects out, Azoeb!",
+  "example": "08:08983e10",
+  "name": false
+ },
+ "221607d257710794818fc9e64ac89c62a4db35fbf0bb6d558908f645c6a294f5": {
+  "en": "This… ends now!",
+  "example": "08:08b46070",
+  "name": false
+ },
+ "275e159dfeb3fff20f693789758b801979b0e99d58b6fd7f838b725e9eb4cc1a": {
+  "en": "Go down! You're in my way!",
+  "example": "08:08b46100",
+  "name": false
+ },
+ "615f34afd969f535512e88e91da43531ac2f8f6498daa528be02796c300cecc0": {
+  "en": "Vanish! Vaniiish!",
+  "example": "08:08b461b0",
+  "name": false
+ },
+ "cc33424264b73678e5880f563abdf389bd29f1e8f5fabd0d77b3494fbbeacb05": {
+  "en": "No matter who I'm up against, I'll…!",
+  "example": "08:08b46290",
+  "name": false
+ },
+ "71ce06e0231d02b334e4056c4df9cd33ce6c8fcd260ffe75cd01219fa037e356": {
+  "en": "Hyahahaha! This is the best!",
+  "example": "08:08b463f0",
+  "name": false
+ },
+ "b4ee73e34889a4b8c3215b8717ad7c28bdf18580269cdef0aa5d876243a998da": {
+  "en": "Koji, we're separating!",
+  "example": "08:0a80c330",
+  "name": false
+ },
+ "f3be318f9c485229b5c5737753536e376c040885558fddabbc0bf343b84a20e6": {
+  "en": "What?! Huh? Whaaat?! You can't do that to me!",
+  "example": "08:0a80c3d0",
+  "name": false
+ },
+ "f41303a304d25c5ae8c11d563fce99425293a00764072aa29995bc37ad0fe7e1": {
+  "en": "Here goes! Battle Unit, disengage!",
+  "example": "08:0a80c580",
+  "name": false
+ },
+ "d0b3222b4d046fc458558a8b251c8ccfa3b7d3be03668cc90e0346d815b7818b": {
+  "en": "Rust Hurricane!",
+  "example": "08:015c7fc0",
+  "name": false
+ },
+ "12ac8a3cf28ef851795031b342534647fda67c0cb01bcac5a1f032167310bd02": {
+  "en": "Thunder Break!",
+  "example": "08:018a1e80",
+  "name": false
+ },
+ "728db4f3905167cd9596928d7ce1a89ebf080adeb474629ac955b8809a628d37": {
+  "en": "Shiiine Spaaark!",
+  "example": "08:01a41730",
+  "name": false
+ },
+ "4c8c242bc144483df75da49ff83e29747ef4508ea80915b0ea1600c995ef997d": {
+  "en": "Getter Beeeam!",
+  "example": "08:01b84770",
+  "name": false
+ },
+ "d164b1704774699fdca122159ecb93d5e83d762b5d2a5a290f18091a61672b52": {
+  "en": "Take this! Drill Arm!",
+  "example": "08:01cc9cd0",
+  "name": false
+ },
+ "05ff09fc538ad0e9881517f3f00c88499f6984ab0baa1c08750af0225522c131": {
+  "en": "Drill Arm!",
+  "example": "08:01cc9db0",
+  "name": false
+ },
+ "927eeeeb93eeac3162a79e2b3b5234777fcbc69c544ae189b361f8090bd1aed0": {
+  "en": "Grand Dasher!",
+  "example": "08:01f68f10",
+  "name": false
+ },
+ "9714391f0fd20c69a645017b6b36b12633ed120995ca0c82e76c1680a08509f6": {
+  "en": "Super Electromagnetic Tornado!",
+  "example": "08:0214e160",
+  "name": false
+ },
+ "a2405ff49e550d2931bb0c0262f3b4228be9255dd7d04d8a71a6ee724b3891fe": {
+  "en": "Super Electromagnetic… Spin!",
+  "example": "08:0214e230",
+  "name": false
+ },
+ "1ecd86effdb3b72919bb5613e79bf42211a8796f58c876c92ec56fcedf5c5615": {
+  "en": "Sights… set!",
+  "example": "08:02351420",
+  "name": false
+ },
+ "ccb4b2476e798b959e8b4c90c922f90ed1c7a3c4e501a74f11bbca06a61e6b56": {
+  "en": "God Voice!",
+  "example": "08:025709b0",
+  "name": false
+ },
+ "1f22d10408153b25501f4289574ffdd3a8dd4c993c692039aff0e05c12327672": {
+  "en": "Here goes! Dancouken!",
+  "example": "08:02817570",
+  "name": false
+ },
+ "5b0ce8d10037e9871a66b0f1f29fd14732cfd4e99d6e099301b4aa94e93cd8ac": {
+  "en": "Go down!",
+  "example": "08:03987dd0",
+  "name": false
+ },
+ "59a088faffc249c0beb5468b81baa40477cba68b2c8647d31ea8bbd5a29445e7": {
+  "en": "I'll crush you!",
+  "example": "08:03d2fbd0",
+  "name": false
+ },
+ "dfeceb2f49b120f29134a0cd48eb5d6c88ad875a9c7592affb6c8981c846f3c9": {
+  "en": "Face my blade!",
+  "example": "08:03d2fda0",
+  "name": false
+ },
+ "37c6625f3547128d69e82afac364c0db9033e4a328b32b35dc52267058a9bc8f": {
+  "en": "No more mercy! Die!",
+  "example": "08:03d2fe60",
+  "name": false
+ },
+ "179eef6dc66a49130fcb8335d9482d1fc6417104c69798d09593434ef7fff20b": {
+  "en": "You'll die here!",
+  "example": "08:03d2ff50",
+  "name": false
+ },
+ "d97603b46523c654b0e40c1ae0b0c800fde692a98653b2c54005e99003753c32": {
+  "en": "Fin Funnels!",
+  "example": "08:048c9060",
+  "name": false
+ },
+ "24ff97531a5a1927957fec3a324b6829a74ca62650f508f793edd525cf3015ba": {
+  "en": "Death Strash!",
+  "example": "08:04f67e30",
+  "name": false
+ },
+ "571bc62bcc74ed4b7175ff4f4721284dba89b955be9a0f3cc5e9e25c800fd5bc": {
+  "en": "Shatter!",
+  "example": "08:08085910",
+  "name": false
+ },
+ "bca88e398b1990bfc61717eb394eee807a0fc8a036207810264e003d8a5c7945": {
+  "en": "Raaaaaagh!",
+  "example": "08:05440630",
+  "name": false
+ },
+ "55dcd88e7513ae1ce993cbdad84567854247f404fbef2603873d40eb988067cb": {
+  "en": "Double Tornado!",
+  "example": "08:055636b0",
+  "name": false
+ },
+ "38ac31ac7d71b13f9e8441c7c5a40ce01bf5cb4068c80eb2c581cd31ede528e7": {
+  "en": "Target locked!",
+  "example": "08:05747410",
+  "name": false
+ },
+ "57f42495036f2ad2fabcdb7d1f02e05506dd16974887a184654bfc3e5ff4d67b": {
+  "en": "For world peace!",
+  "example": "08:057476b0",
+  "name": false
+ },
+ "8dcaa50bb89d3a244917d22e9faf57db75cf20de02124fd724533b7d309b6d49": {
+  "en": "Rrraaaaaah!",
+  "example": "08:06240d50",
+  "name": false
+ },
+ "4ee6f123982365bb8fb1d7237a911fecc95741336e41964c18dfab05284cbee1": {
+  "en": "I'll protect them!",
+  "example": "08:06240c00",
+  "name": false
+ },
+ "d35fabe33715a2b1d20ed0c099c08ce99a65d29a8712b891b2756ef149789cca": {
+  "en": "Raaaaah…!",
+  "example": "08:0650f6e0",
+  "name": false
+ },
+ "67767a1283512514ffcb78e8321ac59c469093ac60797b3d3a214a46dd7f05e5": {
+  "en": "Raaaaaaaah…!",
+  "example": "08:0650f790",
+  "name": false
+ },
+ "3237962b355241be0cf1e3b1b4f06007652d119f4601ebcd17026c95e20daaa0": {
+  "en": "I'll tear you apart!",
+  "example": "08:06992a30",
+  "name": false
+ },
+ "fb153b655bcc3f71271c73605255b9274a4526483d0d4ca9cb347452ecec625d": {
+  "en": "Your life is mine!",
+  "example": "08:06992af0",
+  "name": false
+ },
+ "eca096704510ac627a36dfd99add1b05ee2d6d177b62d15a9d39b79525ad71e6": {
+  "en": "Time to die!",
+  "example": "08:06992b70",
+  "name": false
+ },
+ "26ca250a9c307cdc24ad4add27a704ba41f92acd790f636e8440f61605a74e1a": {
+  "en": "You fool!",
+  "example": "08:06992bf0",
+  "name": false
+ },
+ "679fbc5f99413ec11964f4aa7fd8e4e5329b9d7e4ed28c14e267c139263c8f13": {
+  "en": "I'll kill every last one of you!",
+  "example": "08:06992c70",
+  "name": false
+ },
+ "74e61999a36f385f5fc909a146fe0d2d52006b07409ba48837c24dfcd0dabfc2": {
+  "en": "Baraaaaao!",
+  "example": "08:06992d60",
+  "name": false
+ },
+ "1d8763a91a51536d5979139f2da478d059d5e9d7e4a2537e6d62940c760aaccf": {
+  "en": "Out of my way!",
+  "example": "08:06ce6950",
+  "name": false
+ },
+ "c4b1726e2819c736a2db56c45049965bc5926ccaf220529810b73f3f1479dc4b": {
+  "en": "I'll send you to hell!",
+  "example": "08:06ce69b0",
+  "name": false
+ },
+ "97a9bee42208566f9966f801788330399214b00ba9c0abc2ca76f738d70571c5": {
+  "en": "I'll teach you a lesson!",
+  "example": "08:06ce6a80",
+  "name": false
+ },
+ "f51a163708991ab281c21d672799f8750d6fe5d9e0c31d23d9cfe4a8f5460a1b": {
+  "en": "Take this!",
+  "example": "08:06ce6b70",
+  "name": false
+ },
+ "aeb4dc8fec063d791a04eb75a274e99222b03647cc30bed1dc6bf88cec65b32c": {
+  "en": "Today's your last day!",
+  "example": "08:06ce6d40",
+  "name": false
+ },
+ "ca2076d0355078633b1057ad9e6c63cc3486751c99a7d8ba5198cdc2c0bde4ba": {
+  "en": "Raaaaagh!",
+  "example": "08:08085840",
+  "name": false
+ },
+ "1482be0d02810088cf5b3f98dc13890ab0df2697319eba577c1cc272003aab0e": {
+  "en": "I'll cut you down with this sword!",
+  "example": "08:084554c0",
+  "name": false
+ },
+ "4df9975172c33f6d3f297686a9734069c33f382eec4ffa4f8a4d4c3e68ccdd44": {
+  "en": "I'll cut you down!",
+  "example": "08:084555a0",
+  "name": false
+ },
+ "b6b0b4af4480d9cb379532675f625b071aebecbf5c919d38d935b9ff976bff2d": {
+  "en": "Haaaaah!",
+  "example": "08:086746c0",
+  "name": false
+ },
+ "e9d4d6e4bb6567807d7c5713f605d34eefb6dacee1fc6274ae63408aab4ea249": {
+  "en": "Raaaaah!",
+  "example": "08:08674750",
+  "name": false
+ },
+ "78ef7060aa656c9d9ce7114052326fd437d77a4d9bc1d4abfbbd4e5470a175e4": {
+  "en": "Damn you!",
+  "example": "08:086747f0",
+  "name": false
+ },
+ "c0f660a81fe7c711b2f19f0791d05b5978afd5542e86f9c81f870aeeb347ad62": {
+  "en": "Stay away from me!",
+  "example": "08:08674890",
+  "name": false
+ },
+ "fcac316fedebb428d662664386ed020de7258e39019167cc83ae1bf1888f0164": {
+  "en": "Aaaaaah!",
+  "example": "08:08674970",
+  "name": false
+ },
+ "37ab007cade39713d4d4412b30ad72ddf5e7f78d6e6ee7bed06b0c5ff6d68087": {
+  "en": "Out of my way!",
+  "example": "08:08b46370",
+  "name": false
+ },
+ "a3bc933a5e1e31e5fe36fb4e0b0c74f9d7f802b56df6e58f25d59eda73143afe": {
+  "en": "Jet Claw!",
+  "example": "08:0aa86050",
+  "name": false
+ },
+ "bb4dd49f82bcbc13f0be2a8157471067e867870cd8f561bcbee3309b75f3941f": {
+  "en": "Dannar On!",
+  "example": "08:0a6e09a0",
+  "name": false
+ },
+ "1d9ad3af24864ab15760fa7b25a9a2b4cd276f9dacb838c551d3cae245f6c411": {
+  "en": "This time, we have to find the right answer!",
+  "example": "08:00b402e0",
+  "name": false
+ },
+ "6047dc53c9781947bbab97303d32e3ef2efb1673c47db3cc06b94a56137a7021": {
+  "en": "Skull Leader here! Commencing attack!",
+  "example": "08:00ca4a60",
+  "name": false
+ },
+ "9305efc23789803a206465964df860ae52f80cef054eab05160f1ec49cb31262": {
+  "en": "Skull Leader to all units! Follow me!",
+  "example": "08:00ca4d00",
+  "name": false
+ },
+ "77c76492822d101e20678a293ac595a0a56da898cb524bccd5774db6c7c23ac3": {
+  "en": "Take this! Breast Fire!",
+  "example": "08:0141d320",
+  "name": false
+ },
+ "69ab219db616790dbbdfdcd8597f70660abd733b75e2382eac634146bfa5cace": {
+  "en": "Here goes! Breast Fire!",
+  "example": "08:0141d450",
+  "name": false
+ },
+ "4c3f01fcaf9ac2205c527923d3cf414406082bd724fb8696fc835105ce7e1116": {
+  "en": "Try this! Breast Burn!",
+  "example": "08:01760d30",
+  "name": false
+ },
+ "ade863553ce4e2544c8299ff21c2353397360ccbb2fd26a1bbd627b3100e86af": {
+  "en": "Here goes! Breast Burn!",
+  "example": "08:01760e80",
+  "name": false
+ },
+ "4599f471b20e76cc45ae5ef0c0bc7c1f8a2e97c196012f8e5d438d83bdb10b4a": {
+  "en": "Full power! Getter Beam!",
+  "example": "08:01b84870",
+  "name": false
+ },
+ "43ff06335e15cb32aa6a6d15d24f6bfa235890b528881f76042fba2d2cf6e883": {
+  "en": "Raaagh! Daisetsuzan Oroshi!",
+  "example": "08:01db7950",
+  "name": false
+ },
+ "86eb7d4025d8774e96cd4b2730bcede7b3cc740208f909a5c147f3e1a7a83828": {
+  "en": "God Bird! Change!",
+  "example": "08:023512e0",
+  "name": false
+ },
+ "b7a077ab945c2b7d95b80c3fdddb9a2cb6ecf9a8f37e76670e5629789d927318": {
+  "en": "God Ra Mu!",
+  "example": "08:02570a90",
+  "name": false
+ },
+ "388200f26b90f2b4c7f53542b384525ebd0f926fa0b6b87d0555baa6b1fb86a2": {
+  "en": "I'll personally send you to your grave!",
+  "example": "08:03d2fa90",
+  "name": false
+ },
+ "2385201742dc760a71dd51e78abeebc6033b0fd5284fe2a0bdc0f62cc2ca9429": {
+  "en": "Behold the power of the Great Dark General!",
+  "example": "08:03d2fc90",
+  "name": false
+ },
+ "8375ab529977954380f94d2c7d546bde010e06e7302ec1ebe23cf9dc46b28fa5": {
+  "en": "I told you I'd never forgive anyone who got in my way!",
+  "example": "08:045a4ac0",
+  "name": false
+ },
+ "c7ada68e7744f0bee3a7eb419718764e823cdc911f7f637c28e6469d5f2f9431": {
+  "en": "Quit darting around! Disappear!",
+  "example": "08:045a4cc0",
+  "name": false
+ },
+ "6483ffe8d87ec2b65ab73e44c3b719e282ee0d423e98590b0c8a9d757e487903": {
+  "en": "Fire Soul Breaker!",
+  "example": "08:04b398b0",
+  "name": false
+ },
+ "420177fcaa132b6597a8847b218499acdd4ae1541adb0e943dd4e72619d6e252": {
+  "en": "Soul Breaker!",
+  "example": "08:04d95b40",
+  "name": false
+ },
+ "0db3d2e9b164e7e9309389c699da17e2529e3acda2b9b1e7f1c9f87b9839d0fb": {
+  "en": "Change! Celeblade!",
+  "example": "08:051f30f0",
+  "name": false
+ },
+ "2eabba067eb5582b0f34e399782edb1c4c6697691703c2cc36f68394258622c9": {
+  "en": "This is our… Triple Drive!",
+  "example": "08:051f32c0",
+  "name": false
+ },
+ "ed8d6a5fe4168ffca03095cac969106d66f2deade06f95b24b17b34eda4f3a9b": {
+  "en": "Strong Buster, set up!",
+  "example": "08:05746ff0",
+  "name": false
+ },
+ "b5ac1e77840978988591839ca4e84915fe7770cb7395601e569212f193a69c44": {
+  "en": "Stay alive… till the very end!",
+  "example": "08:058b5960",
+  "name": false
+ },
+ "e1f4e28c5060317eedd771bafd89c5d6f54ae93a9d8919c0bebe6e8c0a2647b0": {
+  "en": "Gwahahaha! I'll finish you off!",
+  "example": "08:06ce6c10",
+  "name": false
+ },
+ "4959cc48644d6f9f5a75f8fe28f803c65ce0484a16b103820e609dc424bf48a4": {
+  "en": "Target locked! You won't get away!",
+  "example": "08:07cd78f0",
+  "name": false
+ },
+ "1b81b6663e0eff1207dca10fadf13da0d7c05b2528c321f0612d5dfcde1e40ea": {
+  "en": "Release energy! Take this!",
+  "example": "08:08674580",
+  "name": false
+ },
+ "d157cc2f2fd56dafc6cee238df2230534acb71da135c555ce356a4336eab54e3": {
+  "en": "I'll wipe you all out at once, you small fry!",
+  "example": "08:08b46540",
+  "name": false
+ },
+ "e3e051745e17ef36bc2fbb9a7bd3d6486ba34de73594c952c5c01d2da6d9c53d": {
+  "en": "Awesome… This thing's incredible!",
+  "example": "08:08b46660",
+  "name": false
+ },
+ "84c2bf4c4041c1f7ca88f0b5162f1f68257b7aa881dcb4828eb429fdc9b9fbe6": {
+  "en": "Revolver, open!",
+  "example": "08:0a46fa80",
+  "name": false
+ },
+ "c2b4a9153c969116db11f0f73934ad5c9a4ab4ce1698a2d0793cd02c12afa198": {
+  "en": "Godannar! Twin Drive!",
+  "example": "08:0a46fd20",
+  "name": false
+ },
+ "143b4c9b7c769826e1b0e7472f29d4b7b0f4ffa6545cb85dfb222a07166034cc": {
+  "en": "Drive Change! GO!",
+  "example": "08:0a46ff80",
+  "name": false
+ },
+ "ff8a257eb5cd4072a950d405d7a96a5e47ac9041e33d71062a23daef2ce96827": {
+  "en": "Blade Gainer! Twin Drive!",
+  "example": "08:0aa86110",
+  "name": false
+ }
+}

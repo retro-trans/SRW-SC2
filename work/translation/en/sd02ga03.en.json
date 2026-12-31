@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:00a759c0",
+  "sha256": "1f7b8a4528306c9cfd0760bc69113ee626256a3a6879cae9ff6fe14a6d46db9f",
+  "en": "Duke Gorgon! The enemy…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a75aa0",
+  "sha256": "508c5f7909dc78acceac9b5a3479cfb23fb911f42e97ed78af2f3ea4c67c158d",
+  "en": "What?! So A3 has finally shown its face…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a75bb0",
+  "sha256": "4e57a990bc749edb1beda3ad6623e45472696e845cfed1553651c7a9c041a537",
+  "en": "It's Dancouga, A3's Super Robot! And… one unidentified machine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a75d80",
+  "sha256": "3a5a8664990539a03fe3b8e9084a8b9dbe35be54294cf3e8bbb60a27ed027b40",
+  "en": "Hmph… No matter! If they get in the way, crush them like those fighters!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a75ff0",
+  "sha256": "4666bc61af8d7fe5e3d39440a00c9cbd57897e4c2829681d6affa81aaa227040",
+  "en": "Duke Gorgon! A small craft is approaching the transport!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a76130",
+  "sha256": "ae78111ded31cf82ac8103b9ee355ddba3af7012121e6fb557ade781bd22bf87",
+  "en": "That silhouette… It's the Hover Pilder!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a76260",
+  "sha256": "02da06d3948315024e8e2ee9cf5a49a3e6ed47661db26847df9bbc3dcb971a83",
+  "en": "The Pilder?! Grrr… Koji Kabuto! You should have stayed in retirement!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a764c0",
+  "sha256": "f98de7a41ec111e62c60a8a1105154a16f87b372d8f24759e580e6a5f9d95518",
+  "en": "But how delightful! Thanks to Dr. Hell, I have a score to settle with him. I'll spill his blood right here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a76760",
+  "sha256": "150d395793b1e82e2a6cdc06af60dcd540e5c78dad6a7f4ab9efca27978e814d",
+  "en": "Target the Pilder! Keep him out of Mazinger! Kill Koji Kabuto!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a769c0",
+  "sha256": "d22b21347c0eda7df4ed593dffa16d1c1ec8ef39217995d299762b47904e21bf",
+  "en": "Damn it, Koji! You jumped the gun! They've spotted you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a76b70",
+  "sha256": "4d83d50a7ece65074fd3f10dd1ab85c5f54eea4dc469bd65377281be478ef254",
+  "en": "Hey, Koji! Too soon! Stay put till we've drawn 'em away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a76dc0",
+  "sha256": "06c031997db85f5315700423de74d6d44cb6e5337a077d00183de53bc07723db",
+  "en": "Whoa, right… Got it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a76ea0",
+  "sha256": "9e6e7354bc37b267930ee6b1e7972641ad289e74f49830ee493dacc7fc7a77b0",
+  "en": "That's it…! Keep leading them away from the ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a770b0",
+  "sha256": "3a2a6e550438176e21c54f696bf3f36301f8f87a421a7d881e32264f368a127c",
+  "en": "If even one stays near the transport, we've failed! Take your time and draw them all away. Understood?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a77390",
+  "sha256": "3d200ea76eec0cf6c1173fc1a98c2073b3b912db4908f45d4f831e69cb4578ee",
+  "en": "Mycenaean Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a77400",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a77470",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a77490",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a774c0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

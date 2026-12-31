@@ -1,0 +1,359 @@
+[
+ {
+  "id": "03:1a11b130",
+  "sha256": "611fc05b8073feae4670e423a569179edca23501bccf518ce813f2c0d3098578",
+  "en": "Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11b1a0",
+  "sha256": "bdc712ba83fe6587a8f92815257ba0ab035cfa57d0d4a11bf9c5ff1b2b45abaa",
+  "en": "Cagalli…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11b200",
+  "sha256": "7b446b72edbd6f782dbe2890214f0544a200478d56020449b2379035aec1d2d2",
+  "en": "You really threw me for a loop. Suddenly you were back with ZAFT… and fighting Orb, of all things…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11b520",
+  "sha256": "736655dffa04a682a65a80c0cbe727f7aaf65b6d4f9f3c28145f8fec6ae9ee23",
+  "en": "I'm sorry. I really am. When I think about it, I wish I were dead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11b6e0",
+  "sha256": "1dd836a7ff5c33a18c22bdec10212ced47f31cafefbe7ae12ee402a4dc2c965f",
+  "en": "Don't say things like that. Nobody wants to hear that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11b870",
+  "sha256": "48aa44f159cbfbfb427be28c11d0bc7da8921e546ff232640d6600432c69aaa6",
+  "en": "Sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11b8d0",
+  "sha256": "2fdf442ce18543d428afa9959a7e67d707983326a6738acc91d0e8bbcbc39e78",
+  "en": "Are you sure it was okay to leave that girl behind? She was the operator on the Minerva, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11bb10",
+  "sha256": "b9aa2fb2fa6b82854f54993b71cf603cb43c773620b89d65a66c08621e7b0174",
+  "en": "Yes. Major Sally Po of the Preventers offered to take her under her protection.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11bd10",
+  "sha256": "5f8e24969e086d22106831f646e0ec128de4d8df9ef708cb66f2ce48f087e61c",
+  "en": "It looks like one of the labs in Japan will hide her for a while.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11bf30",
+  "sha256": "68fcb579a6c42bedb323dc57bade2b59a625d18d578f62da3ae89ef97f667146",
+  "en": "I see. Those labs have held out against some pretty powerful enemies. At least we know she'll be safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11c230",
+  "sha256": "771056905c7cfda10d6825574376e22e8f2e0e3cca9b95125dde66d0f326aa6b",
+  "en": "Still… I wish I could've protected her myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11c390",
+  "sha256": "f1a245f165e9fd7cd172b6e8cc21189eb6cd8533da5483491d7901a5f66e135b",
+  "en": "She helped me. We'd barely even spoken before. I took advantage of her kindness and dragged her into this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11c610",
+  "sha256": "a4ec0d23b31c4b0ad06dafd3b9f03f6c697b45a568bd6fd3859fcef380bd4bd9",
+  "en": "I bet she's in love with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11c730",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "Huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11c770",
+  "sha256": "00660766fecbfaba185fae281f45a589c4db6b62c291c52c0cd40dff5fc31d28",
+  "en": "Don't worry about her. She'll be fine with the scientists looking after her. I've met them. They're good people.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11cad0",
+  "sha256": "a0ac048151f73a74f7134cadddc7f76b5a35090dbe99cf8fa427f604912611bf",
+  "en": "And, um…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11cb60",
+  "sha256": "b22a93f91555660e0bc1d486a5788d9cb3b236246e62e914b9d9e64f0dcb3a0b",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11cba0",
+  "sha256": "2ab9dbed9b36f8377b7cc6a082f2bfda305f2da98df3808230ab2861469d9d7a",
+  "en": "Can you forgive me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11cc80",
+  "sha256": "f871260348efeed29b0d483ba093fcefc9030e132a7979287f0a74d88d2852d7",
+  "en": "I'm the one who should apologize. I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11cdb0",
+  "sha256": "122b7cf68ca388da5bbb19416932e9a59272e95ef18323c4c3be07e1515e6e50",
+  "en": "I was going to get married! Without saying a word to you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11cf30",
+  "sha256": "0618743b4b5083135bee9bca4f92662660ddeb785cb1a828d73fdb67e735201f",
+  "en": "You wanted to protect Orb, didn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d040",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d090",
+  "sha256": "8d8335f857248bd4a55d95464672ed99e17a2c7785787358fa6c982fd5d8e6a6",
+  "en": "Maybe I was in too much of a hurry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d150",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d190",
+  "sha256": "a74d5bb4996adb8bff9bb370bd70378ae2eb02572ea3a66c9100318fd42bb262",
+  "en": "I hated feeling so helpless. You had a whole country on your shoulders and you were fighting for it every day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d480",
+  "sha256": "210320583d60ba56f85ee63b560d11305423c904f59e238b7b8473a55b1dd77e",
+  "en": "And there I was, unable to do a thing… Then Junius Seven…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d630",
+  "sha256": "1cdfa92a67179b0d7dcefd5d7e92dab8d1984fd30602cbf1aac19c73124aba36",
+  "en": "I wanted to do something. What I really wanted was to stop the war before it started.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d820",
+  "sha256": "611fc05b8073feae4670e423a569179edca23501bccf518ce813f2c0d3098578",
+  "en": "Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11d890",
+  "sha256": "a0d02fe0f210422987b429032d2d5905600ad94e1a1dbf468b54f72d4814b05b",
+  "en": "(Mu La Flaga… Damn, now I remember. That list of people whose memories were altered…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11db20",
+  "sha256": "45e32d90f967c234882e1d83e4a48dc9a9dcf5095b7f6682806021bbd1bae73d",
+  "en": "(Then it's true…? My memories… Somebody made them up?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11dd20",
+  "sha256": "18ac08413d4aa16b1c8b70a2cfac7b08685b4dabf8e4493a27018afccf0dcd54",
+  "en": "(And the captain of this ship… Do I…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11dea0",
+  "sha256": "bd6ae56cefd64cdbf114b66f367101c6ed45448d8cab7a21bb898aae855c5728",
+  "en": "So here you are.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11df60",
+  "sha256": "4c7cce11732d833060d7e210e1c0627a067cd086a12078b41532d55eb0e793cc",
+  "en": "Yeah. Couldn't really find a place for myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e040",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e090",
+  "sha256": "d4cc416f940a760e519a0d03b8aaf09e40300f78078d872e2e5ba21892f318fd",
+  "en": "Neo Roanoke. Born November 29 in North Luba, Atlantic Federation. Blood type O.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e340",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e390",
+  "sha256": "0085e47048ceb420b5d7d9708830b055af9db7c4b3a016e1dee2925000610dca",
+  "en": "Currently a colonel in the 81st Independent Mobile Corps, better known as Phantom Pain. Or so I thought.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e5f0",
+  "sha256": "2c42e40d0107b1065771c5299cb0860d552a0fd912fbf0f1e798c19177d0dd89",
+  "en": "I'm starting to have my doubts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e720",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e760",
+  "sha256": "9e6367bf8ef1d1b1dcd96d4f1f392220104327b422f3749cdeed5888e54be5c8",
+  "en": "I get the feeling I know you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e880",
+  "sha256": "d0a207c69adeb17ab8ff06f4f44ce1cdc8914fdcacbf9d853c7afad93a3b87ce",
+  "en": "Oh… I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11e8e0",
+  "sha256": "79de3b998b720f5b8838f9901a4042f439b0cf144909f6caebb013bbcb7a64e1",
+  "en": "No, I do know you. My eyes, my ears, my arms… Some part of me remembers. That's why I couldn't just fly away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11eb80",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11ebd0",
+  "sha256": "c99aeb5e2a7bdef4ab2b00dfc063a78f84b8c476e0593afe65c9acc06290d662",
+  "en": "I think I know how much this hurts you. But it hurts me too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11eda0",
+  "sha256": "e568b5010bdf47f3772458a4d2c392ccce158ac57d7b5bd09ee94290be33ffb6",
+  "en": "So can I stay here? By your side?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11ef00",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11ef50",
+  "sha256": "51142ae0b37f385d78a07836d90d134ffb7cad720edd2d0922943d35cd5f424d",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11efc0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11f000",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11f050",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a11f080",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ }
+]

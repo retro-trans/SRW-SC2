@@ -1,0 +1,164 @@
+[
+ {
+  "id": "03:009c3c50",
+  "sha256": "a73fd447d71fa39c537af44c91815760edc12f361dd81193f80c79936a05cf0d",
+  "en": "The remaining enemies are pulling out on Jabbers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c3d30",
+  "sha256": "cffa196780eae402917ea9df4aa108697c1bdeeb3763edb098b9e08a7dcdfb25",
+  "en": "Finally over, huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c3de0",
+  "sha256": "deee57bd0e0205b0b253805764958efd5980630bf1a396044de4f72068f504ff",
+  "en": "Whoa!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c3e30",
+  "sha256": "bc205b9f4506128c5709e30179d77ecb8e39fc89242aeda985d95bcfccd720cc",
+  "en": "Self-destruct devices, huh? Whoever's behind this sure wants to keep it under wraps…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c40e0",
+  "sha256": "241fb4546ef313d5ccb7add8a4d15148bc53eb7b1456f4e3c6c3dfbe4ab8a561",
+  "en": "The Valkyrie squadron and the recovery transport are almost here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4270",
+  "sha256": "16277467bf36c2c8d3e34fe7f0bb2dc4c3cdf3f61e3bf467372e226f3d22c8f4",
+  "en": "Heh. Took 'em long enough.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4300",
+  "sha256": "199ee7ef683346ac428fc7870388d171927163a4c8e6946a48ec9e138c30af8e",
+  "en": "Anyway, hell of a day, huh, Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4430",
+  "sha256": "1fd1e46f51d04da681ee0fa0e2cb3a54f953a55225e2aaa518acfcbe084a1bb6",
+  "en": "Y-Yes, sir…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c44a0",
+  "sha256": "6cad06ddc6592b660102ac98ccbe8a663a709e13da430153f0293bc538ce17cf",
+  "en": "You held your own. Took down an enemy in a machine you'd never flown before. Not bad for a rookie.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c47c0",
+  "sha256": "984b6f5b0fe3aea3bb4c33f3408f9f7ede7b0e94431d112fc42fee924421e38e",
+  "en": "You could've done better, but I'd say you did well enough.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4920",
+  "sha256": "b324dbaeb80dda73dc5bf1b4f0edfe59dd74248601b63dc434198d570c2b2255",
+  "en": "Oh… Thank you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4a20",
+  "sha256": "fa85a963115a2b63e54ea8a51d17928c17c8459c17fd394efecb0e140983d2a1",
+  "en": "What's wrong, Keiji? You're even quieter than usual. Come on, cheer up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4c70",
+  "sha256": "c871540097f303ea51ffca1555bf9075c19070aff1db908af16b75ffd6ceff16",
+  "en": "Well, uh… Fujiwara, sir, about what we talked about earlier…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4df0",
+  "sha256": "66098248c67f810038d293735575a0b0e81dd2a1271ff2fcd66e1fe0667f622d",
+  "en": "Huh? What about it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c4e80",
+  "sha256": "cffdf44d351bbf6e882ae5440bfba60a83c94d94c273a1397bc8413779a4c2e9",
+  "en": "You'll call a monk or a priest for me, won't you? Promise?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c5010",
+  "sha256": "c9bfbdf016c9b75369a105badab7b94fcc4c841cf7cbfb8ae429c8d954ad3469",
+  "en": "Oh, man! I forgot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c50d0",
+  "sha256": "a6b22b534a211c33a4b45d75f168f17ed228178fe6b3e144b9ab25e924c7cc51",
+  "en": "That enemy pilot's body is still right next to you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c5270",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c52e0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c5300",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c5320",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c5360",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009c5390",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ }
+]
+

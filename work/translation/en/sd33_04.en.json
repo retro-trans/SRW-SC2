@@ -1,0 +1,240 @@
+[
+ {
+  "id": "03:20e50500",
+  "sha256": "debdc32bde801ac4c0049adcdd832e1c92372e1ab91769f52549a1d952c42120",
+  "en": "Look, Sally!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e50580",
+  "sha256": "0d8b57a0baad6edc1f5c25596ce0f30c47dc26a27db9a7fd29cf98f9cfcd4c76",
+  "en": "The Ascalon… Here of all places!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e50660",
+  "sha256": "eed0f450dbdc240ed654b6eace2ed8528910c90f9e3bb1b05069dabac9df5566",
+  "en": "That's the last unit we heard about. So Yukimura's here too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e50810",
+  "sha256": "8ea1b76077ccd45ee1a283539ff1cfec61aa46e35866834bf99f887097df29b6",
+  "en": "He's long gone. Left this thing behind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e509b0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e509e0",
+  "sha256": "11db3b7ef41d29759be60b1a76762b29654af101e0e307ddd42fcc88baaff204",
+  "en": "Up there! In the Ascalon's cockpit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e50b00",
+  "sha256": "f8b0ce4c6a0bdd6498bc5cbf649fdd09bc979a8fa0a6a9a92122efc96c811546",
+  "en": "Would you put your guns away? No need for those. There's only an old man here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e50d60",
+  "sha256": "6270f6ff9466d75da254dd3908baaa46cfbae3b29f6b8cf082fb96775302fe2b",
+  "en": "Are you… Professor Soga?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e50e10",
+  "sha256": "80ea8480d275d5db76624193cd3c61eadc725f0eff6b1dc834ac25a66b33069f",
+  "en": "I'm Sally Po of the Preventers. This is Lucrezia Noin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51030",
+  "sha256": "8b8bece4297109db600d1a27889f9bfa56a51e683d5a81aa192a74b206b2fd9d",
+  "en": "I know. I've been waiting for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51170",
+  "sha256": "ba9757e0ae19c5c43fb14ac59bfee2171a49185897fa569360e83672f0866356",
+  "en": "At last, A3's reach extends all the way here… to the Project Nemesis office.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51370",
+  "sha256": "dbd7c88abf60a6962b375645aa3229f317ef6fac12c0065313f8bd300f12b00e",
+  "en": "Project Nemesis… So this is where it all began.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e514b0",
+  "sha256": "8572cb28c8c4fb8350ce756a4ef09008c4eb0a07fee132a3fbe8b65b38719270",
+  "en": "Indeed. A plan to wipe you out. A3, that is. You've had firsthand experience, I believe?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51720",
+  "sha256": "470340af0c9e4f14b0e34e4bf1a1aaa6901b4820f609d6ab6508b244bfcbb4ac",
+  "en": "Yes, painfully so.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e517d0",
+  "sha256": "cfb4d69b6f3af82fdfcc28f2fa073b406fa79981709b0e78d5297f9f983bc25f",
+  "en": "But that was only what our sponsors wanted.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51920",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51950",
+  "sha256": "a4c693510be8bff4a5eae27d83b7bdbe0ee64e78bf2a59c42ce4c0293d6312c9",
+  "en": "For me, Project Nemesis meant completing the Nemesis series. Creating the very goddess of vengeance it was named for.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51c80",
+  "sha256": "26e27e1e58d5d47187ca0f9d8ce7c8eaacde1596d25ee1ef7b52f39f4f701abc",
+  "en": "Vengeance… against the scientists who developed the super robots?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51de0",
+  "sha256": "4a045a35810cae04d222ae33c4b695ea8a805e512cdfa2f34d459a3b4135ca36",
+  "en": "Yes. How are the old boys?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e51ef0",
+  "sha256": "8c505b8ba759f17e006e34af46d3710ddb505c5453e8af3b8b8db7efcd2339f8",
+  "en": "Is Kabuto's cyborg body holding up? Do Yumi and Saotome still dote on their children?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e52120",
+  "sha256": "87ea89b3f19fd0ae9562a6b10b432e60d9e6c517914af6e2fbcb858d7d0fc677",
+  "en": "Does Yotsuya still keep a bottle on his desk? Aoi and Hazuki still the same as ever?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e52330",
+  "sha256": "88686c262396250570ebd735d638f2ba0b28fb90d431d7f506f9bf937d02ee7f",
+  "en": "Yes… They're all in excellent health.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e52480",
+  "sha256": "f98790cad338fd310f16356f69e0d8764b9d34764c154a4ff7418f4947e8c80c",
+  "en": "I'm afraid you're in a less enviable position, Professor Soga. As a key conspirator, you're wanted for arrest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e527d0",
+  "sha256": "4d033d0361b1b83fc9dd7e722e49d3e3fcd00208ad485982355cccde9ee1ca8d",
+  "en": "The Super Robot Act, eh? Only to be expected.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e528d0",
+  "sha256": "f04df696907fb2424e7f94c7fe1aacdbc9119fe5daa01b9447498705f550be22",
+  "en": "I appreciate your willingness to come quietly. Seijuro Soga, we're taking you into custody.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e52b30",
+  "sha256": "b306ae872aa58beb8aec4aa436cad84b384d1c4bcfce7da502bff6ae706f6d5b",
+  "en": "Wait, Noin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e52bc0",
+  "sha256": "a6385f0c9d4828dc7545e4dde431b9a111bfa91ba51e3b7222c230fe84ab3129",
+  "en": "Wait for what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e52c70",
+  "sha256": "823b9c6a1fd705f00ca7fe02208425b46eb0c4aa83eab36cbecf671d83cf41e4",
+  "en": "If Yukimura's gone, all we have to do is call the recovery team to secure the Ascalon and the facility. Then we're done here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e52f80",
+  "sha256": "676888cb15f16283db2e38d0bc4e51c6c0cdf746c49a1601b7187561d31502ad",
+  "en": "Please. I want to hear a little more.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e530b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e53120",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e53160",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e531a0",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e531e0",
+  "sha256": "00c52911a34b0ee6ce3604dea081365229b797e443994ad3557f0cc2e375ee92",
+  "en": "Professor Soga",
+  "name": true,
+  "status": "reviewed"
+ }
+]

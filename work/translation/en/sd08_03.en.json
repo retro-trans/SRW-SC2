@@ -1,0 +1,429 @@
+[
+ {
+  "id": "03:0da4ea90",
+  "sha256": "5dfbfa9d2b5fabee5ed3444299a9587f36b1ea5f8842ac615b2de7ee5eaa994c",
+  "en": "Oh, I can't stand it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4eb20",
+  "sha256": "475f4d427c546a31595df3be0af7a93df1f10597f0676577deb247ebd0d4764d",
+  "en": "I can't resist… What about you, Sara?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4ec30",
+  "sha256": "eb138732855f8cfa13280bb321a61f3bf12e0980c20041a75086b62b5578d757",
+  "en": "Me? I'm not really…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4ecc0",
+  "sha256": "a0ac96bb6ae3aa51e98471877e62dc123b519f680b4a2806b354f27e0c2d161e",
+  "en": "Well… Now that I've seen her move…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4ee20",
+  "sha256": "de6eba59723943c468cb16c1262157a3244d289fdfc7f89706d617b495457f29",
+  "en": "Hey! Let go of me already!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4ef40",
+  "sha256": "f409bc4c90bb31f15401859ecbb92b466868e076a5b0ef341c65ae49fe68db00",
+  "en": "(Sh-She's adorable!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4efe0",
+  "sha256": "9d4d89442b05956d954ddcec32e17080eae88407678e4a7c393ea9af7fbe4f02",
+  "en": "Oh, I love it… She's so squishy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4f100",
+  "sha256": "61d7df16c39af67ee14785a2956ee4ca36ca07867d6106f658868b5d438451b8",
+  "en": "Hey, Cham, want me to make you a frilly little dress?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4f2c0",
+  "sha256": "249f7ca40abd9a70fafffb9f04a15c1e26bf525c4023969e29488d6c4aa06158",
+  "en": "Then she'll need a house, too. One with a tiny kitchen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4f4a0",
+  "sha256": "62bd3dad86f465ea2192c67f6c63aefc6a7e53445f595898374b5068d908f779",
+  "en": "Hey, wait! Don't run away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4f5a0",
+  "sha256": "4e92d3cad2bc2fd884d44c780e5ebe41e6bfaba46d4739da163c600a09ddba71",
+  "en": "Geez! I'm a Ferario! I'm not a doll!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4f7a0",
+  "sha256": "b7ef99ed1560f32d5a9d1ca98251116bfd7c771e3e53ce8c9d1000c54f9c3f0f",
+  "en": "Sounds like they're having fun over there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4f8b0",
+  "sha256": "7f3a608e713398e0dfbc6ff25f49293c09e4f270b99fffe51e89c9456bda2d06",
+  "en": "Honestly… Do they even realize what we're up against?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4fa20",
+  "sha256": "9caeca7564c1e3649fc9786bcb1138fa40bf8164c4ef483f687abf66c03b588c",
+  "en": "I think I'm starting to get it. People from Upper Earth are people from the real world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4fcb0",
+  "sha256": "0cbc32cbc6d96fdc159222ece7a4c39bd87eb5854f115ff391c239e69e5da0d5",
+  "en": "That's right. Though this world's real, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da4fe50",
+  "sha256": "24a89835bd26790a61ba19308a95d8c2f172331d631c841575cd355ed6b28e1b",
+  "en": "You said an E Ferario can open the Aura Road. Can't that little lady do it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da50100",
+  "sha256": "2df9c591f57722a95967d2da842705e5f8d0ca6a866c5e66cc9bbfb48465b4e4",
+  "en": "No, Cham's a Mi Ferario. They're both Ferarios, but Mi and E are different.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da50390",
+  "sha256": "97cec0a0277a4d0c092ee580cb5fd83e8a9d531e813bcd6956d7797b351d0b36",
+  "en": "Huh. Like a caterpillar and a butterfly?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da50510",
+  "sha256": "4a210aa23a7a75c7cb6af2b771ffee10abd5e21c7abad9d2a1e3e618e15acd99",
+  "en": "Hey! I'm no caterpillar! Bleeeh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da506c0",
+  "sha256": "be12fa4267f484b761149feb3479a411be3aedbaf21697be2e895ba0f51f2c4f",
+  "en": "Whoa, sorry! Didn't mean any harm.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da50880",
+  "sha256": "7c3d79f0e978fa9c8cf306d094bab5bf1ed43f1193c708e1c010eb0c2492d3f8",
+  "en": "Anyway, we need to find a way home. Uh, Show, my boy, was it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da50a80",
+  "sha256": "61587fcd89c6ef276a56de7d717e56f298abe557de2a7ca73017216c4f157d68",
+  "en": "Hee hee! Show, my boy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da50b70",
+  "sha256": "94db945c9be78f2fe75425081c89cb5214adf742b2c5139dff562114d0527bf6",
+  "en": "Just Show. Ferarios love to gossip. I don't need a cutesy nickname like that getting around.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da50e10",
+  "sha256": "4dbb988b1bbbd36fdc878f1987f6dd06b23aa7ef5382dd81c26cb80db7be5c7c",
+  "en": "Okay, Show. Is there a way to open the Aura Road so we can get back to Upper Earth?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da51080",
+  "sha256": "98da7e8aeefb9ba84150a10b0ba63564250bc9fa3d9a2ab58dfaf574a9e0ddd6",
+  "en": "First we've got to get out of this Storm Sphere. I hear it's unusual even for Byston Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da51380",
+  "sha256": "a58e83849cdc489a934154b422e4022fcc6059cbe581571a3f91afd2d1114aad",
+  "en": "Ciela… I mean, Your Majesty. Is there a way out?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da51530",
+  "sha256": "cf1816f9945806e952b56077484a9782500b77d30bb697780b2575d8e568c613",
+  "en": "Before I answer, I have a question for all of you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da51720",
+  "sha256": "e52eec319f4798e82e94e79a383a6252f6fc7f28bf539279a703c9b618cb7e58",
+  "en": "When Shot of Upper Earth brought Aura Machines to this land, he scarred our world and spilled much blood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da51a10",
+  "sha256": "b79eb885df2ee76ea434fd2b5b54b9920638a06f4c18e9d497d9dafa6cdfbbff",
+  "en": "Your arrival will once again shake Byston Well to its very foundations.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da51c90",
+  "sha256": "9273b56c1e34f223a2725b9712dbe0748842a8262f1b79c62bf618188c94c2e1",
+  "en": "Will you simply turn your backs on that and go home?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da51eb0",
+  "sha256": "799f9d1f1e839621ac5a1bb536f5ebe0b7be47b3b345d855cb7244658e12508e",
+  "en": "Well… If there's anything we can do, we'd be glad to help…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da52090",
+  "sha256": "e41fd3e35fa5ce7ee92a693a1b681e2e199f6b93b1d400398f763e7aaebff6ea",
+  "en": "But there are people on Upper Earth who need us, too. Please understand that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da522e0",
+  "sha256": "33b4d31517a9678ecdcacfc2d6ca0d9facde211ee03aad0aaec30d4012720a79",
+  "en": "You wish to return at once to fulfill your duties, and you'll do all you can to help us along the way. Is that it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da52600",
+  "sha256": "b58e018e0e670d50f1c2a3e4dfc681a3b88c4a8938b904e0c27eefa831572370",
+  "en": "Very well. I'll put my trust in you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da52750",
+  "sha256": "d1f578d41c2cb61151d9785903e8ce9147e3c7da7cf8c298ce519d6a1beb0ffe",
+  "en": "Indeed, our first priority is to escape this Storm Sphere. As to how…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da529a0",
+  "sha256": "c93807f66eaf084d0a1356d6bc8856b482b8ff4089b6be67b2cb8afccb355685",
+  "en": "Hey! Show! Your Majesty! Those guys are coming back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da52b70",
+  "sha256": "115144e42ab7c6b029cfc0d61e4fa676fcd264266fc5b97052cce5df6a5cd89c",
+  "en": "What?! Now, of all times!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da52c50",
+  "sha256": "5dd540d8ac4f503ae10bf6f830f28238dc71d8545d21fed75e0a48370ad914de",
+  "en": "Hurry up! Come on, hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da52d10",
+  "sha256": "4f067cbc90f28bec4804443fe14cdc3b7707101dc56fd404e82ab9a1b24a9a46",
+  "en": "You heard her! Wait here while I take care of them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da52f60",
+  "sha256": "c257de8b7e3d9bbac5d316ea273d8e7e0141e3b8064bc43b9da50b5c4e2775c3",
+  "en": "Wait here? Heh… You've gotta be kidding.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da530f0",
+  "sha256": "13359cbb13c1fab2acd5cb953d8cafdfd7ff616d56fcd55abba27852bba867b1",
+  "en": "Yeah, we're coming with you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da531d0",
+  "sha256": "08a57ce0a97b701e07f79ea8edaa3bc8a839065d5e7d0ea90c7b785411440201",
+  "en": "You mean… you'll fight alongside me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53310",
+  "sha256": "d09d5921a782bbfce25c19ce6334d150dafd77b1336d7279851dd22d73e637aa",
+  "en": "Yeah. Queen Ciela's right. We can't ask for help and then sit around doing nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53670",
+  "sha256": "b0904223ceafacb89869013a53d5cf0d1889ecb0ad3373d6627f63158ee90149",
+  "en": "Afraid we're all a bunch of softies who can't leave anyone in trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53850",
+  "sha256": "75ed1a40ea9597f9d316d6ab8cbdfa47a37e6ce1c6f47fec88533094c59c704c",
+  "en": "But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da538a0",
+  "sha256": "779023b8a9f5a249d6ca5a6c39485496600690078e52df88bd97660560974535",
+  "en": "What are you arguing for?! They're almost here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53a90",
+  "sha256": "5a600822c2e0e437398420a6c20702bfcf2541d2d60004ff8e3df2325ceb59c9",
+  "en": "You're right… If you're sure…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53bd0",
+  "sha256": "eff1ced247775e359a126e23464707c5b531d151a17076c9b1110e74798525ba",
+  "en": "Then I'd appreciate the backup! Your Majesty, back in Dunbine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53e20",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53e50",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53e90",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53ec0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53f00",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53f30",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53f60",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53f90",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da53fd0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da54000",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da54030",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da54060",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0da540a0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

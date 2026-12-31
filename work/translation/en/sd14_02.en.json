@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:11efa7e0",
+  "sha256": "bd048dcf9ccef21cd92bb2efdb7d02357dc515e8c6e5b396fedbf059de296216",
+  "en": "Forty years… It's taken me forty years to make this a reality.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efa980",
+  "sha256": "7f17e227fe04ae10d7c866ba44ad0507e96064d3e96479f4545cc91ef6739a53",
+  "en": "Then you've solved the problem with the materials?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efaab0",
+  "sha256": "79381f57ec1891e162d9504a91e41e1811bf584ee78ad7089ad2486943dfe829",
+  "en": "Yes. The only materials to be found in this world were inherently flawed. I failed time and time again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efad40",
+  "sha256": "149e6f8d353f310e8d6b2a895f3a852536db69de3975c10281c35ed3f5d4d925",
+  "en": "I only managed to finish it because that organization secured the right materials for me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efaff0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efb040",
+  "sha256": "b1b719a4b13fcbe56a4f93045e40e94cd4f6e0ad7ff0355359446a5460f6400e",
+  "en": "No need to worry. I intend to leave its ultimate deployment in your hands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efb200",
+  "sha256": "571ed9c1852a507b3a0d02b6bb92786c2cc3ba9d4a4be1e7b4d226658efaeb63",
+  "en": "In any case, I have no further use for it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efb3b0",
+  "sha256": "bd84d6822614b68bf76722e277b9a0a447bd96e758bdd193505f0065f1230d5c",
+  "en": "Well, until Downfall, all that extra firepower would only go to waste.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efb5b0",
+  "sha256": "0780208624c9acb09f64755a796d2f84a4ee344c88af989e4e5bea873ac82ecb",
+  "en": "Why not send them both over on temporary assignment? Let them see some use in the field.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efb7b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efb800",
+  "sha256": "177ddd535758a2c3170bc750e75a87a60c2687cd79f5b62c95a9ceef8be92935",
+  "en": "I haven't seen you since… that day, have I, Kunugi?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efb900",
+  "sha256": "88df6f5212b6c6573f642dce485dc9cde4f2e40868ca0f912cc2566d00475206",
+  "en": "No, sir. I'm glad to see you in good health, Lord Bahbem.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efba30",
+  "sha256": "8959adce9d2f8872c0b959feac3db4714d8ab597403e28f8a414cb37d000bcbe",
+  "en": "But I doubt the Federation will stand idly by if we agree to help them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efbc50",
+  "sha256": "bb043c8ee88211065a7002b31f126ce3e630735969fc84738c4e3bda146ed271",
+  "en": "Leave the Federation to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efbd60",
+  "sha256": "001be7cb6ea210f2128a60037fd54b7fa43d0b5d68bc4520ea5126a9124ad0a0",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efbda0",
+  "sha256": "90e2ea3675eb296d7a15fdf9840f295fc364e7bef6f7c8df84c19ef7af00b279",
+  "en": "We're grateful for your assistance…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efbe90",
+  "sha256": "3275b70227b6db3306972c1d4aea2d0c0eeb73d8b19c3fe6a24065ad0ba61409",
+  "en": "Think nothing of it. All that matters is keeping to the schedule.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efc010",
+  "sha256": "1e342561676d3eaf1a3d86bcdd2dd402d4bdabaaf284d91944df72a6d5e43576",
+  "en": "I need TERRA to concentrate on monitoring the MU and preparing for Downfall…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efc2c0",
+  "sha256": "0b956b5a43ed6636e58ead4f7c93e9461996758bb85bde0943eaa9c1b0778553",
+  "en": "Bahbem",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efc310",
+  "sha256": "df730fc013418771e35159f524c3452938b3b3a2b6709df56488447eabe60c39",
+  "en": "Watari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11efc340",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ }
+]

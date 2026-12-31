@@ -1,0 +1,471 @@
+[
+ {
+  "id": "03:19186e20",
+  "sha256": "b0cb851fef8568570ccedd854516ab3ed927e1684c1859cf84afc876a001b74f",
+  "en": "An anti-Logos alliance?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19186eb0",
+  "sha256": "6fa3824eab0881c1208fb36f7a996cbaaed4dbe625f2bbc4b6a10c242eaa2285",
+  "en": "Yes. The Federation began splitting apart almost as soon as the broadcast ended.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:191870d0",
+  "sha256": "4224e2f211ebc007902731e960b159855700dbe04c6ce66cf0999bb92eae23ca",
+  "en": "Those who opposed the Federation's methods or had misgivings about them seem to have chosen an alliance with ZAFT.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19187400",
+  "sha256": "2e223be3a9795d3bc02d6d6e9744e3ed5546ea041b64fd17f8a300d6e8cdc919",
+  "en": "The Federation's breaking up… But those people…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19187530",
+  "sha256": "951966691bbf550a43170b818539b6ee6d86fcad6227a123f3ef9702d9ed801b",
+  "en": "Yes. They might well have become our allies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:191876c0",
+  "sha256": "4decdcbdd27d20d3b0ab6a8f5e5c78002b65c82020828baadf71f8d1edf06e46",
+  "en": "It's like a seesaw. The balance of power's already shifting, and resentment's been building for a long time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19187950",
+  "sha256": "de5f8c82015f3a210bbcac15d7c598ae0d8d6578f3620cc78af6dd0c26c78488",
+  "en": "The break-up of the Federation will only gather speed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19187ae0",
+  "sha256": "ce9680e83ac0738f24e35dc822e9dc50a45fa16f66b22be7a0cbceaff7e14331",
+  "en": "But Logos isn't just going to sit back and take it, is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19187ca0",
+  "sha256": "ba01b92fc9f56d0b6b4730cebe5e610a33058356a6f859c6261775251cb5b3f6",
+  "en": "No. With mutinies breaking out at bases worldwide, they're scrambling to concentrate their forces at key strongholds.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19187fc0",
+  "sha256": "cc875c86837855ede84503fd5e9c72dac23bb0c4f625ec4b81e55cfcd16befe8",
+  "en": "The leading members of Logos seem to be holing up at a few Federation bases they still control.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:191882f0",
+  "sha256": "9c07b3230e46a0ad3224bfff8d15e26865ecea2d7b7f4464ca28760577d30690",
+  "en": "Yes. Heaven's Base and Belfast on the Atlantic side. New Guinea and Torrington in the Pacific…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:191885c0",
+  "sha256": "88714fc807448b1a3bd22b4740ad5aa84f146f7b1cb4285887224b53194928f5",
+  "en": "What's interesting is that most of the fleet blockading South Ataria Island is also headed for New Guinea.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19188920",
+  "sha256": "3c51af5eb49209956f2e9ae3fd67d6c6321f21f1cfe4c46f130aafecdadf7a8d",
+  "en": "They're leaving the island exposed?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19188a10",
+  "sha256": "e3272456c59054f564a9530ba9a160181acfccdec0ccc744e7c01c61cc2de326",
+  "en": "Yes. They've probably given top priority to protecting the members of Logos.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19188c40",
+  "sha256": "65fcd77d64be3d4f4600ebb25c76c2dcc2f0725d77790f98e150489fc09cb973",
+  "en": "That cuts the Federation presence around the island considerably.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19188dd0",
+  "sha256": "21e626cedc1b933f9b7ca8bd6cf29632db361aeb7c40e2cdbca83bf912cc5670",
+  "en": "This really is a once-in-a-lifetime opportunity for us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19188f90",
+  "sha256": "d94bb165e4c8aa5f0a654b064945988fd3f0318d0b1f80f38cb271d3abe3d183",
+  "en": "Sure, but those things… Those Ascalons should still be on the island, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19189190",
+  "sha256": "113447c4259ee0906b9835d9a16e917378d307e31de6f337b7dd9e9be0f26554",
+  "en": "If we let this chance slip, we might never get another.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19189310",
+  "sha256": "e8d88e0df7cb37c0ca6ecc1bf278e0187283e244b6f1b28a642276dfed57383a",
+  "en": "Mom and everyone from the base are on that island…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:191894a0",
+  "sha256": "59df48c7efe25173453b678c1894f984e2d6df471119dd75c55a4a351cdc3ad3",
+  "en": "If there's any chance at all, I want to try to save them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19189630",
+  "sha256": "04ad45ca5a6e14a246968f26e4883ef9cd5aece60915170cf14e15bab90e4f41",
+  "en": "One false move could put our friends' lives at risk. They're hostages. Are you prepared for that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:191898a0",
+  "sha256": "d6505392ce6792b2b32c1644e8e936a66fa5d14e084e50edb224ecec7d6c48ed",
+  "en": "Oh… Well, I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19189940",
+  "sha256": "48110c0eca43259b5ef59f9c1a9217a97b61004e2eb213bd003c8b847bda38e0",
+  "en": "I don't think the enemy can afford to lose any hostages just yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19189af0",
+  "sha256": "99ab841ca1ce88f829563e4c5782807302780de99f8eab066a182e7d2fd0c8ae",
+  "en": "What makes you say that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19189b70",
+  "sha256": "cc41c23f60187e95a5b784174d04fc02162097b192f7566e5faec6f45a65e549",
+  "en": "What they want is the Macross, right? It took A3's scientists nine years of study just to get it moving.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19189f00",
+  "sha256": "517bf4a7b81405fa2bacf2956bfc64f285ccf3cbe9e809a23105c72e3de56667",
+  "en": "Even Federation engineers couldn't fix it and get it running that quickly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918a160",
+  "sha256": "5b11fe24aab2555bfedb87321481202b8b3750d60c94415658a2238ceb2fe416",
+  "en": "So they'll have to get A3's staff to repair the Macross?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918a310",
+  "sha256": "0a7c1b21c3a4b574cb0cea1c34bb9632e1e28c6aa4b5181010621ea9a909a484",
+  "en": "Right. So at least until the Macross can fly again, the hostages…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918a540",
+  "sha256": "6ef8f8571d80c9da6958855e8420a42538f09959e272dc5ddef1ebb74a8ad5bf",
+  "en": "Even the enemy will want them alive. I see.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918a6d0",
+  "sha256": "ad98a14bad273cabdc2305636cceb83b50585a0c38dd7649b411b781df1508c7",
+  "en": "Then this really might be our last chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918a880",
+  "sha256": "9057ffbbd26850a0b1532c959a9fee5d9235304668e46980b1bd748b5e2064be",
+  "en": "Once the repairs are done, the hostages will be in real danger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ab10",
+  "sha256": "022a16610b148a7ae4cbe456934d2b22f75b738fdee10aa7ab1b8c2a91d907ed",
+  "en": "I've heard your discussion. We shall join you on this mission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ad00",
+  "sha256": "dfd1b5f7ba9c13660cde93a62bc8bc7f918dd47d5e0e9c8d703502783f6a9e04",
+  "en": "Lady Ciela! Are you well enough?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ae40",
+  "sha256": "3703a7e372532aea684f7fe671031d54599b3d2a4ed078408433ec3f399a2539",
+  "en": "My health is a small matter beside the turmoil in this world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918afb0",
+  "sha256": "a35b1245204e2d2d7ade1ce78144c150c29174087aa4971ff2f8720392f283ef",
+  "en": "What concerns me is the enemy's movement. I believe Drake is also bound for South Ataria Island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918b2f0",
+  "sha256": "0f716eb75ed6df51d711d1e3e8202ce04ecb9c311ff03058fa39b9f2f2dc19ee",
+  "en": "Drake?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918b360",
+  "sha256": "22527067d21c906ab64bb77afd6ec126b32c5520f130027f18c90aa64f2f47e3",
+  "en": "Maybe he's taking over for the Federation forces leaving the island?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918b520",
+  "sha256": "b2eef57b3bb923d8ea1122b9720814b46716af5cbf897fefe91ab6a81b10aad4",
+  "en": "We've had no reports of that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918b630",
+  "sha256": "18677e0a1b0cda6a1a10471cb567061d4807c88d59ecce119e24e9df37d86344",
+  "en": "Could Drake Luft be acting on his own?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918b760",
+  "sha256": "461dc3150c913b393de794dd8b46e8564f46035424f2695c62ac5c422252598a",
+  "en": "Under the circumstances, he might. He was never one to let the Federation tie him down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918b9d0",
+  "sha256": "a8c53cd05428e53607aee2992b3e70a6a9ad690750c788b913e2244440f0fddc",
+  "en": "With two great Aura Ships gone, the swirling currents of aura power are converging on the Gran Garan and the Will Wipps.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918bd50",
+  "sha256": "47e908445003a731ace7ce40debe72aaef999fbcffff3d20c35da42ffb15c2e1",
+  "en": "I can feel it. Drake's aura is on the move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918bf20",
+  "sha256": "3c4453d67aa53cf356c6132c6aeff41ff41d8bc0936269f5524c5d274aef8a72",
+  "en": "We shall have to repair the Gran Garan as we sail, but I have no intention of slowing you down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918c200",
+  "sha256": "be8bd26a8ee95284edafa2ec3ae8f20fc9b69da9c6aa34517f1491858ea5a8d8",
+  "en": "On the contrary, Drake is certain to target the Gran Garan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918c3f0",
+  "sha256": "03fcc6c17f2b874abcde34159ee26bae95c9043b3367a41198132492692fd1a0",
+  "en": "That will thin the defenses of the Will Wipps and give us an opening to strike at Drake himself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918c6d0",
+  "sha256": "1c4a2a08265fe47d0a154c296219a53f7da474a10bb08c5e3a26fa0c7fa77232",
+  "en": "As Queen of Na, I ask you to lend me your strength.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918c8c0",
+  "sha256": "b7f2d20e0dffa2de53da9e19ace096271898ef746e843431af8c8eb7995bd671",
+  "en": "Understood. We'll settle this here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ca30",
+  "sha256": "9ff6800b9956518416c82fb67fdf521b5ec051a6b28ae455ba9421d65caba8f2",
+  "en": "Yeah. And we'll take back our island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cb80",
+  "sha256": "5364a4f4489d969b92e6e7e7eab49bb0267bf363aef4db75759f0532f740b940",
+  "en": "South Ataria Island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cc70",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ccc0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cd30",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cd80",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cdb0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cde0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ce20",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ce60",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cea0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918ced0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cf00",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cf40",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cf80",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cfb0",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918cff0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918d030",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918d080",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1918d0a0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

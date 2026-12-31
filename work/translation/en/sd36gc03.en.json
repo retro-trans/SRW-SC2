@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:0774aca0",
+  "sha256": "c9c4bbffec6294a4ab52359cc9a755f2c03d1ec8d1f6550b27d253f0b52974ec",
+  "en": "Ayato, do you read me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774ad60",
+  "sha256": "5e08e08d1bdc83df4ed23059ea87e5216f423a31f7a43cd7c5ac18333a8f1f09",
+  "en": "The giant Dolem is almost at Nirai Kanai!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774af90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774afe0",
+  "sha256": "1689f09bc99a6a1a5748a33baa3bccf4475159c0188eba7f0a31292c19d6f8be",
+  "en": "You heard her. You've done enough. Please pull back now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b1f0",
+  "sha256": "a90fd9fc18c07946ba81442582451952a1f1db8caae1a4b8ac5e4d570f93d23e",
+  "en": "The rest… is my job.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b2a0",
+  "sha256": "a57fa074e56f99de2f4cff4f84400e6ffb2bf43b7b01606635b05eadd9469cf4",
+  "en": "What are you saying, Commander?! We were going to go home together! You said we'd have dinner sometime!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b570",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b5c0",
+  "sha256": "913260abd63f7a9c5e3684c15aa0e23e4e6eda3579fd91ae66a15b3bd218c26b",
+  "en": "I'm sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b630",
+  "sha256": "6299e1a32a2349e184ee72846013e2b98982187b1058c7503da18b9b3c3b239a",
+  "en": "But I have to bring that thing down. That's my responsibility.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b7b0",
+  "sha256": "8f6c2ad03d8de4c0b7a964f6e033e24fa2e46555dba75dc9327f51bce91991bf",
+  "en": "If you stay here, you'll get caught in the blast…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b8d0",
+  "sha256": "2b13cde5aa437bd0fc8ff9ddd3c8c425e7d485dfd7141ce20bf59cd0ca4f3ad1",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774b920",
+  "sha256": "e81410cde4ada43ea81688890252048eb1929adfb2111485e65712018c9f0fca",
+  "en": "If you won't withdraw, I'll fire. Activate defenses in sectors one through four. Target… A-Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774bb90",
+  "sha256": "732ee131de0b3e07ca68da88a3116982a50fcf879f62398da1c55d6809f15cf8",
+  "en": "Command confirmed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774bc10",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774bc40",
+  "sha256": "03682926d012d6dec06177d57acdc86739d87a92ab3c07e338bd6a1292a828c7",
+  "en": "Please withdraw… I'm begging you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774bcf0",
+  "sha256": "662655043679db2c98ab97144e17c7d36cd6c335b4db4f7506086253c92e07cf",
+  "en": "Commander Kunugi…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774bd80",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774bdf0",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0774be20",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

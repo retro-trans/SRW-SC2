@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:252faf80",
+  "sha256": "bd1cb0089bc1a2b2f93fabf66148139c4eb3fbbdecb1399b7f694f683743d901",
+  "en": "I just heard… Commander Kunugi's voice…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:252fb040",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:252fb070",
+  "sha256": "78345a805a19dbf86e4a3a90ba95262c23f8090c487043f818733349ecd0e97c",
+  "en": "The time has come, Ollin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:252fb130",
+  "sha256": "8a821a024471443671cbcca228d5cf02ccc1b2f8144023542bac600534e5defe",
+  "en": "You're…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:252fb190",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:252fb1c0",
+  "sha256": "2e58db2501683c995ae908b1ed69fb33be4407f42e5a146cd63389d3da6f8875",
+  "en": "Reika",
+  "name": true,
+  "status": "reviewed"
+ }
+]

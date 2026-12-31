@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:11f15fc0",
+  "sha256": "f9068d1299c8e39b15a1b52da86f4a2a5c68c99e4cfde7c87873a39f1298d89c",
+  "en": "Hey, shouldn't we get going soon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16120",
+  "sha256": "13c469b0af86dc23a2ad81fc5dcd78c14cd86a936b6891c7e2872952c0354546",
+  "en": "Come on, Sis! Hurry up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16230",
+  "sha256": "3733f7973063352dab447ede822b672409f6bff54b1b923f7c73bee7dc27ecbe",
+  "en": "Jeez, Uncle goes away and suddenly everything takes forever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16410",
+  "sha256": "131eb02ae10228bbad01e110494675713d9b7cef50cd35278fb6e3421e9722e0",
+  "en": "All right, all right. Sorry to keep you waiting. But look who's talking, Miss Always Late!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16640",
+  "sha256": "66cba75121f9b5f022e774e252da1e267fcdaf73441da151043351ee88eb2922",
+  "en": "You're always late?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f166c0",
+  "sha256": "05a53df18427ac6a4e942ef07393c9e5a8b6a8958b5da09ea98087b075c8ca9b",
+  "en": "I haven't been late once since I started at TERRA!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16830",
+  "sha256": "da654a9cd9d4f7f02780f929c6dfa4a002ccf495f669b076e6c60c5f45ab781a",
+  "en": "Uh, excuse me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f168d0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16900",
+  "sha256": "0fb3a6a1efd97b954fd04f515b08e21fb88b9344b55d23492059b041205783f2",
+  "en": "You're… If I remember right, you're with Amato News…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f169f0",
+  "sha256": "a3cd1e4e6b84910a8c78243a5f6bfec87465a66c6c75fab1045098b6bfd2d363",
+  "en": "Futagami. Well, I'm flattered you remember me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16bd0",
+  "sha256": "4542f1e9361655aa034e99925bf202dd384442edb89cb92a32a6b7605531f6ab",
+  "en": "You know him, Sis?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16c90",
+  "sha256": "ed324ca23a8997555c2b62ac0010989dda7a9a153697be286a1abe498c33a63d",
+  "en": "He's with the paper that has exclusive press access to TERRA.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16e20",
+  "sha256": "c7b254705a81111309976645bad89b9abd2a8e6d41c9b7d6fcc90f5640cde1db",
+  "en": "Megumi, you and Ayato go on ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16f00",
+  "sha256": "24f6fe768a64660e23569683f6e9b6b62f2f179e768cbb37e133602a1d9fa751",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f16f40",
+  "sha256": "80fdd21479b46066300cebc7d5b2a2c311d20b55058a83a957caf934494ec3b2",
+  "en": "This is part of my job too. They've put me in charge of dealing with him. What can I do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f17150",
+  "sha256": "d6f92ac0bc7bf08d2852720d18de1b19e50c1729d317f2c8cc998ca5a68b35b9",
+  "en": "Oh, let Yakumo know. Just tell him it's an interview with Amato News. He'll understand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f17350",
+  "sha256": "62344298babd0eb3017baa5a5c6a8a61a603f3f4d831fc882ca23b4f741f504d",
+  "en": "Sorry to put you to all this trouble. Being the exclusive correspondent does have its perks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f17540",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f175b0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f175e0",
+  "sha256": "da1fc279b5e2a811b81cecf9df0d572f16afbfe56e48ff7b6e3e7f6ce07313f0",
+  "en": "Megumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f17600",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11f17620",
+  "sha256": "8095b4535ccf5d52abe74e7ebe68424e765c0b632d5efc4da98aa275846a4cc0",
+  "en": "Futagami",
+  "name": true,
+  "status": "reviewed"
+ }
+]

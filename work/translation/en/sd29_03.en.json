@@ -1,0 +1,660 @@
+[
+ {
+  "id": "03:1dd5e810",
+  "sha256": "1b4696ea630304a4c9c921d4d31a41a5076ac337948d85981a05fbb7ab26d61b",
+  "en": "Is this… a Miclone of a Miclone?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5e970",
+  "sha256": "7b06597ecd403eaaf100b08bfdf4343b447210c95f336a594fdfa12412b0af03",
+  "en": "♪ … ♪♪ … ♪ … ♪ …",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5ea20",
+  "sha256": "224c0a81dbb624cb7bba32d4ea8f82e39f6172625f431e9456fcde9b3fc40c62",
+  "en": "It moved! Take cover!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5eac0",
+  "sha256": "7358fff6645bacc15861212688424f10d59f56efb68f5fb322810cc039b2c612",
+  "en": "A sonic weapon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5eb30",
+  "sha256": "aa6e80d0ce1cbaa3e890a38db3fbcfb4f30b18576beee4665c7e7dc98afc6a6e",
+  "en": "Silence! Isolate that weapon in an energy field!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5ecf0",
+  "sha256": "fb7e7177a327ae0eacf2e2087efdae0ff5fd3e09e391a360a97740248d22a00a",
+  "en": "Y-Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5ed50",
+  "sha256": "78d719f8a918b8cde708eb30414361d98e362c132c71a4c5df364a00f6f8223f",
+  "en": "Giants…? How… How can this be…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5ee90",
+  "sha256": "d6f9cd4dac39fd4a567a3417262f3fefda013e7320e9a5807b490db81a1a27dd",
+  "en": "What the hell are these things?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5ef90",
+  "sha256": "b1ecd7f1764f97e9757efcdecf452fdf82219f1febb2c18273aedb1b833779c0",
+  "en": "We can now translate your language, Debran. Answer the Zentran's questions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f170",
+  "sha256": "1dca1cc754be05ce2c19d0214836d31da87e8f4ba7d6b978b7912f0bf48256f2",
+  "en": "It talked!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f200",
+  "sha256": "68289164f605ccfe8d38b6ab9b5323665cc7436653aaaa839c5f5f54f1844608",
+  "en": "In our language…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f2a0",
+  "sha256": "8bdaae51ba672c014aef41756721d59e30012a99092cd94a0be859e72b19ce9d",
+  "en": "How can male and female Miclones be together?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f420",
+  "sha256": "39412d968f0e637c346dd77bfeaa984f018c779c7aaf8bc0059dbdb6719ba9a6",
+  "en": "Male and female… Miclones?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f4f0",
+  "sha256": "29e1aa8254ab501aefe24a20c82cf5c40562df58649ddddc7b4c627edba0cb24",
+  "en": "What's he trying to ask us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f5c0",
+  "sha256": "d3e9c260b23609f95c6ef61ac96f7209cf170e9eb7e01e1e01597fb53b8f03d1",
+  "en": "We've already confirmed that males and females can be together in one dakan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f760",
+  "sha256": "bb42a7d6425662a6c15c681229dbd576125af936412e9fead58df8ab69d3b3f9",
+  "en": "Why would you even bother looking into that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f870",
+  "sha256": "32a4d6f47b31717f34782bfd8958f26f4178631c3ba124ee2c6048fa03bab35e",
+  "en": "They must have a very different culture…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5f950",
+  "sha256": "3f3fa1befa4b797cad9772cbd91f012f442a7c1b1eb9c6d65ff21ff5072e3a29",
+  "en": "Why do you not fight, Debran? Why did you become Miclones?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5fae0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5fb30",
+  "sha256": "b6da8b668e5d3bcc789388683413041ccd364020dbe9f924b3d4740687256c84",
+  "en": "Unlike you giants, we've been Miclones since we were born. We didn't become this way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd5fe60",
+  "sha256": "75d806ea0bf1678e349fe46b37d478ef6ba86780c26077b322123020dd36ce4d",
+  "en": "Since you were… born? Does \"born\" mean manufactured?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60000",
+  "sha256": "ddddfd1b8d126a31a5fc46d1916f65b2c316f3d8a74465715ac6fb68f9a53355",
+  "en": "Manufactured?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60090",
+  "sha256": "363544515fd92ae88bfb4552b64c37d2039da187499ae8e434e8468bfd73f507",
+  "en": "Is that incorrect?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd600f0",
+  "sha256": "b7cc2fa59702624881994db41fb6286248e3718520dbba8de11a3932eda76a2d",
+  "en": "Well, it does take a man and a woman working together to make one of us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60270",
+  "sha256": "44b4ee9487dd223bfe5dbf3369a26d42211c5e84d419605664873eeb02a9e648",
+  "en": "Men and women… working together?! Yack deculture!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd603c0",
+  "sha256": "4accea54d19003486089fce096dadab018f76e8276b5d5ca1030aa6f14e15973",
+  "en": "Why do you not fight?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60430",
+  "sha256": "05785837926877f0b22b4b7803c537ca65e4fb47692bcd58bcc7d87b69e1780c",
+  "en": "Fight? Are you kidding? I'd much rather hug a woman than fight her!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd606a0",
+  "sha256": "308b2dfeab791e0aea65735fb0625caffe89dd3e09bec004552dce599d050e80",
+  "en": "Hug? What is \"hug\"?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60770",
+  "sha256": "756c8e41e6dcf44712d7c0dfedde4df5113018db4d38ce760ed03400cf5906b8",
+  "en": "Like this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd607f0",
+  "sha256": "f68452afeed5f07459e2b62989cacec75b32a7a596ad1e283f8405893662ea57",
+  "en": "Eek!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60840",
+  "sha256": "bb5baef100ed47444f120ccde553f07afe54a42ce7f47c2e724cbbc62ac5c115",
+  "en": "Ooooooh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd608b0",
+  "sha256": "6c9bd8a1dbaf6ffb314d3132688c5ac221d0d0295bbb7cb2921f18c1d9a050ce",
+  "en": "Major! Let go of Minmay! What do you think you're doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60a10",
+  "sha256": "502781bb67f99550e1fdc6b393d3ae2cb6c23031e7f46dc338c26c68fa3fbf19",
+  "en": "Your males and females do such deculture things together?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60be0",
+  "sha256": "259935a9682e4a6eb22ccc265c444fe0d448b35594c64025299e1797d6bb64c8",
+  "en": "Sure. We kiss and everything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60cf0",
+  "sha256": "7c38635989ca0eebad6ebcc0e2f55d816baab1ff64c3d13edcf14eadb8632ac1",
+  "en": "Kiss? Show us this thing called a kiss.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60e40",
+  "sha256": "8fe40dab76a2db8d975eed8ef3ee13dd6b6ef721462e92f6da0c932589eb934c",
+  "en": "Huh? Hey, now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60f10",
+  "sha256": "8b93f4008da8475b4941423d0815867130cfabce88d9d299c1fc0570de5de3d1",
+  "en": "Oh, Goh and I can do it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd60ff0",
+  "sha256": "72baafa07289673fec6a7f23d3ee6206b13bfbc3f66ecd0728d7c4af965ab550",
+  "en": "A-Are you nuts?! In front of everyone?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd610e0",
+  "sha256": "60d47cf19ffbc87d97682fb840b0e04f53462cab12d0812045614e3cdd18560f",
+  "en": "We're married, aren't we? What's the big deal? I don't mind! Come on, come on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd61320",
+  "sha256": "eed557a023d1b7ea4bf06db4e58e9c6aec004b5a77757600a2d25029c04e6ea4",
+  "en": "Well, I mind! That's the kind of thing you do when, uh… when you're alone together…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd61580",
+  "sha256": "2585040315816268cea8fe9e7f97c6c414719b032edeeb29e0a5d4a711b0a33f",
+  "en": "Well, well, Goh. Never pegged you for the shy type. Guess I'll have to kiss Anna for you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd61810",
+  "sha256": "fe374606630e311773fa15d060e921b188ff3a97621804616bce6fbb878ad8c0",
+  "en": "How the hell did you get there?! I'm warning you, Major! I'm serious!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd619b0",
+  "sha256": "b9a5ff1ae2a82659762022e8030db974692f104a6c644a2f1119429179a6ea74",
+  "en": "Huh? Come on, it's not like she'd wear out… Fine, I'll settle for Hayase. Come here, Lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd61c40",
+  "sha256": "96a1a93575df4ef8e02b65b11770b106269244bd3427c0303221ef8803f600c7",
+  "en": "What do you mean, \"settle for Hayase\"?! Settle?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd61e10",
+  "sha256": "2faf10bcec1b8c2b1a3dd7c0545944bb849fbe090fa0eaa3419e335b2c2de200",
+  "en": "Kiss! Maka ukei! Refuse and we will ternesta you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62010",
+  "sha256": "b2ef5e2e50a481890bd288b366a33e860d32f071e929336cc2cbe58d680cef3a",
+  "en": "All right. I'll do it. Minmay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62140",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62180",
+  "sha256": "fa1a0af77cf3f82d9a3f483aafc5aebeecd886de946757f09fa23031609367b3",
+  "en": "Good. Maka ukei.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62260",
+  "sha256": "5075255982284b99a4ae8ed24abefc5f1e164ab3382187a7e9d7c7ff3c947516",
+  "en": "Quick, just act the part. They'll kill us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62360",
+  "sha256": "c95089bde7c4a7f99481735978321f3115b4b2909cf97d4c9886f421716b5637",
+  "en": "Okay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd623a0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd623d0",
+  "sha256": "f4d5b20fdd5867592d5f7798a2e9489707e0265b71b25e19328c82d13a06ae4a",
+  "en": "Ah… Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62470",
+  "sha256": "547baac8bcc78d80c8085dc436173323dfd82075bd6eb9e6ea569430926cacc4",
+  "en": "Ooooooh?! Kiss! Oooooh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd625a0",
+  "sha256": "def3c8d357c1bb942ee81848cc3933e5aaf084cbc02212eb1130d230051f8ec5",
+  "en": "What…? What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62680",
+  "sha256": "dc290b4137f53060980eca8b2892672b3cc757112c527e04f101ded528068958",
+  "en": "B-Britai, I suggest we deliver these deculture specimens to the supreme commander at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62900",
+  "sha256": "bdd3aa324a08700a6491cea54a963e7c328a9b0271c868901d727e176f4d22b8",
+  "en": "Agreed. Make the arrangements. Isolate the remaining five for further observation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62b00",
+  "sha256": "001be7cb6ea210f2128a60037fd54b7fa43d0b5d68bc4520ea5126a9124ad0a0",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62b40",
+  "sha256": "226113dd28cd7fd9a458b5c3bc2904d850dead309b364c1be9cd7668ef63637c",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62bc0",
+  "sha256": "a6b3cf91b51f8d1ba80e458df2ba62f68166d8e50d28b8d673e8a18106875172",
+  "en": "What are you doing?! Hey! Let go of Minmay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62d40",
+  "sha256": "7ae91b6a8366d7d5f6b10589047ef977847d3ce09e4904df03811628efb00724",
+  "en": "Hikaruuu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62db0",
+  "sha256": "00199a4f90589b45cbe99f8ac794774e7105daba862316022ec2bc9c3fdf58c4",
+  "en": "Minmay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd62e20",
+  "sha256": "c43dde35804d2000a802040e121b0cd7fe4b0b87ff6503011bf56bf0dafaf8d1",
+  "en": "What do you think the giants are going to do with Minmay and Kaifun?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63040",
+  "sha256": "4875f4ecb8042c162bd25f6516e1b2ac22e0286611ca527f056cd62420b7bbc6",
+  "en": "No idea. I just hope they're all right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd631d0",
+  "sha256": "9d7a0fea9f9b26f8811cd813d59e5124fd1c5858d9af18030f16843e64c0c09d",
+  "en": "Why'd a little kiss shock them so much, anyway?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63360",
+  "sha256": "afc3eaaad1c52f9f0ec6ce7a4781a02695b653b87878b386c0f5daf9f2c47a23",
+  "en": "It sounded like their men and women fight each other…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63490",
+  "sha256": "55d1eaff40379fbe6b3e484cc2281b9582b53cf8dc6735c26caaf4df771c283b",
+  "en": "Don't tell me they're a whole race of bickering married couples?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd635d0",
+  "sha256": "4f50e8a72c5b52358e2721b3510cbe32bdf09c20f5885b43a8bb56e47f5bae40",
+  "en": "Yeah, right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63670",
+  "sha256": "88f35efb316d6d5cd805f38fc134ded1a6f5a65d903696e5c6ecf2d16596916b",
+  "en": "Wait a minute… Anna, have you seen any female giants since we came aboard?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63850",
+  "sha256": "f5ba12513a1137c9e078b74f8217e0f7de93fea83fd8006930a18ca24f0300c9",
+  "en": "Now that you mention it, not one…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63940",
+  "sha256": "862edfbef38931bdd569622ae90323623d99cb8c57305b4604040431613639e5",
+  "en": "So… the men and women of their race live apart?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63a80",
+  "sha256": "9de39d9c77166f1d2da3f42ffc6f8a7c9928f11dc3d2b3205d0ca680410efac4",
+  "en": "Whatever their story is, we've gotta save those two.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63c50",
+  "sha256": "5a0a1a0d7e0cd7e807f7b69bb540f9e3022959dc33a7c02618def5a64518372c",
+  "en": "We know where the shuttle and the VT-1 are. If we can get back there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63e60",
+  "sha256": "40e40b72f855200234af66fc30233be2210195478c1a37845b96ac41de850072",
+  "en": "But how? Look at all those guards…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd63fc0",
+  "sha256": "87574adb4f933bd023e9d476d5fd854a5fd0e2da6170f4ce24c376a3bb0cbf8b",
+  "en": "We don't even have a weapon to drive the giants off with.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64160",
+  "sha256": "21a3ff6e52341c325481c83aa5bcf7c03ad2575a0e3d840d93cd63c449286837",
+  "en": "Oh, that reminds me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd641f0",
+  "sha256": "45f94926677903c0fb2bb25ea38bf94fc19ba28321e93f28d2703c8b61cc885f",
+  "en": "I wouldn't exactly call it a weapon, but there's this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64350",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd643a0",
+  "sha256": "98386e34dca093b8857a89b253e8e1c51dcd467a89a00eb023a0d0d0a947e11a",
+  "en": "Coordinates for Boddole's main fleet calculated.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd644a0",
+  "sha256": "1a61a31c6a6575bd02a8751953ee68901ea7e80cefd2b472a741a90e4baf6cbd",
+  "en": "Good. Stand by for a long-range fold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd645d0",
+  "sha256": "f083c3bcca7ef798f7060386dd59d632d3321a23e602b0c30e890038c7306c69",
+  "en": "Britai, we've detected a group of hostile fighting machines approaching. They appear to belong to the Miclones.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64890",
+  "sha256": "2357d90920c856a076b56d110895560999982dc008d26176521ef9f88728e397",
+  "en": "So the Miclones have come to retrieve the specimens…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64a20",
+  "sha256": "d721e0e06935766d990b3c297256a85648f4aab11f31b49526aeb9a63557e477",
+  "en": "No matter. We have enough specimens. Intercept them. Finish them before we fold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64c90",
+  "sha256": "001be7cb6ea210f2128a60037fd54b7fa43d0b5d68bc4520ea5126a9124ad0a0",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64d00",
+  "sha256": "923262ee422d11260f9ec739fdd64dddcd2df0c2d6b91587d4975baca6a6225c",
+  "en": "Zentradi Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64d90",
+  "sha256": "23b26bd7620b4ece9839e0e61b2cf6a44765639ccc92f38f932353b3f6732afc",
+  "en": "Minmay Doll",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64e00",
+  "sha256": "f98847c5cec404a509292f50e5c2a0b060620c644c8dd2d097f13b01450e55c0",
+  "en": "Britai 7018",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64e90",
+  "sha256": "f986fb3e22f6b5c1f2ca348caaf5d56012341217e4258737f6a93fa4a0e0dee4",
+  "en": "Minmay",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64ee0",
+  "sha256": "099b23545f0dbf406240250acab16bf63d09ac6bf38ffaf7a60c3c39241e4b4c",
+  "en": "Kaifun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64f30",
+  "sha256": "aee77ca391e0360e1923a98e34cdeebf5256e850640491d7212b60cc7d08dbdd",
+  "en": "Exsedol 4970",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd64fd0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd65000",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd65030",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd65050",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1dd65080",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

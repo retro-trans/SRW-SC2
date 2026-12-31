@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:11e578a0",
+  "sha256": "068c1e2031b13b09973581737c3ed1d86c91a45e367225db978235c13826e928",
+  "en": "We've traced the jamming bursts to a small island in our waters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e57aa0",
+  "sha256": "814e534e35f5eb18da2760b351d0f2778ace856c5cb30e40c5ca8c1ed5b68536",
+  "en": "Dannar Base team, find the source on the island and shut it down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e57cb0",
+  "sha256": "53a223244b99b73d55d8f9a9a9965982e7ab997cb16cb069bce4703b52f7211a",
+  "en": "Right, we're on it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e57d30",
+  "sha256": "4a82f23746ac15f034a0cd05c731e0c05b8e7c6f644a280a0acae8982e488507",
+  "en": "The jamming's left us with only a partial picture of the battle at sea.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e57fe0",
+  "sha256": "96dad30ffc0745ff2dd31866a8611cc6add7906e9fdd40c213c97b719de88ebc",
+  "en": "So far, Orb hasn't targeted A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e581e0",
+  "sha256": "bb2e3cff71bc6d9a352ce3042b0c1cf52cb8ce647ad2e4af68dbf2b1fb35c228",
+  "en": "We need to keep casualties to a minimum on all three sides, including ours.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e583b0",
+  "sha256": "da32e57f58bac841735d149b2232317bce355a1c36fc9019556ef6e3b1ba8b4e",
+  "en": "That's a tall order…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e584a0",
+  "sha256": "375d03fdde3365e4e39e4a77ff7cd885bbaeee2a5b9b1c4f3f1b2ed9f4d87341",
+  "en": "Do everything you can, all the same. Understood?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e58600",
+  "sha256": "0b3c5a2ffc93f6ea4a0954a321fd2a1c171d30bac3b05fdabac1e4555ba9af13",
+  "en": "Sorry I'm late!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e586e0",
+  "sha256": "8aeb9ccc022669f734c933ce090cb979420c63b05e509390afcf485ed6ca4284",
+  "en": "Lieutenant Tachibana! You're still…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e587f0",
+  "sha256": "4af02d9e30dab5d03109f13f89d4cd90dac0426819ad099dcbc840f709a3b867",
+  "en": "I'm fine! The medics and Dr. Aoi both cleared me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e58990",
+  "sha256": "89ab26d592884b5c3e47b1a8b445b204556a8c9f046eba510509683e2246446e",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e589e0",
+  "sha256": "4f04d86f31463c873f4fa3cb32a51e0ce7f83a771f9eed48d90f5cf1a9764442",
+  "en": "Let him go, Lieutenant Leanica. Keiji says he wants to fly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e58be0",
+  "sha256": "27c0dfdd5a89ef172d0e6c351886391503cb4836741a732f99417e56ba1e4d69",
+  "en": "Besides, we'll be fighting over open water. We need every flier we've got.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e58de0",
+  "sha256": "7993f2cb4e7494325c59d223d359bd89fe31ca79fb1868b2301607b78c1857c0",
+  "en": "We're counting on you, Keiji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e58ea0",
+  "sha256": "0dabb95d51928219ac5925ad6ec1c6a551213446ecfb11a228ce6bccde3c6a93",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e58f60",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e58fd0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e59000",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e59060",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e590a0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11e590d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "03:034124b0",
+  "sha256": "f0825fe5c6a8da05c3aacdcf4e313690858f236786da0705ef2f76e5a268644d",
+  "en": "We don't know if the civilians have evacuated yet! Avoid fighting in the city! Understood?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03412740",
+  "sha256": "9cab1db5880f2e20e0af4f97a57a08d2e7d13a90c5f0a6c6b047f0a6f79467d0",
+  "en": "Can't you hear me?! Stay out of combat in the city! Lead the enemy to the foot of the mountains!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03412a00",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

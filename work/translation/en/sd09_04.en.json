@@ -1,0 +1,345 @@
+[
+ {
+  "id": "03:0e5063e0",
+  "sha256": "88120bfd8cad7daa3bec87fea0538c68c437bafd87751c40ff39fbd4e954ff26",
+  "en": "All right, boys! Ready to go?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506500",
+  "sha256": "629361aefecef602777ecc0964040f328cce4af9d36030e3dad73c28512885e2",
+  "en": "Yes, sir. It's finally time…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5065d0",
+  "sha256": "3560f1c61a57e317459d77d1ce9a259e18cd2d646009331223f87edcd9eb173e",
+  "en": "Okay, let's give 'em hell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5066c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506710",
+  "sha256": "1b1eb01ad31f3513d32db902b419388bc48f895b78b637e450bce0507af2c66d",
+  "en": "Huh? Something wrong, Hikaru?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506800",
+  "sha256": "d6e446c7cf16b7655a3ac136ae3e3eadd20dd6d2e49a64be4f3fef9f185cbbb0",
+  "en": "No, it's nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5068c0",
+  "sha256": "d099305e21dda041c04cda1b114385ce463daaa19f0cb5ed87c97a0784c3d2a5",
+  "en": "Once enemies, now allies… Fate's played a strange trick on us both.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506ab0",
+  "sha256": "17ae513c35173cef4490cd9aa8f56644a19434f1376814378cfc1ea4f9eefbd2",
+  "en": "The past doesn't matter. What matters is what we do now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506c20",
+  "sha256": "042805637f3d457265cfd8e2023b01db351915db6ca3abb4c36e1fec6cb4902c",
+  "en": "No argument there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506c90",
+  "sha256": "721828d65b4368cd1191061559dbc12f2510b4874b1ea70be15e51c701e2191e",
+  "en": "You know the drill, Mari?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506d40",
+  "sha256": "9a07924118a1c70afe5a533836ec371af506664eb22bf7a024f56cde1fa24be7",
+  "en": "Don't worry! I won't do anything to get in Mister's way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e506f10",
+  "sha256": "9b75cc00a7b3d419de1635e6ca03d5b7529059804015e22abb2ab88ae5818e82",
+  "en": "Ha ha! You be careful, too, Akira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507020",
+  "sha256": "15d5cca63463f8f9d1682cf323413d90c677ae43ae999d30ab0d43b3a46f3ea1",
+  "en": "All weapons checked! Let's go, Koji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507160",
+  "sha256": "5f3a1a3e780022b9afe785d5f75e21ba6628b1c1ea96c6e453e4ab2836a4badd",
+  "en": "All riiiiight!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5071f0",
+  "sha256": "390f4e58fc143e4775f166deea951b2501425a40bc40e40df4b706791df55008",
+  "en": "Two heat sources approaching from above!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5072b0",
+  "sha256": "eecab78e277ccb7431e50aea80e26d42018f87905ff577327ac201d2a1ef04fa",
+  "en": "Huh? From above?! Missiles?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5073c0",
+  "sha256": "aa538aee410d1f0971a4481845539de41a5466b22496669ca09e380277029560",
+  "en": "Leave them to me! Koji, transfer fire control!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507520",
+  "sha256": "35ff49a900c8d8cbc02db1a31b91f01c217df49680475753885e5752ffddf77b",
+  "en": "Wait, Shizuru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507590",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5075c0",
+  "sha256": "90c49c6a215f35cd6c1b755fbc2cd55f323878ddf51c1a67c49709d4186ab0b9",
+  "en": "Could it be…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507620",
+  "sha256": "6fe58fd7af585596611266152d8ff4edb8afb244bf5fd5ef103fd78e5b86e597",
+  "en": "That's right… Those are our reinforcements!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507750",
+  "sha256": "775628e57ba1cb1ba7d1416181d12597a17656019a1833601849e64cd79d713d",
+  "en": "Reentry capsules!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507810",
+  "sha256": "c6aaa80b24dc81f9bcb6921085a2ec6a73e78dbd2920de6d22062dd2dd0dad12",
+  "en": "Hey, long time no see! Sorry to keep you waiting!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5079c0",
+  "sha256": "727a3058032dea4df55ffacdbd04ddf76c3f28b6be3f578e473a7e890b8d09c9",
+  "en": "No one was waiting for you. You came of your own accord.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507b50",
+  "sha256": "1f18bcdb49c65debe06d4c318882399462ec8022390b521e8b965d430eb200dc",
+  "en": "Same old Wufei.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507c30",
+  "sha256": "2a82b06cf875825025025aca878a6ba88aef609c7ebfcdb8d5179bf876550538",
+  "en": "Looks like we made it in time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507d40",
+  "sha256": "5d84e4263ce80a9263cdfc3b5802e1da39c49175d2752d031d673488241826c7",
+  "en": "Glad you could join us. Welcome.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507e20",
+  "sha256": "52436bff03aba8af10dfaaa2047eee6713e570c76ba1a15a2b2cca20ea55033c",
+  "en": "G-Gundams?! Who the hell are these guys?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e507f50",
+  "sha256": "5d5b5d33d053a59739987978b5725f72545886396c375e2524e8a17d1975147d",
+  "en": "Wh-Who are they…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508010",
+  "sha256": "4834a419d1485ba555cdfdb47e4685e0fabb1a0ba7a748a18de60242a9ceb683",
+  "en": "More firepower. Work them into those tactics you're so proud of. Assume they're on par with me and Nataku.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508250",
+  "sha256": "e0b67b6e94e31d275019a3ecf3386cce3eb7166ea9537e316b32f47d34ccbf4b",
+  "en": "You heard him, Lieutenant. No need to worry about them. Ask Gold for their data.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5084e0",
+  "sha256": "fb7e7177a327ae0eacf2e2087efdae0ff5fd3e09e391a360a97740248d22a00a",
+  "en": "Y-Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508540",
+  "sha256": "d2f9dcf4c557a43ce96aa83b7a1b7268d2cfc27024da060a335bb98f36bf69ea",
+  "en": "Now this is gonna be one hell of a fight!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508660",
+  "sha256": "c6f413c437de0882b0bc42d4f3c4edee86c26f3e84b774377f2cd84e4178e4c8",
+  "en": "I hate to push you so hard again… I'm counting on you, Sandrock!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508870",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5088d0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508920",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508950",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508970",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5089b0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e5089e0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508a00",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508a30",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508a70",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508aa0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508ad0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508b40",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508b80",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e508bc0",
+  "sha256": "884a1dab20d155eaddb025392cbadc3e5c8d3330f6489e637ae99dbbd7bba5ea",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ }
+]

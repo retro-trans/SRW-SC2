@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:140996a0",
+  "sha256": "4df744d70793028511343b7a900c37972ec64fd6bfba4726a130ab1811f78cf8",
+  "en": "Hey! Masato! I said wait up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:140997d0",
+  "sha256": "484551280822864f383b4d3de1d78dd142e7ac6ea0c89b10d8d641d041e4a4ac",
+  "en": "Please, Shinobu! Don't try to stop me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:140998d0",
+  "sha256": "4008709893f0317aa0f82397d5f3dc32ccd410617ad24185aea8d33a49ff0605",
+  "en": "Heh! Who said anything about stopping you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:140999d0",
+  "sha256": "2dd0756bbc12c0b265707c1a720e2c8ca773ad8d4a38c345e20358836ebf9e6a",
+  "en": "Shinobu…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14099a10",
+  "sha256": "bf69e2f825873075b194e5e9bbb8f8ce4167306433ab5f4641884325530ee5e1",
+  "en": "The Cyber Beast Force is in this together. I'll just have to accept that my luck ran out the day I teamed up with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14099c10",
+  "sha256": "1546e507cc2e6e9ffe83c91f7cad45effc7a334d6e671c4439d07c208ef40692",
+  "en": "Besides, how are you gonna get to Japan in the Land Liger alone? If you had Shinobu's Eagle Fighter, maybe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14099f30",
+  "sha256": "fdd38a3f611ec233d4758c57a8d61099115bec57475a9f17f15259e8fff22081",
+  "en": "Ryo! Sara!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14099fc0",
+  "sha256": "a43bd1d9939fca168974b6cf412a9e8ee4d8ad7a60a70de9b836665e9c410b59",
+  "en": "No time for tears! To hell with the Super Robot Act! Pull yourself together, Masato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1409a280",
+  "sha256": "da1ed2124f5f34dfb58d702e04f20a2246ad5f631da7180fcf05db2fcfd9b74e",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1409a2f0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1409a310",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1409a340",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1409a360",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

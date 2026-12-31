@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:075fa530",
+  "sha256": "fd3e7a2d7c4548a54b06fc45ad9da67682dd609e6f177fa9fe28089eee36c63c",
+  "en": "Is it… over?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fa5c0",
+  "sha256": "e399f550742e1f6379cace4f5aa88e1ccf585cfb65d5414cb04869d028b975b7",
+  "en": "No… Not yet!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fa650",
+  "sha256": "5b35bfe1606512a74158c271af176c116285b1d7636b53da418047304c0baf71",
+  "en": "A steel giant with the power of a god becomes a true champion of justice when it gains a human soul…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fa840",
+  "sha256": "922cd1ef62b5914c866a73235095db0a2627ffbb8ff8fd3166ac99c1a77b9731",
+  "en": "That was my guiding principle when I first proposed using giant robots against the Mimetic Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075faa80",
+  "sha256": "cff4ac83fa5ec93d53cf95d8e424c32dfca846d16eaa39b13f56070e69817275",
+  "en": "Godlike power united with a human soul! That's the source of Dannar's strength, and the strength of every super robot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fad20",
+  "sha256": "45a6d62c982e267fd05c9abb957c95f8c826a6c00e2272d86f8dcf29fc25f3c3",
+  "en": "Show us that power now, Goh! Anna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fae70",
+  "sha256": "b12fc3caf4971c9db8b723e21b2fc2f2f1086328eb6d0327b5b2a3eadc5f34f1",
+  "en": "Yes! We will!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075faf10",
+  "sha256": "2dbd7c4abb50d5ade0120a0f2f186f85500efc019275817c59e902ed8519645f",
+  "en": "All right, Anna! Let's combine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075faff0",
+  "sha256": "eed5be114c4a8eca71aeb26c13282488155c84c5e8401d61511ef497c766b66f",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fb070",
+  "sha256": "f190065f3cc245ccf167c0eb4f5af7effd4f1c3b546aaf2bb74a56bb4a4e2401",
+  "en": "This is it! Let's go, Goh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fb1a0",
+  "sha256": "37a3a29e5054d59a5b19c767a10526769d90b408654585809685cbbd6b753c16",
+  "en": "Raaaaagh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fb250",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fb280",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:075fb2b0",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ }
+]

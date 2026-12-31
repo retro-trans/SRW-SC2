@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:00a36890",
+  "sha256": "f9924335f5ccf41100d16295a234d79eb7f93e5e0c34e162d7c17a0ffa41ee06",
+  "en": "All Mechanical Beasts are clear of the transport! Flight path secure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a36a60",
+  "sha256": "4baa6b09d9df0b7b61a7f035f82111dc7b4eb415f8c88bb676c933b31567c2be",
+  "en": "You heard her, Koji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a36ae0",
+  "sha256": "1ce6c824aeed610671dd60fe4ce5203917456ff9d7fe0a130980447260370235",
+  "en": "All right! I've been waiting for this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a36bc0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a36c30",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a36c50",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

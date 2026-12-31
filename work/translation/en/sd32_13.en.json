@@ -1,0 +1,387 @@
+[
+ {
+  "id": "03:207437a0",
+  "sha256": "c91d3b1f3b783e7a4e7c4104df0845f5fe1b896ca0afb399bbc48dff6b93bc7e",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20743810",
+  "sha256": "62fefe4868f45ee95c94b2e8943c352c2e63612e259e018c6abefa5c14c2e1f5",
+  "en": "No way… Aya…to?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20743890",
+  "sha256": "28fcd7c17d26ff402afc67364b060714f045868cc26c3ae6b30055e2b0e579ad",
+  "en": "Are you sure you don't want to go, Quon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20743990",
+  "sha256": "80b06848a6ce172a9b6786355969a264cce417f731689aac6ebb0e0e070dcc09",
+  "en": "It's all right. My path and Ollin's will cross again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20743af0",
+  "sha256": "67f2579f033d54ccfc193263fb0d0b427a08a7b9776c6c78b704690c2e75b7d1",
+  "en": "Of course… That's right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20743bc0",
+  "sha256": "d8721be4f39bc9946e160e333321493a019b749a35d306a6d42799385c8c8a04",
+  "en": "If only… If only I'd been chosen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20743d00",
+  "sha256": "8c0339c1a202ad050d5372d2094e892fcd8b73d0bf70a409b3bea795a05e4b7e",
+  "en": "Ra-ra?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20743d50",
+  "sha256": "f92cd3fe9d5eaa15830de8eb6b3c4f4fafddc4284ed862e2e000695c2895179f",
+  "en": "If they'd chosen me, I could have spared him all this pain. Her too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744020",
+  "sha256": "70a33ba1c0e6db1402dbe18ecba7be6cae3cc943dba57fb715df51fc4ddab378",
+  "en": "But that's his path… The path Ollin walks…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744140",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744190",
+  "sha256": "c92f9a735115102566164aa0cf0f52382d41e6f6dc675be12e30a1353cc98b77",
+  "en": "(We're alike… Of course we are.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207442d0",
+  "sha256": "702b6c19a490a5633d54b43310c5e5df0090dff43a4403dfaf5e28bcfe863fb4",
+  "en": "(It's a tragedy, isn't it? We both bear the same mark of Xephon, and yet…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744490",
+  "sha256": "64649535ea59b951930537a0a210609b7f37573a8d46e880d3c7ff7a1a11277d",
+  "en": "(Go on, then. See for yourself where your path leads… big brother.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744630",
+  "sha256": "fc9d73dc0225117c80af845df6ec98f45e90571573a8fb425cdc65d00719c83c",
+  "en": "What am I doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207446d0",
+  "sha256": "62505c471dab5373310edb8d3902cd6169daa5c3768f7d7de2e149857a0e4a32",
+  "en": "Something I can never take back. I know that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744860",
+  "sha256": "c9617a08ca575df9f8d8f3e6e9e22ffc413a305d34518b87a5f4414d41b94d4b",
+  "en": "But if I'm not human…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744980",
+  "sha256": "98dce4226e1c039eff6ae8412f88b89fa431d494132008fe0fc29af32077c566",
+  "en": "Wh-What are you going to do, Commander?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744aa0",
+  "sha256": "c3544a5ecba9c7365533a3ffd3d3285020d17885b2b09ecc3eacb2fdca2f771c",
+  "en": "What would you do, Soichi?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744b70",
+  "sha256": "4ccea6f3ebf9b15dc4711bcd0d872db144eeefbd80b82175b8b666f740728235",
+  "en": "I'd follow emergency procedure B3…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744d10",
+  "sha256": "90e751ee6607024c20c24cb32cbab34c292f333da4f6372555352abc69ce7c3f",
+  "en": "Sound judgment.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744da0",
+  "sha256": "07e4a899ffa32e699f86c25076d0eaeaa9e8757890366bae6848057196451331",
+  "en": "I'm asking YOU!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20744ea0",
+  "sha256": "55f57054b340ef72c621b8aef6be72b0751a730cda3501f9a02254583af50247",
+  "en": "Enough! As inspector for the Foundation, I demand immediate action!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745080",
+  "sha256": "3a7ae01ed2311e4565cdd44517e37b5c0be5eac1df4bb6aea0bad63ea2457495",
+  "en": "Send the Vermillion after him at once!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207451a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207451f0",
+  "sha256": "17039c445a4a50e7aaf3d012379c3d0bda6d6a0d73c727bd93694502d2d178a5",
+  "en": "Commander…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745240",
+  "sha256": "549501f0466ad4a490b818b8a366b30f0c4d80684d5a88335e4440bdb3448690",
+  "en": "Why hesitate? Launch the Vermillion!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207453a0",
+  "sha256": "63e3fd7868af8b41e167d037a1ab49ef95c34118256f43b74058a919e1c951f9",
+  "en": "The Vermillion wasn't built to shoot down one of our own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207454f0",
+  "sha256": "3600181cf52a098cd79dd40555f5015dbd6409bb78a1162db8dc2c18575bb7ae",
+  "en": "One of our own? I see you've lost the ability to assess the situation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207456b0",
+  "sha256": "4212c2c8e8e42f9cb42e6ae88ac37c28e9321fba47cba5211e8db686c533eb96",
+  "en": "The Mulian Ayato Kamina will be tried for high treason!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745820",
+  "sha256": "e470bd6877c927a5458067a117decb9c287ccb7dad7cd802418f5f53e0aa297c",
+  "en": "No… Ayato?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207458a0",
+  "sha256": "69e97f13c6256e2396917c65d01981806b6b07f439efd4994fbbcadc6a9f1653",
+  "en": "Lt. Hadhiyat! Launch immediately in the Vermillion! Recover the RahXephon at all costs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745b10",
+  "sha256": "8ce898d055e065ba903d14fb556575e7bfea1deac0a32a60d45ac1247039aa4f",
+  "en": "Why are you giving the orders?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745be0",
+  "sha256": "c0a892e0e2873d4377986538e2f59aed0b6114a27d8f7faf49707827a57bef17",
+  "en": "Didn't you hear me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745c90",
+  "sha256": "22d3d97d984ea6b6adf4b28a4aef91ccc7853442fa322a05e443e1a321329c48",
+  "en": "Understood. Preparing to launch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745d80",
+  "sha256": "6f7a060d0b2d34dea8f534b98a00770f65ffc1091c3e98e6a3274fcb5d5b444e",
+  "en": "If the target resists, the pilot may be taken dead or alive. That is all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20745f70",
+  "sha256": "6463fafc408c0fadcd6bbb55da21be71e832bb6759e31f7aef74b2de1151c492",
+  "en": "Inspector! What do you think you're doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746050",
+  "sha256": "4eaf390e774e2ada1555b2fe5eb42ed1a3b25fed25987dae3bb7db9591fd3c6c",
+  "en": "I'm afraid I have special privileges under circumstances like these.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746260",
+  "sha256": "2b78ba14371c4b7da30e103fdbe1e06665d22d0022f98aa1136a8b7596ca9633",
+  "en": "Oh, yes… How careless of me. I misspoke just now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746430",
+  "sha256": "8d2d1540aaac616dbdc689fabb0c15cb391339c536c06e99012ba42c83854e7b",
+  "en": "Ayato Kamina…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746490",
+  "sha256": "56c13cf7d397c0d46fa21df3437e7299719761092bf09566e971366535fc4022",
+  "en": "Even if he surrenders peacefully, we needn't treat him as a soldier or give him a civilian trial.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207467c0",
+  "sha256": "38f416eef401ec2bd6da08472ed8f9511c1554a12870910114a1ed9aa05b7ed0",
+  "en": "He isn't human, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746890",
+  "sha256": "bc8b7e861aaafea67cbc14a2703a18755b740f59bfb37458cbc074d23e19f0df",
+  "en": "How could you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207468f0",
+  "sha256": "47a25c858f165fd487d3516686959dd4b5608771252bb1672e2f8244d90b1f24",
+  "en": "You, on the other hand, Commander, are a fine military man.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746a80",
+  "sha256": "c727f0fb8b3a852ce1ca07b5fcda5ae47bc46c890ec1760c60f4416638991581",
+  "en": "I'll be sure the board of inquiry holds you fully accountable.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746c50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746ca0",
+  "sha256": "58dd54bfb23bd290059d8c91e05850766a949545c67b904e0f0df821b7c05224",
+  "en": "Come to think of it, we ought to call in the experts on hunting monsters…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20746ea0",
+  "sha256": "e0a168b08ef84c002dfb0896d4fb046821e8355ba69f711f0893c1cda8050178",
+  "en": "Ask them to capture the traitor Ayato Kamina, enemy of humanity… Heh heh heh.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20747090",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207470c0",
+  "sha256": "da1fc279b5e2a811b81cecf9df0d572f16afbfe56e48ff7b6e3e7f6ce07313f0",
+  "en": "Megumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207470e0",
+  "sha256": "89f48ce511ecb4c55f412caf3900a894472eea52cdf60b9ae3ff8c45fd752aba",
+  "en": "Itsuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20747100",
+  "sha256": "3cf1714e5c8190f08b05e5a2adc38f6297130cc8137699c62e13e83add65b4a3",
+  "en": "Quon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20747130",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20747160",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20747190",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:207471c0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ }
+]

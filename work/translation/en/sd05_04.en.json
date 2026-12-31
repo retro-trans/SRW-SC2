@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:0b000d70",
+  "sha256": "c294f58778c191190f133d129884e49764cd51702bf237ead951263a1ba5b64d",
+  "en": "Looking at it up close like this… It's huge.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b000e90",
+  "sha256": "0a28e3c0739d7147263fc1144fbba96f81bc8b5bfcb7e28163fb1b4a50148688",
+  "en": "Of course it is! We live in a place just like it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b001050",
+  "sha256": "918e36436d018353aa7d959938444d69985a94378b679421d583262c100571cc",
+  "en": "I'm saying it really brings home how much is riding on us breaking it up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b001280",
+  "sha256": "953d6ffd1efb15637004635fe0b181ec47becdb1660eeede993a8e3c23a28d5d",
+  "en": "Can we really break up something this big all by ourselves?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b0013f0",
+  "sha256": "25ee1347d76aaee054562c4f4bebc8c9218f48d11b965ef7f52801dfc6114713",
+  "en": "We have to! The Minerva will be here soon. Get moving!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b001640",
+  "sha256": "8b8420f66c632fe25b4965bb9e0daa52f4c3174c5ba4d15c6c3052ada5d612dd",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b0016b0",
+  "sha256": "fe1a87808fbe1f0023e47dd77351aba939ae3155eeac24762d8f67ee94d09183",
+  "en": "Hm…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b0016f0",
+  "sha256": "7d93864b86a49f70f30c3cd7c82953b84e17b004adf7f411b997c1eb330a54c6",
+  "en": "What's up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b001750",
+  "sha256": "31362db9b078ab73df8278f6ac927a4110557b25f416ca6be29a134feefcc512",
+  "en": "Looks like the Council finally got off its rear. Help's on the way! From down below… from Earth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b001980",
+  "sha256": "0c68657e5ccd1a660463122d445d452d05d2fccabf61d4fa24f411048a86aff3",
+  "en": "Dearka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b0019e0",
+  "sha256": "beaaf8b336b6c77572de82c922e516a7a05be804237bc2075bab6dffc857c365",
+  "en": "Yzak",
+  "name": true,
+  "status": "reviewed"
+ }
+]

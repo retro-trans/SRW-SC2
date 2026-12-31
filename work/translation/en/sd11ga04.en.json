@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:02228ad0",
+  "sha256": "47dcce3f683614d1e7be006a5eb417f7c3909fa834597f75997fcb86e9a33b67",
+  "en": "What the hell is this pathetic display?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02228bb0",
+  "sha256": "143b063d2ad924ce326402f40c35f027af86517d5b7235af2fcd5afc33cec580",
+  "en": "You lose your nerve out here, you die. Remember that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02228d20",
+  "sha256": "9fbdd90e5731a666fc7c725766a98399c7f5b5ee0661d28243ad4207f93efd26",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02228d70",
+  "sha256": "7ac95d85d5038a83e6ba109ac3cdd845057b4206f8ed43f2bf3b4e0c0ea1a344",
+  "en": "Hizack team, stay on course for Cosmo Base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02228ee0",
+  "sha256": "b82f0b186ce5d74a162fcf1c41abb12bac42abcbbe6e9170e233a49bb0da4945",
+  "en": "How about we stir things up a little?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229070",
+  "sha256": "45c793e3831138903da00c8fa4947f2ec6184afcd9aa133d216c2c39ec6e6e9f",
+  "en": "Looks like the Hambrabi's faster!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022291c0",
+  "sha256": "527982bd2551b5ac909764e929f3eae77bc84af2529cb1c68e85837c5965027c",
+  "en": "Ghh! I can still fight, Captain Yazan!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229310",
+  "sha256": "033415dee2fde3f6fb80ae02d44f760c71ccac7be4f09d32209fa0ff08cc9a8f",
+  "en": "Nah, forget it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022293a0",
+  "sha256": "8f77319edefb02c90dbfdf17b0e5dea6b2e668213c707a48ce8d1a09db133f1d",
+  "en": "We've done what Scirocco asked. No sense dying out here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022295c0",
+  "sha256": "21d3d78bc34a3ff64539d7ad66d6698109e41a16482e161c9ba64644d57ac473",
+  "en": "This isn't the main event anyway… I can just picture the looks on those A3 bastards' faces!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229800",
+  "sha256": "49d8019ea11e28fb8097458acdd97d1cdf2727a58a68c16f9957ac88fdab677d",
+  "en": "Back to base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229880",
+  "sha256": "138d0339480e8993eae734416844d44310e7d08c22da4c228161af8d3dbbda68",
+  "en": "Tch…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022298d0",
+  "sha256": "8f77319edefb02c90dbfdf17b0e5dea6b2e668213c707a48ce8d1a09db133f1d",
+  "en": "We've done what Scirocco asked. No sense dying out here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229af0",
+  "sha256": "21d3d78bc34a3ff64539d7ad66d6698109e41a16482e161c9ba64644d57ac473",
+  "en": "This isn't the main event anyway… I can just picture the looks on those A3 bastards' faces!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229d30",
+  "sha256": "49d8019ea11e28fb8097458acdd97d1cdf2727a58a68c16f9957ac88fdab677d",
+  "en": "Back to base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229dc0",
+  "sha256": "e6b561a7892dfb3d534197d74d058f8e5f8b9894422f6349b52cea8a72c5aaa1",
+  "en": "Yazan",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02229e00",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

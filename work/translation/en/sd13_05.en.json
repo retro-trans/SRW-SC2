@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:118a9790",
+  "sha256": "d3223c764b167a8d18820fba5f799d7d8903a769d593e6c1592f7e57c7cae3d7",
+  "en": "A jamming burst from our own waters? At a time like this?! Which unit is responsible?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118a99b0",
+  "sha256": "b443e3d04cec05f4c897dd5a861c667d75dc292ef7d72f1554045e16a6f5c9dc",
+  "en": "That's just it. We have no units in that sector. And I can't see how this could be a natural phenomenon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118a9cb0",
+  "sha256": "29b3c16dc1ac9ebf033ea860c5ebe9f54e3824e645857c32ab3a831db890eefc",
+  "en": "Have it investigated at once! Losing comms now could be fatal! We need to get back in touch with the Archangel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118a9f80",
+  "sha256": "84316aee670ce53b6d6c7b19f2f4672463ab89a80053a5c53af5ced2af0aa363",
+  "en": "Check the Federation's strength again! All units, prepare to launch! Support the Archangel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aa1d0",
+  "sha256": "6b02fdb6e6b53d226f9538e68f253622421dd7a9c4bf3ed043ccd14fc3aeb454",
+  "en": "…Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aa240",
+  "sha256": "881feaae8bdd8051355c28c5abe96e37c4df78cd786b7b2a1bb484df8430e008",
+  "en": "Our one stroke of luck was that those kids thought of a way to reach the Archangel…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aa460",
+  "sha256": "c357c8eb3191cf1760adf2932884b602ef4b84795bb2714ef33ed457dfc1d34b",
+  "en": "But what on earth are the PLANTs thinking?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aa5e0",
+  "sha256": "90396e5b03a7f952b7217d2e009af96e20ec496c68acaad3a8cd04a112b82b52",
+  "en": "I suppose they could have missed the Federation closing in. But Chairman Durandal, of all people…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aa8b0",
+  "sha256": "44d736d744174cdb17ffb3fbae0610a24202b493f66432e033392b3bcb016757",
+  "en": "The PLANTs are acting strangely, but it's this blackout that worries me. I hope it doesn't cost us dearly…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aab00",
+  "sha256": "a9fec9331559ba0c06315b2431c95d0ff0e3ce37d56bd355bcdd21d312025a62",
+  "en": "Do any of you have an idea what could be causing the interference, Doctors?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aac60",
+  "sha256": "cec7960c49c19807f651e77973e7bcba743ba1ddbdfb07c5ceffe8c47b56fb82",
+  "en": "Hmm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aacb0",
+  "sha256": "11ced5ccd43f4d9c8534dd0ef209c0e395d43e400b711e387cfcb7049276b449",
+  "en": "Sorry, no. But I've got a bad feeling about this. I hope I'm wrong.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aaf40",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118aafb0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118ab020",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118ab070",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

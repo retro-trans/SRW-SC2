@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:12644160",
+  "sha256": "9c38b1b973ed6fe1bba5a6b589c779e10ead28f475ac320734d067e486436566",
+  "en": "Well, well… Never thought I'd feel relieved to hear an Alien Code.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12644340",
+  "sha256": "50718b512a336b68b651d519deecf7926097aa7fac2dca2a68580be19d749797",
+  "en": "I know what you mean. I've had enough of fighting other humans.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12644500",
+  "sha256": "e80965d139119a9a54ba81961ca94373f621184caf906bd6cf251131dc20d6ad",
+  "en": "Please, both of you. Don't say things like that, even in jest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126446b0",
+  "sha256": "ed00633466e3d47a59335c08821dbf3d7ac55684176917736dc31bdf38ff08b8",
+  "en": "We're well away from any cities this time, but I doubt you'd be saying that if there'd been casualties.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126449d0",
+  "sha256": "e0b3e39633b68246eea8fde4855229d4f2fe9876f282289cb5e993c14545848d",
+  "en": "Sorry. That was out of line.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12644ad0",
+  "sha256": "1e8409354a604d74b048e576bb85b0f4adb97bc362a69eb6c350569613247213",
+  "en": "Besides, the Demon Empire isn't our only enemy. Reports indicate another force is approaching our projected intercept zone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12644e30",
+  "sha256": "be7e0ecbcdf722d410d3ffc083874f9d786ad50bdcf909e2cfd647e5deec712b",
+  "en": "Another one? Besides the Demon Empire?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12644f20",
+  "sha256": "b8c758e93cebccebec07e624c333a1db87be9b02f95c81100015df2ea938f7aa",
+  "en": "The greatest threat humanity faces today. Code 1… a MU Dolem.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126450f0",
+  "sha256": "8832778229ba7be7084abd0c983e4dc12ff642fad0e13dd8c8a6d855afbad943",
+  "en": "The MU?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645150",
+  "sha256": "ad655efb4e29e866c4f8ac7905463b884f82b14b69e507a269ffeea5f14c0486",
+  "en": "Those Dolems again. But why…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645280",
+  "sha256": "5d183bbf84817f47d1319efc236cd55837c15982def5c8d2d91d1b1025bbc538",
+  "en": "We don't know yet…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645360",
+  "sha256": "2b0153c91380f701c879b20110637bd4b54a673ebcdaa2350353d363c261b9fc",
+  "en": "That means we'll have to work with TERRA, which has overriding authority in operations against the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645600",
+  "sha256": "85e64126b1a41fbeac190b139180797c5102290c92b39f7f7fc07f83a50c6626",
+  "en": "However, we can't trust them. They may try to intervene, but I want you all to stick to our plan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645950",
+  "sha256": "b550cf1f74f0c1a38424651e727798b2fc5932506af459df094a4eeee6c3aa69",
+  "en": "Hey, isn't this a joint operation? Aren't we supposed to work together?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645af0",
+  "sha256": "8731dddcb00784c987f44e153f2e001e8147683708bdbc60fd9e6712157c82f6",
+  "en": "I'm simply stating the facts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645bd0",
+  "sha256": "8321489a9fac05c5678cf32dd24dacccab6e8e364a7e40824bafc0b487dc3099",
+  "en": "Operation Overlord taught me firsthand that we can't rely on TERRA's chain of command.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645ef0",
+  "sha256": "63d5cff410235ac951bca457dce072167ce19b50a9f1ac7884d69552857aaf56",
+  "en": "Yeah, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645f90",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645fc0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12645ff0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12646060",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12646080",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126460b0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:126460e0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

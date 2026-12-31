@@ -1,0 +1,996 @@
+[
+ {
+  "id": "03:1757d450",
+  "sha256": "98a8bdbbdf2913173aafb0c0fcff66efcd7f3884776d534f01aeddc59caf4b9f",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757d4e0",
+  "sha256": "d09978029afd941cbca71e3f2f1ad6a392f9719e7e030124bb010d16350ceb2b",
+  "en": "A3 fell to the Federation?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757d5e0",
+  "sha256": "72d72046b8c14f6ef3c6810db3f81f7769a20a31141b131afacae18d13f75438",
+  "en": "That… That just can't be!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757d6f0",
+  "sha256": "6311f2d8256787c6a70442b5b529774022e94acd94d4151bccf3e4a06c4d2ecb",
+  "en": "Well, it happened! What do you want me to say?! Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757d820",
+  "sha256": "649f602d06b05257561154d9cd622abf0426361768c2fb6145e6fb8e9275b9bc",
+  "en": "We wish it weren't true either. But we saw it with our own eyes. There's no mistake.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757dae0",
+  "sha256": "a9e0ce983c4579cf83455eb20054e29ad48b1fbbaa23bc7c50e19addbeb8d929",
+  "en": "But those six machines were super robots, right? What about the Super Robot Act?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757dcc0",
+  "sha256": "45e70ef97444bccecdfd5cd25c7ffa3006d13f489325a10d4748965b1506ea36",
+  "en": "Maybe they're newly registered?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757dda0",
+  "sha256": "c8744a94ad1ace88089bcaf5d460e1e5ad5c47b38393684aab361b2b11507a43",
+  "en": "No, that can't be. I'd have heard if they'd announced any new units. The Federation must've built them in secret.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757e0e0",
+  "sha256": "e351aac00d37192c4d6894d59d92c62f68ca06215a35ba9e3ecb8bee32e4b25f",
+  "en": "Um… You said they might be related to Habakiri, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757e2b0",
+  "sha256": "328bd33378e53da2961ed36aa5bd2a138396fab00bacd135421702441d727f9a",
+  "en": "Yeah. They don't look anything alike, but from what we saw, the exposed reactors looked just the same.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757e630",
+  "sha256": "fa9a6b12c8a36bdeef5dba706f7ef87a5e680ddcdbc07bba511067bb29f33954",
+  "en": "Celestial Reactors… Professor Soga's Nemesis series…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757e810",
+  "sha256": "d08ded1cdd7cbd6b14dbcc023ee8aeca1044863915a01b50fc0a79a0f499bd0c",
+  "en": "So they're successors to Keiji's machine?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757e950",
+  "sha256": "e2c3309a7cdc6ff30de5c2eb5b40c277841c3529a2d0fd965bed2ed3f2985a48",
+  "en": "I'd call them the finished product. Lt. Tachibana's Habakiri is clearly a prototype. Apart from the reactor, it uses existing hardware.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757ed00",
+  "sha256": "e972768349634f11e4daad54bfadf91ca4887ae82c088f1cc32e99fb00b2b439",
+  "en": "What we saw was probably the Nemesis series as it was always meant to be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757ef00",
+  "sha256": "3c8af643792b222441070dbadb31ec2551b0a5eea1274fd42bba7359d8b2ebe6",
+  "en": "Hmph. So Habakiri was a Federation machine after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f050",
+  "sha256": "affe5e4f656152f29c51d26fd796f67c90609c48aa45da24c88bdceb8b9a9214",
+  "en": "They tied our hands with the Super Robot Act while secretly building super robots of their own…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f2d0",
+  "sha256": "6fa2643303a0798a1dc9c8af9dc4486be4ab4d70625b6e8e987489da0c2f92ed",
+  "en": "Those bastards!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f370",
+  "sha256": "706b95903bfdf6b51ab2e8d6bc941340ec80003cb8afec6f64676cc65e57c14b",
+  "en": "Hey! What are we gonna do about it?! We're not just gonna sit here, are we?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f5c0",
+  "sha256": "6486f5d6dbe3e5f9dcb8d2a80a76c31e03970fe3d56bea0167711b06edd025d8",
+  "en": "They took our island, so we go take it back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f7a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f7f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f840",
+  "sha256": "b5197143b1272dd624881c5c351546da40c2559d614c9dc488258eb2486829ab",
+  "en": "Hey! Don't tell me we're doing nothing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f960",
+  "sha256": "308ffdb8cc1dbd82d4900f6f63b02282cf9ccea3ad20ff7bc85dbe9d6118765b",
+  "en": "We can't, Shinobu…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757f9f0",
+  "sha256": "566b7ecd23fea8f302dc190ba0d41771ca0babe141908d55f73fb5b3ac8339d0",
+  "en": "I'd like to do something as much as you would. But this time, we can't.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757fbf0",
+  "sha256": "555497133d8c851968c67d634257066bc98fc8bed54b92d66762298e693f5a03",
+  "en": "According to Skull Squadron, Federation battalions have already surrounded South Ataria Island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1757fe60",
+  "sha256": "37f8782d719ad4ca841a10b557313ce309ac42d4e666f08376ee507892d38414",
+  "en": "Even without those six super robots, the troops surrounding the island are several times stronger than A3 was at its peak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17580120",
+  "sha256": "1a7bc40d31dce507f94d1d0f68871387ff17b20f5dfb96f389038d1d09978ee2",
+  "en": "And you know better than anyone how hard that island is to attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175803a0",
+  "sha256": "89f784b8dc3a62402b60b59c5d6c2bbc3e5357d4a328f33e83f8cb491f247763",
+  "en": "Y-Yeah, I know, but…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17580480",
+  "sha256": "74bdd605253c8747f07013c0b82590b10bae0a5e5fe2b155fc6ce8da1daa5d4b",
+  "en": "A3's staff, the crew of the Macross… They're all effectively hostages. We can't afford a false move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175807b0",
+  "sha256": "875204ca1ae8359683da340892cfa052ffe3f338874c1086f1f0370f4818a81b",
+  "en": "Damn it! Are we boxed in on every side?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175808d0",
+  "sha256": "c3f3e3211b8e2ff013d70aa31a44dd4c75da51edd41076d1fc95782b5e258883",
+  "en": "No time for despair. We've finished analyzing the compressed data Skull Squadron brought back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17580b30",
+  "sha256": "b57688659ad189608f349f0354c0e171c7427a8347d859bda45050992c063f60",
+  "en": "Already? That was fast, Heero.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17580c90",
+  "sha256": "e1f594f8d395c4c11bd158abfa663f5b94347dbdd27f68f120c8436d25ed6a0e",
+  "en": "Intelligence has a short shelf life. I put these guys to work too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17580df0",
+  "sha256": "0cf26a6f236448051d9ec1f8881ff81f3151201b97eb5d4575c525f032d62acd",
+  "en": "Heh, this is our specialty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17580f50",
+  "sha256": "1e8288ce24caa3724609d784452b5914051908d5c985428bdb953936c3ec69e4",
+  "en": "The first files contained footage of those super robots and records of their energy patterns.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581170",
+  "sha256": "1daa0dc5ea6cf2fa4d73f012fb19389de4ba10ac60129733b89e473ea98087c6",
+  "en": "It's raw footage. No editing. I'll put it on screen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581350",
+  "sha256": "cc0f5e97b296341ee520981dafc3cd22d46c884f8218d5426df04c928c21ba4e",
+  "en": "So that's… our enemy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175813e0",
+  "sha256": "a63ec1ef553eb227301da6451c0895a8d4621810fcab36d906389c49a129791e",
+  "en": "They sure don't look like the good guys…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581530",
+  "sha256": "686a89844880c5d0387be1187633155300a323b7a6230a621be1239e2c18f1ae",
+  "en": "There's a recording of a radio transmission too. Playing it now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581660",
+  "sha256": "6768910e6346a0d281e3da3ccd9dbf763f5c3e6fe1414fa5a114640cbb54396f",
+  "en": "People of A3, can you hear me? At this very moment, your nine-year history comes to an end…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581930",
+  "sha256": "bc1feb24ba9cdb3286fa71f3790864bf827e55fd96a5b17ebc04e4c35908d836",
+  "en": "At the hands of these six swords of Nemesis… Ascalon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581ac0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581b10",
+  "sha256": "f90bcfe4be5c999714a436f3d01834719fabf4bc94233df0072e03cbabe83348",
+  "en": "Damn it! They even used A3's own channel to declare victory! Who the hell do they think they are?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581d60",
+  "sha256": "26b2ebacbadb52cf054584d34b6f877d53734be254f8fd1bb39fd82ee06f5716",
+  "en": "Ascalon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581de0",
+  "sha256": "3c087ff2d31b75910026bca1e4c519fde3a76e67c353d37da0b2ef821595b9ac",
+  "en": "Is that what they call these super robots?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17581eb0",
+  "sha256": "e7cad48317c286cb0582a37ac6e5f1b67bacf917054c919a17c32a2c7baaa8b1",
+  "en": "Ascalon… Saint George's sword. The one he used to slay the dragon in the legend.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175820b0",
+  "sha256": "175615aca84dcb2f524d0ab22126ea3463cb05fd0802a1811ae0e7d36ea0506f",
+  "en": "Heh… A dragon slayer, just like Tachibana's machine. What a sick joke…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17582380",
+  "sha256": "dbd7fe44a0b905fc88bebb198558388a51ec15eaa85c458c457068130b803811",
+  "en": "Most of the remaining files were a copy of the A3 intelligence database.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17582590",
+  "sha256": "763b9b7077ecb8addd2f60d880d924aebf15fdf7ae20a19e2b527ffb563da687",
+  "en": "With the Federation in control of A3, we'll probably lose access to the network.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17582800",
+  "sha256": "fc615954785eaf954b482c409b440840f6e21dcc1d0a48da8a3b0dd44c84ad78",
+  "en": "Guess they wanted to help us out any way they could. Brings a tear to my eye…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17582a70",
+  "sha256": "dd7b6b3d340b65be3620016d8ddfa2a9aa8ab4a0674ec36d4f44751f78493f36",
+  "en": "The very last file contained the system log of the rogue Destroid Skull Squadron fought.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17582da0",
+  "sha256": "dad59579a7a6e522fcf6e0b328c934e4fe408a25ad41ec26abd8f3cb5e97ffe1",
+  "en": "That Destroid Monster?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17582ec0",
+  "sha256": "49ecd782e518f5ac01d4467e6763eae8e1ba97929e5fe5b0c4e68d41a149ee7e",
+  "en": "Yes. It was unmanned. Apparently it was programmed to target the Macross's engines on its own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175831e0",
+  "sha256": "5a9a9b2dae008c7c12d50f372e39f2a72d17b89ef66af04f8e63318e2cf57e0d",
+  "en": "The scientists must've realized that while Skull Squadron was fighting it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583390",
+  "sha256": "c939d7ba98f01219901fc6d5fa6c7fe3aaf67e893fb5200044de3a8698b7e829",
+  "en": "And tried to access it to shut down the program.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583580",
+  "sha256": "e557158759f1ccf20c52b72c724d5bdb2620f289296b5775856b50577e355a62",
+  "en": "Here's the problem. According to these logs, the Destroid Monster had just rolled off the assembly line.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583840",
+  "sha256": "ee0788fdf6f46c2c5f873bd1b57d0ececaa43009633635839a797f30e8ad8f07",
+  "en": "And when the scientists accessed it, that was its very first connection to an outside system.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583ab0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583ae0",
+  "sha256": "73959ca180cfbb234b02c073caae7e98c994ee9d0de352b90588fda949c07b8b",
+  "en": "Hmph. I think we're beginning to see who's behind this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583d20",
+  "sha256": "a0d7bc072f7485db8b5254be8ebecdc73bfc89c6d03668408b6548bc4d0cfbc2",
+  "en": "Who's behind it…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583d70",
+  "sha256": "4dd5830b9dbe9533da6cc93ff72e26e9f5e0eb89694c3ebe8160feeb342f6a61",
+  "en": "Hey, what's that supposed to mean? You've lost me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583f10",
+  "sha256": "31b3e84bc0cbf4a6691890c38e32c0f65c11efe1b305299325d144f8c2a320ca",
+  "en": "You don't see it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17583f90",
+  "sha256": "ed8ca93a7eb4564dd278b97d25b77dfed86732e61bf9bae1cb803bf0e878b33e",
+  "en": "The Destroid was fresh off the line. No sign of an outside connection. A newborn baby, so to speak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175842f0",
+  "sha256": "e0a0c7b915e20b1aa2b549e8b7e7ce9b2e8fbf51a796e1ec65246fe96e8e4bb5",
+  "en": "So how did it know to attack the Macross? Who could have planted the attack program?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175845a0",
+  "sha256": "f3e7adf330a8a6e65bc11994cd835714b784560c9d8d16e357f568dfcd8712a7",
+  "en": "Huh? Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17584630",
+  "sha256": "e2f431f0c097c90d332182faab8225b90c68dbd4c683ad28f094f79d4bdf89b8",
+  "en": "You don't mean… the arms manufacturer that supplies A3?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175847d0",
+  "sha256": "fa56e4acb49a6e9b2b338763bfe118430536eef0dd23c2d4c648907b4c828637",
+  "en": "Bingo. Who else could it be?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17584950",
+  "sha256": "d5faae3f87f15ea6d376469e12a7b6129316ed82d9426143057c9cda0e8cb6f2",
+  "en": "Hey, are you serious?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175849e0",
+  "sha256": "510ae5ab1f99a7a5fcb784f7478c3015f99466e043024894f9197ca0634580b4",
+  "en": "B-But why would the manufacturer…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17584ad0",
+  "sha256": "fe0de33f8fa63447bd89a50f230bc0a47c994f4d859e837e50def1f75149061b",
+  "en": "Merchants… of death…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17584b50",
+  "sha256": "a1d651983d7d3c896878bde285601a430210ad742dde17cb27491689df218185",
+  "en": "Masato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17584ba0",
+  "sha256": "9b868b0078fb0f967155d589b7c68be49d91ac0b11b35b764f9a52644252b0d4",
+  "en": "I just remembered… Dad told me! I heard it from Dad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17584d60",
+  "sha256": "6e248ce6412444126eac253174b012972e041faf7f0718050ee5bef88c800db2",
+  "en": "The arms industry… Merchants of death who sell weapons worldwide secretly run the Federation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17585040",
+  "sha256": "cc6fb38b0cd5558c8c9525f55e3436c8de12ea2eecb3eb3597b61aa8a8b8f6f5",
+  "en": "I thought Dad was talking nonsense at the time, but…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175851c0",
+  "sha256": "a2a673d14077fe8c84913165b55148843d9d0048b5cadc39146fcd768be8f2d9",
+  "en": "Arms manufacturers… The military-industrial complex runs the Federation?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17585330",
+  "sha256": "f0562c7781d4951a2223d8ec9a006318994c5379e6d176b699233e859a01e118",
+  "en": "That's probably why they targeted your father, Masato Shikibu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175854e0",
+  "sha256": "535f301d13ee5c5d498adcec1299303d2978e2ec80aa1deeb3c78f024e740cee",
+  "en": "Targeted… my dad?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175855d0",
+  "sha256": "e4c5ed33a309f557d7d51c79e3fee41d46a2315c5a8494318ffe52b491e13505",
+  "en": "Wait a minute! You're saying that incident with the monster was connected to this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175857f0",
+  "sha256": "6ded7541d1c0602f84033909dbcb7a432045ba811c36e85fe5d49aa916134d76",
+  "en": "If those merchants of death are our enemy, I don't see how it could be otherwise.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17585a70",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17585aa0",
+  "sha256": "8821ed91a5d504dc1e5698b6de18256960811d93f11d2960af2ccc6c672cfd66",
+  "en": "What's the worst thing that could happen to a vast military-industrial complex?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17585c40",
+  "sha256": "8ba09260745081c3905c6e9ada2c9807b99af92e156b208dba178edd581813c8",
+  "en": "An end to war… And above all, an end to the demand for their weapons.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17585e70",
+  "sha256": "3a5ebab8dd16178cc63370ce9edd9a27db3b307e0caf25c7a23b4298ac1db764",
+  "en": "I'm starting to see it. Five years ago, during the War of the Giants, Godannar and the other super robots proved something.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17586160",
+  "sha256": "b0aff23589e00946611b992d96e8641e637d1d96c1c745baac2ae9a901ba4bfd",
+  "en": "Something the arms makers couldn't admit. Super robots outclassed every weapon they made. Only we could fight the Mimetic Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17586490",
+  "sha256": "dd656ebea6bc0fc403241ff3d4187f03aa5d26988f87ce2124355c003f02fa44",
+  "en": "We drove back the Dinosaur and Hundred Demons Empires and held off Mycenae and the Campbells. All thanks to super robots.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17586770",
+  "sha256": "f8ab66707f2d970b83a3afb0cb73d7c7d28b05b4dc50325ec972837ddd9753bb",
+  "en": "Every victory we won must've dragged the reputation of those arms dealers further into the mud.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175869c0",
+  "sha256": "f68044707b1ab68b22bbc5bda9befa2f8c68a202d540e721200e2f23aab59539",
+  "en": "And Shikibu Heavy Industries backed super robot development. That made them an obstacle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17586c50",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17586c80",
+  "sha256": "4be89a97a4ae921584e758385032f34eab14acb291b71284700436b5ff692611",
+  "en": "You were pawns. Those merchants of death wanted the super robots out of their way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17586e60",
+  "sha256": "ca482f8bfb43f3e8948103af4bfc86621d6a44fa4806c0edcff36e960354db4d",
+  "en": "The destruction of Area U2 was probably a setup to frame A3 from the very start.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17587140",
+  "sha256": "8720381a9eb0d66375e04499c772a6e3d984e5d616302d6bf3cbeb9c437e82bf",
+  "en": "Damn it! I was… I was A3's Achilles' heel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17587310",
+  "sha256": "a8e2fd2eda05fa3cba70ff10fbe5f8c8285b191d1f5fcb818941d5051d074aa5",
+  "en": "They knew if they went after Area U2… after Dad… I'd go out there for sure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175874f0",
+  "sha256": "1f55410c7e4280171df1a5eb90739d06a43b0908429375b3740bf1433c816bcb",
+  "en": "And when the other super robots joined Dancouga in battle, we dug ourselves in even deeper.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175877b0",
+  "sha256": "107ff2cbf0fe5fc10706d40fa1954caef07ffb85b87d7108422baf916a145f21",
+  "en": "Get rid of Shikibu Heavy Industries, blame our team for wiping out a city and invoke Menage Zero. That was the plan, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17587b20",
+  "sha256": "e9e52ee3003a9501b56aed1e1e24ce6f2425a64d04989235eade02efad3de6e6",
+  "en": "Remember who took the lead in drafting the Super Robot Act that tied your hands in the first place. The Federation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17587dd0",
+  "sha256": "1ab5e4d94953c8fb286929106ed029a89a5b7be836f8da8a3e8d657cbfcc608b",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17587e30",
+  "sha256": "19b489e40257ba7b9e24e76e2e3b9259e6a5ab3ed2d98b3f29a4f5a12f6d1ff4",
+  "en": "But why leave us alone till now? We're only human. We're not invincible, and we sure as hell aren't immortal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17588190",
+  "sha256": "02611246891f2e3855bc3c097e371a65231b9a520e580323c7d8289dcfbf67da",
+  "en": "They could've picked us off one by one. They must've had plenty of chances to get rid of us if they'd wanted to.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175884c0",
+  "sha256": "60906f41bf733c48d7cbc7c6d8bd732591dd4a5dcc0975a508719afdeafcb60f",
+  "en": "Probably because there were still enemies to defeat. They needed your power to beat Mycenae and the Dinosaur Empire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17588810",
+  "sha256": "0b3a85bb153f8151a9a9b5b1f9a471edb42d37c561082fc36bb7d710f3244744",
+  "en": "Then why now? Sure, we've taken a lot of them down, but the Campbells and the Mimetic Beasts are still out there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17588b40",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17588b70",
+  "sha256": "378e9e75de28c50141feef1c738a4d8a86b2e36cc05333deb2edfe9f5b03cac2",
+  "en": "I get it! They don't need us anymore!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17588d20",
+  "sha256": "6d15221d02b2d3c67ae25f037f50e7e322b3ad2737ddf9d5bd50aea9d8825db3",
+  "en": "Because now they can build super robots of their own!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17588eb0",
+  "sha256": "55213ce73b5be0b12d2923e8ead75309a58089dad06cd108feedc3cb96fdb440",
+  "en": "Professor Soga's Nemesis series…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17588fd0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589020",
+  "sha256": "f5d1a0a98f16c50293c4c6f319951edb3e3a5a3d0fdf8946a6efe9e35f12140e",
+  "en": "And we fell for it. South Ataria Island was left defenseless and A3 fell right into their hands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175892f0",
+  "sha256": "1ab5e4d94953c8fb286929106ed029a89a5b7be836f8da8a3e8d657cbfcc608b",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589350",
+  "sha256": "7f4921419ce9e5ec1cf1e17ed32495589c927d13ccf44e4f069a851a32075ee0",
+  "en": "Wait! If those guys were behind what happened in Area U2…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589550",
+  "sha256": "d5f15855b5c3bcce78292c094493598494e586812ca05458d2a8af295d20ea18",
+  "en": "Then the Japanese government was in on it too! That's why they kept refusing to let us launch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589750",
+  "sha256": "d8360d331beaefe8e4ce3f6a71fe69a3483363aeec92f190bf71d7528b0aa131",
+  "en": "Japan's… Central Bureau…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589830",
+  "sha256": "65e15a303078048e0e85957da921670f7fe7e8d760bcd048bcf6e11517e3d32e",
+  "en": "Hey, the old man and the others are there right now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589970",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:175899a0",
+  "sha256": "aa74adccd7f4abc77b561c6ee575ac8a81dcf1cdb86eeeaf4de3a87e420ddd8b",
+  "en": "The director and the others… Their lives are in danger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589af0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589b10",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589b30",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589b60",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589bc0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589be0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589c10",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589c40",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589c70",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589cb0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589d20",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589d50",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589da0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589dd0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589e10",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589e60",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589ea0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589ee0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589f10",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589f50",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589f90",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589fc0",
+  "sha256": "be04d9b8137cb46a7da9990378ec62b1e2937d1000901993902cd4b873884335",
+  "en": "Recording",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17589ff0",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1758a030",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1758a060",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1758a090",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1758a0c0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1758a0f0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1758a120",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

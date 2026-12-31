@@ -1,0 +1,653 @@
+[
+ {
+  "id": "03:1bcd2c70",
+  "sha256": "01d2debc459d744d96bbabd1685ffc573336be586c852e1da1838fde6bc451a1",
+  "en": "Axis mobile suits…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd2d70",
+  "sha256": "0481fcbf93e69810547aabda4f2c2296e54707f5bcdc7bb458ca97e7b0941285",
+  "en": "But what are they doing here of all places?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd2eb0",
+  "sha256": "81da6f03ab601967d050f29e4ce08c6aca1eb594b4b8598e5f89e07cce958930",
+  "en": "SDF-1, do you read me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd2f90",
+  "sha256": "f49d26bb9cc8b6377e56932e999f01968ae4f5b1d2e110e60a170c97e8fb045b",
+  "en": "This is Haman Karn, Regent of Axis.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd30f0",
+  "sha256": "85dc35a42d3602bf691c84bb2eabb3006f2d7e5c5283cdd824a7e2ff04fa82eb",
+  "en": "You're off the agreed rendezvous coordinates. I expect an explanation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3310",
+  "sha256": "4e4b542db38db98a6faa402e9f55e1903151e2b5220fdd28304792c9ff44c73b",
+  "en": "An explanation…? Where do we even start?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd34c0",
+  "sha256": "8ee93898c9dc079e1a41652bdc7b27d7da611e59d9c92c632dc16f4eddff2af5",
+  "en": "Haman…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3530",
+  "sha256": "3b060f493d7efecbdb2e31c079a4839dbd7879b48473da1e5719c6bed7ecad7f",
+  "en": "What agreement is she talking about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3600",
+  "sha256": "db4a7ea6476d5727896ddc9b48e0a971b19ded268e86ac3e7ea76820a6f37c10",
+  "en": "I don't know, but I suspect it's the work of that man who took over the Macross. Yukimura.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3860",
+  "sha256": "e1e944bd26669d7b8d4e3032ae13cd0c5133615819871bc683b3d71c356ef236",
+  "en": "Apparently he had some sort of deal in the works with Axis.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3a40",
+  "sha256": "5bbeb61f3b41251ce558abd8440155fa6fda70c07b965ed877133e296c330d70",
+  "en": "Well? No reply?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3b20",
+  "sha256": "b3531ae8fd5269a412d31312e9bd091d52b5f455695145ebbfa28a537f4d0413",
+  "en": "Put me through to the Macross first.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3c20",
+  "sha256": "a0f278852cd4ff28130444e9421dac6f689414c37410d4a7f32ed37d013c7f34",
+  "en": "Captain Global, may I answer her?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3e00",
+  "sha256": "abcc9bbce38721dc2331ae1b7f1678c43abca7f55987858ec16e717ba62f23ba",
+  "en": "We have little choice. Go ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3eb0",
+  "sha256": "6de651a3852dcb6c52444a39151c5e9bd33609bc19ccceda3c744d2d44ec044a",
+  "en": "Argama here. It's me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd3f70",
+  "sha256": "43f2298036d7cc476abe38548657e1ea7e442217e4d258d383220fd7c92dc1ef",
+  "en": "You…?! Why are you…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4010",
+  "sha256": "bc0046846b1994b006cd844337e04b0be890005fdad380af83449d50016dad5c",
+  "en": "I see. So A3 and the AEUG have recovered the ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd41e0",
+  "sha256": "c25f1e50e2b94d284d08c74c67add8ce8bf41e267db1972a19e08b6c72838b88",
+  "en": "That's right. The man you were negotiating with isn't here. I'd like you to withdraw your forces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4450",
+  "sha256": "41a113a3dcc221a425ca26c2cd8725dd13cecd578956fb3fd859ea20dc2cac6d",
+  "en": "Heh heh… You don't seem to understand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4560",
+  "sha256": "feeeffca91943c056b6e9ccac1688c60b56b7d799c630130d5138c09e39dff55",
+  "en": "You're the ones I intended to negotiate with all along.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4710",
+  "sha256": "c24cb56e143123ee9cd6fda25a3599537ba522eeeabe66406ff94554c3740b81",
+  "en": "Dealing with that man was merely a last resort after you were foolish enough to lose the ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd49e0",
+  "sha256": "9a3d1f8c825d1355f41ef4797a5e823c0e936763097cafecc610a8c96c9debe5",
+  "en": "Now that the Macross is back in your hands, we can simply return to my original plan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4bc0",
+  "sha256": "aaa3be3d912f6387133a9d2811c6112f5b899423b09d34be8cca40f97f9a9bed",
+  "en": "You want to negotiate with us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4c70",
+  "sha256": "97f2c4fd3f6d100ae8f15f941f2fbadb9e7b6458a6df08c89e2291c45948cfa7",
+  "en": "Precisely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4ce0",
+  "sha256": "df25be75bed4d594fd71ade70bf64c1103c67d774a3f792c97bac5aa7f7cfe25",
+  "en": "The giants humanity has feared for ten years, ever since the SDF-1 crashed, have finally reached the Earth Sphere.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd4f80",
+  "sha256": "281309fdf8c17cc50d31c007514d4b38e3c7c70cecd10711e81a47ad9ca0aedd",
+  "en": "We face a lone ship today, but they'll come in force with a vast fleet someday. Surely we agree on that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd5250",
+  "sha256": "742e16c019db578dea9cf3046455a5f4d5cc94877e335264c7009a79f052b89a",
+  "en": "I'll grant you that. What's your point?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd5340",
+  "sha256": "6a539c095f02664a7cc7fa54a49654fa52f85e2dee82e8458bc5c2ad641bd7ca",
+  "en": "Earth… No, all of humanity throughout the Earth Sphere must organize its defenses at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd55d0",
+  "sha256": "bfeec7df3f9bdf0185ce5f5f926f64ef9f4411bfa57f1b1ea655836c2cf45b22",
+  "en": "Only the SDF-1, the Macross, can form the core of those defenses.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd57a0",
+  "sha256": "d21b04c42237c7418a7fe3ecdc95f76fc7e4fb420d8d9239407dc90b2120764e",
+  "en": "Yet where do we stand? A3, entrusted with the Macross and our defense against the aliens, is exhausted. Humanity fights on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd5ab0",
+  "sha256": "12eedf38ebdad7b1d7ec294be469fc20c51059003ac4a0b068ae697e0d1d9669",
+  "en": "The puppets of Logos, the Titans, the PLANTs, Axis and A-Force… It's time we put an end to our squabbling.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd5e30",
+  "sha256": "8580de507874b225e0bb118dd5004da03626a2e4f91285c264c41707d04567a3",
+  "en": "She's making a lot of sense. That's not what I expected at all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6040",
+  "sha256": "5b16123546ae6f553db5572232490243b7910cd937d905c6cea3c7491de3ad6f",
+  "en": "Stay on guard. She could be twisting the truth. I hear she's good at that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd61d0",
+  "sha256": "f26b722da275495fc5be894381d5277be5cdc115259bfd89092badceaca17c71",
+  "en": "Humanity must unite now, across all national and political boundaries.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd63b0",
+  "sha256": "7303593365d5c6a167b168de4e6c75c1b46400fc512c79c9fef33f74cf7c52c7",
+  "en": "I want you at A3 to join us at Axis in leading the unification of the entire Earth Sphere.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6660",
+  "sha256": "2808e19a30e8f26a9ba2f942da3bd0023d0d1f881ac8ca93f9d750782e402994",
+  "en": "Us and Axis?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6720",
+  "sha256": "e3e5885d61cdd62293c02e16f17955012120f0cc873d249fb4ef2d8ccbcf922c",
+  "en": "You wanna form an alliance?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6800",
+  "sha256": "fcef58cc65209392a04bfdc5a027bf9baced3496b9a52ce946ec8aa93f03e192",
+  "en": "Yes. And we humans must become one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6980",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd69d0",
+  "sha256": "e89ff7372a4c5bff6e6669944e25bbe8df3896dacf94366c68f1b2220dda0b8c",
+  "en": "It sounds fine enough…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6a90",
+  "sha256": "d7b6cb5794373867ea5be1c9840049c3aad94022d4a59f69bae526fd390e4f1f",
+  "en": "But there's one problem. Who's going to lead this united Earth Sphere, and how?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6d00",
+  "sha256": "aa5060ee59a9fccc8283e150957e8e32c6b499ff51c320e711b1e3ceb47bc55d",
+  "en": "You intend to put Axis… No, the Zabi family in charge, don't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd6f00",
+  "sha256": "7f3a83335750601a28563806bca984e2a6d991614cb9efaf1bd668eaaf4e97cc",
+  "en": "For all your fine words, isn't your real aim to restore the Zabis to power?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd7120",
+  "sha256": "a3d0334f66adab9c5b2f62126d07c75cd096a284eda73eafba9c9f0b59526d2c",
+  "en": "Heh. I won't deny it. Surely those who lead the drive for unity and achieve it have earned the right to rule.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd73a0",
+  "sha256": "2f36ad0958dca6c98794d9bee733195b888aab4c2aa985dc7f676045bf5e5481",
+  "en": "But I never said we'd rule alone. You'll take your seats alongside us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd75d0",
+  "sha256": "01f83e36b6fb98b47b9b325be3baa744a12d180caeea39ce75f7a52f8acf8fd2",
+  "en": "Together, with the power of the Macross, we'll defend the Earth Sphere and guide the world in the right direction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd7860",
+  "sha256": "3245c15df9aae0ba1c47d408318e28291b3bf79b9bef263f59b775385b390d40",
+  "en": "We with the Macross, and you with AFOS. Is that it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd7a20",
+  "sha256": "5394a3d969cb18d54f8332bef49bc29ff2c0f66c568ba6fae726463e5d9c4755",
+  "en": "You're aware it's in our hands, aren't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd7bd0",
+  "sha256": "983a42c66263cb25a35e3e834f90fce0e787ec0dca611c830311cdd9972fdad3",
+  "en": "That's why we went to the trouble of handing him over to you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd7d60",
+  "sha256": "57bdcb1119ae0ec9be6bb2d87f92aa7ad651699314a2619ed19c81014440c2d9",
+  "en": "You mean… me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd7e10",
+  "sha256": "aae974a4a7565d8e02d53e303ae1af16cde4615927876ad0ce7a9b3c6c1a80e6",
+  "en": "Ah, yes. You're with A-Force now. That's right. You were our messenger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8060",
+  "sha256": "e37eff48a57613f42d7b1a6d0ef60e0d6de41b6652ffcf1cd67c5f2d0a73ccfe",
+  "en": "Your message was that Axis now holds AFOS and has the power to stand against even the Macross.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8320",
+  "sha256": "6a1a05d3298ebe11f63e9873413405b3cbb233cda87978af208b53c146ddfafb",
+  "en": "Using people like tools…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd83d0",
+  "sha256": "77384fec3ec6279e0aa34eb46d7eb6dd9b50f96b21fd471ccbd600f21a4e4ba3",
+  "en": "What are you going to do with the Bird Human?! Do you have any idea how dangerous it is?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8660",
+  "sha256": "2cf56653426d860ef3452f6b7a17811729556f5d1ed6b1c29eead02923c49425",
+  "en": "The Bird Human… Is that what the natives of Mayan Island call it? Heh… Quite poetic.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8850",
+  "sha256": "3276954f2c31871d3b4ddfbf521ff7c68784f1020278f1133cac817cd301c2cb",
+  "en": "This isn't a joke!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd88c0",
+  "sha256": "ba6c816720e71e1af63a3bf01dc56a6d0a265681c447730efa665f8bb13372ac",
+  "en": "AFOS is merely a tool. Just like your Macross. And a tool is only useful when someone puts it to work.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8bb0",
+  "sha256": "7570b4994bfd425d571adb89df59efed65b9812718f49ae7e421d6be4d49ef86",
+  "en": "Use it…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8c00",
+  "sha256": "cb3b2b27926acf3f17c55bef429a86edc131cf5b0cfd36e369b9e55dd4407dbd",
+  "en": "Don't be a fool! You can't control that thing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8df0",
+  "sha256": "4fb935afcce92207fb2ba84094548bc13c4fbd0a880da21210f0a39a229bca7a",
+  "en": "True. You couldn't.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd8f40",
+  "sha256": "7663b8bdc7fa16be6814c5920295e3d970a6c8afdacffb2145e44aec6c466017",
+  "en": "But don't forget how far we've advanced psycommu technology.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9100",
+  "sha256": "6dd08233ff145472a53b270ffe6cc5096758dec812d8624b3ea58dc3fc5eb7c9",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9140",
+  "sha256": "277ccc5df353c246b747bbce3c19b661f632cf6975d7ac0e2b962339f70619f3",
+  "en": "The Federation and Titans Cyber-Newtype programs were built on Zeon technology in the first place.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9380",
+  "sha256": "0a2db449cc469ff0d3d951cad4740c508eb6317d643a2b4b1e8998690d6a445c",
+  "en": "With our technology, we can at least convey our intentions to it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd95d0",
+  "sha256": "5d78c4fc57952f7f1b1179a8a1f616a9236e0c3989acab08386abf42fc8b7757",
+  "en": "Impossible! Even a psycommu couldn't convey human thought to an artifact beyond our understanding!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd98a0",
+  "sha256": "f0ff4381594e40416c2753323881fcc2bdf6abaf6ab4f9166573e373e84dc9e2",
+  "en": "But it could reach another human. Say, the woman absorbed into it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9b40",
+  "sha256": "afc58b4ad614486b8aa4ead40db76257ab7f11b52509ee67bb299c0eb7288406",
+  "en": "Sara!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9bc0",
+  "sha256": "06cfcb06df4e0755272e5887c2d46ab1d7cce209bc9db4610ef5df29b7d58832",
+  "en": "My sister?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9c40",
+  "sha256": "8de70db0c8b21c104742e4cdd542decd265df3927ecff6242535013dcea84de1",
+  "en": "The documents leaked from A3 have been very helpful.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9da0",
+  "sha256": "e9a766314d9cc0d1e2685c0ab1f34e0d4c735caf391ce6629eb8e336a5f28e28",
+  "en": "Sara Nome, Mayan Island's Priestess of the Wind… Her gifts are truly extraordinary.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcd9ff0",
+  "sha256": "8baa4e136234b3038ca9095eec1385156107e3a74f80e7f8dfc0d424aebb581c",
+  "en": "She's already starting to respond quite well to our control system.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcda1e0",
+  "sha256": "9ec5c513bbc9e113b5be5fe55da69ea0adc279bd8409bc53f3d56aa0d129daff",
+  "en": "Has humanity been evolving on Earth too? Or do her people represent a lost, ancient form of humanity? Heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcda4d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcda520",
+  "sha256": "2aa148cc8f98aa99200e1b04fd3cfdee2698ec707c5280f540b38cf989c517a9",
+  "en": "Now choose. Join us, achieve the unity the Earth Sphere has longed for and defeat the aliens…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcda7b0",
+  "sha256": "5ee9ab2b4a06a1df072845eb48d5e9303f0c0ecf7513dce59ddc77e4449b7064",
+  "en": "Or oppose us and go on spilling human blood while you cower in the aliens' shadow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdaaa0",
+  "sha256": "ae57b90cd56954ca4489e9354c475e74b241dba5d449eb393325a14ee926c90b",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdaae0",
+  "sha256": "34c6affd863d9add0144755e7eeabfd0c5a6b2d77eaaa09b821551c78178f530",
+  "en": "I'll give you a little time. Think it over carefully. Heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdacc0",
+  "sha256": "cb3aa0dede1eba4cca2352d6f597f7f0084fe187eba206cbf26a12fc90b5842a",
+  "en": "One last thing. My fleet has these coordinates in its sights from outside the debris field. Don't do anything foolish.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb020",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb060",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb0b0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb0e0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb130",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb170",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb1c0",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb220",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb250",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb290",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb2c0",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb2f0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb350",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb3a0",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bcdb3d0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

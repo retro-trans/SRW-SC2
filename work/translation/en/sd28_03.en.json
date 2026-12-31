@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:1cdde790",
+  "sha256": "d9e438ee63258712eb331c123ecfd127d224ed9e98f744b431daed8dafaeca11",
+  "en": "Damn it! Isn't it charged yet?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cdde910",
+  "sha256": "cfe097a44f154c872b6b77ada81d64a2e66e374227eb7955ba5684848a07b7ed",
+  "en": "Sir, it'll be quite some time…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddea00",
+  "sha256": "d156e17c6293c2fcfd423d7c53f40dd8de51557983208861516b6f986df173d6",
+  "en": "The supply from Megaroad Base can't keep up. There's nothing we can do on this end.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddec70",
+  "sha256": "dfce6215974c3eeb21eddaf63c8b8890c30c4fafe509db91bccaf6916724d377",
+  "en": "What's taking so long?! What are they doing at Megaroad?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddee40",
+  "sha256": "14ce232e112b84dc703d17e7de5fff9a45809aae1d949439debff0217dd7eccf",
+  "en": "We don't have A3's experience with reaction engines, sir…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddeff0",
+  "sha256": "a03b39820f5ae822e191790dc93a43869ecf9a1d51b481ab30877f7c376e3ba5",
+  "en": "Make them hurry, whatever it takes! Do you want to die?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddf160",
+  "sha256": "31ab9fbdff42c302c7cc7f4f7520fc2e4243a0be5de192178071c699c2baec5d",
+  "en": "Where are you going, Scirocco?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddf230",
+  "sha256": "00dc9001bb59c4527c045ddc8acd72cb5fd5d1aee4621f9656776f7e87f9b44c",
+  "en": "Why, to prepare for launch. The PLANTs and A-Force must know we're here by now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddf460",
+  "sha256": "a878c5043406fcea748e980de2a1cbcb3196e2d54cb0eb14dd7aefb97390e878",
+  "en": "They could well arrive before the second shot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddf600",
+  "sha256": "a500961766e33a801760f9f7bde3bae593a65eae35a57d8238bbe6edfb4265d1",
+  "en": "I see… Yes, quite right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddf6d0",
+  "sha256": "be60c87cb0f7237a3f76097a22158a0e1ab58b17e19dae152c57aa6e21b824c1",
+  "en": "Hold them off. This time, I'm wiping Aprilius off the map!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddf870",
+  "sha256": "fa5082004a9823aa14507fa8ebb762c0d14c6f870fa0f336aa5d9ee4d01e08ba",
+  "en": "Yes, sir. With my life if need be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddf940",
+  "sha256": "255ff659c976e622123f7ee87513937c7e90d7ce1b6d44b5f40abaedaafd3cde",
+  "en": "(Heh… You'll never hit it. I programmed a targeting error to kick in whenever you aim at Aprilius.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddfcc0",
+  "sha256": "23f8a9135aa8cc2f61a4d9aa17e2375c449c92a9ed630347e54d580e67dc6d3a",
+  "en": "(Still, it was fortunate Djibril decided to target Aprilius and the Macross together.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cddff30",
+  "sha256": "33f8220424b4486abe2102f3e86855f0692c23626f56501ba531f493d30088ca",
+  "en": "(Without that error… If he'd targeted the Macross alone first, she'd have gone down for certain.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde0210",
+  "sha256": "c32cca800efd566b712c69be08845e185cc6ec298a4af64034d5491e4fdb5a54",
+  "en": "(A-Force is a nuisance, but I can't let that ship sink. She's going to be the flagship of my fleet someday.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde05a0",
+  "sha256": "6ea83160bdfd53d7ad985b73eeba473a53cb62d8e2c6d6ae4baa2f4d1ba2c51d",
+  "en": "(In any case, Logos has fired on the PLANTs.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde0760",
+  "sha256": "d6c91fbc18e90af7c12c0fa43a4706144873bdcfa0e298d4f5aa8a6741338c0f",
+  "en": "(That settles it. The fools of this world have only one path left to choose.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde0920",
+  "sha256": "266e307c3d53728faaa873d010fa1e6c076ce0c2be105bd225911486ba877041",
+  "en": "(Only the Clyne girl and A-Force can stand in the way of Gilbert's Destiny Plan now.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde0c10",
+  "sha256": "b98146ecf27e8a9126bda5799f73724b0cd574ce2fa18a6fcf6d0c77904a2153",
+  "en": "(Once they're gone… it's over.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde0d50",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde0db0",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1cde0e30",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ }
+]

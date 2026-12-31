@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:0a78c980",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78c9d0",
+  "sha256": "31dc1219eb09634334784f7118d1e92d2b72d8535cfd94b28acd7cfe672e50c8",
+  "en": "Have you found… what you were looking for?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78cad0",
+  "sha256": "35a0c7d00f60923221094e6a7564fa13c548043e9e498ba7be5e76704a1eecd0",
+  "en": "I think five years is more than enough time to atone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78cc60",
+  "sha256": "7a5ac6e89e0d6162ff5b60ed221c85eb0c823b097064e87c27000bb6f05bb5ba",
+  "en": "(Atone… Have you… forgiven me?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78cde0",
+  "sha256": "3bb080b585ffe34ca795da79fc502854a5b52cc93851c30fd7572190821048d8",
+  "en": "(That missing piece of my heart I've been searching for since that day… I think I've finally found it…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78d050",
+  "sha256": "42cfa73206b237d31ff9f2254c63f3a112fbbd796b958798666249fea4b0606f",
+  "en": "(Now I can say it. Thank you… I'll never forget you.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78d1d0",
+  "sha256": "3437c334c53a5fac63a3374ca24231b4dfbc2e756652cfbc2a7158d17d3d0ed5",
+  "en": "My lost lamb, may God bless you and the one who is to share your life…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78d380",
+  "sha256": "3bd2b461a7616494ca949b201fa143ba6f43a5aaba68900873f6f83ca78612a3",
+  "en": "(This time… I'll keep my promise!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78d480",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a78d4b0",
+  "sha256": "15473db1b6829fc5ec42cd44c98255f4bcbb324a533a148df9e1badc5e099675",
+  "en": "Priest",
+  "name": true,
+  "status": "reviewed"
+ }
+]

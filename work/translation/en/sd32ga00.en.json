@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:060cc590",
+  "sha256": "7ed7ba0afa4258c1e54c6b18f618b42e590656ee8a2ce8a02285763933697482",
+  "en": "Alpha V1 to CC. Target in sight! Moving to make contact!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cc770",
+  "sha256": "b25fa138b30bc90ef55f1ddb43a5c700377051ab12dea46bee33a23f1915895c",
+  "en": "This new ride of yours isn't very comfortable.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cc8c0",
+  "sha256": "89feee6450f12bb12fb13d223d7d871c453005eb9a4191b142e3ae69e55de2f6",
+  "en": "Awful lot of complaints for a stowaway.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cc9d0",
+  "sha256": "e52bc10073239c2992712bb3b987b97882fce39a67888dc945ca5ad205e4931c",
+  "en": "Sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cca60",
+  "sha256": "08329be1c94dcb7098c58409297aad4770afec5099d90afd0425193c31673ab0",
+  "en": "Heh. We're definitely getting grounded for this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060ccb20",
+  "sha256": "49cd8fd7a887ace11689465040defc14e648c9c0fceb73325cb0bb72df2708bd",
+  "en": "Elvy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060ccb90",
+  "sha256": "f0ddcaa5c393cb72d8b49d5ba88f3b10db9e1cd27d5a541f65dfbca079c598c8",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060ccbd0",
+  "sha256": "321ec589d5c7782d756370978c7434199f0ac8543c7186dc5a14d5f15ead5357",
+  "en": "Thank you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060ccc50",
+  "sha256": "cc5a19907dd79fb81c0d42cd5bfa100c79aa274a311279930dda842fb0c26ba6",
+  "en": "Save it for later.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cccb0",
+  "sha256": "4ac9a4f8262bf4d38e84f18962da09f780fe67c101346e4e5cc413156e306459",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cccf0",
+  "sha256": "3e0fd89c8099ab38ab4f5300552e58f0cba6487980666ca4587cbb8659b4d9cc",
+  "en": "Lt. Hadhiyat!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060ccda0",
+  "sha256": "6d4716f1366ab8bccf23febe0b9320ceaee4269884172b4153de9ded066026a8",
+  "en": "Tachibana? The others too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cce90",
+  "sha256": "0193e3f2aa91aea96e7f1bb9b950a0328cb5bc2ede1d856395115920afdf7263",
+  "en": "What's A-Force doing here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060ccf70",
+  "sha256": "8c9c315bcf8e0ba85a311efe989b5fd132f958f3c7d1513dad93a697479f65d9",
+  "en": "The White Snake must've arranged it. Sick bastard…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd100",
+  "sha256": "415283f1b6eb8801b572101b2d4d59d2f752e576410d758d391d1a55c5c50d70",
+  "en": "Sending me after Kamina wasn't enough for him?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd2b0",
+  "sha256": "e93904c41477ab520a23f21c58ca82ac3904f76a12d5f8f55c48307203127983",
+  "en": "What's going on here? Did Kamina really…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd480",
+  "sha256": "8d8841db50b3787871f306b43ecf3e0d3b112aa8d9a40c365cd18222309f676c",
+  "en": "No time to explain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd560",
+  "sha256": "5b8737e1da37335d45b565a834df6a2eb0e38134a0e1f7f385113585e08c237c",
+  "en": "Swing around and cut Kamina off! I'll close in from behind!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd770",
+  "sha256": "9048c4fc9763f7880575837ecbeb4ff2fb93347d86114a0476ad78e9259ecd49",
+  "en": "Ngh… Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd830",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd880",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:060cd8a0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

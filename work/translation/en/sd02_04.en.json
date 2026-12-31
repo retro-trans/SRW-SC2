@@ -1,0 +1,275 @@
+[
+ {
+  "id": "03:0a22b420",
+  "sha256": "cd5058237c3fedaa147481db63144c825691cfeb31cc429e1d85e1bdb3d1ffad",
+  "en": "Hmm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22b480",
+  "sha256": "ab2740b64ea425a157d608cfaabeaf370d0a8d552aafefbc00d23ff31603603b",
+  "en": "I'm stumped. The frame looks like a standard model, but the rest…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22b6e0",
+  "sha256": "90649cbf231584c91740f3a2911106807a618f47b0d36573858d0c600e1f1676",
+  "en": "From the OS to the drive train, almost every system is new to us. Someone put a lot of time and money into this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22ba80",
+  "sha256": "9a7a2ff4da414f05298b415bd79d9ff356db5776526fe193747075453ce796b0",
+  "en": "A reactor that responds to the mind. A cockpit that learns the pilot's brainwave patterns…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22bbd0",
+  "sha256": "342c1c882d42a693a97c06c3ecfb594a13fa8999f50b536ec76c75daf614a0b5",
+  "en": "And a system that feeds combat data back to the pilot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22bd90",
+  "sha256": "fd730bd874b69f1b5585233753f1bcdbf98b715d20a15555f8c6acf6323b3456",
+  "en": "That's just what we've identified so far.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22beb0",
+  "sha256": "42a7dd94da8781be03e2ec6a262524579ec47383f03fe681bbce38d534360e4b",
+  "en": "There's no telling what else we'll find as we dig deeper.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22c0e0",
+  "sha256": "bc1f11f8534b29ffb35214e0e8a4ef24feeb6ae98353a72ec047a5bb98ed414f",
+  "en": "That said, systems that respond to mental activity aren't all that unusual.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22c2e0",
+  "sha256": "b5cd4617fe1d60e5d936a522aa0fc2be76391bc2b62622c17f0a2bf428bf3074",
+  "en": "Your Dancouga does it, Doctor. And so do the Battle Machines at Nambara Connection, if I recall correctly?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22c590",
+  "sha256": "6fd51e1e1bc8fc180da309cfd9c86587da047aeea994432b8248c3a720bbe69e",
+  "en": "What deserves our closest attention right now is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22c670",
+  "sha256": "9f0a436a18e811bfe64cc92bb4856660b6558ed9c59185a4134ce89b9d630730",
+  "en": "The power system, correct?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22c720",
+  "sha256": "53a7adeb4bd277e0c769adf2c63461d5204bc6ebb35c490ff9bc0517add6b827",
+  "en": "Yes. The reactor itself seems to activate by sensing the pilot's mind and synchronizing with it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22c980",
+  "sha256": "08a03971426ab9ea1096c8604e8718f76fd189a64ae99303e742c3e85097c0bb",
+  "en": "Its internal structure is a complete black box. Even our scans can't penetrate it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22cb30",
+  "sha256": "5afa3aa0eb10bb279f582a980187d9a2307119a267a83fe52107a4c6d053869a",
+  "en": "I can only conclude that its functions are built into its very molecular structure.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22cd50",
+  "sha256": "f414ee8adeeac6693056594d0c64bbe5352406c80bb19208201e8eed0e4ff9a9",
+  "en": "That's the trouble. If we take it apart, it may stop working altogether… We're at a dead end.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d040",
+  "sha256": "e3c2b6c7efa25ffea36ba571a4faae46a0477854e04a7c2aa4e5571480a07230",
+  "en": "In a word…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d0c0",
+  "sha256": "e0f9e5569355caeb3b15587ae12b5721130fb3bbc3cd3c792c1f03d131a5157c",
+  "en": "OverTechnology…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d1a0",
+  "sha256": "e296612c17d21ef9bf07822e214fad1d76f60332edf0ffc09b1aa9a8d5090cbc",
+  "en": "Precisely. If a modern scientist designed this, I'd dearly love to meet them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d480",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…………",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d4d0",
+  "sha256": "bbeca5b7ace657aac14669135b6a9aeade429853eace835a96251a42dda59c46",
+  "en": "Look, Dr. Hazuki. These are the vital signs of the pilots we tested.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d750",
+  "sha256": "a133184d3857abb622676310875c06b780ec1a9e5d36ddcdab30413ff6b1d04c",
+  "en": "Good heavens… That's grim.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d810",
+  "sha256": "61838d7157e38365ee34ce5e9b652a1e7f1dd32fef129ab938a8f25a5483af9e",
+  "en": "Yes. None of them lasted even five minutes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22d910",
+  "sha256": "7ecfe3ae9a60b2b4c619b4480fcc194e10278d94bd395e8c4d89b7541a2ab15f",
+  "en": "Headaches, nausea, chills… Every single test subject reported all three.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22db30",
+  "sha256": "79731b70b80ed8eace323db247de8fadf8aa73e06f2a9ad8de17281ba974e908",
+  "en": "If we'd continued the tests any longer, they might all have…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22dca0",
+  "sha256": "27b07d309c8811c823a62eb31c46b0ba20e3282fdda5d7965a73b93d8759f891",
+  "en": "They might have, yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22dd30",
+  "sha256": "8b9800dc00d605e3ee6292712e0c0dc60441b156054cc0c7b81eb4b4d8eb5744",
+  "en": "What's that 2nd Lt. Keiji Tachibana made of? He was just out there fighting in this thing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22e070",
+  "sha256": "50fedab583fc62b42a1275bed88eb7fb2103174089b4d60c11dd3587ef00b122",
+  "en": "The cockpit logs show similar symptoms, but his were far milder than those of our three test subjects.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22e430",
+  "sha256": "6f0fb46d30910e6746a335bd12ddd5567e26eedca2d3640437d2b425b8d78b13",
+  "en": "With training, he might even be able to handle it like any other machine…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22e630",
+  "sha256": "86027d47225c344597b17d52fde98a3aa3fa1f9cc2b50aa297d1dad92af778a7",
+  "en": "Well, he'd have to, or he'd never be able to fight in it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22e7b0",
+  "sha256": "28074a55df8cf549db4a173a693b101cde83c46168451e3eee53866055883fca",
+  "en": "It's almost as if the Habakiri was built specifically for Lieutenant Tachibana.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22e9b0",
+  "sha256": "15dfc7472188aa47f5ba2386691af39386229d51515c02172ed4a140ae2edd3b",
+  "en": "A compatible pilot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22ea20",
+  "sha256": "0635e4107c24f39a2fe3e0aacd3756746adab3efce0d0c066ae90ba364e1f89e",
+  "en": "Compatible?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22eaa0",
+  "sha256": "3dafe0d1d98dc42363325522b647e608df18c3388a3b66a5f41b3102d11096f2",
+  "en": "Does that mean something to you, Dr. Hazuki?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22ebe0",
+  "sha256": "a9fca2b59b2e4f175bfac411a5f8e56bc171a7003fa27a80fd269502e5024c01",
+  "en": "No…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22ec20",
+  "sha256": "aa2c72cdeebadeb3553cdd5f2eccd459e1facd196dd7889215c8670905b2d474",
+  "en": "That's enough testing on the Habakiri for today. Well done, everyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22eea0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22eef0",
+  "sha256": "00f8dd39aefc4fc772ba27b56c649080280d85bb42d7843731b517477d6649ea",
+  "en": "Mechanic",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22ef50",
+  "sha256": "c8efaa09f0092b912f2ca23d8e435032ca38fe0db67045f64aa7a28c0f548f34",
+  "en": "Scientist",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a22ef90",
+  "sha256": "34194732da40353023d45579e019df70b257f21e5678c56de9753d95ee9cb6fa",
+  "en": "Physician",
+  "name": true,
+  "status": "reviewed"
+ }
+]

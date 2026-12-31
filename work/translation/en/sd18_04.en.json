@@ -1,0 +1,576 @@
+[
+ {
+  "id": "03:1494d100",
+  "sha256": "6d0f88eead56feb7e9907e93b5b3bec13be54301f4d8c512e34049498bcbac95",
+  "en": "Honestly, I don't believe you. Coming down to Earth at a time like this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494d330",
+  "sha256": "cdaeea385e1b4e582146ceaa0de6a9118ad4be8ffb5a4f242318ddaee8be5497",
+  "en": "I'm sorry about what happened in A3 waters. An oversight on my part put you through a great deal of unnecessary trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494d600",
+  "sha256": "662c4e517a72a8fbaaf6e3b37303f0296acd46b0c188395e16018bb7334c24fb",
+  "en": "Gil…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494d650",
+  "sha256": "6648bb7d96d2e623db36c0dedadde9f74ae17030018f3ed31b1ddd9d05dd74e5",
+  "en": "It's been a long time since we've had a chance to talk like this, Rey. You too, Athrun.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494d830",
+  "sha256": "087339f3c30aaa8cf57b120c15956eb5e16b1e99a89d1b89105f75f0401518bc",
+  "en": "Yes, Chairman.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494d8a0",
+  "sha256": "f96aec7958629390a441012c36cd8908b2df78f8e324f6f7c2191a68db1ff773",
+  "en": "Ah, and you are…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494d940",
+  "sha256": "cb2bd4418ee075d0107f6fba5996260a1d546d8ae9590adc35be6b8577ada798",
+  "en": "Lunamaria Hawke, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494da40",
+  "sha256": "af63bd9be18e32f90b35ec40bab2bfa743f56569902c06fa1ae7b3c388591a33",
+  "en": "Sh-Shinn Asuka, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494db00",
+  "sha256": "cc7cdfc817537b47463cd78cd5053a354c4b7381dbb3a3188760cb28ce2ee106",
+  "en": "I hear you've both distinguished yourselves. Thank you for keeping the Minerva safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494dd40",
+  "sha256": "2d334a204df3c659ec0f1895c7f9103afcf7de7a6190b9e559c9cac2ab09e388",
+  "en": "N-No, sir… We were just doing our duty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494de20",
+  "sha256": "2c4c842e97d3799a12a90061751b1d4065ded9b81901940186fcfea39158d37d",
+  "en": "In any case, the situation around the world is exceedingly complicated…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494df80",
+  "sha256": "36c1a92cfac0db3bf598f88afc9b2d00154bfbd5f1b9ad6bff65c48c9abb4737",
+  "en": "The invasion from Byston Well and the chaos it's caused. And now an entire city wiped out when A3's super robot team ran wild…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494e230",
+  "sha256": "89c013708ea0cf98cea4e13d0ce7beafd3d04eec0aacf7ce6c6fa82a590354db",
+  "en": "Things certainly are chaotic here on Earth, but what about space? How are the PLANTs' defenses holding up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494e520",
+  "sha256": "f4a61c3155bd79990de5bef3352835351402257de4097da54f1c302b6083984f",
+  "en": "The same stalemate as ever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494e5f0",
+  "sha256": "4e8b201a3afbdbc062d6a699e5f40388c4791a597dae4da66db76149083e0006",
+  "en": "No progress toward a ceasefire, or even an end to the war?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494e740",
+  "sha256": "4c0e1ea1254e7fa073c33e73950a0149c2af97f3d7afadce228a32d759c18c5e",
+  "en": "Sadly, no. The Federation refuses to make a single concession.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494e8e0",
+  "sha256": "43542799feb6df337aff42d66c7ea4f1a9f8fca69085882a3876015d5f46d0ad",
+  "en": "It seems choosing not to fight is far more difficult than deciding to fight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494eb20",
+  "sha256": "e3713209e094b593403e093747a4243a571e2ab9e4850bf22ac48233935f539b",
+  "en": "But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494eb70",
+  "sha256": "5886c56cf84e89496255eb03c2c21a24a8e1176850ff8e8381053154d3f75263",
+  "en": "Go ahead. If there's something on your mind, please speak freely. The views of those who fight on the front lines are invaluable to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494ee60",
+  "sha256": "f18bc26d5128be3e7d272243d5e4dc34ef42e3c092237e73dac40ce2c7720cea",
+  "en": "Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494eeb0",
+  "sha256": "5f618df5c381c1ad4d619ab28d8ba459f7601cf65947168875fbebff11836ef6",
+  "en": "I agree that it's important to try to avoid fighting.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494f030",
+  "sha256": "3fe7475334c27190c5bb0419e08bd31df53c6e165bb61190ee9d567cdf565ee4",
+  "en": "But when the enemy threatens us, we have no choice. If we don't fight when we have to, we can't protect anything… not even ourselves!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494f350",
+  "sha256": "33745728cbad64a89b2903c818bf2c7508090ff04fa04e9fe5acf012ee953990",
+  "en": "But if we go on like that… Killing because they killed our people, and being killed because we killed theirs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494f530",
+  "sha256": "0cb42b98a685f746c5b577a2c4cd1cde9b4a48f8e7ad1ae60db2e5407f837f2c",
+  "en": "Someone once asked me if that could really bring us peace in the end.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494f730",
+  "sha256": "2b0f2b3c3b9bb2dac831242a29fbbc62eb9c4d3226b37fca438497a0c7a05d4a",
+  "en": "I couldn't answer then. And here I am, back on the battlefield, still without an answer…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494fa80",
+  "sha256": "fc6833161b536d70445cbf36654bf9f3e9424ad3c647c1e1b4315037f3b9e7a4",
+  "en": "Yes… There's the problem.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494fb40",
+  "sha256": "5c061c9229dfd80325f27fbc58876f0576a35e469cb165db99601255e06be230",
+  "en": "Why do we keep fighting like this? Why is there no end to war?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1494fd80",
+  "sha256": "f730cf41e830f3b3ddc4ba18982f976a2ed48a64f930b0dd7c525380793521ad",
+  "en": "People in every age have cried out against it… Why do you think that is, Shinn?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950000",
+  "sha256": "82bbc157c4463843ae130555ee1c3dd1cc98a865d1a41e18cd3b2206eeb93f39",
+  "en": "Huh? Well, I guess there are always selfish idiots around, like Blue Cosmos and the Federation…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950300",
+  "sha256": "0274e1cb3f23a3fca3e0e878681fe73634175b4738a4d8022bcc4b77385e2096",
+  "en": "Am I wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950380",
+  "sha256": "82a63645292c74c7622492aba2f3c9e493054f715e1409383fecd20a08375478",
+  "en": "No, you're right. That's part of it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950490",
+  "sha256": "65829649364aafa3bf514547fc9540791de35a14c841726d4a8d7e102779dfb1",
+  "en": "We want what others have. They're different. We hate them, fear them, think they're wrong… Yes, people keep fighting for all those reasons.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149507f0",
+  "sha256": "4394eeee69ea6477df56f3e0c3f3a611377f6fe054a918165e52c57a14953f9b",
+  "en": "But there's another side to war. Something far more hopeless, far more difficult to remedy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950a40",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950a70",
+  "sha256": "0274718b083fa6705915f332326f20fbc8d18a1e4fcb2c936bfc7af7093a30bb",
+  "en": "New machines pour onto the battlefield. Missiles are fired, mobile suits shot down, all manner of things destroyed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950df0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14950e40",
+  "sha256": "8b3083717602c159feb68d126910f6a9eb8ee868dfe3e280ec899cade3fff398",
+  "en": "So the factories turn out more machines, more missiles, and send them off to the front…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14951070",
+  "sha256": "ef0590680a8fcc9646be4a633e4731ba5fe3a4a778983552fa2f556d7826d6da",
+  "en": "Chairman…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149510c0",
+  "sha256": "0887c1b7e2410a823d1f44a432dca40c42054a4f196c41ca11ce578b3d0dfecd",
+  "en": "Just think what each one of those machines costs.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14951230",
+  "sha256": "e01fd10ffc771dc13311ebda290eba6fb669dd64fc3ae38180599b07c124401a",
+  "en": "Viewed purely as an industry, few businesses could match that rate of turnover or those profits.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14951530",
+  "sha256": "b94b95d5a1a144ef11c93ebd746614451885826c12e6fdb85847680147933764",
+  "en": "But that's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149515c0",
+  "sha256": "45003a445a01943386dfed85bb9414d6d44744b82cb499d79013fc71de34fa32",
+  "en": "Yes, it's only natural in wartime. It can't be helped.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14951770",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149517c0",
+  "sha256": "187ccb6e70cf75da72cb82c2a976e30991201e5ccb6d77f0ac966b13220ea4f3",
+  "en": "But once people see there's money in it, they start thinking the other way around. I'm afraid that's human nature too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14951a90",
+  "sha256": "b6803c63e8c99b0d0b7733d7c09eee0fafc8596c29e42d23bbe945f1d6e6e599",
+  "en": "The other way around…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14951b00",
+  "sha256": "ef5ac6b365efcc9736f9932f081ef8c5aac90659718a35534428f35aaa8c4bd8",
+  "en": "When war ends, there's no need for weapons. No need, no profit. But when war breaks out, they make money.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14951dc0",
+  "sha256": "39fa22ff6e7ece4db1717b8e636eb896c132d6529fd455d47a8194be5fef3618",
+  "en": "Wouldn't that make war something they'd very much like to see happen…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14952060",
+  "sha256": "e0a34737cc23f5ea418a60a4de76ff2b1a96e399b6dd3d70d040084762f1854a",
+  "en": "No…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149520c0",
+  "sha256": "bdb61b5a350679357d755f22935872abbcadbf7678ab933ed31d85fb6a946997",
+  "en": "\"They're our enemies. They're dangerous. We must fight.\" \"They fired on us. That's unforgivable. We must fight.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149522b0",
+  "sha256": "dd3e097e8aa0103552554414720d7cd4f8f4924c1cc41c484d030623f9304fe5",
+  "en": "Throughout history, there have been people who cry out like that, who see war as a business and manufacture wars to suit it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14952580",
+  "sha256": "553d0c47049d45e6a6175d896ff31ad20cc8fe974a34819683826c747067a14f",
+  "en": "I'm certain they're behind this war too. Logos.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14952760",
+  "sha256": "7007f2e97f692532179cea0c2b17b1b3bdc3ab8f8b79f36ed676c762940f0998",
+  "en": "Logos…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149527c0",
+  "sha256": "e4d3024405cab98a5a3a55955c1dbf6860275a807fbf552f7a597a70ee5b2e66",
+  "en": "They're the organization behind Blue Cosmos and its campaign against Coordinators…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14952a50",
+  "sha256": "7aca2729cc3d75874c22161f3ead90fdea1351f99b4ec37acf9d1b569c8ea4cd",
+  "en": "And they fund Jamitov Hymem's private army, the Titans, who continue to oppress the Spacenoids.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14952d60",
+  "sha256": "9c309e2929ac1151876021218fae425e5cdf41f063ec74eb05a83771d720398b",
+  "en": "How could they…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14952dc0",
+  "sha256": "bc1925883b03128a8f07bbcd85357ffbba448bc152d71d59e9100d05ca5d442c",
+  "en": "That's what makes this so difficult. As long as they're pulling the strings, the people of the world will go on fighting.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149530e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14953130",
+  "sha256": "84af488ae0b5b36bf1265b5a9468b7716a23322c6ac1d625b2f6cb02effaa6ae",
+  "en": "I'd like to do something about it myself, if I could. But that may be the most difficult task of all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14953400",
+  "sha256": "e3cd2648c7012ce7b2d1aebf5eb62f4730e167351ee01cb626f553fb8b102756",
+  "en": "For now, I suppose the important thing is for each of us to do what we can, one step at a time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14953640",
+  "sha256": "1d748199bcd88ac430fece0f62cbae21b4786705f52730f23ac1ea5aa6d06aa5",
+  "en": "Ah, speaking of important matters… Something must be done about them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14953830",
+  "sha256": "0685fe7b606a7983dbab4d241280f747c68fd06cbdfcd5a035d124f9a1310bb8",
+  "en": "You mean A3's former task force… the people calling themselves A-Force?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149539e0",
+  "sha256": "59cbdc2261c7138af525d8178eea71647412ff69fae780086331a4538c8f6d9f",
+  "en": "As perceptive as ever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14953ad0",
+  "sha256": "a20c6ae852d31c72cf2045701a32109aea9db39b8019e98ee24724bbee006308",
+  "en": "Their overwhelming power was tolerated only because it was in the hands of an organization like A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14953d10",
+  "sha256": "e3d314f207d6b31f645d67696329807e2ba2651621c7cd5034a4145d525d8608",
+  "en": "Only because they were charged with protecting Earth from invaders from space and other dimensions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14953f20",
+  "sha256": "09feb39e056915af2497538c7e191d3a5c3927362d0e813d97873de4020f5517",
+  "en": "But an independent force, free to act as it pleases, bound by no law… That's another matter.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954120",
+  "sha256": "ec120e1e4bd5b2d718a3104e0fef109ca8c010ae357b9afb41409131bdd7e676",
+  "en": "Their very existence will bring more chaos to this world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149542e0",
+  "sha256": "54515ec4e269043edce9dae79f75cd53e4274ce96b30dcf7a51523faddabef42",
+  "en": "But surely you can't say everything they've done until now was wrong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954500",
+  "sha256": "eb4316f445c078dc3aa0f1bd5176d85ea37b82d5743f8e475826e4e0ea093942",
+  "en": "It's also a fact that many people lost their lives as a result of their actions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149546f0",
+  "sha256": "96912b6fcc9f88a4f47c5d422d69a79275eb5bf4735cae62e7cb8b141f427cf6",
+  "en": "And if they continue to endanger people in the belief that they're doing what's right, that's all the more pernicious.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954980",
+  "sha256": "5ea0ea759749475a07c20afdaa435874bee041b00473c569b8e75280b67acb45",
+  "en": "Much as I regret it… we must take them down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954b20",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954b50",
+  "sha256": "8c9177e04f609cb6017f8674771c367c40e779baf1ec319e0ce2f712ab0a7284",
+  "en": "Whatever their ideals, they must answer for what they've done…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954e90",
+  "sha256": "ce7da29188fac86d446dbb7f7560a566ced972c67b05733c4c601629095c5e80",
+  "en": "Wouldn't you agree?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954f30",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14954f80",
+  "sha256": "7ab100244c30a4cea161c2a2aad909741e5d3b37f28c31c31fb64447bc18cad0",
+  "en": "Then are you asking us… to go after them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14955060",
+  "sha256": "3d4353d10c3fcf8244552b9706ded31c222c2d4debfcf2d2b916c78d91157f4f",
+  "en": "Yes… Though it will be far from easy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149551e0",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14955220",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14955290",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:149552c0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14955310",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14955370",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ }
+]

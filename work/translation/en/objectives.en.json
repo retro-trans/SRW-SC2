@@ -1,0 +1,927 @@
+{
+ "02:00d6f4e0": {
+  "sha256": "976453ea4bdd63e16597ca3551af6f6d4de5e41ea9aa1040f31ffe80163880ab",
+  "en": "Captured unit or Dancouga lost"
+ },
+ "02:00d7fee0": {
+  "sha256": "6cbc9f41e7e85245c5b4604a8df0497679101578d9f548c5c5423f271fd989a9",
+  "en": "Lure foes away from the transport"
+ },
+ "02:00d7fff0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00d800e0": {
+  "sha256": "84a96ed16b1eadcd78e497e698c9cdccc5be258de1b4d3f586028b5e356cd835",
+  "en": "Transport lost"
+ },
+ "02:00d80150": {
+  "sha256": "c03dfd9eed46a0b8cd73ae8d4e854a64e9ec6d03efb3e078afb777de8a41607c",
+  "en": "Guard the transport until Mazinger Z starts up"
+ },
+ "02:00d80290": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00d8d2a0": {
+  "sha256": "660df50ea77316bf62b8b8664f96a5b5b5c1f511987e779b36cee902437333ce",
+  "en": "Find and destroy the hidden enemies"
+ },
+ "02:00d8d3c0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00d9cb80": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00d9cc20": {
+  "sha256": "fbaf46411a1d75674d8b4f6eb2527dfc46950105fb3acafe17ecd9c5cfd1baaf",
+  "en": "Great Mazinger or Z lost"
+ },
+ "02:00d9cd60": {
+  "sha256": "ed15874a48ee331f67f00ffae91590417aaa604621b52b2e50466a453023864e",
+  "en": "Fortress Lab lost"
+ },
+ "02:00d9ce10": {
+  "sha256": "2220ba7096df9d87de2636e07ab64e877ac947cda5798b2f2b379933742e3edb",
+  "en": "Fortress Lab",
+  "vertical": "FORTRESS"
+ },
+ "02:00daa7c0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00daa860": {
+  "sha256": "9ab28557c2a2d77e9a63aca3a7c5d2bb990d16cc1d0204257a22e60b2913bc15",
+  "en": "Godannar lost"
+ },
+ "02:00dbf780": {
+  "sha256": "f299103f9aff4eb5152ab6746519d69a5277e9ec684c26b36f9a3ba5851230c3",
+  "en": "Repel foes and guard the Meteor Breakers"
+ },
+ "02:00dbf8a0": {
+  "sha256": "66221d6a6e1b395c0c52d859e941f89bc086fedabf64fa18fa0ff2f066e97c65",
+  "en": "Impulse or Getter Robo lost"
+ },
+ "02:00dbf9e0": {
+  "sha256": "b345a6047246f3b9a3cfef2ab0934d5728991797cda3a746787ffda43118a376",
+  "en": "One Meteor Breaker lost"
+ },
+ "02:00dbfaf0": {
+  "sha256": "6c4539f52fbeaea4dd214fca0a601a8c90a754172a8fc89ff8232f1b25a5f6df",
+  "en": "Three Meteor Breakers lost"
+ },
+ "02:00dd36c0": {
+  "sha256": "e270c63610623f3bd3ff55e68b839cfac188fa5a325375e9ecf96ab29abd2323",
+  "en": "Destroy falling rocks before impact"
+ },
+ "02:00dd3830": {
+  "sha256": "5e5870335cc2971e6bc9b09bcf87b8cd6f4ebb6825cf7a3834fb011d276368d9",
+  "en": "Too many rocks hit Earth"
+ },
+ "02:00dd3930": {
+  "sha256": "357dd1b7f2f0caa6365c108cade74bfccda7d35e1df4f363e9c2e0f2c6fed0bc",
+  "en": "Dancouga destroyed"
+ },
+ "02:00dd39c0": {
+  "sha256": "c7cd3efb0725206b14645ab763c1126f74f852278c0d01d1fb054775fcaa5c54",
+  "en": "Impact damage",
+  "vertical": "DAMAGE"
+ },
+ "02:00de33d0": {
+  "sha256": "96af7f30ec42d582d30448fb0890f14ee08c5fe64ab8ab0d86c9edac598084e1",
+  "en": "Guard RahXephon. Repel foes"
+ },
+ "02:00de34f0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00de35e0": {
+  "sha256": "b120bdb22a6261a5e24a794c2c3a7474daa3f1a34f9e8f0a72e7d58a2405c408",
+  "en": "Repel Allegretto"
+ },
+ "02:00de36b0": {
+  "sha256": "0bf002cb92f7518b2e5b5be3e32790ebe164224346cd5d807f2b77358d6349ef",
+  "en": "Allegretto",
+  "vertical": "ALLEGRETTO"
+ },
+ "02:00df20b0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00df2150": {
+  "sha256": "d8de9e4742f29b039f8efc1739bd534c9fc99b7a780745073757ef246a443bf0",
+  "en": "Raideen lost"
+ },
+ "02:00df21f0": {
+  "sha256": "7390078215c1f93fc5304978efacfa0e732186f16f624d8844d84cfbd1801465",
+  "en": "Kokatsu",
+  "vertical": "KOKATSU"
+ },
+ "02:00e03100": {
+  "sha256": "db95b270e674f2cbf7eab8f4352069ef661b93297b1467bfcb833542722327f8",
+  "en": "Get Dunbine to the checkpoint"
+ },
+ "02:00e03250": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00e03340": {
+  "sha256": "37ae0730623dd702497a9e88def321da6bd5dae96cb40f920579e006ea464744",
+  "en": "Escape through the open passage with all units"
+ },
+ "02:00e034b0": {
+  "sha256": "f5497df7a00d7bcff69584960673e3fd74be0e1d6222f4731397d82ec0cc8e50",
+  "en": "Todd Guinness",
+  "vertical": "TODD"
+ },
+ "02:00e11700": {
+  "sha256": "8fb6e5e84d3b81a1d8c87ea3d6c0110673b473fe6f074735257c4fea196a8aee",
+  "en": "Destroy all guns on the enemy ships"
+ },
+ "02:00e117f0": {
+  "sha256": "32f00a168e8ca247c369eb14a3cf9cd8a4fe13d04d76c9e4ed9f0fad5f8c30e7",
+  "en": "Focker's VF-1S lost"
+ },
+ "02:00e20e70": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00e20f10": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:00e20fb0": {
+  "sha256": "4e87d6702fdceab29ba897a1e954a42424ff4a37f56b54224ecb7b4635176107",
+  "en": "Time runs out"
+ },
+ "02:00e21000": {
+  "sha256": "538e7698fcd73392f655a64fe7bb00b462456f1dc5d263b4b536a011408dc07b",
+  "en": "Enemies repelled",
+  "vertical": "REPELLED"
+ },
+ "02:00e33090": {
+  "sha256": "fa573d81bc97bcbd4c1f892ffe45e20f22853a33f4a319cbc31f608e5794d8e8",
+  "en": "Find Silkie's water prison in Laas Wau"
+ },
+ "02:00e331f0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00e332e0": {
+  "sha256": "431b096636a19877a94854135aaddcb4ce6cb30bec50bd6b26b37686e3e8a39a",
+  "en": "Clear the castle and find Silkie in time"
+ },
+ "02:00e33470": {
+  "sha256": "4e87d6702fdceab29ba897a1e954a42424ff4a37f56b54224ecb7b4635176107",
+  "en": "Time runs out"
+ },
+ "02:00e334c0": {
+  "sha256": "cfe07da6b8a5bf2b4fafaeb18405f3d2bff7ad6eb78764bec2bdcef826237ab5",
+  "en": "Leprechauns (Allen and Fey)",
+  "vertical": "ALLEN + FEY"
+ },
+ "02:00e335c0": {
+  "sha256": "230083c26832e62470f0c8318bf1de391544aa5aeaa09b64c363f10bfa0fe4a1",
+  "en": "Land Dunbine on the prison tower"
+ },
+ "02:00e336d0": {
+  "sha256": "364ba03848531e4f4129df73b25155db56fa150b4259a863bfded21f1af7a3e1",
+  "en": "Guard Dunbine until Silkie is free"
+ },
+ "02:00e33820": {
+  "sha256": "6968db195f3b1cd0303b17f48b667395b1860315fa532acecf1e45a3e82bc4cd",
+  "en": "Escape to the east"
+ },
+ "02:00e46f10": {
+  "sha256": "56b54c7d6e7535fe3fce3d7b40137ab5de1dfe09b86f8a43d50d91aaf4645967",
+  "en": "Repel Drake's army"
+ },
+ "02:00e46fc0": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:00e47060": {
+  "sha256": "10283efc01549f133fe4c058cc0cf95a610bb5a93d17a5fbe08bc2d89cbf317a",
+  "en": "Pillboxes lost"
+ },
+ "02:00e470e0": {
+  "sha256": "87fc6e6b208af78de1acabf3232aeea232f0bc11a347c7ec7a3a38a7127015eb",
+  "en": "Repel the Will Wipps"
+ },
+ "02:00e57b00": {
+  "sha256": "2be2b6976ee814ff137c5299715d4f5c8986fec63440b77c20b7b846a630cb19",
+  "en": "Block their advance"
+ },
+ "02:00e57bf0": {
+  "sha256": "e6b22cb79c3c00d520b73b463a1318afbf75523e95765c5adf3f3198b6a81c41",
+  "en": "10 foes get through"
+ },
+ "02:00e57cd0": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:00e57d70": {
+  "sha256": "12d82d0fbe408a575654e6672a59041eb9e100084c571be61a451058bec4ed45",
+  "en": "Defense remaining",
+  "vertical": "DEFENSE"
+ },
+ "02:00e69450": {
+  "sha256": "5c412533655715ac20d6a5a72c04c1921549cae184773fb1b647f5bb882dd628",
+  "en": "Get Cosmo Diver to the far end"
+ },
+ "02:00e695a0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00e69690": {
+  "sha256": "7f1437e719e0f77cac23ec3149220806393b5bf95ca2ba787c563427d84d2220",
+  "en": "Escape Cosmo Base in 5 minutes"
+ },
+ "02:00e697b0": {
+  "sha256": "a93378a6142dc1ea9ff057b8a3b3bd6fe73a3217500ee117d964dcbd7f825125",
+  "en": "Escape Cosmo Base in 10 minutes"
+ },
+ "02:00e7cc30": {
+  "sha256": "4417606996b1556362709005f4231738d4edd8fd413a8c7eccc39eb837ae036f",
+  "en": "Defeat all in time"
+ },
+ "02:00e7ccf0": {
+  "sha256": "8c9d82b871435dd81632cc11b693cfa246ff20c886bc9bbc6dff3a7f0fffb266",
+  "en": "Gundam Mk-II lost or time up"
+ },
+ "02:00e8c290": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00e8c330": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00e8c420": {
+  "sha256": "b6fa309c1a37438807f7606acb137a5201ba9b3d099575e9dead294ae898c417",
+  "en": "Enemy reaches the mansion"
+ },
+ "02:00e9ccb0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00e9cd50": {
+  "sha256": "c3f5069493bc7244ef13e135829c39f5d4080078dce64f0d43e93a24c0cc268e",
+  "en": "Rouge/Freedom lost"
+ },
+ "02:00e9cec0": {
+  "sha256": "85744d0a93909b694cb77dfff905df2d713d69f45eb054cf71e05a91dc2817a7",
+  "en": "Carrier bridge lost"
+ },
+ "02:00eb3580": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00eb3620": {
+  "sha256": "8fa203fac9dfb4cd51a5b16be6daac4af37aa4559e3c6d88fb7e5ce7f467d74f",
+  "en": "Getter Robo lost"
+ },
+ "02:00ec2800": {
+  "sha256": "951291b0778acfc498e0d4eb5744a53a19329e791f5c7f4b58d68bbd29da5062",
+  "en": "Find and destroy the jammer"
+ },
+ "02:00ec2900": {
+  "sha256": "9ab28557c2a2d77e9a63aca3a7c5d2bb990d16cc1d0204257a22e60b2913bc15",
+  "en": "Godannar lost"
+ },
+ "02:00ed4420": {
+  "sha256": "eea9197a9f652ef43d107efd340d63d91eb3f1c736ea81949791786b6a92927e",
+  "en": "Destroy the demon army"
+ },
+ "02:00ed44d0": {
+  "sha256": "acf27f62f02c6a9658323bcc49ace83c320b77debcb3aadaec99221b2ed73ab0",
+  "en": "Raideen or RahXephon lost"
+ },
+ "02:00ee55c0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00ee5660": {
+  "sha256": "6567c2e1a4ac549c628f5fbbdee7a62287496748347ec8ab840769acb50219c7",
+  "en": "Industrial core lost"
+ },
+ "02:00ee5740": {
+  "sha256": "9ab28557c2a2d77e9a63aca3a7c5d2bb990d16cc1d0204257a22e60b2913bc15",
+  "en": "Godannar lost"
+ },
+ "02:00ee57e0": {
+  "sha256": "e8fc43b50c8c1cfac34205fc64e815f256bec5eed415f00607511b7e2ee74823",
+  "en": "Central complex",
+  "vertical": "COMPLEX"
+ },
+ "02:00ef5800": {
+  "sha256": "4d3c011eeb1c6b1c6343ea126c7d7a03b13efb78507e0fe2a4133887796f1e1c",
+  "en": "Rescue Mao from Darkron"
+ },
+ "02:00ef58f0": {
+  "sha256": "e23995b1cabc1d4bd5538c0d5df24d510b54f189f88721ad17c3cdd2cb974d9a",
+  "en": "Kudo's VF-0A lost"
+ },
+ "02:00ef59b0": {
+  "sha256": "0b3c65d05912adc6a25d53a67d4ab032c395b23732bf1aa62f51397011d20630",
+  "en": "Darkron escapes"
+ },
+ "02:00ef5a40": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00f06fb0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:00f07050": {
+  "sha256": "e641b83962e23ae03bb57d8c29f0d5b1a2a5cdcb0d20f510a35fd02afe14c710",
+  "en": "Habakiri lost"
+ },
+ "02:00f070c0": {
+  "sha256": "57eedde9959f614c137ecf39b2551f9412c0a08171adda35e074a000711f93ee",
+  "en": "Dunbine lost"
+ },
+ "02:00f17730": {
+  "sha256": "59c8b9d633c2c72051e574b08f3eeac6fae7f19a8f90483c21a1fc616112b24d",
+  "en": "Support Billbine and repel all foes"
+ },
+ "02:00f17870": {
+  "sha256": "a3e111b1f82f2eaac0ad873d781dce1f5a54cfe7ddb0eb5bbcc634991d4d46fc",
+  "en": "Billbine lost"
+ },
+ "02:00f28fb0": {
+  "sha256": "9f8e7c6b804d6ebcbd1e034eac520208253482a4275e57aa408ab4588acfe39b",
+  "en": "Keep Guzard out of the city"
+ },
+ "02:00f290a0": {
+  "sha256": "120fdabb9a4e73a642e808959dd085bee51738dffdec9f577016ccc1377b0789",
+  "en": "Dancouga lost"
+ },
+ "02:00f29130": {
+  "sha256": "76f2373fa9eb6f65e496495b693c71d735be09a0afd5c0ea93648504995f1cad",
+  "en": "Guzard reaches the city center"
+ },
+ "02:00f3b920": {
+  "sha256": "047fbc03afdecfea1e39468d4735b4ef780fc141a6c49b38c1f6fba3f1bfef09",
+  "en": "Defeat foes before they cross the canyon"
+ },
+ "02:00f3ba30": {
+  "sha256": "a3e111b1f82f2eaac0ad873d781dce1f5a54cfe7ddb0eb5bbcc634991d4d46fc",
+  "en": "Billbine lost"
+ },
+ "02:00f3bac0": {
+  "sha256": "38fbdf528f97f5e0e7266d30feddf531abf5c864d356c6db785d30c632ccb0dc",
+  "en": "Foes break through and sink the Goraon"
+ },
+ "02:00f3bbd0": {
+  "sha256": "bd3299a63d3b0db693761d579ac8f3d5fce915676d4ddce02f6336350d927791",
+  "en": "Goraon",
+  "vertical": "GORAON"
+ },
+ "02:00f51350": {
+  "sha256": "8e294c0253a16154493d7b3b69ad1f0b57224d3e9d98fcaa22a8f87f0149e6ab",
+  "en": "Escort the Archangel"
+ },
+ "02:00f51430": {
+  "sha256": "75e20f6c033f5341bc8571f8fcd8c04070d6ebf8a8825c41bcbd4f1ee134cf4e",
+  "en": "Archangel sunk"
+ },
+ "02:00f514f0": {
+  "sha256": "5658801fe62afa44cd3526d3bdea9816b1f3cea4bc9dd3367c6685d7f134ceaf",
+  "en": "Freedom lost"
+ },
+ "02:00f632b0": {
+  "sha256": "bcf7017c63446319ef01e42e68cfa647598bbd1cbcd63510fccacb563e2ca2b1",
+  "en": "Defeat foes and seal the enemy base entrances"
+ },
+ "02:00f63420": {
+  "sha256": "fbaf46411a1d75674d8b4f6eb2527dfc46950105fb3acafe17ecd9c5cfd1baaf",
+  "en": "Great Mazinger or Z lost"
+ },
+ "02:00f63560": {
+  "sha256": "828346f7688260b32584e105c0258836a5f0f5fd99989866de8fccc30f278c62",
+  "en": "Fewer than four allies left"
+ },
+ "02:00f63650": {
+  "sha256": "310cd7c0fe9b01efaf22341ead4ff0298ff083832c2395613637d017d2b8da59",
+  "en": "Find and seal all enemy base entrances"
+ },
+ "02:00f63770": {
+  "sha256": "e4c1d198adf4bc6602315c34a40ad16704d47cc35b78573e2119e999ba98d8cd",
+  "en": "Great Mazinger lost"
+ },
+ "02:00f63840": {
+  "sha256": "2633d08380318469cdb171c803685def9df178c93d1247c72738fd692970ddc6",
+  "en": "Four or fewer allies left"
+ },
+ "02:00f733c0": {
+  "sha256": "d1b52ba666eae6bcbcba157c4f41934d7d4d88074a6b235c84a372de8dd84a33",
+  "en": "Defend core. Defeat all"
+ },
+ "02:00f734e0": {
+  "sha256": "faa5d330077e775a4a866d5ae10181d892191050f112fc4eac72273ed2eb352d",
+  "en": "Core lost"
+ },
+ "02:00f73580": {
+  "sha256": "e4c1d198adf4bc6602315c34a40ad16704d47cc35b78573e2119e999ba98d8cd",
+  "en": "Great Mazinger lost"
+ },
+ "02:00f73650": {
+  "sha256": "9e3b279b02e24bf884251da633a655db94ae02fa29a3b854aff76775f01deb92",
+  "en": "Plant core",
+  "vertical": "CORE"
+ },
+ "02:00f846f0": {
+  "sha256": "c3bc7087b693d5a46e7efbade1668a38703839a0fe6bbf13fe5cacac6a810e0b",
+  "en": "Destroy all Mechanical Beasts"
+ },
+ "02:00f847c0": {
+  "sha256": "45ebe7e45bbb90d1d3f8a46d46e5299fa2b88034e253aa2521a24a7c7ca7de81",
+  "en": "Mazinger Z lost"
+ },
+ "02:00f84860": {
+  "sha256": "fc31b352a2e2b2ed0df6c079ec1f7e66ed87d7858dc132d5ffe87662a09f3ed2",
+  "en": "Any unit enters the restricted area"
+ },
+ "02:00f94f50": {
+  "sha256": "e9355164d8e733459f363b8ac46a81523f02c99671f5720b1261028a142dd00d",
+  "en": "Defeat foes before they reach the city"
+ },
+ "02:00f95080": {
+  "sha256": "9ab28557c2a2d77e9a63aca3a7c5d2bb990d16cc1d0204257a22e60b2913bc15",
+  "en": "Godannar lost"
+ },
+ "02:00f95120": {
+  "sha256": "3ea34e08b484d2e0e965e78b7032956ee92999cc235eeefddc762518c9f68ece",
+  "en": "Enemy reaches the west edge"
+ },
+ "02:00f951d0": {
+  "sha256": "b558a2031d2552dd80703c165eeefae45267d43984352d874683ccb31a8dca5d",
+  "en": "Godannar or Go Okusaer lost"
+ },
+ "02:00fa57a0": {
+  "sha256": "97ccc8ed60f7c1ddb42caf594c6cedff5a30754ef479b35e8d4e1a9bfaf4c731",
+  "en": "Defeat each foe within its time limit"
+ },
+ "02:00fa58c0": {
+  "sha256": "fbaf46411a1d75674d8b4f6eb2527dfc46950105fb3acafe17ecd9c5cfd1baaf",
+  "en": "Great Mazinger or Z lost"
+ },
+ "02:00fa5a00": {
+  "sha256": "74dd93a03c1702d687ddeb870962dc36da32067f15bdc62bedbf23639e521d64",
+  "en": "Great Dark General detects you"
+ },
+ "02:00fa5ac0": {
+  "sha256": "c334cff5ee82c2cfa5b4a9aabf9ee13fef003bff31b2edea860f1e1aeb5389f0",
+  "en": "Defeat the Great Dark General"
+ },
+ "02:00fb8570": {
+  "sha256": "2466fe5150f58e9d9642f01a5ca066a1292ddb7eaaa4c05a2ebce88f14dfdd47",
+  "en": "Guard Audhumla and defeat all foes"
+ },
+ "02:00fb86b0": {
+  "sha256": "f54f8949a7e7a90dad57b411806d5ed9f3f5b262573db157276f830007f7478e",
+  "en": "Zeta Gundam lost"
+ },
+ "02:00fb8740": {
+  "sha256": "39955f66582bbbb40b294c8eb566ad97946f1d6e773d6b3127d4b98b7908b9d8",
+  "en": "Destroy Sudori's main wing engines"
+ },
+ "02:00fb8850": {
+  "sha256": "49aff174164c3c978f65f81331a87b2f15b62167cc83cef62d6683ec217a92f0",
+  "en": "Sudori collides with Audhumla"
+ },
+ "02:00fc8780": {
+  "sha256": "b13807fed8b6aa0cd47e3178bbdab037c6e1581ef2074d24f6fb8642061cf7f4",
+  "en": "Destroy the Destroid Monster"
+ },
+ "02:00fc88a0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:00fc8990": {
+  "sha256": "de1be5f0a5f712bff2f74b1f5e9c3a3d68da36c18f7331229f00f894b9757d75",
+  "en": "Destroid Monster",
+  "vertical": "MONSTER"
+ },
+ "02:00fc8a60": {
+  "sha256": "88acb3a82d4b946503acf8f168232f2281f68936fd17a3aa8f826ab446270f84",
+  "en": "Escape to the west"
+ },
+ "02:00fd7c70": {
+  "sha256": "791a9e1b629110ecb88258385db4b866443aa83fd99653d5ae0e4f180b211f9f",
+  "en": "Guard Mu ship. Defeat all"
+ },
+ "02:00fd7dd0": {
+  "sha256": "5824adcc28f023d4f181e876aa3f8be007da2a2df406b88c357b09eb9ff9651c",
+  "en": "Mu ship lost"
+ },
+ "02:00fd7e70": {
+  "sha256": "d8de9e4742f29b039f8efc1739bd534c9fc99b7a780745073757ef246a443bf0",
+  "en": "Raideen lost"
+ },
+ "02:00fe7280": {
+  "sha256": "fba7fa6446d190fcc3b918e8f01dc0cf4191608bf781f78de9550eb29a70f97a",
+  "en": "Destroy Barao and his demon army"
+ },
+ "02:00fe73a0": {
+  "sha256": "d8de9e4742f29b039f8efc1739bd534c9fc99b7a780745073757ef246a443bf0",
+  "en": "Raideen lost"
+ },
+ "02:00ff7f10": {
+  "sha256": "3b643d409deab3753dc184b0984dfe686ab5404bc23c21637ef18d80b2abf27f",
+  "en": "Reach the far end"
+ },
+ "02:00ff7fe0": {
+  "sha256": "120fdabb9a4e73a642e808959dd085bee51738dffdec9f577016ccc1377b0789",
+  "en": "Dancouga lost"
+ },
+ "02:00ff8070": {
+  "sha256": "5dce4f6a4551064b6f96d9289e5f42be36c62693818f17ac99074e87533d990b",
+  "en": "Destroy Guzard"
+ },
+ "02:00ff8110": {
+  "sha256": "eb58162193fe7dd065dad8c086355e1386803901dfe945a932a5c81602903605",
+  "en": "Destroy Ascalon"
+ },
+ "02:01007e90": {
+  "sha256": "b13e693753ded52dd60561ee1c36bbd123f71bf1790a905317d5a9669929f213",
+  "en": "Find and destroy Abyss"
+ },
+ "02:01007f50": {
+  "sha256": "1c26ce5afb25b43fb5ec96a1c6d139f42c047dddf9b0e8f332ef7a8079fc1c4d",
+  "en": "Getter Robo destroyed"
+ },
+ "02:01007ff0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:01008090": {
+  "sha256": "db0b9ab88e654305cf577ac1b49ecf8d72f1ecbc1d5c1e7c127a01a5a9d73a2e",
+  "en": "Destroy Abyss before time runs out"
+ },
+ "02:01008180": {
+  "sha256": "a9d938a62fab79c9e6eb31a9f5b2060f08cba7ee76b24260a0622a026836c096",
+  "en": "Time up and Abyss escapes"
+ },
+ "02:0101bfe0": {
+  "sha256": "d63477dc11be0a8e164173a16e9e46de776b45aa82a3c3a22c7f14d86ee9bba0",
+  "en": "Drive the Gea Garing out of the city"
+ },
+ "02:0101c110": {
+  "sha256": "5658801fe62afa44cd3526d3bdea9816b1f3cea4bc9dd3367c6685d7f134ceaf",
+  "en": "Freedom lost"
+ },
+ "02:0101c1a0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:0102e570": {
+  "sha256": "c6cf3fd218c862308852c82cde7f64596ebf17bfc5898de2f4431a82afa05a29",
+  "en": "Escort Gran Garan and defeat the enemy"
+ },
+ "02:0102e6a0": {
+  "sha256": "b6929efad2a2f9fd548b45cf89f4b4aa8e94b9781067cd607d12f87a0f84a999",
+  "en": "Gran Garan sunk"
+ },
+ "02:0102e750": {
+  "sha256": "a3e111b1f82f2eaac0ad873d781dce1f5a54cfe7ddb0eb5bbcc634991d4d46fc",
+  "en": "Billbine lost"
+ },
+ "02:0102e7e0": {
+  "sha256": "eb58162193fe7dd065dad8c086355e1386803901dfe945a932a5c81602903605",
+  "en": "Destroy Ascalon"
+ },
+ "02:0103d920": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:0103d9c0": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:01052c50": {
+  "sha256": "ab4c67fbdc14b9f3e59261935132708b064c7349eed18e7aad3392c136e21b4c",
+  "en": "Protect the GOUF Ignited"
+ },
+ "02:01052d40": {
+  "sha256": "d971bf66f6b4fa7442123e01304b3169b94c4af9d809800ce9916a2fb130700d",
+  "en": "GOUF Ignited lost"
+ },
+ "02:01052e10": {
+  "sha256": "a3e111b1f82f2eaac0ad873d781dce1f5a54cfe7ddb0eb5bbcc634991d4d46fc",
+  "en": "Billbine lost"
+ },
+ "02:01052ea0": {
+  "sha256": "3af159814c53d5cbc4bded5de8ca5a9ad2009aad6c582657fa8e3bb82d408d6b",
+  "en": "Destroy the Will Wipps"
+ },
+ "02:01052f80": {
+  "sha256": "b6929efad2a2f9fd548b45cf89f4b4aa8e94b9781067cd607d12f87a0f84a999",
+  "en": "Gran Garan sunk"
+ },
+ "02:01053030": {
+  "sha256": "b81b81570f5a2a4565cb910c3a1ecd736c8b87b57280ea9cd8e7a85af112f9b3",
+  "en": "Will Wipps",
+  "vertical": "WILL WIPPS"
+ },
+ "02:01062e20": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:01062ec0": {
+  "sha256": "a3e111b1f82f2eaac0ad873d781dce1f5a54cfe7ddb0eb5bbcc634991d4d46fc",
+  "en": "Billbine lost"
+ },
+ "02:010721f0": {
+  "sha256": "3acee7b4e2d466bd728e6bc09cd7c001ffd1adb889d388541207b2d063479fdb",
+  "en": "Guard Eternal and defeat all foes"
+ },
+ "02:01072310": {
+  "sha256": "c2513035fe647363705e61c7a39f619cba25c4a78d3efe1f352de5b035a4e6c2",
+  "en": "Eternal sunk"
+ },
+ "02:010723a0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:010820c0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:01082160": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:010921c0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:01092260": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:010a3640": {
+  "sha256": "79cf47772b1131ad0440f2406eec6a2cb055a9110aabdbe6c02a129d8a749367",
+  "en": "Reach the far end and destroy the control core"
+ },
+ "02:010a37d0": {
+  "sha256": "f54f8949a7e7a90dad57b411806d5ed9f3f5b262573db157276f830007f7478e",
+  "en": "Zeta Gundam lost"
+ },
+ "02:010a3860": {
+  "sha256": "2ec39ce5b581b30c101a1a217c3b369850732328a96e3ecab24a20fec9ea8b5b",
+  "en": "Time up and Requiem fires"
+ },
+ "02:010a3960": {
+  "sha256": "736b5d9ca62eaa6805f54191c348913c168b90d4ac0feeca38b72091150928cb",
+  "en": "Destroy The O"
+ },
+ "02:010b4910": {
+  "sha256": "17b8098bcfe4ece013268a46557f6db598285c5ef09e8d62922010f08246b6f2",
+  "en": "Reunite the escape and rescue teams"
+ },
+ "02:010b4a30": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:010b4b20": {
+  "sha256": "7da415e1b7c9851e1d4d50b89d65bde44c00e89e37d5ac158baf7100e6f1789b",
+  "en": "Escape via the checkpoint with all units"
+ },
+ "02:010c5ae0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:010c5b80": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:010c5c20": {
+  "sha256": "94bdcf8f8366ddc123c38cc6ea02aaefbb4bd72cb0d5a5b7222ab5949a32b7dd",
+  "en": "Argama sunk"
+ },
+ "02:010d8bc0": {
+  "sha256": "db58314b9d92b6fe25bb5e107eecc76694158ecc542d077f275ea1da31370a9c",
+  "en": "Repel Axis"
+ },
+ "02:010d8c70": {
+  "sha256": "3dcfb849260845b2e3775280fd96f9790b1fbf36c68d455ada9c94a1966d5a19",
+  "en": "Max's VF-1A (S) lost"
+ },
+ "02:010d8d80": {
+  "sha256": "2b117df54ebd8fdc3bde695096ccb31455060434abe1193e12c863168f584add",
+  "en": "Kudo's VF-0A or Ame no Habakiri lost"
+ },
+ "02:010d8e90": {
+  "sha256": "3a92f5c3d6221322fbff8a35c82e8a8375ac865fcc561ce7083bcd5a10fc8aa3",
+  "en": "Bird Human's head destroyed"
+ },
+ "02:010d8f20": {
+  "sha256": "3ffe566c4ea96698033768b43d460e69aafd2a9c75e2226a10150b3e95ca2514",
+  "en": "Repel the Meltrandi"
+ },
+ "02:010d9000": {
+  "sha256": "f6fe3b7e6758a69aa6778145dcbb6ee2bb067a7b29236656563cb603ed3541a6",
+  "en": "Defeat the awakened Bird Human"
+ },
+ "02:010d90d0": {
+  "sha256": "e23995b1cabc1d4bd5538c0d5df24d510b54f189f88721ad17c3cdd2cb974d9a",
+  "en": "Kudo's VF-0A lost"
+ },
+ "02:010d9190": {
+  "sha256": "d85d6b57e5e5937631539ca09d8d9aa554fbd6a1e8215e584f34a5e569454daf",
+  "en": "Ame no Habakiri lost"
+ },
+ "02:010ef920": {
+  "sha256": "faba19ab23959caf308934f9e11f91d578efaa051eabe8a314444365fb428bd8",
+  "en": "Get crates. Defeat foes"
+ },
+ "02:010efa40": {
+  "sha256": "9bf87886b9b455a733c416e4a46ced4da5e6e3e9247d7b547b3c07c2faa30795",
+  "en": "Combattler V lost"
+ },
+ "02:010efb00": {
+  "sha256": "0d3ea9b8572897baee3210aadc643ed3bcb3900357abc7df7227c446f8d5bca2",
+  "en": "Enemy takes 6 crates"
+ },
+ "02:010efbf0": {
+  "sha256": "d8668bb9398e5c7b85a43eb6a9414e0cf4b33229fad242ca161d0b1a74eb934a",
+  "en": "Enemy takes 8 crates"
+ },
+ "02:010efce0": {
+  "sha256": "d85d6b57e5e5937631539ca09d8d9aa554fbd6a1e8215e584f34a5e569454daf",
+  "en": "Ame no Habakiri lost"
+ },
+ "02:010ff6a0": {
+  "sha256": "cfca97debc45419a86e3bd7214cc4bcc45a8770f57178634c9521d260116fd6c",
+  "en": "Locate RahXephon"
+ },
+ "02:010ff760": {
+  "sha256": "a8460d05039832575e01ecd2ea9a4b24426a91b6567e0974eb537e717cc9f586",
+  "en": "Vermillion or Ame no Habakiri lost"
+ },
+ "02:010ff8a0": {
+  "sha256": "90afb46dc9c4d4a53f56c9217c064408e2fdbc4fd04d47f173b0d34cef338cc6",
+  "en": "Repel the MU Dolems"
+ },
+ "02:01111f20": {
+  "sha256": "bb84e0be26b47c481baa09b2ee8ad75acbdc66a919762b71f3baa05568908395",
+  "en": "Destroy the Magma Beast army"
+ },
+ "02:01111fe0": {
+  "sha256": "36bc19f9e1dc48a3cbc1c6d4e64e9cdb57a51755186a372509126ad2e7573d77",
+  "en": "Destroy the flying fortress Bramble"
+ },
+ "02:011120d0": {
+  "sha256": "9bf87886b9b455a733c416e4a46ced4da5e6e3e9247d7b547b3c07c2faa30795",
+  "en": "Combattler V lost"
+ },
+ "02:01112190": {
+  "sha256": "ba0e027a4bfd27432e1d8682410384826c1af912d8bcc9e3c39094b0c819aa1e",
+  "en": "Combattler V or VT-1 lost"
+ },
+ "02:011236d0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:01123770": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:01123810": {
+  "sha256": "bd5925ef9b1739b58601bec1558ab9ffd69d21840ed89767b0247e3d2b814511",
+  "en": "RahXephon lost"
+ },
+ "02:01135c30": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:01135cd0": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:01146180": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:01146220": {
+  "sha256": "9bccd67a7ed19f3afeb5224af1c076b2f1ceb75a15d15ee2159428ba871b1a78",
+  "en": "Strike Freedom lost"
+ },
+ "02:01146300": {
+  "sha256": "c2513035fe647363705e61c7a39f619cba25c4a78d3efe1f352de5b035a4e6c2",
+  "en": "Eternal sunk"
+ },
+ "02:01146390": {
+  "sha256": "a53ea150b8011941589b1a56767fa7e8c5fcb3eeb94f000347ccd6097d186231",
+  "en": "Ally caught in GENESIS"
+ },
+ "02:0115d4e0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:0115d580": {
+  "sha256": "7d7f9b28081fcfb94cc884d0ee91b1aba44bc98435aab9035eafc129254b98e0",
+  "en": "IJ lost"
+ },
+ "02:0115d690": {
+  "sha256": "75e20f6c033f5341bc8571f8fcd8c04070d6ebf8a8825c41bcbd4f1ee134cf4e",
+  "en": "Archangel sunk"
+ },
+ "02:0115d750": {
+  "sha256": "e67de73e3e3ab400e38fd8b6aa7796815eef3b8f5e9fdd4469662ff394a7fcbc",
+  "en": "Sink Minerva"
+ },
+ "02:0116f2b0": {
+  "sha256": "5c7e458b8923022bba119513a68ddaede83cf519592dc19a66c96d800eda2c4f",
+  "en": "Wipe out the main MU force"
+ },
+ "02:0116f370": {
+  "sha256": "7ff52cbb611b22654ff1152d5f08bcc847f3d7ae6d3e04a23eec5bbee329970a",
+  "en": "Vermillion lost"
+ },
+ "02:0117f690": {
+  "sha256": "c5c61ee6717942a29c2cf5efc4b6aa026b81fe0af7b749c190a122f9e9267326",
+  "en": "Destroy the Super Mimetic Beast"
+ },
+ "02:0117f720": {
+  "sha256": "2e9aca0322e552b22838f6f9d7796175fd6c81e2587126fd8266c9d53e5a1c93",
+  "en": "Godannar or Go Okusaer lost"
+ },
+ "02:0118fb70": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:0118fc10": {
+  "sha256": "bd5925ef9b1739b58601bec1558ab9ffd69d21840ed89767b0247e3d2b814511",
+  "en": "RahXephon lost"
+ },
+ "02:011a2660": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:011a2700": {
+  "sha256": "d85d6b57e5e5937631539ca09d8d9aa554fbd6a1e8215e584f34a5e569454daf",
+  "en": "Ame no Habakiri lost"
+ },
+ "02:011a2780": {
+  "sha256": "87f30f0d90e600475382d3318aece55e140fcd7600e78c95fb2a8b2641ff5395",
+  "en": "Destroy the enemy ship's main gun"
+ },
+ "02:011a2830": {
+  "sha256": "be116fa1d26fb83803a35c29e7dd400baffc077dc38489faf6146e10ec6a5617",
+  "en": "Time up and the main gun fires"
+ },
+ "02:011b29b0": {
+  "sha256": "6c4f32f5f520da26626ab66d807a1765a18549478e551378036008032662f6c0",
+  "en": "Reach the far end before time runs out"
+ },
+ "02:011b2ae0": {
+  "sha256": "a92c3143f998973029b8a838dee7e9bd7aa397888f8c22bd5f04b52823b2e87c",
+  "en": "Ichijo's VF-1S lost"
+ },
+ "02:011b2ba0": {
+  "sha256": "4e87d6702fdceab29ba897a1e954a42424ff4a37f56b54224ecb7b4635176107",
+  "en": "Time runs out"
+ },
+ "02:011c6480": {
+  "sha256": "3fd632365c7fa88d81886a42976566c63552c6d97848a1c3dba8d6bea97a0d8d",
+  "en": "Destroy Azoeb, the last Nemesis"
+ },
+ "02:011c65b0": {
+  "sha256": "7ee7cd00e1da2797877f80ef38ad68a660570467683e15d8e747df279b3f0a51",
+  "en": "All allies lost"
+ },
+ "02:01245700": {
+  "sha256": "856c6bb0f482bb84df936b8519c4058c644211f85718b3b9d784656c4b2ace88",
+  "en": "Attack both enemy squads at once"
+ },
+ "02:012457e0": {
+  "sha256": "0b208b26beab01d9d23306ffe8cd1011349f841fbf3e409b70d7169ab9e8107d",
+  "en": "Foes escape after a mistimed attack"
+ },
+ "02:012458d0": {
+  "sha256": "660bb04dc6abaa4cf87c2654f6c4ac027d7a86f7cc69fecdab79fdcd236e26d4",
+  "en": "Any ally lost"
+ },
+ "02:012459b0": {
+  "sha256": "ce27ce6b90addd892646440dbe11ba1c546da02e6d1862a68cd08852a46cc66d",
+  "en": "Defeat all"
+ },
+ "02:012560c0": {
+  "sha256": "95596265059f1907b6856fa9a159634717d83e167f333bc7f685663d9b7737c2",
+  "en": "Find and destroy the Mimetic Beasts"
+ },
+ "02:012561a0": {
+  "sha256": "78a954261e81a6139d049944458e988a186b80a062e4c1a6fd4ec47d8e171d18",
+  "en": "Ally lost"
+ },
+ "02:01256290": {
+  "sha256": "734c37ce6f8419861514ed06b23c0d3a0ba16d8154f4bba344b49c8b3ad685a2",
+  "en": "Find and destroy all Mimetic Beast eggs"
+ }
+}

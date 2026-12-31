@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:01dbcdb0",
+  "sha256": "55615c1d25f6ae34888b0797b68e8c8c1737cc5347dceb9bdb6a12a91d9fd2d6",
+  "en": "Hah… Hah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbce20",
+  "sha256": "de56f9250beb0e93da17e90c2c3c564d8bbb6d0bea43edc90d9e92a7a32d5483",
+  "en": "What's wrong…? Come at me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbcf00",
+  "sha256": "a2f41caabd9129fd9e08e7730341eee64d063ba736a156be4e0b181be4be9da8",
+  "en": "Eek! That thing's… a monster…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd030",
+  "sha256": "a351d185c8a7c9529082766be1df7f239724ad964fc643098edfbff36cc32af4",
+  "en": "F-Forget that one! Go after D-Dunbine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd1e0",
+  "sha256": "51365eb348319417833262b272b649e979d2af5e031ed683779fdc239dda0e4b",
+  "en": "I won't let you… No way in hell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd300",
+  "sha256": "5a9bc4193c1709cb715fdff780b006a3d4dc2f8d45389cacb6c1f1a8029de82f",
+  "en": "Show! Over there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd3b0",
+  "sha256": "a053edf229f802314e07d8e72fa605c092d9d8bf14f0b736508608d779b3e2f3",
+  "en": "Yeah, that has to be it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd480",
+  "sha256": "c7f6a82827746551385ee59dc7a465dd222fe10c20a03c88eae8848a1c27b841",
+  "en": "I've reached the flooded dungeon! I'm going in after Silkie!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd600",
+  "sha256": "72f02fee5db5ec5b84ee064ae18f25daa2286ed4687c711f17f024cbd6e1bcd2",
+  "en": "Understood… I won't let anyone… lay a finger on you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd7d0",
+  "sha256": "2274b07ec8ecb05f50d3099c74820ad1a20afaeb7e87727cc5150f8ae1714b3f",
+  "en": "Come on… Come and get me! Anyone who goes near Show… I'll cut you down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbd9f0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbda30",
+  "sha256": "c204c83e8b2a78af0db6bc4fb4b50590bbdf39311a4feef47bb43e746d6137d9",
+  "en": "Drake Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbda90",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01dbdad0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ }
+]

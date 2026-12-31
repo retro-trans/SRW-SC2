@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:01c25180",
+  "sha256": "0e97705d83d89267e3b4c7d8e898214d67bd127b65ed9d4ab10f98e3913058ee",
+  "en": "A G-Gundam?! Impossible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25250",
+  "sha256": "14d2821307d4b1da2064a9792ce6529eed0133b3557f84d125292d8c3901d7ff",
+  "en": "Never seen one before? The God of Death, I mean!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25370",
+  "sha256": "dd507f4a9ddb4ea1c7f59bbcfa646a680f1e989f0e88e84eb246bb14c9f38e04",
+  "en": "Wh-Why does A3 have a Gundam?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25460",
+  "sha256": "46ca312f20c7db8bb132ef1c988188941887c3bab587539b94b727bd0d315644",
+  "en": "What a silly question… The Federation and the PLANTs don't have a monopoly on Gundams!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25680",
+  "sha256": "344a269f137cbf93553a8d5d219efba2405bacddf16e8ba85dcd75ee2261f1bf",
+  "en": "The enemy has Gundams, too?! Shoot them down! Shoot them down now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c257f0",
+  "sha256": "67b07c0558bbd2f7b47f529872c65e92852687c84597619d089046e2be71f818",
+  "en": "You fools! Haven't you had enough of this pointless fighting?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25960",
+  "sha256": "8d04ad3c8a3c7bf1db5234258e12c2686707683d85fb245e9a5bd564481ce6ba",
+  "en": "I'll have to show you just how badly you underestimated our will to live!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25b60",
+  "sha256": "d68644097641e8a87eef886817d9433fad27ef089144f43ecc48e7375c0e1e7b",
+  "en": "Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25b90",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25bd0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25c10",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c25c40",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

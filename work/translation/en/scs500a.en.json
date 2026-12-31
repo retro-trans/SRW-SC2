@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:0068d420",
+  "sha256": "aa98479d9fd9c6b2aa4def12f5fecf90110c3d962f8e4ebe17ab4fe9709b4363",
+  "en": "Welcome to Tutorial 4! Practice supporting allies, pursuing enemies and setting custom tactics.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068d720",
+  "sha256": "16e9b307b3c8ebec104ce9565dd6719cda9ca05b85c317713ad233731a762599",
+  "en": "Supporting Allies",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068d7c0",
+  "sha256": "4d28fd2cb3768a55a6cfbecd36923b35e9fc1d29aae02e3abed4b33136bd7963",
+  "en": "Pursuing Enemies",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068d810",
+  "sha256": "75f58ee8f1bf230c034466b1eb14b68b827db685021c47ddee00ba97c6f930fd",
+  "en": "Attack Stats",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068d8a0",
+  "sha256": "daff3f4c552b97a16257b163a079561721f48e96c873c5339e3754a0e27a882e",
+  "en": "Custom Tactics",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068d910",
+  "sha256": "1537503286027170e83ec487cbace3634e0ac80b5581382fca59118a39140940",
+  "en": "End Tutorial",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068da00",
+  "sha256": "1de36367fb95ab6b75c98aef6272785b7ab59efb6865261e46269af837e9b4f5",
+  "en": "End the Pursuit and Custom Tactics tutorial?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068dba0",
+  "sha256": "3b342f8e5ca084ac4a8e12febcc6fd24eff845d8ada801892e44209c9cb18e2f",
+  "en": "Yes",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068dbd0",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068dc10",
+  "sha256": "8b4b9be42a2cf348f29e854fe619d25d5634afb253738673317a6b54e3c808aa",
+  "en": "You haven't finished Supporting Allies yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068de70",
+  "sha256": "6ca896ea1872d9c81aec7ad03d43973d081c5e0b499e92fa4be64a6a4cb5e53b",
+  "en": "You haven't finished Pursuing Enemies yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068e080",
+  "sha256": "813e30d2a037e1b143b51c6ad6d568450f7e9e6acb10788002225a33265e594f",
+  "en": "You haven't finished Custom Tactics yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068e2b0",
+  "sha256": "926652f5d639021fbc8c5bcdc8f1d66b803f53c3b202620ce0e35556fab45bca",
+  "en": "Yes, start this lesson",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0068e390",
+  "sha256": "16421959ffda5cd5bae1d048256ff8b83b09fb67a70a81cdc3f445d60f8952e3",
+  "en": "No, go in order",
+  "name": false,
+  "status": "reviewed"
+ }
+]

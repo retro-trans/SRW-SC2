@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:1d2fced0",
+  "sha256": "36c980c02fc65986904aef79a192ab678b4d7a823a993b0ace3a2f067d53e4d0",
+  "en": "The superweapon at Daedalus Base sits in the center of a large crater.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fd0f0",
+  "sha256": "00de839ef44dbee50c57529693af48b3a9fea968eef37858b8bcff4bbd45084b",
+  "en": "Thick shutters cover it from above. They only open when it fires.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fd2f0",
+  "sha256": "ff68d0142b9a3ee6b6fb258ad5462fbe1ae2ddee53a85b5116ebea19411feb00",
+  "en": "Our only other way in is through the supply entrance in the outer wall of the crater.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fd570",
+  "sha256": "3993cbeba71f46a4b9b69e2a9d98a76ce75cd735abfd58d8c28baf9e5d326fd5",
+  "en": "So we go in through there and destroy the control facilities. Very well. Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fd800",
+  "sha256": "68fcd5e2f7780a3af319c5909ef99ee424641c20034c28259f2a25cbcc3177b3",
+  "en": "The Titans and pro-Logos Federation forces have also deployed a large force around Daedalus Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fdab0",
+  "sha256": "6b883acb91a95089a6a36e38bf2d9364d7a73e71eca1be57d66b9dae155ce24f",
+  "en": "To get a team inside, we'll need a separate force to draw their attention outside.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fdce0",
+  "sha256": "91ed28a70b2f4b858c40063b896fd7c2afaa310e9460c205b449588ebd9328aa",
+  "en": "We're running out of time. Both teams have a tough job ahead. We're counting on you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fdf90",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d2fe000",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:07cc4620",
+  "sha256": "073cc4df8e5edce9609b22900b8a9eaeb53a8c2e5149ecee623982c5186d21de",
+  "en": "All done, Neo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc46d0",
+  "sha256": "2e8c9976b1bc27740bab0c5b48fe224a3dcad5982da7627bfa17331efe5aa6fb",
+  "en": "Piece of cake. They didn't need to send us all the way out here for that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc48e0",
+  "sha256": "2c1988e0c92a86aac38fa17bb7478ad1b162b0abf14137ebc9500bf5b4e915eb",
+  "en": "Stay sharp, everyone. The real fight starts now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc4a50",
+  "sha256": "4307eac865a75d6795e4e544838603949d409fe41d41688b681052577f6e54dd",
+  "en": "Now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc4ab0",
+  "sha256": "e5bdb697208c3b81bac436f4576fba3c4e8cd386741a74a5dcc80386ef6e7f12",
+  "en": "The ZAFT troops those guys were going to meet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc4c60",
+  "sha256": "47bc2fe3f1310081426ab478e3e4944589eb56933355215481c8fcb997a79c83",
+  "en": "I was hoping they'd back off quietly… Looks like they really want that intel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc4f50",
+  "sha256": "54e300dbb5044856bbd6684b9b45b2d501200ecb07faeee1a609e7b5d23a6fb0",
+  "en": "If Neo orders it, I'll do it. How many enemies, Neo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc50a0",
+  "sha256": "a04221d7dc92d3f9f80869391044e94e5940c001dedc4a6b6dedf8293fc505d0",
+  "en": "This'll be rough, no kidding. Two companies of ZAFT's finest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc5260",
+  "sha256": "2f9120c41d313baf234b610e985b7aa48331d8c35d9c210b9afe374f9f1d24ca",
+  "en": "Two companies?! What the hell?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc5340",
+  "sha256": "9c9ba976974c5dd4503e810e0388eb02373d3e24a1a8114e8c9614463ec9f7a0",
+  "en": "I get it… That's why we've got that girl and her big hunk of junk.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc5510",
+  "sha256": "9374b3ed5364669523edaff2f89626d5dba3483cf799a92d2abfbc3d5f3df77f",
+  "en": "That's right. Can I count on you, Lt. Murasame?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc5650",
+  "sha256": "cdfb06111514f9a5e711b72bd4786f5acf4fcd44c3f7c484ca86ec80b97e514f",
+  "en": "If that's your order.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc5740",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc57a0",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc57e0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc5810",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07cc5850",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ }
+]

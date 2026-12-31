@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:02716e70",
+  "sha256": "eceeb452cae0a90cf718531bb94790e588cd01a325e053a205ba2f3b82de0623",
+  "en": "Just sink them…! Sink every last one of them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02716fd0",
+  "sha256": "877b21fdbe76cdeed347edeeecb02b3953d167ef0c85be14ef36528027b7d7bf",
+  "en": "Don't get ahead of yourself, Shinn! All we need to do is stop those ships!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717140",
+  "sha256": "2d3b54dfe973fecf664b0a590e13b3f56b3cf9e3a96634565b3c541629dbce0e",
+  "en": "We don't have that luxury! Sinking them's the fastest way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027172c0",
+  "sha256": "450640d47e59e4b855494e7fe843615a899d9a471b14ab73c0003f25ea4f0019",
+  "en": "Shinn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717310",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717340",
+  "sha256": "98310aa08451f90bd127868f0cff25459ad9857201f9a5b579b225021f732897",
+  "en": "Kira?! Cagalli?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027173e0",
+  "sha256": "bff093e2f296c4a8154adfa1ca77a8f3537f0b2fddcf001a8c233f46ef9135cc",
+  "en": "Freedom…? That's it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:027174b0",
+  "sha256": "5c06b5f252d15adc8e4867f3737ab942bd852361fe36135d0d9f23995b012776",
+  "en": "Orb forces! Cease fire and withdraw immediately! Orb must take no part in this battle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717740",
+  "sha256": "2eac3caa389e7b58edd2bd2b615822052819d6c2e048772c91ea639a968dce69",
+  "en": "Athha…! She's all talk, just like always!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717860",
+  "sha256": "e478af20465f7dea2b714e047cd184efec29fab7efd405b80e00cd361f43f78c",
+  "en": "You'll never protect anyone like this! Stop taking orders from the Earth Forces!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717a20",
+  "sha256": "1ca08ff6c8b8d2cd1e02ea7d9e1e1e20b2d94d34fc32aeaebe3101bbfc19b872",
+  "en": "Remember what Orb stands for! Without those ideals, what good is an army?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717bd0",
+  "sha256": "948be4e3c54158ddbe78095a9ae2441222d5581a9c3ae773932335f035e4db25",
+  "en": "How long are you going to keep spouting that self-righteous crap?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717d50",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717d80",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02717dd0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,604 @@
+[
+ {
+  "id": "03:139040d0",
+  "sha256": "10c7259356388e382403be49143a382a3ba517251a581cbd7bfb2b8ebc999909",
+  "en": "Marvel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904140",
+  "sha256": "49db36164feee950e435a7879123b3a9d04dca77160f532cf254f5a783488b6c",
+  "en": "Thank goodness\u2026 You're safe too, Show. You too, Cham.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904300",
+  "sha256": "72f7c63af5be97d8ac5fc83dcd395520422b8b5319fa09fde09b97639b6a8707",
+  "en": "I'm so glad everyone's okay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904410",
+  "sha256": "361109801700aa2dffb15087364b23bfda46893f296e205a95903771b279b17b",
+  "en": "It's been a while, Show, Marvel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904550",
+  "sha256": "7345762dc59362726c49ca3808a6d914cf94c981a4cbf312673d66321bb96d0f",
+  "en": "Yeah, you're looking well yourselves. I didn't think we'd meet again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904730",
+  "sha256": "85f46ec55f674c4101f732caae0326cb5e6237928c720c4473a3c863ac05f6a4",
+  "en": "You've switched to a new model! I was sure you'd still be in Dunbine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904990",
+  "sha256": "2969757a0338c91b3c4cfa5fcd9575990a707c9dc87c18f7c3f8d66c01fef92f",
+  "en": "Well, all's well that ends well!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904ab0",
+  "sha256": "da00b53f7da019dc50b6c359eb9da7e651f54b9b65deddad64e1612bd1376030",
+  "en": "Feels like only yesterday Jacoba Aon helped us get home and we said goodbye.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904d30",
+  "sha256": "f6a29618f776e576e0041655da499865d8695fe0dc974260c8295207637da6c7",
+  "en": "Jacoba Aon\u2026 Come to think of it, how did all this happen, Show?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13904fa0",
+  "sha256": "0b6f4a2d1ad987f577ecd26035e66673a255209120481945b571b2e80b054fb0",
+  "en": "I don't know\u2026 All I can tell you for certain is that we failed\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139051c0",
+  "sha256": "8120f2e8df910e16a777a712305994096cce4fd0c9b5edb60996e36c039eed14",
+  "en": "We believed all we had to do to end the war in Byston Well was defeat Drake.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13905480",
+  "sha256": "76d7a50265b08de562763104361ed87574aa3e2fc359b842d2eeb63733554f1e",
+  "en": "But we were naive. We didn't understand a thing\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13905640",
+  "sha256": "bafd5b3de28a5dbe93b51fc112d4d97a73a65663c6af5fabecd64bc6ad769e61",
+  "en": "Bishott of Ku built a massive Aura Ship just like Drake's Will Wipps\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13905950",
+  "sha256": "b8118698e552eb0527e2f9cced96859017e9b4b7da58196f5f25578fabf91ed6",
+  "en": "Only then did we finally realize it. War breeds more war, and overwhelming power draws even more power to oppose it\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13905cb0",
+  "sha256": "6df15befc22c8c3c2f11b39667d8d5aa0199ef5aae2bd8365624decabc692851",
+  "en": "We couldn't keep our promise to Jacoba\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13905e70",
+  "sha256": "344c80e126991915fd76278fd825f0543d2f6192df3cb9dec055458e8d03e8a7",
+  "en": "I see\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13905ed0",
+  "sha256": "c767ee35a947dd694cad309767c5839b76a60cca25408f659bf07362112429f6",
+  "en": "Hayato here. What's up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13905fc0",
+  "sha256": "1edbc70b6f90d9e6b0618aead8035d8135d1e4172630924059fa0ddac68a6b16",
+  "en": "The Atlantic Federation just made a statement to the press. I think you should hear this too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13906220",
+  "sha256": "c361cc2dd8ff87b441da3eae3d92c07f03e3dec7b458b901bc8a3f48d3566b1c",
+  "en": "Thank you, Captain Ramius. Lieutenant Leanica, put it on speaker.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13906440",
+  "sha256": "87b3b947cbcc6327be5eade1421d5af2352417515f413caf22ca3d179ee5bb17",
+  "en": "\u2026that concludes our report. We return now to the mysterious weapons that have appeared around the world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13906730",
+  "sha256": "f7fbea029b5f590c80d0e7139700dea9839827f49c73f375bb7e0c45d3bd7645",
+  "en": "The weapons, believed to be part of an invasion force from another world, have been found to belong to several factions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13906a50",
+  "sha256": "ffe8279a6439b7c6046a711211cac957c0e2466a1cc7fea4160e96bdc366372c",
+  "en": "This afternoon the Atlantic Federation reportedly met with Drake's army, whose flagship Will Wipps appeared over North America.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13906ec0",
+  "sha256": "9fd260113886c72dbe300217bb66a4ebb64f4c4e91fdf9d0b7f638f033182e09",
+  "en": "Drake's army\u2026 with the Federation?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13906fa0",
+  "sha256": "ddb81815dc68924526c6c6984edee29825108b14dbe3cb2141c29f1b8681ccfd",
+  "en": "Shhh! Keep it down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13907070",
+  "sha256": "81e6adc6dae0966dbd536f90580b67dd756433eee90640d4e6829c8205f34f3e",
+  "en": "Fighting with the weapons, known as Aura Battlers, continues worldwide. There are hopes the summit will ease tensions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13907460",
+  "sha256": "fadd1a2cebe1d4f54b4c61c17f73b703e71ccee82aa0048fc7e2307cea1ca92e",
+  "en": "Our sources tell us the invasion was planned by the faction led by two giant battleships, the Gran Garan and the Goraon\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13907860",
+  "sha256": "c84381763690d8017f3c668dff3000a276c92b4de3da654304f4a39e2b609ee0",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139078e0",
+  "sha256": "31f07fc43d7f816ea4095cbacfa27a6a7745ddcc72bb5c1d0bc3ff060cc81051",
+  "en": "That's\u2026 That's a pack of lies!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139079c0",
+  "sha256": "3b375bf643585454969cf9ddf3c7cff028f55d0577cd5b83c6e5824e95ac7917",
+  "en": "The Atlantic Federation and Drake's army agreed to an immediate ceasefire and alliance. They plan to crush the invaders together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13907dd0",
+  "sha256": "7e0b6f291eabfd59cf049355a63569c22d3250499874482c07d87195d2e8b685",
+  "en": "The Federation will also lodge a formal protest against A3 for failing to act against this invasion from another dimension\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139080f0",
+  "sha256": "5e9eef77d8982fed94ed0ea270816e5de74ed1e6200345b644fe9297c3964a69",
+  "en": "Damn it! I can't listen to any more of this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13908230",
+  "sha256": "fe40c704f3384d646201e705560d0c3b8c91db8a688be8c5102d3b9027c441e3",
+  "en": "Manipulating the news\u2026 The Federation's up to its old tricks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13908390",
+  "sha256": "9dff8c1cc931bccb855ff802464ac46301db2e4d8a5da6d8e2bdecfee9f43f98",
+  "en": "I'm worried about the Goraon and the Gran Garan\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13908540",
+  "sha256": "86a3799bf68f68af75d621b77ac431ac75b63cfe421d7eaed60937a97d5d818a",
+  "en": "But unless we know where Lady Elle and Lady Ciela appeared, there's nothing we can do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139087c0",
+  "sha256": "c7f62c4662719261dbfcaea28922e8197a5de5f7014b45559f8e557f2f106498",
+  "en": "I think we can help there. A3's intelligence network should be able to pinpoint them. Lieutenant Leanica?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13908aa0",
+  "sha256": "c38e80f5f32ab5e894f38bd46b9e6f96de943c9c153c5d2b4b63825954cde8a7",
+  "en": "Yes. We've confirmed the Will Wipps over North America and Bishott's Gea Garing over central Eurasia.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13908e00",
+  "sha256": "60457cce251c516c069feb56f3b45f102c64958603007cf6811a58aff2faa9fe",
+  "en": "One of the other two contacts is over the North Atlantic\u2026 Judging by its silhouette, it's not the Goraon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909100",
+  "sha256": "06dcdb6ee7616b046fef52748fdd877102b7285ce9a6a958fe98b6e970a93072",
+  "en": "Then that must be Lady Ciela's Gran Garan. That's a long way from here\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909340",
+  "sha256": "e920f414cbed8432ddbf88b38ef780d4a87e5dab90c69a77598aca4112ade68c",
+  "en": "And the last one? Any sign of the Goraon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909470",
+  "sha256": "0901af1dfbd360b68f9a2f18e1433153f32b503024da98a0dca145cb7c7dea5d",
+  "en": "Yes. It's over an uninhabited area in southwestern South America.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139095c0",
+  "sha256": "f2a95ccd4f98137527197c2cb28395cd1f130f60b279a54451164d6573e9175d",
+  "en": "South America\u2026? Isn't that right in the Federation's backyard?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909740",
+  "sha256": "e5d1c541e1fb728604955ddcb699daabc324e97afb7dc4ae3659ffbe3baf78ab",
+  "en": "No, there's a power vacuum there now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909880",
+  "sha256": "6f82995079934c9dac53e1d23df7183f7ff2f100c0d6f0a6041698c55e9c5517",
+  "en": "The Federation abandoned Jaburo and blew it up during our descent operation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909aa0",
+  "sha256": "871f2732c7a72f10cfea7c4fc431ddd21e114c11cf22d515c2218d0cbe9718e7",
+  "en": "Apparently they've moved their headquarters to a place called Heaven's Base\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909c90",
+  "sha256": "633709b0532ed6dbe8404806561a20deae4c6b993bfb7d7f6a2f2bf3200e01ca",
+  "en": "I see.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13909cf0",
+  "sha256": "ea1e5c3b7d34312a439509f09158eea0cba7775578086f0744be667660947c4c",
+  "en": "Still, there's no time to waste. After that broadcast, it's only a matter of time before the whole world's after them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390a000",
+  "sha256": "5eb9d0f3984f117d920dbda2c56fd04848c11f447cc7332dbf15550205ac89cb",
+  "en": "Anyway, now we know where they are. Thanks, everyone. Marvel and I will head for the Goraon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390a280",
+  "sha256": "e19555de03899879a0a1d30501c5de7ccd0601dfcd0d7420b81835965f4d5e81",
+  "en": "Hey, what are we, strangers? We've come this far. We're going with you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390a470",
+  "sha256": "2c8cb74ba7468b69dc868e217e9f560502cd5d15f673654333bd59d4989697f2",
+  "en": "Huh? But\u2026 You've got other missions\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390a5a0",
+  "sha256": "0d227c604e8b7b5af56967cdbb38b349b1017e7a0afa0c3f0cb02dcf460a555e",
+  "en": "If we're going to stop the fighting between the factions from Byston Well, we'll certainly need your help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390a8a0",
+  "sha256": "04f17746bc0fbfbbb7f2e6577ff3a432271eee780ccaf25e21ed2156121467f0",
+  "en": "What do you think, Captain Ramius?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390a980",
+  "sha256": "5b55dc13194f0a581593d0921112ae47c789c4ba506b3fbda500c355d3e8ca41",
+  "en": "I agree. We'll go with you aboard the Archangel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390ab20",
+  "sha256": "35a106ddb3c22828ee14d54fffb6560b926c5635b934e83058445991905c6ed2",
+  "en": "But\u2026 I think the super robot team should return aboard the Audhumla.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390ad30",
+  "sha256": "42b74e74f56a3316d706625216d47941bb95936ce0cef36cf801723dac818947",
+  "en": "Huh? Why?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390adc0",
+  "sha256": "62bdabd251de68a545692133f1e5eddaa9a72ff54eae4dd7b5c389e64142eb1b",
+  "en": "Drake's army and the Federation have joined forces. That's a major boost to the Federation's strength. Which means\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390b080",
+  "sha256": "d195ec7db8a7d46ce02f67cb7b4e9c5ebb00d50c2f482a93189daacdb0049fe8",
+  "en": "They're all the more likely to attack A3 HQ again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390b230",
+  "sha256": "3116855277409968bc913b1a9cb76ac981ad92a2a6ea5bd5a93c2d8e3752007d",
+  "en": "Exactly. Just having the super robot team at HQ should be enough to make them think twice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390b510",
+  "sha256": "3818c9094f05a8828ab98dc82af08ca6405d7c571f8efc76b6a5fb352e2f501f",
+  "en": "I see\u2026 All right. Take care of the Goraon, everyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390b6b0",
+  "sha256": "5af482f6a8d3f0357ee2f2bf3a572c7e7dbadcef62280e603ed0051424bb3b1e",
+  "en": "All right, mobile suit team and Skull Squadron, transfer to the Archangel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390b900",
+  "sha256": "4ac9a4f8262bf4d38e84f18962da09f780fe67c101346e4e5cc413156e306459",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390b940",
+  "sha256": "3ae78a5575290f322b52eeb765465e28392be5185a86522b2868ee48139f5d65",
+  "en": "Call from A3 HQ. Saruwatari, it's Dr. Aoi for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390bb00",
+  "sha256": "1d179d8693a1644f85557674f4fda96b249f1739d0671d6b27859d9d54f7254b",
+  "en": "For me\u2026?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390bb50",
+  "sha256": "37b9e6f347d0e366167b9f5cf2bafe75a70243fbd57072613e719638f1f787f0",
+  "en": "Doctor, it's Goh. What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390bc20",
+  "sha256": "06074e28d472c54bae56f16f5b3a5bc8b83b37e2145cdbf34641d814f5032133",
+  "en": "Goh, I need you back here right away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390bd30",
+  "sha256": "28cfad8b55653d32fd7e6acc36a1ccd1613b2ff759cd5db994ef931cd4970e84",
+  "en": "We're just about to head back. Did something happen? Has Anna come home\u2026?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c020",
+  "sha256": "360503d22fdbfc258cf8ab93473991bf2acc05eed055aae0cb69c4a3753637d7",
+  "en": "No, I'm afraid it's not her. It's the other one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c230",
+  "sha256": "c8c09ee7c62a1e3a7d2d7f12fc75e88058d230545d3f6feba5d01a386d683dd1",
+  "en": "The other one?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c290",
+  "sha256": "42994e9b65c5eed38d8914a9e5a6dbff4c554f9b899cbf2ddf929335b73a2814",
+  "en": "Yes\u2026 She's\u2026 Mira's starting to get her memory back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c400",
+  "sha256": "3614e7909b3220ccb5c12d147d79d24e6433f730905921789391aa9cf8df6d0c",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c4f0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c530",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c580",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c5c0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c5f0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c630",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c660",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c690",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c6d0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c720",
+  "sha256": "a8717f11884612f187bcd4d39828d14ac5da54a52224ddd8b34f4c7fd6483dea",
+  "en": "Newscaster",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c7c0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c7f0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c820",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c850",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c8c0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c910",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1390c940",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:026d76a0",
+  "sha256": "e0c30624d1ba7ac7fd4370662ec970000fd143020646b4ba644d8201640fe3f7",
+  "en": "Our orders are to shoot her down! Move in! That isn't Lady Cagalli!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d7870",
+  "sha256": "2b9f070de5a1e594747b6a6063606b82404a37b7631e2c5dd43000cfd2117d8f",
+  "en": "Stop! All of you, stop!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d7970",
+  "sha256": "2645dc769bc30be3db5d812f100a0b52d9702e8a2e0ca09fdf3887455729e842",
+  "en": "Fall back, Cagalli! We'll handle the Murasames!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d7ab0",
+  "sha256": "1989c0f3b0cbc3d31f2c90da64370d80a135c89716061c4b9e4ae808f9646a90",
+  "en": "But Kira…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d7b30",
+  "sha256": "2b91f9d58eb34e82913310cd3c8685a4839c141f47586a4aa6417ca4819d7b0e",
+  "en": "It's all right. We won't aim for the cockpits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d7c90",
+  "sha256": "430bd21662616c77c46233707e113d28d366960b4462aa253fa5252b7920e10c",
+  "en": "A3 and Orb are fighting each other? Captain, what about the Impulse and Savior? We sent them to stop the enemy ships…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d7f10",
+  "sha256": "bbef5596c630f13fafab719d5fca13b032d684b2d302c00c1f36717056117ecf",
+  "en": "Hold on. We're in the worst position of anyone out here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d8070",
+  "sha256": "b68e405dfb5f41bace83ff93fd085fa6a5fb6ac02c9806e3015589f51e204641",
+  "en": "Besides, they're already out of radio range.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d81d0",
+  "sha256": "49a8cdeb6573c2ffb6fa240978a857e72b2b639cca6c748b5a4f89a52f01faa4",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d8210",
+  "sha256": "02917154e132dabf825e8e905e004a8e5802618e3974e734d0b364557bbdf1bd",
+  "en": "What a mess. I don't suppose there's any chance Orb will just turn around and go home…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d8490",
+  "sha256": "9f7fc7eec0040d5855eef64717b523d24c9420c1ecd31af8d2ac3fdeb3377f39",
+  "en": "Orb Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d84f0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d8530",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d8560",
+  "sha256": "b45b76c7fb44da70ae1381172590b837958ca248cb7c5db87260f678a293692c",
+  "en": "Arthur",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026d85b0",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ }
+]

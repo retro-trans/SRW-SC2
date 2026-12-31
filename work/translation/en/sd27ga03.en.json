@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:0573d000",
+  "sha256": "bb008048ee0ea3bb38d7cb8dcf8e1b0943403d7f0803c77888e0fbc6d5b03812",
+  "en": "Pathetic fools…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573d080",
+  "sha256": "57a56c0adce86bcd847232a13e1b107243a9d176c5fa81a8db6d613e7e5913b4",
+  "en": "I'll show you a true psycommu weapon! Far beyond the half-finished toys the Federation got its hands on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573d350",
+  "sha256": "c98d4c69c2288a6f94d486cb54e2a3f327d3770e067b4f8167142f2c2638ed70",
+  "en": "Ugh! This one has funnels too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573d450",
+  "sha256": "17708100d13d1d8209f3caac2b6f1bfcee22bb11a91aa358edd76342b4892577",
+  "en": "I see… Damn you, Char!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573d500",
+  "sha256": "8418cdf2c9789f6ee35b4bac90a1f3e5e6e37159fc37563cf04b1ca075db8509",
+  "en": "Gah! This one can attack from all directions too?! So that's the DRAGOON System!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573d730",
+  "sha256": "3c7edb51401eab2ca853130e067586a9dad3d28be2a73f44221a8fe30d4fbc26",
+  "en": "Haman Karn! You die here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573d850",
+  "sha256": "914281d4ff917b348ef02911f819d4cf8e246446f586cfe7e9defa8b12387c36",
+  "en": "Just as I thought… Betraying me, Char?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573d940",
+  "sha256": "85de83fa12fd7e2df094a57adf5455a9c4e5bb29c5e39b07ff6ab799d1e48a49",
+  "en": "I never betrayed you in the first place, Haman!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573dae0",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0573db30",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

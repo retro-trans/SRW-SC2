@@ -1,0 +1,513 @@
+[
+ {
+  "id": "03:2056fa70",
+  "sha256": "695b5e41e3afc2aa6477ebe77f1d8953cab6af9efc37886a51a77b5bd8b88e30",
+  "en": "You're disbanding A-Force?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2056fb90",
+  "sha256": "1b3e8a93cfacf1ccb31aeeb2a587cea27fb12f4a402311ecf67a93e57b86e203",
+  "en": "Yes… That's the plan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2056fc30",
+  "sha256": "8129eebf1138091bed7902a4c262f43b7e4d19054386ebb34ad4330da83ef838",
+  "en": "Wh-Why?! How come?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2056fcd0",
+  "sha256": "1f136b0be19725e1f66b2b76d1865bed0b3bdb30f7f6cef1420a17a344ea0e1e",
+  "en": "What's going on here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2056fdb0",
+  "sha256": "91aa73de6bcec6a74f35d358d22a0100050b345d63b2693b6db918d42d4d974f",
+  "en": "Ahem! Allow me to explain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2056fed0",
+  "sha256": "21a5fcefb55fd492a9ace975c7b8a8131a1c2e90f7aa255d2e1f9207181fe7de",
+  "en": "P-Pops? What are you doing here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2056fff0",
+  "sha256": "73bb8b0b753d662b02c66b2c02b64beb562bac1a7ac2e3ba2c8f31a632ea6c13",
+  "en": "You little fool! What kind of greeting is that, Hyoma?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20570160",
+  "sha256": "7b1ad07e024b4f144aa9a408294b48c5e8f6c7ec804e6338689a47e7655b3d88",
+  "en": "I've been running myself ragged for you dear kids! Don't you appreciate that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20570420",
+  "sha256": "e5831b4fca807c8e0cd89eea986118708e95323ca1ef1dce6045291ca8ea84f8",
+  "en": "Anyway, there's a good reason to disband. Your names have been cleared. At long last!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205706f0",
+  "sha256": "8666a3a6f1c9668ca29c13c69234ae14780fa5515d8e27461c8262ce895d6c52",
+  "en": "Our names…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20570750",
+  "sha256": "e4b53dda3ec3ca5d57f4e5b2b243421cd14f53d526ee716da256281eeaeea680",
+  "en": "We've proven your innocence. With a little help from Miss Michinaga.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205708e0",
+  "sha256": "2ed5b6a502816621fad91b786740fa752529e692448ff66d1b629bf4930e0290",
+  "en": "Sayuri?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20570950",
+  "sha256": "c36193a3bf57941b632dfb32d12f55817ed2800ccdb7ab4bc2a9632ce1c1771b",
+  "en": "Yes. Her memory's fully restored. She testified that the whole thing was a setup.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20570c40",
+  "sha256": "51248dbb7cff6024e3ab919952d7fb36a591053a5b6735433b583290fceab454",
+  "en": "We found proof of the conspiracy in the Central Bureau's database too. You're officially in the clear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20570f50",
+  "sha256": "f5e91e34994db0ad9e30e16ec3c77803656f6f5847ee6a7b5fdb7b8b859f6dba",
+  "en": "Oh, yes! Nearly forgot. Meyrin was an enormous help too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20571190",
+  "sha256": "236e5ac8a9c33ad913ff70dcbe9413978e7982baf24f8f2f7e59f2f5a174c4d0",
+  "en": "Meyrin was?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20571230",
+  "sha256": "431371650045f2e126f9f8dc6cf23a829cd657c7eced754cd673dab15d290135",
+  "en": "Yes. Even we were amazed at her skill.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205713f0",
+  "sha256": "f70e75239218c8305a3568268f5e6fc1fee319e443a8d4238f24751c46ef3cef",
+  "en": "Without her help and Miss Michinaga's, we'd have needed another three months to get at the Logos files.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205716f0",
+  "sha256": "79d13c1adffc7c05265f05eb30b401d4aa2ca39c51800d810de96e05f2bc2adc",
+  "en": "So she helped us too… How's Meyrin doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20571890",
+  "sha256": "56976088a2ae2b79c35b135ce7c057c75162572b0637c8cf342343e500bd999d",
+  "en": "Rest easy. She's doing well over at Saotome's place. Sends her regards, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20571b10",
+  "sha256": "edfee57cc980930c2414a118760d123026e859c3ccd6e2077747bd388addfc97",
+  "en": "She volunteered for this job. Said she wanted to support you all, even if it was from behind the scenes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20571d60",
+  "sha256": "4e10bdb39c68b0776277670e0609c4a6c8793354c6d1ce6ad1e78aea41988c4b",
+  "en": "Meyrin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20571dd0",
+  "sha256": "901cf2d7ef7941b2d4089ec644a56bfa214cd2c6773d296ea6e39c8a27a633c4",
+  "en": "Thanks to them, every Menage Zero order against you has been lifted. You can walk tall again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20572160",
+  "sha256": "c0f4fda352d6b0469953c6235a7d9fa8a20fbc2af7b9817d2bcfb0d3d4fb177e",
+  "en": "Hm? What's the matter with you all? Let's see some smiles!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20572310",
+  "sha256": "8cd15c17e740288d37a8f20461e3a38ba7be4ca90ab7995f0e9e54007a124e0f",
+  "en": "What happens to Sayuri now? She was in deep with that conspiracy, even if she was under someone else's control…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205725e0",
+  "sha256": "af893a9240b3810b521ca6321e7fc4cbb4cefb1c30185ee227e70cb8a9652ded",
+  "en": "Ah, what becomes of her…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205726e0",
+  "sha256": "f5dabc471b56dbcf4d98bd70eb5fb4e203b408aab76d763f1435589c24485cc4",
+  "en": "Will she stand trial too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20572850",
+  "sha256": "7d1766d224a3a41855b77c45618cab99134ae6fbb170a56128d0ed2586313534",
+  "en": "In time…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205728d0",
+  "sha256": "7c0856287325766775906d4db17030b5363300a3a3b39ab740811f62b462f1be",
+  "en": "Once this conflict is over, she's prepared to face the court. It's what she wants.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20572b70",
+  "sha256": "1dc6a758c3d26640567f432d28cf02c3047fa0b9d70d7789b43fc2d80addf570",
+  "en": "Sayuri…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20572bd0",
+  "sha256": "284cc60a4e5fcf692a7a3886bb0168a57ae5b873f6aef2489d5d11d8bef7e28d",
+  "en": "But don't you worry! The Connection and all the other labs will do everything in our power to defend her.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20572e90",
+  "sha256": "507f8cb1ae80b8fec2768d4c789a1458daa6ff5b425f07bba8bf8acc4a4755e9",
+  "en": "Talking to her, we could tell that deep down she's a kind young woman who hates conflict.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573190",
+  "sha256": "83046143477f342323539c61f0a2e6363f35a44d978719a4006aa7ccfd22be70",
+  "en": "I see… We're counting on you, Pops.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205732c0",
+  "sha256": "a3aae393d8c4e05af54b89d720f5733b4bfaa285e70635277312e6fd17c09b7b",
+  "en": "Wahaha! Leave it to me! Who do you think I am?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573440",
+  "sha256": "d38076bac81d26751df135cbe10373b8107ea1667d375e91f94b502b1d020b5e",
+  "en": "So we've decided to disband A-Force and reorganize you as a unit directly under A3, just as you were before.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573770",
+  "sha256": "633f4e128a28519fa01f81ebfea88a101094c4028a0aa0d715e97a6ad03851f7",
+  "en": "I'm against it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573800",
+  "sha256": "e360e98b76f63e43aae33cdf96d9c6186f5d06588c18ac7976150b75531a454d",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573850",
+  "sha256": "bfc8400957001443d3a9d13a84582dc86618ba6e3c22b078b7db0e283cb21a12",
+  "en": "I said I'm against it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573920",
+  "sha256": "1c7df111d5808a86582cead3f0ec72062f21daeebdedb6c4d52078b8266ef40c",
+  "en": "N-Now, Fujiwara…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205739d0",
+  "sha256": "af20bd37de20012c8b1bd1824d9cec4022fbd15c2a1a78db1510dcb5f376526d",
+  "en": "I'm against it too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573a60",
+  "sha256": "8b9fb397d0c7724082ff7abaa698de977eebd97e459b21fefed1d56b5f5e5ba4",
+  "en": "Even you, Tachibana?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573b10",
+  "sha256": "39d725a0af661b180fdf43c9c01acc9cc5c2e4bb63785b34ba7f73b792bfda27",
+  "en": "I'm sorry, but so are we. Right, Hayato? Benkei?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573cc0",
+  "sha256": "83c3f94d8dca65b51f5881e3c9c0adb5c5a17fff63349f4420e61ee23da46b87",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573d00",
+  "sha256": "09a6d730f8870b28ace5db46e7206f2e3b273be0350b1d55c5fa8b6defe40acf",
+  "en": "Sure, Yukimura, Logos and the Central Bureau set the whole thing up…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20573fe0",
+  "sha256": "84b326b51e5022cb9b638e97a89bf867168147f7df63f7dc4999e7e1088b54d4",
+  "en": "But the fact is, a lot of people died because we screwed up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205741f0",
+  "sha256": "34ead1b5d02a550d6469415570ad6c7ac4f01c021a368cd1de3b085182db9d11",
+  "en": "That's the thing, Dr. Hazuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205742c0",
+  "sha256": "6f2194fcd5320cf2a83f8c9b2dde8d607633b042256b532c357305d5bb569869",
+  "en": "We can't just disband, change our name and say we're a whole new outfit. That doesn't settle a damn thing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574570",
+  "sha256": "10719947ac21c8c223dab1d4f796a3050bbd6bf4ef855a73df48ee8d2f841e06",
+  "en": "To the people we hurt, we're still the ones who did it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574720",
+  "sha256": "10071134b6ca9849fd6274112064f5f6c21f82523555e593c605b437377f78b8",
+  "en": "The name A-Force is a cross we have to bear. That's how I see it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205749e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574a30",
+  "sha256": "e43e32990d6d72652ec9e3e645bdfee166f1c2edaca1a17b276157e2a6bb3728",
+  "en": "Do the rest of you feel the same way?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574af0",
+  "sha256": "06ece757162fb5580c06ce2405fbd7bfd6a439522767d959d2695b8ebfd468fc",
+  "en": "Very well. If you're prepared to carry that name with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574c90",
+  "sha256": "18f4a6fe8413d2679e3a494089658f0f89ab9b52117c3da49dc0645b80a31f7d",
+  "en": "But as far as the chain of command goes, you'll be reporting directly to A3 again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574e80",
+  "sha256": "2dbe3d5db895ef11c2f35352d7368e7957a02f7afb5c8fa6ea909f19763a8165",
+  "en": "Heh. That's more like it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574f60",
+  "sha256": "583b2f430a9610410800fa3892480890068d444d5e3180763685412c84443f23",
+  "en": "Honestly…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20574fd0",
+  "sha256": "aaa51befa462d7fa25bee0d0e760a4b51fa0f9dc294aa89a6d5ab2c3fe844bde",
+  "en": "For a moment there I thought you kids had no idea what we go through for you. I'm ashamed of myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205751a0",
+  "sha256": "e842e2341564e9331917c01c20a8eb93eee1ccf6fca546a5f529f449903e4177",
+  "en": "Looks like we were the ones who didn't understand a thing. Eh, Hazuki?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205753f0",
+  "sha256": "e4aba49a1f3a5ab67cb657adcee19325ad9d572d868bfe2648346eff0c95da6e",
+  "en": "Yes… I believe we were.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205754f0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575510",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575540",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575570",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205755a0",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575600",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575630",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575660",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575690",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205756e0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575730",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575750",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20575790",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205757c0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205757f0",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ }
+]

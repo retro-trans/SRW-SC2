@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:04fc8b60",
+  "sha256": "d22f9fb97db83ae3bbf7033b146941883f891296f20daf44a67505094643a4fb",
+  "en": "Nemesis 06 lost. Score void. 03 taking over 06's target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc8d40",
+  "sha256": "62cf298062c8bad5822f83928fa65dda7f92894103f4756c932416debc91e2e9",
+  "en": "Nemesis 03 lost. Score void. 06 taking over 03's target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc8f20",
+  "sha256": "f2bafc3c341bf7ff730c07dd3d510f56b99fc61760a50520e11db7a80164b013",
+  "en": "07A here. Mission canceled. Return to base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc90c0",
+  "sha256": "39d760a49eda7fe454ccfaf3a29dd1ac4cd5381036e419a6dac167509820d834",
+  "en": "This is 03. Target has yet to be destroyed. Confirm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc9240",
+  "sha256": "77e6f2bdd59e28c24e34a7aabb2e0901518abb0fca53971816b103f296e85826",
+  "en": "This is 06. Target has yet to be destroyed. Confirm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc93c0",
+  "sha256": "82000e47cf7fc7b7ddbc54c932d09ab85fab12d4910fe5d7513d95ec5a7a40bf",
+  "en": "That's fine. I've decided to sever ties with the Federation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc9540",
+  "sha256": "9af4b175ed4d5a775488d0749ae4660a0749410a843daf7c2844363056073337",
+  "en": "Our Nemesis squadron has found its next course of action. The Third Mission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc9790",
+  "sha256": "7ad8b2dfcb3bd17f672cb51d42571f0a2033b1e6614d340c7c2ba19518a5034b",
+  "en": "03, roger. Suspending game. Returning to base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc98c0",
+  "sha256": "8a7587100c0d541ced36fcdfc379743c240a8c1043369c2a4fd9afbb1b261da7",
+  "en": "06, roger. Suspending game. Returning to base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc99f0",
+  "sha256": "31b8e9b13605eb12e2a3d20ed5d513a552c0317243a1ba3206385428f103a65b",
+  "en": "They pulled back…? Why…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc9ae0",
+  "sha256": "cf3be7fcb6e2b01b3b7512be0d6fea011d713131d5181dc684ba26facabcd517",
+  "en": "Nemesis Pilot",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc9b40",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04fc9b90",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

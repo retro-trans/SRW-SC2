@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:031e2a80",
+  "sha256": "7bc1b6f5bfc66163e3a320ead2b3acdf1b530665360fb381dfa914c7ee2d9e79",
+  "en": "Grrr! Curse you, Combattler V!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e2b80",
+  "sha256": "e292c48bd4a6b322c7ec5990c77e04be5fb941b6b32aa39edcfef568fcb121ac",
+  "en": "So you came after me instead of Dangel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e2ce0",
+  "sha256": "eef2367b5acf75456d8035de88c2ad25551eb02b215cfe22037cf536086bcb01",
+  "en": "Warchimedes! Up to your dirty tricks as usual!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e2ea0",
+  "sha256": "1d6306e56fda52d89dbed6f5cc00145d0152d333abd5a0b644ddf5d5eb01e3d6",
+  "en": "Well, your fun's over now that we're here! Get ready!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e30d0",
+  "sha256": "ebdfd85a2a2510510ac23e724e334305f62cf27c3877426031dea4d8ba78c5b8",
+  "en": "Grrr… Insolent brat!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e3170",
+  "sha256": "b80aa86403e531a2dd45793d3fc0062318989081b40b04bc640a45dae21a417f",
+  "en": "I am Supreme Commander Warchimedes! I will not be defeated by the likes of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e33a0",
+  "sha256": "07fb9ec0e17de3e8a180009a7551f874d3d52d2108ca8ad3ccc23392a9aedc97",
+  "en": "Let's go, Darkron!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e3460",
+  "sha256": "789bc1f9641f273c96dd5a4d593d5ef67d3d8dac754c1e1e21450d2b259fcf24",
+  "en": "Gwaaah! Impossible! How can they be this strong?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e35e0",
+  "sha256": "20c6ae918086a23ab9fb9186fff100358e5bcec0cdb9bf777e97872c40109d7c",
+  "en": "Blast! I have no choice but to withdraw!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e3700",
+  "sha256": "ea6658c1e95b5d0e5939cfc2ed9c1985caf198239a45c2c99b48e33e853d686b",
+  "en": "Magma Beasts! Even if you perish, take them with you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e3890",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031e3900",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

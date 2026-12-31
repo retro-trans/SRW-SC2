@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:023a32f0",
+  "sha256": "90b511931e327fe4e57372d527354d02892633d7192c61f11a292d9443006b3a",
+  "en": "All right, this is the reactor section!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a33e0",
+  "sha256": "2533c0fc1a88ea82e612af3555445f6dc1b5954d7adc49189c3fd34e299ed909",
+  "en": "Dad…! Dad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a34d0",
+  "sha256": "0954525d7b56f99b84664b5dea4f2230d4b5ea503740b8494c190d4132702377",
+  "en": "I'm back! Dad, where are you?! Answer me! Da…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3690",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a36c0",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a36f0",
+  "sha256": "7603443c74b898b7a288d1cffa4548268583390340def5a06dd2e067c333c642",
+  "en": "D… Daddy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3780",
+  "sha256": "ee3acfa089f3f93449d5afcfec54006ea28d5c134cc875f72ad87259dfe52eb3",
+  "en": "He gave his life to take it down and protect this place…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3860",
+  "sha256": "95ce5cc1bcfd5f550ebb9fa75a075df41833b2ad1a5b02810ef77f50ea5aaeb8",
+  "en": "No… Nooooo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3940",
+  "sha256": "bb7c48c53f26250c306c5badbe38ec95f545f3c04bf5b4bceff8125d842fcf7d",
+  "en": "Damn it! They've made a nest in the control system!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3b30",
+  "sha256": "64b1748144d43d42bef7ed847866415136ee54ca4eae6b1e515a5c7bce787c58",
+  "en": "Dad… Daddy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3c00",
+  "sha256": "bea93de04dd72a36bcfcc41a73a305a688aa5ace649ab936803d977a251b57f1",
+  "en": "Get a grip on those controls, Lou! What did you come all this way for?! Just to cry?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3e80",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3eb0",
+  "sha256": "b57e7d9e2456c7ea6823737a07ec4a19d2ff965e8d487f99a088bdf6ad41dc39",
+  "en": "Saruwatari, report!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a3f50",
+  "sha256": "98f32908639fc24c4c5dc798756b89a5d553e49d544265d415a32ec78e12ee49",
+  "en": "Sorry! The control system's shot! We can't correct the orbit like this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a41a0",
+  "sha256": "9c309e2929ac1151876021218fae425e5cdf41f063ec74eb05a83771d720398b",
+  "en": "Oh no…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a4200",
+  "sha256": "a2eed7a4be7daf64ceb6fc26a7fa76f67c02173187f86595bce5c8f8ca42ced8",
+  "en": "No choice, then…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a4280",
+  "sha256": "c57500f6da3848533fc31fb3628ad3e1eb97aa578b2e4f5e7fe0820a1a8303b7",
+  "en": "We'll lose Cosmo Base, but all we can do now is blow it up before reentry! Get out of there, now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a45a0",
+  "sha256": "4b12ccac21eb7a1e0b711e799e5bee9225dcb7e129918771abc32a1c9986a782",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a4600",
+  "sha256": "e662d842b46c83b3db6835560cd0cde2da09e1a67d7f8af578b6467ef4bc0a83",
+  "en": "I'll never forgive you… Never, ever!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a4760",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a4790",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a47c0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023a4830",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

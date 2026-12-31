@@ -1,0 +1,562 @@
+[
+ {
+  "id": "03:15b60930",
+  "sha256": "cb998708cb858a819c060d73c8b774abbfd0c8f51b479f6143c5806b8cda61eb",
+  "en": "Then the war with the Mycenaean Empire is over, Director?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b60aa0",
+  "sha256": "1da1fedd43b5d73ad290cbe70eafd4bfd09e4ec095ec3e6f8833b73ae08f185e",
+  "en": "Yes. We've confirmed that the dimensional corridor they used to enter our world is gone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b60cc0",
+  "sha256": "e9814cfe9e230c1f9a81e892076d2679af82c8004aaf412df5d24f1e35236948",
+  "en": "Now that their commander, the Great Dark General, has fallen, I think we can safely say their invasion has failed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b60fd0",
+  "sha256": "93f3d37c3edb24e853b2a3c4c1b2ae65310cd095f3fb6718657b4a092392de94",
+  "en": "At last, this lab has served its purpose.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b611a0",
+  "sha256": "ee68c9f9884e92093ad349599d0dbe0728dd56fd21cab9523d83cbd704a7b9a1",
+  "en": "Congratulations, Director.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b61290",
+  "sha256": "55f9dccb6bc9d3dc57fbe1395fdf4dde425ade72614b7fa0ce8949305d654c3a",
+  "en": "Thank you. But we can't rest easy yet. Earth still has many enemies. I'm counting on you both, Koji, Tetsuya.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b61560",
+  "sha256": "ac6360c6fc73e88ae52a4959b4012db187c654b5cf88c2c75daf894489d6cecf",
+  "en": "Of course! Leave it to us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b616a0",
+  "sha256": "0b65255d0d0f0f7f01e46aa55e989e2778a68f9db84193e78297cc7f04f5bb0a",
+  "en": "That's what I like to hear from my sons. Keep working together, you two!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b618c0",
+  "sha256": "7658fb9912fe90ffd43abbe4546610ab7edc3a63feea1fdec6b8694bda552dd2",
+  "en": "Director…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b61930",
+  "sha256": "a53c8627f451417084c1438008cf1994937562385d91cdcc5f469ba0cbfd9615",
+  "en": "Heh heh… Good for you, Tetsuya. Now you've got a family too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b61b40",
+  "sha256": "7ae0c4ab4cea2c01fa28bcd10d18192e3d8d32cf51226c6d4db782c5d261627d",
+  "en": "I wasn't alone, Koji. I've had good friends here in A-Force all along.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b61e10",
+  "sha256": "ff520f797783ff3fd36b26a892ac6ac9dd6fa97e368ae2a2c1ab907c5f7652f8",
+  "en": "Speaking of A-Force, the other labs and I have been pressing the higher-ups to investigate what really happened.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62160",
+  "sha256": "bb81009665bd2510d94b3be68f80c40d7c372e0f965b6bf8c006e1a8825dca40",
+  "en": "We've got to clear your names as soon as possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b622e0",
+  "sha256": "a52488d29ba0ec5a809188309f55c98d022f6efb2a1c2f24e776c0c251e50631",
+  "en": "Even Dr. Saotome?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b623b0",
+  "sha256": "1eda32214cb2983419b387e3d6584d3b54a250e8c7b4a4b805fad633e6f683c6",
+  "en": "The old man too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62450",
+  "sha256": "9b439948f2609876e58d8b879b511b39797f687d4cf5fe54390a20aed1e54a4a",
+  "en": "Aw, c'mon… What's the old man sneaking around for? He could've told us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62690",
+  "sha256": "c6a004fa98b8d927c75f47c8709aa4d8a7f79b2b16ae5ac3ab4bd3ae988ebb8d",
+  "en": "I'm sure he just didn't want to put any more weight on your shoulders.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62820",
+  "sha256": "0d4181f91e5aedab7b3f7cb79c1c8a5cf895d548ab150e61ab09e0a98b0748cd",
+  "en": "As the ones who built these super robots and put them into service, we bear some responsibility too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62a40",
+  "sha256": "867623e793ae520932f575eb99c548bbdbb207e212240cd5a7fc86fd084f2471",
+  "en": "But who are you asking to investigate? The Bureau?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62b80",
+  "sha256": "71e7036af9b9db4e11a7de50a45343010076310657cfe5774d88506a4575dc8c",
+  "en": "Yes. They've summoned us anyway.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62d40",
+  "sha256": "8e033aab2c9cb2fb6806bfc1cd1457b0af4387321ac267dfa8397be82fbe2753",
+  "en": "I've been putting them off because of the war with Mycenae, but I can't ignore them forever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b62fc0",
+  "sha256": "e32b618b7d60b3202383a44c81c317eee63e41e7c7e899daa68a8d89eb2e5421",
+  "en": "But the Central Bureau's mistakes have already caused so much trouble!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b631e0",
+  "sha256": "6af1cbfe4b7c4ef2d0f8c4f23ce74f2aae19d4353ba92023ec8d78a6153627f0",
+  "en": "Defying the Bureau now would only add to the charges against you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b63430",
+  "sha256": "1fa7ae1e820b97178cddeb95547bb1ed4b5ba3b7336cf5cbb2e3d28f07ccb956",
+  "en": "We're going to do everything we can to clear your names. So don't you give up either.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b63720",
+  "sha256": "d0d7e54c1ff9def0dd8e530492894e5b0092fc6d0dc2ccfcc831937d0cb50dda",
+  "en": "We won't!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b63770",
+  "sha256": "f83900eb7766b05c36a4d562669c6bb7adf10571c47dee7180e3ce06a80dd521",
+  "en": "(One battle ended today. We've still got a long way to go, though…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b63980",
+  "sha256": "141e3780c1c77b356ed3f75e325d7e74f3a5bb0d8fedc12aaf2c6064c8e753ca",
+  "en": "(Would you tell me I chose the right path? Would you be proud of the decision I made?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b63bd0",
+  "sha256": "bcf014adfc4e0d0d0d5a4cc93d58e10c5a3d7115ce924312ba1d23a0d21e07c5",
+  "en": "(And will you watch over us, Mu? All of us, wherever this path takes us…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b63de0",
+  "sha256": "ba5b6803f4c787d1aa1b4d75d22e036c2ee36eb09eb5665de77986cba5d92ddd",
+  "en": "Brooding alone on deck doesn't suit you, Captain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b63f90",
+  "sha256": "ee4260c2a702ef22ff80fbadfc08b9b467ba50798486cc9bfaa0a6e43c3a9004",
+  "en": "Here. My special blend. It's been a while, hasn't it? Dr. Kabuto keeps some excellent beans on hand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b64210",
+  "sha256": "25286266c2f603097c550a79adfb62042ad2989392af51cbee2d91bc697010c1",
+  "en": "Thanks. How's it going with the radio?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b64300",
+  "sha256": "ad8ef3d2d0efdddfeefd9e61828d3266b12e1b42f077001e730eb7ac8bfbe9e6",
+  "en": "It's been a struggle, but I think we're finally getting through.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b644c0",
+  "sha256": "7e4a5f5af67aedc988094f6e65582570bd23ec02bbea8a855e6684a64426a7aa",
+  "en": "Sorry we've been hogging the Archangel's radio for so long…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b646d0",
+  "sha256": "360374fa5aa7d1c5c1c6bf45822dc5c3f91c176fff28ba4b43aece089b182397",
+  "en": "It's fine, isn't it? The captain gave us permission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b648b0",
+  "sha256": "bfd7a10bdcfdb151914a8337d68a5406370a9920944e77f8cc5a6f3cf6e823f0",
+  "en": "And the Fortress of Science is monitoring Federation traffic for us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b64ae0",
+  "sha256": "6b669c8f34d88e8086e40ae7f9e853799bdafafd294c20476f54974a04370b21",
+  "en": "Still, the longer we stay here, the more trouble we cause the lab.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b64cd0",
+  "sha256": "482f1baaa0dc7d52e09b800c9bee70f09d678177893b14db2721640aec02e01f",
+  "en": "The Bureau must know by now. The Defense Forces will be swarming all over us soon. We'd better get moving.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b64ff0",
+  "sha256": "8abe2fc3b8e44dc53ce2966cf4d6b3672ad03868a3aab963aff8828acfc953bb",
+  "en": "Yeah. We certainly can't stay here forever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b65180",
+  "sha256": "38bfcc2e724bf1534941559276d1af7cb3a5d67649fc57d4d09d7801527e82fc",
+  "en": "Hey, are you done yet? Show? Marvel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b652b0",
+  "sha256": "3243b6732bb1bf0e33759136f5ddcde7cb771788b1c3f5f5bc87cf152585c386",
+  "en": "Just a little longer, I think…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b65380",
+  "sha256": "a5a3732722c41e29346034171a34953edf48b0a3af2313288a866905d5b9022d",
+  "en": "Ah! Right there, Show! Hold that dial!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b654d0",
+  "sha256": "ffd36d23129adad11319818153ff26ad8576fc2653b29d6bddb53731cde9fff7",
+  "en": "Are we through?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b65550",
+  "sha256": "077835d58c7698b95883f523f06936d5b7eb5474fd4f43413d6a806ec9fac443",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b655d0",
+  "sha256": "178be3199df60b62980cc067c99d945a79871f72d24db854dcb1761daf3983a2",
+  "en": "No luck…? Hello? Can you hear me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b656f0",
+  "sha256": "c3e48905baa43a428b5dda3b5a8629f868e02b7ae9cdded0d93d5f12af8bcf38",
+  "en": "Show Zama…? Is that you, Holy Warriors Show Zama and Marvel Frozen?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b65930",
+  "sha256": "7301770743a87ad33c991d40e44cf849527b08cd681a5e6a3268269b4232e8b6",
+  "en": "Lady Ciela! You're safe!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b659f0",
+  "sha256": "ef6fbe8116e0f89f57289d48a8a72ce75354a481628ce4e7fdbc9a84f6ae8085",
+  "en": "You did it, Show!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b65aa0",
+  "sha256": "2e939c03681d77b822b673dbf4dbae92632f232408aacc76435903fb0aeb6372",
+  "en": "Lady Ciela, how are things on your end? We've been worried about the Gran Garan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b65cd0",
+  "sha256": "db5b3be5b7666338c4b2434abdf1cea4575a26ec8168c7c1d51e043469db110d",
+  "en": "Courtesy dictates that you give your report first, Show Zama. We were the ones worried about you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66000",
+  "sha256": "5054e01ced9c439ef66df2efa6c5e2fc3733b2829c7946e948897c07d9a9c8dc",
+  "en": "Oh… Well, I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66080",
+  "sha256": "8ebb16fd9b742343af2583bdb477865219dfd8b0d08a6576ccfc4d59ea408442",
+  "en": "Heh heh… I'm teasing. Thanks to everyone's hard work, we've managed to stay safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b662c0",
+  "sha256": "eb4dc323c56f43c533a1cc4c0cea278fbdfde36ea4296d7acaec515f4f0891d6",
+  "en": "Even for two Holy Warriors, surviving this turmoil cannot have been easy. I wish I could offer you more than words of thanks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66680",
+  "sha256": "e4d530f52ca1d9dff7dfae6ee64b643a1a479922408b248d6e1139b9e254e9a5",
+  "en": "Please, Lady Ciela, there's no need…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66760",
+  "sha256": "5af21bb82f4270b07cdc4e8b8e4689a2f0d01a731eef731b725e6f26d0bc024c",
+  "en": "Still, I would like to hear how you fare. Surely you can spare me that much time?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66a20",
+  "sha256": "9671f4d4bd933481465417400e05bff034a3109cb65d1644773e5a811a488638",
+  "en": "Of course, my lady.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66ac0",
+  "sha256": "2f6976f60b779ab96a32600fc914e758d9ba6653a911ff8c92e60c3e19449c80",
+  "en": "She's got you beat, Cagalli.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66b80",
+  "sha256": "4561ab82dd364a7d23d40e560a3b5e28dc91a89f89d61ced8b652d362134682f",
+  "en": "B-Beat me at what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66c00",
+  "sha256": "d11a48439d02eda9fb155cc5ad788b2832004d0cdb792f97fe4cfe5945ab4634",
+  "en": "Carrying herself like a head of state. Well, you're still a kid, so…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66dc0",
+  "sha256": "8f55ea043c2f5f858752419f76c026d32c9c80278ac1b562da129501605d4f98",
+  "en": "Hey, you! I'm your big sister! BIG sister!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b66f10",
+  "sha256": "1b699c4a40734d3f6e125771128f8d91ccbdc5da5bc2ee65cd43d457cbe39407",
+  "en": "Hmph! Fine, I'm childish! Even Lacus has me beat! There, I said it! Even her chest is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67240",
+  "sha256": "729ba9e41560d79ca5fd46f0b6e28c01acfc0bc9738fb6d0e956fa1415b39869",
+  "en": "Uh, your chest has nothing to do with it. Nothing at all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67330",
+  "sha256": "b12704f811c990bbddec9007d34b97d9723fdd326c0778b97de586f29556db3a",
+  "en": "Hey, where is Lacus, anyway?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67420",
+  "sha256": "f8533bbeac34e61a1a2e022babbb42a89759cceab76c31db9c7d04da34254287",
+  "en": "She's with Kamille…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67510",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b675b0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b675e0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67620",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67650",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67680",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b676b0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b676f0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67720",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67770",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b677f0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67830",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67860",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b678a0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b678e0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67930",
+  "sha256": "68535b9592c615d5303ea495866282df6f24ddd6f6e8bd391dfd17f4c3534462",
+  "en": "Comms",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15b67960",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ }
+]

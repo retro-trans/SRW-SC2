@@ -1,0 +1,604 @@
+[
+ {
+  "id": "03:0a17a190",
+  "sha256": "fc552779c7daaec78c899093d176d18aaf3263b95ab6dbcd58aeecbca9a06e93",
+  "en": "Alien Code 5… Are you certain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17a2d0",
+  "sha256": "caf5c6af8205a8df141259248f16df83d480b746eaf37fa6abf9fac42e34a4b3",
+  "en": "Yes. It's an exact match for the data Koji Kabuto brought us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17a4c0",
+  "sha256": "8b429bb441106ec0e7cbf1370bbe934d9983d44abd322cc5eff1e2a10a836b3f",
+  "en": "Hey! What's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17a5a0",
+  "sha256": "b1e08184a88c9c39e47861da3b3120b1bf4c0cdc3a81a96ebea85b413aa4037d",
+  "en": "Fujiwara, get the Cyber Beast Force ready to launch. Mechanical Beasts appear to be attacking the ship carrying Mazinger Z.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17a8b0",
+  "sha256": "33bc4530611d09d054fe1311a3a1a666ddafdc9256dc85e3a8b2f9f4a8454662",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17a920",
+  "sha256": "dc485cd28a5af6e5b0f7ba6875f7d7873534c910fefd63e22c3b272588c49b08",
+  "en": "Mechanical Beasts…? Dr. Hell?! No, I beat that bastard myself. Then is it the Mycenaean Empire…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17abf0",
+  "sha256": "d4f4dbebe06ec4196bc2eb059e737475758aff772d28e337f87b8fdbb1b94388",
+  "en": "We believe their objective is to capture Mazinger Z.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17ada0",
+  "sha256": "c26afc955312c6d1efd6aadfd09ed16272368769f5ba29327fbf32b733f73665",
+  "en": "I get it… Those Mycenaean bastards! They can't beat Tetsuya, so now they're after Mazinger Z!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17b090",
+  "sha256": "8b8610ab568e40a5276d99ba39cd168e9d98b175c0f009df88bfed58a07638a5",
+  "en": "How's the transport holding up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17b1b0",
+  "sha256": "45303c8efbec5ec9a0e534da341b135ab9250c7485aebd5ba617a9fd93d62f57",
+  "en": "It's still evading them, but they may be herding it into a trap. They've cut off its retreat. There's a reef dead ahead…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17b560",
+  "sha256": "c95605c9a4446b361e4d48e6647d0c07fe187a60baf1921da3a49ecad38a16cc",
+  "en": "Oh, no… If it runs aground…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17b6e0",
+  "sha256": "cbee59ec03cc3f949b96ca7db1a2d5ca4099478faa8410b58d7d9120261216e6",
+  "en": "Two air defense units on patrol are already rushing to the scene, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17b8a0",
+  "sha256": "5c852bf6a6b91e6f49d3d87347c7c7256f741df3355c9501a79740499e1cb160",
+  "en": "Against Mechanical Beasts…? Ordinary fighters don't stand a chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17baa0",
+  "sha256": "62f9563abf68bc66f13eb9ae45b22a3e7ae238f946c17cbf220dc2bf6b791af4",
+  "en": "What about Major Focker's Skull Squadron?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17bc10",
+  "sha256": "be15ea11850d594556f0f7dcdde20e117c17a93a066102c11f0f4c9ecba5bb3d",
+  "en": "They should be able to handle even Mechanical Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17bd80",
+  "sha256": "4dd362dafc202b0856a2548a898e5bd8a6e13250841a3761bef070c0554afccc",
+  "en": "Skull Squadron is aboard ARMD 1 in orbit for zero-gravity combat training.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17c010",
+  "sha256": "a848f2ef26ae4cb82bc5ba80a1c8541871f0732c68b8214bd8a27d084639a171",
+  "en": "Damn… They're on the other side of the planet right now. Of all the lousy timing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17c1f0",
+  "sha256": "f39909996b713d1cc6daaa6ccc2600198e78f02c895d7f537e461f5daa5c0d91",
+  "en": "That's the situation. Every second counts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17c350",
+  "sha256": "10097c6ca71a757b80a493aec82a4e2830bdf7c87c2e95d43c83abfdcc5d71ed",
+  "en": "I know you just got back from battle, but I need the Cyber Beast Force to scramble immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17c520",
+  "sha256": "aae674d167e12ceb27ec322c5425939d5ab352cdb9df2794702bf15067ce1997",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17c560",
+  "sha256": "7cfa2b7f37ed9456d679f1168d2cfc84393f3123a7150647057a1a543e0cc172",
+  "en": "Dr. Hazuki! I'm going too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17c650",
+  "sha256": "1cad89841278ffaf104eb3446aebd52ec29ccc1b26c55e062ea33c0928a24d8c",
+  "en": "What are you talking about, Koji?! It's your own Mazinger Z they're attacking!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17c8d0",
+  "sha256": "14d5e6449e0da81fc207e54478d1b64ff434736795351c7a170298227f3a4294",
+  "en": "He's right, Kabuto. How do you propose to launch?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17ca70",
+  "sha256": "a2897114b06c66100dc3beaa085edee83669561742883cea1bd09581206051bf",
+  "en": "Easy! I've still got the Pilder!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17cbc0",
+  "sha256": "32ebed1f5e502d1bbc0cd3e38a9539781035ca48160df82ca07df99a26fc984e",
+  "en": "Fight in the Pilder? That's far too dangerous!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17cd50",
+  "sha256": "a01f03caf30d8841a008a6ef06bc707fd4c3f59bd3a95cdc52ec05f962c698c5",
+  "en": "I can't just sit here and watch them steal Mazinger Z!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17cfc0",
+  "sha256": "45fb01d871fd255c5e2a61fcc7113135f2c28a9930fd7d9364662f25489efb32",
+  "en": "It's more than something my grandpa left me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17d1b0",
+  "sha256": "5976ffb183109ff1444d66196ca1b462f9f7548e3177fd8842676828ec710a7a",
+  "en": "It's my partner! We've made it through more battles than I can count!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17d370",
+  "sha256": "4ba071580c9ff5a25eedad3e6b7e18678b853d0d8b51f2d16bc52ef58be2c7d2",
+  "en": "Doctor, we can't discount Kabuto's combat experience, especially against Mechanical Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17d5a0",
+  "sha256": "fd497f9210a39ee09cce6fde1d072e3c731bd3273c7fb48b9c652ce98ccd5e3e",
+  "en": "If the Cyber Beast Force goes ahead and holds them back, we might buy Kabuto time to dock the Pilder!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17d8b0",
+  "sha256": "57283c671bf7ec5922fce5c1ad2221ad69bcd7cd02ba1b9dcb10314a01a121ae",
+  "en": "That's it! That's the plan!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17d9e0",
+  "sha256": "8a55a714f82933601a0108b2288913ce19abaaef6c0ab93c6fb25c452b0c7db9",
+  "en": "I see… We have little choice. We'll go with the lieutenant's plan. Kabuto, get ready at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17dbe0",
+  "sha256": "eb67a6a70bb4dc408fd0ceecd0163e75b2f882840ce6e6b47136fff843f86e86",
+  "en": "All right! That's more like it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17dcd0",
+  "sha256": "9867b385702bfd003416c7edcff2972dc42273e357da1eae7462fc9a53fc3ba5",
+  "en": "D-Doctor…! Is the temporary commission Shinobu gave me still valid?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17ded0",
+  "sha256": "5c445edc54e91dc2a9a02adbd3d632098acedf0b58f2840f29f6afdd90ff0ed4",
+  "en": "Hmm? What are you getting at?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17dfa0",
+  "sha256": "d02cacf38e5b015acddea4ef05a38e296ae558e5a729d653e36a7e6504c4d07b",
+  "en": "Let me launch in that machine… in the Habakiri!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17e110",
+  "sha256": "7ef956d56583154fa32d2c39dfe6d597c255cd9c8dbefd75c569740f1622028a",
+  "en": "I may not be able to fight like the others… but I can at least buy them some time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17e350",
+  "sha256": "b733584bc4c7d90b485a6c9a2edd040156b0247b91f5593a8fe683bf0075e019",
+  "en": "No…! I can't authorize that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17e4a0",
+  "sha256": "b5d9c54474e9a4a8734d3cc60f6f48c52c269af1c93a0409cad2480698c4cd25",
+  "en": "Keiji! Don't get cocky just because you shot down an enemy in one battle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17e6e0",
+  "sha256": "c5e04c3b9faeac38ec0b933dcbb32e23222e6f4fd4ef90f7f27711dc72fc51dd",
+  "en": "Your aptitude may be Special A, but you're sorely lacking the one thing that matters most! Combat experience!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17e9f0",
+  "sha256": "f94c95562015954e47afae5e0b6c56960c952a16ef57dec2cc758aced3c98e81",
+  "en": "Flukes and miracles don't come along every day!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17ebf0",
+  "sha256": "4aed38441d2b00d2664021da725ab5547db26deabcc5380cbcff7cc7a6e5a190",
+  "en": "How do we know it was a fluke or a miracle unless I go out there again?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17ee00",
+  "sha256": "a183e46a9d0349a036ad23816c36047defbc8255351061fcc06022edfdc0b8c0",
+  "en": "…I agree that 2nd Lt. Tachibana should pilot the Habakiri.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17ef80",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "…Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17efc0",
+  "sha256": "a00074d939393550e39c313d0b4c3c119726b371427f992ffc54f4d936273360",
+  "en": "Stay out of this, little miss operator! We're the ones risking our lives on the front lines!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17f2a0",
+  "sha256": "15e3212e4fc508ce35f9be52d05b09b19ed5309d71f6f23390ed6038bcdea397",
+  "en": "I may be a mere operator, and I may never see the front lines, but I believe I'm entitled to speak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17f560",
+  "sha256": "0bfdd7474043714079c062ce93c12634b8dd10229bf0a5ace640b3244915d2f1",
+  "en": "And I'm not little miss anything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17f6a0",
+  "sha256": "8d6677409c5c43e3700aab7741ea21f66c0e12dc9509a7879a18443bfa09ec7e",
+  "en": "I'm First Lieutenant Valentina Leanica. The same rank as you, I believe?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17f860",
+  "sha256": "7ff3f4ef14352a54aaa85a015e23373cb04b7f1d14bc54ee0859a47d7750fc33",
+  "en": "Wow… Standing up to Sara like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17f970",
+  "sha256": "57beb180a90136c40195189b503c734ae33dc69d6a853127329416ef6ef85508",
+  "en": "Quit kidding around, Shinobu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17fa40",
+  "sha256": "ffc675ba5d029ab982a2aa19c6a91111ab3538e94c1ef80a5007134622bc47da",
+  "en": "…Lieutenant Leanica, I'd like to hear why you're in favor of this too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17fc60",
+  "sha256": "16b667fb8549d91a81bcf32ff3a899fb00a40ef77a8f85b0eda22abd46317872",
+  "en": "It's a simple matter of numbers. Success hinges on our ability to halt the enemy advance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a17fef0",
+  "sha256": "44c306948d52f55dbdefac80404126cc28c6883d360760fb3b23610df26ec670",
+  "en": "There are several enemies. Even the Cyber Beast Force can't stop every Mechanical Beast with one unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1801c0",
+  "sha256": "bc923d474839044f521c1cfce3a77d0fd1d77edd6749d5843b63660ddb496d47",
+  "en": "If we fail, Kabuto may not survive out there in the defenseless Pilder.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1803e0",
+  "sha256": "1597cf6af6e7a97dabde77a8438e095f1484a28dc086f40af9cfae0bb5d3af3e",
+  "en": "We need more units, even if they only serve as decoys to draw the enemy away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1805a0",
+  "sha256": "471fffd65655fdeb8555ba4eb47e06e9ca888ff2fdd2f837a527628fa0e2dbe4",
+  "en": "True, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a180640",
+  "sha256": "4ac43bb938b82d32c53aa436f20aff0893bc42e1a676c004b8ae6afeb00cf9cb",
+  "en": "Besides, some people just work well together. Why should it be any different for a pilot and a machine?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1808e0",
+  "sha256": "ce81951f75385fbca420d8ce03262aa71b1b6a4b15965733bd05f37fcc2e2fe7",
+  "en": "I believe 2nd Lt. Tachibana and the Habakiri are an excellent match.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a180ad0",
+  "sha256": "8b168b26fa9d93076d02e3c5ad8f81bf370103c897466648f4948c76d50c0171",
+  "en": "Otherwise, he could never have fought so well his first time in the cockpit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a180cd0",
+  "sha256": "114d885525f1964865f225dffd7ae6bfb5491a898b834f822cec11b3de3c3d8c",
+  "en": "He's already proved his aptitude in the simulator. Let him go! We're out of time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a180f60",
+  "sha256": "133049756e6e43b92b7173f189b22de734442df0294d0265a9e03dfb79d2f08f",
+  "en": "Hmph…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a180fb0",
+  "sha256": "fed8a4efda477c02b4fabfefbe4f092fdb746d9126b4e57adebddf65f96419c5",
+  "en": "Lieutenant Yuki is right about his lack of combat experience. But it's our job to make up for that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1812a0",
+  "sha256": "0274e1cb3f23a3fca3e0e878681fe73634175b4738a4d8022bcc4b77385e2096",
+  "en": "…Isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181320",
+  "sha256": "378bfdbe5ce2f0187bd410911eb8d91832ce5391ae37fe590089f772ee8e6871",
+  "en": "Hmm… Very well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1813e0",
+  "sha256": "9963fe65588929d53019c3808e0356aea68ae162a29b547945e9f85574714bc2",
+  "en": "On one condition. You give the second lieutenant your full support. Understood?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181610",
+  "sha256": "7dfe06d24586c9f498bb54252a89d86f62502baeeee2f1b1c31e44dccb5c2fd2",
+  "en": "That's my job.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1816a0",
+  "sha256": "6e244ced3b20865765193c45381ba92b89620777214b5e5483b207510bd8fb7c",
+  "en": "Thank you, Doctor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181790",
+  "sha256": "8e584b13f6922b43f8baa4db3228994560d4230e809f52ca332ef8fa8aa073b5",
+  "en": "But if you find yourself in danger, you are to withdraw immediately.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181980",
+  "sha256": "3c17b7b7bda0fca039b73e9ae91ee0722520d268da591ad47587fadfdf639341",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1819c0",
+  "sha256": "f0f76a8bb0cb3903ae445055edfccf6915b3652d839113e8ba49546521c48d1e",
+  "en": "Heh, you make it sound like Keiji's gonna screw up. That's not the kind of guy he is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181c30",
+  "sha256": "ec29f12a86c80aa97cad14454fe7a61d1aa0a84b69c294ddd181b994419a69d7",
+  "en": "All right… This time we're really going!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181d50",
+  "sha256": "4235753b5003e196ab40866f83fd154a3faa6c772b942adbe50f6e62918dcde9",
+  "en": "Let's go, Keiji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181de0",
+  "sha256": "3c17b7b7bda0fca039b73e9ae91ee0722520d268da591ad47587fadfdf639341",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a181e20",
+  "sha256": "cfc1754f37de2249a490edd5680458eca837f65c533f0aff7c50d559838ac3c5",
+  "en": "Um… L-Lieutenant Leanica… I… Thank you so much!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182050",
+  "sha256": "baab22a1a20bbb922cbc2a0c6a4969782edd369d9d7ec54556c78fa5ed11c91c",
+  "en": "There's no need. I simply proposed what I felt was best. We're short on time. Get ready!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182350",
+  "sha256": "69536a1b8ea0b3515c2ca0dc56705a66a4ad41a3cff71faacc3550b1cf63728d",
+  "en": "Y-yes, ma'am! I'm off!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182450",
+  "sha256": "e5b09e0782e2a6f8f775d041f92b55ffc1d9c0ed9a6730c3e0df8312bf1e99ae",
+  "en": "(If he finds himself in danger…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182550",
+  "sha256": "b0ba2f523c136252b12be21569f93f4f44db4612e077b2acc5e6d2863fcbe36f",
+  "en": "(That's right, Fujiwara… That's what worries me. Though not in the way you think…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1827d0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182820",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182890",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1828b0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a1828e0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182910",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182950",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a182970",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

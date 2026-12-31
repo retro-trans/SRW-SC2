@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:00f41780",
+  "sha256": "5c0677e1346a0a4dbad04a91becd71d2e6491e55282bb113e86e2ade47dca17d",
+  "en": "Another pack of Mimetic Beasts just surfaced offshore!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41890",
+  "sha256": "d42199ddefbe049d76cc97bca7ffe3ee1f6f0873e9ea01188abfe45f9abfdc79",
+  "en": "This is the last of them! Goh, Anna! Combine and finish them off!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41a30",
+  "sha256": "ae9d87823b5a7abd9428ab31375a4832e38b09589c0435316c606bd39a8f587b",
+  "en": "Combine…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41a80",
+  "sha256": "1e82ddf823ce038c73db065e30b6ccdd35c23e6b2ac41a58a6dadc1806dc852b",
+  "en": "With her?! That's insane!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41b40",
+  "sha256": "14afbaa94ff037399725d8fbf48314655a17081dbec2e6d0426ba51126a90660",
+  "en": "The two of you can do it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41c20",
+  "sha256": "e08ec435c595a0324c043b69df8e97711ad348f5d053ae7634008e7bf62fc0f2",
+  "en": "Daaaamn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41cc0",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41cf0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41d20",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f41d50",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

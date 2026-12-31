@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:20199d60",
+  "sha256": "26691e80d30d034e0ff8517bb51a6beab889d4bbc483b2cabb921ef71695f01c",
+  "en": "Ko… Where do you think we're leading that boy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20199f90",
+  "sha256": "8bb08e657128fdd3fa353409e398fc86a2836d3046ded8149aa010136448600e",
+  "en": "Tachibana? Come to think of it, did the tests turn up anything?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019a150",
+  "sha256": "0b1ef85995e934bb1f6818afbad8e3b1f3a9b4d67eb830a8c919fa71176fbef8",
+  "en": "Nothing. Even his vital signs are returning to normal. I'm at a loss.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019a390",
+  "sha256": "53facafa2a23ae506282f6f3e2c21bd4867b71b58b0b3cd7b7614d653938429b",
+  "en": "And with every mission, the Habakiri's output… the Celestial Reactor's output keeps climbing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019a600",
+  "sha256": "870058ce893831a85d5d02bc8f4dc71c4af193e097317dc08049aabc5752bcd0",
+  "en": "Is he adapting to the machine, or is it the other way around? Is the machine trying to adapt to him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019a910",
+  "sha256": "fcdf05a0733c80d4dd293ea10d35bd8667c825d24618b42942efbabb2dc1c56a",
+  "en": "To be honest, I've thought about pulling Tachibana off duty more than once…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019ab40",
+  "sha256": "2d8ffeaebd3f1f70ef8b6e254cebc53aea87564b043561c3597c243d674bd312",
+  "en": "So have I. But we have no idea what would happen if we did.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019ad90",
+  "sha256": "ecafecc9b759c31944502c1ae9759d404c8dd6e63a3084476579a0ddf7bd6bae",
+  "en": "We don't even know if keeping him away from that machine would save his life… or kill him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019b080",
+  "sha256": "ad1350f18fc1bc09c50c01447d193a87c1686e56b85071767fdb2e44086dd49d",
+  "en": "Keep this between us, Ko. I don't want to give anyone else cause to worry right now. Especially that young lady.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019b350",
+  "sha256": "0a97b913e8ee4ef95658e484b2a6142235f0ff4f6930e86b40f1fd0b5cd24e76",
+  "en": "Of course. Tachibana and Lt. Leanica are both dear to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019b5b0",
+  "sha256": "b93e3d71dffa26623a4ef7c9e82109f822948f619d1251611b3d174c98490660",
+  "en": "You still think there's only one way out of this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019b750",
+  "sha256": "e770e5aa4eeb770d3fea83aac317935322a0eba3ec819584add640bf6f1d7a9b",
+  "en": "Yeah… Professor Soga. We're going to have to find out where that old man disappeared to.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019b9d0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2019ba00",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

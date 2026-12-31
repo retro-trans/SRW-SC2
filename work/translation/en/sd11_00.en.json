@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:0fb588f0",
+  "sha256": "937ef83dfab8628ecdeecca310f65bb106ffd753fd703a3739b8cd380bfc854d",
+  "en": "Routine check of surface surveillance radar complete. No signs of Mimetic Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb58ad0",
+  "sha256": "c75793a6717ede5835e446cbbf293778563046b4b93302b348d1125195095cf6",
+  "en": "Heh… You're finally getting the hang of being an operator.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb58c60",
+  "sha256": "29008eac2be3538e4fcc715595b70eb43fdd4682d1c97356c8c21bb17ef63698",
+  "en": "How about the Titans fleet?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb58d60",
+  "sha256": "ac5002761b02c2eaa3c1f263eca368c567abf33e7ea4195f156eb5b82a6b34b7",
+  "en": "The one near lunar orbit? Nothing unusual. Looks like an ordinary transport convoy to me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb58fa0",
+  "sha256": "045bcf8c6137e6db0e0269107f7e3699a403ef5e5be234a966c75e773fae91f2",
+  "en": "Don't let your guard down, Lou. We handle half the data on A3's entire intelligence network right here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59280",
+  "sha256": "b3abde11257aea0026e34f4e9570c571862ab5daa6a9b188e2f07ef5b599d0d7",
+  "en": "We can't afford to cut corners or overlook anything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59430",
+  "sha256": "d309df982b77c7f83dbb5945c8b85e772f733c2521e64c4b0ced16bb471c88fa",
+  "en": "Okay, Dad. I understand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59520",
+  "sha256": "edbc5d7cbad471c0edad378c6cf15e6b098fbd3afe3931d74044533217b8be7f",
+  "en": "We'll go over the data later. For now, keep all cameras on automatic surveillance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb597b0",
+  "sha256": "aae674d167e12ceb27ec322c5425939d5ab352cdb9df2794702bf15067ce1997",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb597f0",
+  "sha256": "01be4983c533aa08ce953d6a77bb913d449e9f4cf3b21a49c56e56c18dfb8955",
+  "en": "I'm counting on you. Next time we're back on Earth, I'll teach you to dive, just like I prom…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59a20",
+  "sha256": "c92d588328ce1e3559b4e982f7a56a31ee106c3cd894273b1f86fbb5e4af8f23",
+  "en": "Hm?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59a60",
+  "sha256": "5a09f843ad5eea81fb648d75ef08fc93112bfe5827d5e9a0fc1b21f2734f1467",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59ad0",
+  "sha256": "895bd261adb7e3ffccc7cbefaf1bb434db0b0198f07ce5f233b6d0089b488e43",
+  "en": "An anomaly in shuttle bay two? What's… this…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59c50",
+  "sha256": "41ff4588b04794ef860efb4e889a7315dad65a98170de80a5ef5b3603b26fb9c",
+  "en": "Wha…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59ca0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fb59cd0",
+  "sha256": "a390ed94e852961584de4142b87d1d0d29a68ff69e0fdf5f1221632300d508b3",
+  "en": "Lowe",
+  "name": true,
+  "status": "reviewed"
+ }
+]

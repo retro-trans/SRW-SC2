@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:209b34d0",
+  "sha256": "c3e87306464aa3cac5e356a7b7d972179c5686293781ecb48f31461bd9dde990",
+  "en": "So he failed to recover it… What a thoroughly useless man.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3640",
+  "sha256": "e71d4fd79bce0daf369c39ba91800da1bfb8bfb199e631786fc359f3676bd9a6",
+  "en": "But we still have Quon. She's safe, I trust?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3810",
+  "sha256": "3841bfbd4a60811298d53fdc6f41288907db3916ee23e4d17f3b8dcb493e055d",
+  "en": "Yes. The transfer arrangements are complete. She'll be here the day after tomorrow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3990",
+  "sha256": "0d7a47ad2280db5867a8ad5acb05226ff8951f15438bcbe3ed523d95767aa5cc",
+  "en": "Good. Then there's no cause for alarm.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3aa0",
+  "sha256": "1e0d45291c66151e2d8dc52051d82b56ede9eda19c8b27649cc24a25ef8567a2",
+  "en": "And the sunken city in the Pacific has once again…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3bd0",
+  "sha256": "4e307e2d954e1cccf88238a3dbe6fda8f2226344676b0f38e3c5cad422fe291e",
+  "en": "I know. No matter. Leave it be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3d40",
+  "sha256": "e86454b76112511976947e8ae2cdac197d1390a99ba6b35301d035026c2457fb",
+  "en": "Are you sure?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3de0",
+  "sha256": "e25e0bf60b92f046c6b868972af02b7bfbdb61be67891c0bc6bcb5b1bd4a692e",
+  "en": "I said it doesn't matter, Helena.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b3ee0",
+  "sha256": "a8d3169b5520e983699b1db62f1c77bb29acfae6b2e0d1c8b368589466484203",
+  "en": "In our world, Altira was almost intact. Nothing like that pitiful wreck.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b41e0",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b4220",
+  "sha256": "35c449afb16bcae6c7ef42b8546c5d5d62d2cd34bf6bb6fbab0d0839bbc23527",
+  "en": "MU civilization flourished around it. I learned everything I know there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b4420",
+  "sha256": "048587599b783f30ac696e044835a27de0c758b6da07591b89ffefa33719db09",
+  "en": "Altira in this world… There's nothing to be gained from ruins in such a sorry state.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b46d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b4720",
+  "sha256": "c89d69b3f20202738c97308514659e0532ffda782deeab4de5bd1af0621b6e2e",
+  "en": "(Is that really true, Uncle? Is it really?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b48d0",
+  "sha256": "0b956b5a43ed6636e58ead4f7c93e9461996758bb85bde0943eaa9c1b0778553",
+  "en": "Bahbem",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209b4920",
+  "sha256": "b8b015e178207dbb8f858c1bfb6d4b84e6beeb45c98b94d0d6c3710d36443ee5",
+  "en": "Helena",
+  "name": true,
+  "status": "reviewed"
+ }
+]

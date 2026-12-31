@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:00534720",
+  "sha256": "fc543b5570e828667922369f5522b1a7a4d910de9f9ba80371ba29342785fd47",
+  "en": "Welcome to Tutorial 2! Here you'll practice advanced tactics.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00534950",
+  "sha256": "677c6b00eb109c822aa2c3d94408bbdcc1bbe01e387a268a3abdb9ef528038cf",
+  "en": "Charge and Snipe",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005349f0",
+  "sha256": "d3279f66136ed5be5e9ecbe0647d6c3b6b5b7f4915f3ab29580d3fa0b460b4ab",
+  "en": "Decoy and Pin",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00534a90",
+  "sha256": "1537503286027170e83ec487cbace3634e0ac80b5581382fca59118a39140940",
+  "en": "End Tutorial",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00534b80",
+  "sha256": "acc2fec33c85a364c28a79f013ae14c0a6c0fe6098dd78283077a271a65f6ddf",
+  "en": "End the Advanced Tactics tutorial?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00534cd0",
+  "sha256": "3b342f8e5ca084ac4a8e12febcc6fd24eff845d8ada801892e44209c9cb18e2f",
+  "en": "Yes",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00534d00",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00534d40",
+  "sha256": "9ae3f0a0f343bc79fae98300a425fdfe4a625c5a51bd895708ccbe618cc2e93c",
+  "en": "You haven't finished Charge and Snipe yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00534fa0",
+  "sha256": "926652f5d639021fbc8c5bcdc8f1d66b803f53c3b202620ce0e35556fab45bca",
+  "en": "Yes, start this lesson",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00535080",
+  "sha256": "16421959ffda5cd5bae1d048256ff8b83b09fb67a70a81cdc3f445d60f8952e3",
+  "en": "No, go in order",
+  "name": false,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:20cba920",
+  "sha256": "17224cef8a306a1922054139140f5a59d01ad4188ede7f0c36960d985e183ee6",
+  "en": "Lady Maya! The Xephon…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cba9f0",
+  "sha256": "3305026ca5fca1428710ff0884d42ce15a7345237f58574a49fc022f126e4ded",
+  "en": "I know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbaa70",
+  "sha256": "6f11b28b40dd2a81242193abae2766fc0e89bde8cbbf5711368fd2813b513e24",
+  "en": "And there's a TERRA combat unit inside our territory!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbac30",
+  "sha256": "c663851a2ae1508728c6fd074f987c03dce61be875a836a3cc2894a958601aa6",
+  "en": "I know that too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbacf0",
+  "sha256": "484aba21744576421a56bd8ca79f4edc331f26d3c4c51d050ac62692e41eca68",
+  "en": "Then order the pursuit of the Xephon, Lady Maya! And give the order to attack the enemy unit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbaf10",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbaf60",
+  "sha256": "d2dc12b6dbab85e73e516bba648cd3553ee143282f13af974cfec4827ab8bf80",
+  "en": "Lady Maya!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbafc0",
+  "sha256": "e05bf20e44cca406fe3f56f08e0c6187cff74a503d8665d1f8492deb195183c2",
+  "en": "Don't speak to me right now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbb070",
+  "sha256": "6a92d47e290a0fdded095733cb41c99baeebef15c16ce97fbb272596d7803fd8",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbb0c0",
+  "sha256": "207195e8970ac92c92f22542c24178da0de0116432a7c50aa5a3a9a78589916a",
+  "en": "I'll kill you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbb140",
+  "sha256": "186cd24a20f3b8a68d73c34e67520b05812f5c8351847c1575d472a8d7b6b861",
+  "en": "Ugh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbb190",
+  "sha256": "812109326489e3efd6c32b219c46401832ea529dae15fedbd0aa8824a5166433",
+  "en": "Kuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cbb1c0",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

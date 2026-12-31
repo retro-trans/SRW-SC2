@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:247e0270",
+  "sha256": "70ade37526d37086d1cb8fd2f3b1d0c7739ee997d1c44118329f2a1f816383f6",
+  "en": "Ten seconds and counting…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0350",
+  "sha256": "953de3369c44e2783bc2641917084966905a063ff282fdcf8a714323aa591a74",
+  "en": "Seven, six, five, four…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e03f0",
+  "sha256": "12dad8c09213d675776bf183378e865d29f03f3447d20f8d7d6d780a9392976d",
+  "en": "Three, two, one, zero.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0490",
+  "sha256": "5c860366ed0f7d771eadd53314d5378bd057f0cfa0d88dd05e46c4f7a0d5a21e",
+  "en": "Deploy probability resonance field!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0530",
+  "sha256": "6d5058b0ad3d94f0b0f69335efb432286176bd639124dc78e4878ccceb45e365",
+  "en": "Doppler shift in electromagnetic waves has disappeared!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0690",
+  "sha256": "1092046a633793d3e3379c3f113f2cfdb999505ff86c978eb288e8352491a6f2",
+  "en": "Communications signals increasing exponentially!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e07e0",
+  "sha256": "6c76966c15e480eca34351633cc44f2f074dbba72c88aef967948a5471284ae9",
+  "en": "Time differential effect at maximum!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0960",
+  "sha256": "64a3a9d442b29c985be9c14a02007523aee3f483418080c0dd85f33b5c2e8d6d",
+  "en": "Absolute barrier… gone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0a30",
+  "sha256": "ee2b86dcaac747b1923d7a42fa65c0476a07af00afc5a8988c1fa71fd04b3ef8",
+  "en": "I did it… I finally did it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0b10",
+  "sha256": "bae22f5b4a4158ed70c0ddafdb9f92f2fd087119e5b3ac8dc0a54c49099fea03",
+  "en": "I've done what no one in history has ever accomplished!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0cc0",
+  "sha256": "1bc9db357911f7fa9bfe80fc3dad79c52be8884e45ae199ef95cc8cc248adde4",
+  "en": "Heh heh heh… I, Makoto Isshiki!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e0de0",
+  "sha256": "f95ae85de235c42fc6b59c9ec405af40c7ba28f4ba925cf2408f9a1968ae9fed",
+  "en": "Now we just have to send Ayato Kamina's 5A and A-Force to clean up the Dolems, and it's over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1040",
+  "sha256": "dd871adaf975f26d6535c5d018e889e4adffff467eb027d5420e44d3c6f061f6",
+  "en": "Even if they lose, we can always pressure A3 into firing the Macross's main gun from orbit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1300",
+  "sha256": "7c6652904bcd1bdf427dbb1b77f5fba3fbd7e29c435e3eac65285fd11c8d2bb6",
+  "en": "Heh heh heh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1380",
+  "sha256": "7fe97da40a3dee273aef9c7b7d2285208396f1c6ed5bbf3f61f49a6011de37c4",
+  "en": "It seems things haven't gone quite as smoothly as you hoped, Commander…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1540",
+  "sha256": "e360e98b76f63e43aae33cdf96d9c6186f5d06588c18ac7976150b75531a454d",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1590",
+  "sha256": "576e6b8dc2e72838cf2a8a0c78373e52899f2710a0f02e4f6c4b52284b888465",
+  "en": "Debug mode… Dialogue off…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1690",
+  "sha256": "dda1b7da5d2ec9cfd78f8aa6fa93d1d65e2484bd52aa26aa9c12ed1a7b018a18",
+  "en": "We're in debug mode, so this dialogue is a placeholder!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1820",
+  "sha256": "68535b9592c615d5303ea495866282df6f24ddd6f6e8bd391dfd17f4c3534462",
+  "en": "Comms",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1850",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e1880",
+  "sha256": "89f48ce511ecb4c55f412caf3900a894472eea52cdf60b9ae3ff8c45fd752aba",
+  "en": "Itsuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e18a0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247e18c0",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

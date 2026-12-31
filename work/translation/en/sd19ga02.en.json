@@ -1,0 +1,30 @@
+[
+ {
+  "id": "03:03e8b650",
+  "sha256": "656fed2bb9bb84a70f4e55d5d42ea688d8b4f8b8df31f4ea6b367afa18f19f76",
+  "en": "Enemy within 400 meters of the plant's core! Watch out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e8b800",
+  "sha256": "4291334de753289c08c5eec6d5b4da262bfaf8a360d416b122449ad5e1aeb097",
+  "en": "They've reached the core! Intercept them before they destroy it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e8ba30",
+  "sha256": "476a6858b88bfcb99f4e9e067247fd32405089f4837091371b603a628de0a119",
+  "en": "No! The plant…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e8bb20",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,233 @@
+[
+ {
+  "id": "03:0c838f10",
+  "sha256": "b4d10db68f11f869e8f4e9a62db584d62c84a7a2dda00c1b6d8c202501733623",
+  "en": "Roger! We'll proceed to the rendezvous point. Skull One out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8391a0",
+  "sha256": "f83afc9f85b7c1cb8f1bc38ac1283d67309ed4fc4ef3b6f6b8e3f2771f40c436",
+  "en": "Just my luck… First combat in two years and I'm up against monsters again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8393c0",
+  "sha256": "b63c9aa8c6e0747e32a30216bbbb853225d256e15cc062130bf5f7844b7075f6",
+  "en": "Again? Focker, you've fought the Demon Empire before?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8395b0",
+  "sha256": "de8d82cbe38be50ac7b28a99bc44feb88b8ea0649f025f43fc4863f07aa75e08",
+  "en": "Of course not. The Demon Empire hadn't even appeared two years ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8397c0",
+  "sha256": "a59d6722adad18655f608f1f0485c4df0abe8dec396e631e9a701e0c4bd9e0f0",
+  "en": "Well, it's a long story. I'll tell you someday.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c839960",
+  "sha256": "7f7e5f6e7f1c86c12f7e49ac8e6f38ba1fbdda0b1261f38bb93f32bc3380bba9",
+  "en": "If you say so…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c839a10",
+  "sha256": "e543b9da629f8aef218fd5222dfc5291242671d5c5fdd1a24a669e0c96506c36",
+  "en": "But are you sure we can take on those monsters by ourselves?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c839c40",
+  "sha256": "699dae8d043862ae0d72d44719f8c00b8ec90423cdbdca27ff3b432575d15744",
+  "en": "We're meeting an expert on those things. We're just here to back him up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c839e50",
+  "sha256": "9415005e8a00b55d0879e70b1c9ba81a052dffa3f0d4e6f60029bfb6a3c6d1b6",
+  "en": "You may be a bunch of greenhorns, but I picked you all myself. I'm expecting big things.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83a100",
+  "sha256": "d1ec32d2030e0df1af8ae261176291f0bb640dc1c071b622175e0f1f3e23f316",
+  "en": "I'm honored, sir! Leave it to m… I mean, you can count on me, sir! Ha ha ha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83a300",
+  "sha256": "fba386ca93492401e7513ab47e2a21dfea341d9b4cac68adf7a0ae7954c06e95",
+  "en": "I've still got a lot to learn. I hope you'll show me the ropes!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83a4c0",
+  "sha256": "367b094eb42757f339cf599a908c1cd305bc03f2c06196b9ad4bf365fc39c2e0",
+  "en": "Right! Let's join up with Raideen! All units, follow me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83a670",
+  "sha256": "714f07fba7560f89cf62557f6e0214730d3d827d0e1dc266ed05b85e5e773b5d",
+  "en": "Professor, what are we up against?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83a770",
+  "sha256": "07f33b713d5accf3b4b308db968916a8e3386467ab59d6f75eaff94a9eab5e49",
+  "en": "Let's see… A swarm of Dromes and three Fossil Beasts! Closing from the southeast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83a940",
+  "sha256": "23b9c57554a6415080bef93dcef58dda5d956dab079c23a349f40438427b01a5",
+  "en": "That's a tall order… So the Demon Empire hasn't given up, even with Sharkin dead!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83ab90",
+  "sha256": "67bf6bc83dfc36b373d97028f26873683677866fed797f9d92719eceb1fd80f5",
+  "en": "Akira! We're at the rendezvous point! Here comes A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83ad50",
+  "sha256": "61297b7a25e8ee78718e7962c0160acf0b4452f67ce1b7c98c626fad456bc64a",
+  "en": "That fighter squadron… Got it, Mister!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83ae70",
+  "sha256": "18065b1cba2befa1086c2bafe18ae34d8d51dcd311bab5e4b993a47bd07d602e",
+  "en": "…! That skull insignia…! I knew it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b010",
+  "sha256": "76db9d926a4a0792c5d20dd0446bc46246beeab35ed2ba1038b918fb7b0b8674",
+  "en": "Is that you, old man Focker?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b0d0",
+  "sha256": "16fea24fddc32e409a33b7055c4de6723c81f0ecb1867ff4fe0e26ccb84e8262",
+  "en": "That voice… Jinguji?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b180",
+  "sha256": "f7dc50f5c0efad655ea3af220e98313f1d605b4c962f981bd5944c99cc052d99",
+  "en": "You know him, Captain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b260",
+  "sha256": "237a98fc7a57e495d58379e74bef00631c1d148ac3fce67847b583a6dcbc389c",
+  "en": "I'll explain later! All units, prepare for combat!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b350",
+  "sha256": "fee0ae56bf637dd51902037f5286931f5957cabae725f1bdbe9f8a5f86151cb0",
+  "en": "Our VF-1s don't stand much chance against the Demon Empire's heavy hitters. Like I said, we're on support!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b670",
+  "sha256": "4338339170a16bd1fdbab4f388c427e69abe97f3fa3e2b81dff1b0cd04d0c949",
+  "en": "That okay with you, Raideen pilot?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b7c0",
+  "sha256": "21b0e5c0791600be2e092edd28629e434a980141447b488a77721910cb126c54",
+  "en": "Yes! Thanks for the help!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b870",
+  "sha256": "e4622bedfc12c918b45dda31080de30ae8cd29b832f819480a892abdc6277ce3",
+  "en": "Here I come, Demon Empire!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b950",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b9b0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83b9d0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83ba00",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83ba50",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83ba70",
+  "sha256": "ec467416a3936b1a106dc41e9e189792d5adff00df3aea3dca2473d957845039",
+  "en": "Sarumaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c83baa0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

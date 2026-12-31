@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:123565f0",
+  "sha256": "15add9e9f456f09198175681d11aa01883c4aae9310fbdd9de3c9ab71f67eb99",
+  "en": "Uncle, during the battle, the Dolem from the other side recovered the remains of a Fossil Beast.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12356840",
+  "sha256": "e3e3eb5a4ff42202c4ef965b379bea4fd7de2ea7cba939dab26263b0446c61ee",
+  "en": "Heh… So they've finally noticed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12356940",
+  "sha256": "5c18a975911b0636caf98b9bc1213911eff5059668ef6a916125861375e6eea7",
+  "en": "Even knowing the truth, there's little more they can make of it. Let them be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12356c70",
+  "sha256": "c75d29ecc91b88964884a46574978a58b65a22cbb237a3037fe6413eda7ab451",
+  "en": "Also… Makoto objects to cooperating with A3 and sending Xephon to join them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12356ec0",
+  "sha256": "7c041887d874f804a906a860028ba123bd6b98be8f486ae35d271736dddaa5f1",
+  "en": "What a troublesome man. I took him under my wing, but in the end he's just a D…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123570b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357100",
+  "sha256": "d25a2a8f3a05f7afa6d8914ea6887294bd089160b8eac4f8502216bee6040efd",
+  "en": "Uncle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357170",
+  "sha256": "c307d2cf5c0849a3f8811291fe0dfc918f0d943a782bb23394c66a90e37c12b1",
+  "en": "Yes?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123571d0",
+  "sha256": "82855312a260779fe491df38f7fa7172c8f762f2332427f0d120566cdb21dad6",
+  "en": "Is there anything even you fear, Uncle?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357370",
+  "sha256": "51d785fee853f206775c0dc8c6925de4bb1aa66d2599eff5f62dc65785c4d77b",
+  "en": "What makes you ask that, Helena?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123574a0",
+  "sha256": "5e68326bd93e22da7c2e34598de55259679c5626fcfa1353773f2d3d4987fd56",
+  "en": "It's nothing… I'm sorry. Forgive me, Uncle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357650",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123576a0",
+  "sha256": "09c3b49216daaa344cd4ece8934ea6e235131677ec81e36d3c60711fc5140ca9",
+  "en": "If I fear anything, it's one thing alone, Helena.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357880",
+  "sha256": "4fffb6641c7bf4080f533e5ac93d27b019a86dc487ba50352360e83b72d08674",
+  "en": "A second Zero Point Break.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123579b0",
+  "sha256": "fb526a334cbbcc73fcbed0fe16a5dd36559b6d824213d8caf30ccc9786df599f",
+  "en": "Zero Point Break…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357a90",
+  "sha256": "6816fc2caf1c139bcd6733740549982809cb23dae50c631fa67de71b5823a0d4",
+  "en": "Heh heh… Of course, that could never happen…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357bf0",
+  "sha256": "b8b015e178207dbb8f858c1bfb6d4b84e6beeb45c98b94d0d6c3710d36443ee5",
+  "en": "Helena",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12357c30",
+  "sha256": "0b956b5a43ed6636e58ead4f7c93e9461996758bb85bde0943eaa9c1b0778553",
+  "en": "Bahbem",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,380 @@
+[
+ {
+  "id": "03:287066c0",
+  "sha256": "a8b412464098fb5a9eaddcb1983e2afb5482dcd5dd4c96c69ffdb948320534bd",
+  "en": "All clear, Chief!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:287067c0",
+  "sha256": "0f9d064455c6a5fd3bcd89b0110fd35872077feb4ac42c3ed0059969b4483828",
+  "en": "Good! Release the locking latches in order!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:287068d0",
+  "sha256": "906bf594402ead4b21b36ef1eb126a7edb995fa7d089bafd9c351df48fdd79e3",
+  "en": "That'll do for now. We only had time for emergency repairs, but every unit should be good to go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28706ba0",
+  "sha256": "c929952af5f0221de4eb6254404846b4b1b60ed10f8f9e8630306a2b927b05c4",
+  "en": "Thanks, Chief Shibakusa. Sorry we keep putting you through this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28706d20",
+  "sha256": "866ea2a802aa97ec487f34f120a3803a48ec25ad508b5ff2210cb2224af6e75c",
+  "en": "I'm used to it. Plenty of spares aboard this ship. We just swapped out what we could.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28707060",
+  "sha256": "3db221c6715c855ebf0197d724e456961e2547cb966f026da9e5aa975fd35777",
+  "en": "But is that kid gonna be all right? We did as you asked and left him in the cockpit during repairs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28707340",
+  "sha256": "6e8645be5f401002e66953b444de066cf9152ce63e843d4055288fad469ada2f",
+  "en": "Yeah… We were shocked when we heard too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28707450",
+  "sha256": "acf8f9919f49b788a1dadffb84389396230ada4c0072dc7d2ad4e6a02454df44",
+  "en": "I'm worried about Kamina, sure, but isn't this guy in real trouble too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28707650",
+  "sha256": "e4e4a5f4c0db87280b62751130b109d402009c2a638049d59309edc9cb105497",
+  "en": "If only there were something we could do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:287077e0",
+  "sha256": "5708df7e3a064054a8083edcce09399452626b981bba1bf075f12c7b771256e5",
+  "en": "Hey, Keiji… Does it hurt?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:287078d0",
+  "sha256": "91067c8300bff1eab721b77b3564c7b7ae88c20871a74653f70aadba46ca591f",
+  "en": "Oh, no… I'm all right, Cham.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:287079e0",
+  "sha256": "836bfd6d20d81cb5c08180e867165de8cfa7d3f8624c558d4d6b57a06ab8e62a",
+  "en": "Keiji, you should stay here. Sit this one out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28707b30",
+  "sha256": "580a68ff3f376fc68af16a73f9716d97564d65950c4479d9b91a5d5f09b92c43",
+  "en": "You can't leave the machine for now, but there's got to be a way to treat you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28707da0",
+  "sha256": "7a8607fbffb180275ca72a2c4676a32d73cf8f82cb100f827fab5e398415f99c",
+  "en": "Don't push yourself till we find it. We'll go after Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28707f80",
+  "sha256": "9b117955e5d4d87e5aca6aa12fba537f19f3260f2a8c83f42994e2a620c6d67d",
+  "en": "Yeah, Keiji. They even managed to make a vaccine for the Insania virus in the end!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28708240",
+  "sha256": "a177585c6d7fb5cdd119d160310d81102ba70e615ad6bd0d7533e7a7e56480b4",
+  "en": "I'm sure the folks in the PLANTs will help too. Right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:287083f0",
+  "sha256": "ab7335df1e75ddc6d46e886f3a8d03f4f716e591bf49072cc7f75fead3b3dc43",
+  "en": "Yeah… With Lacus on the Supreme Council now, I'm sure they'll give us medical support. But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:287086c0",
+  "sha256": "ed03e500ff91e62c8aacd450fed6ab714d14fd9c18aad44941866ff6b8bc0b84",
+  "en": "I wonder… Even Professor Soga never worked out how the Celestial Reactor works, and that's the root of the problem, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28708a00",
+  "sha256": "72e694df7eda030a1ad3f15e479a89f383f39032bcefc70b84d822499794f646",
+  "en": "And Keiji's reactor is the only one left to study. Take it out and we put his life at risk…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28708d20",
+  "sha256": "8d8db761b08b42f730d99b71f2efc1995cb9587723e11f35ad5dc4dee82cf473",
+  "en": "Hey, what's that supposed to mean, Kira?! You want us to just let Keiji die?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28708f10",
+  "sha256": "20b89b1ac6025ed03e53b165ee6ceca363cbfc59f19109e87e5495a954ed1d34",
+  "en": "That's not what I meant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709000",
+  "sha256": "f2460a766edaeee5db569ec537cd282ffab13aa0a528eac42e855e28c571a5f0",
+  "en": "You mean finding a treatment might be difficult.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709170",
+  "sha256": "98aeaf7a44319dec06d2130b4018a01d8de161d2b9c1ecc35fa4b2aa576110e4",
+  "en": "It might be different if we had the original voice the reactor was modeled on… the Origin Unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709420",
+  "sha256": "e28277655a026cb39cc1b11f98709b3e41509d1dc65996f74f255aadec2d3c3e",
+  "en": "Man, this machine's nothing but trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709570",
+  "sha256": "6ef68673b582ec233451e22a0300930f215132d376201d169a9663adde9a7152",
+  "en": "If I'd known it'd come to this, I'd have smashed it to pieces instead of bringing it back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709820",
+  "sha256": "64500f34b5760d384e23591123565b434c056a656bae7d33911d9b81b476fd82",
+  "en": "It's been a damn curse on Keiji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709980",
+  "sha256": "5c9dccb9b045661c62ebc935e3dcfe90b104e105000854de144b45ac414f1cb5",
+  "en": "No… You're wrong about that, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709a80",
+  "sha256": "f0ddcaa5c393cb72d8b49d5ba88f3b10db9e1cd27d5a541f65dfbca079c598c8",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709ac0",
+  "sha256": "1a989a60ac2e6702250298b870806c3d6ae5b7bdd5e7fdb8d7df13622822c2ec",
+  "en": "We've lost people in battle… There were lives I tried to save and couldn't…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709d20",
+  "sha256": "ed9c6b74d9289e9eb037019c13d55799db8ea979e416c90ca5049b836d75a505",
+  "en": "But there are people alive today because I got to pilot this machine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28709f60",
+  "sha256": "66dd26c0a76521ac38c151b2131adb877e66c85d2775a5cb4a90415580e0fddd",
+  "en": "Well, sure… I mean…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a030",
+  "sha256": "b571bf5b72a2bee89e1881fa958dd10052495de010c6cd9e956906f37e475dd9",
+  "en": "So you have no regrets?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a110",
+  "sha256": "7aceac99a469a8d8c60395c58ba8a3b03a4eca994fe7a4887fa1c65e2fced851",
+  "en": "None.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a1b0",
+  "sha256": "305a44a97a6757cdb7952dae42947f7d848674402ad407b7a66c3037c4cfd7df",
+  "en": "Let me go with you. Please.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a300",
+  "sha256": "e13ac4b86298a779041d6383d65753b976992d35897987b8322179124449b37c",
+  "en": "Well, since you ask so nicely…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a3f0",
+  "sha256": "9dc22847dccb649240d35a18973015b48fb4e013737b204efd5c474d477e29a3",
+  "en": "Oh, come on! Let's take Keiji with us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a560",
+  "sha256": "1d15d899a337ba22d8df280df348f4259e7482e70dfe3a2b9db98b01101fd405",
+  "en": "Hey, Cham!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a5f0",
+  "sha256": "372805e4df032fab7f9089b91d02c50ef0a9f37400733400b93be53538b834c2",
+  "en": "Can't you feel it, Show?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a6a0",
+  "sha256": "255ac82b212d97171f4cec7705c7184e4dd06c7d14596f9d3d6b43373d56aa16",
+  "en": "Feel what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a750",
+  "sha256": "6d43c0cbfb794929341a1334446947cb9927c55f578935c67a24db21190c34be",
+  "en": "Keiji's aura feels so clear right now. So much clearer than before…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870a9e0",
+  "sha256": "b75acc0803aa6aa861a348806ae24a85fd88ff7d7626564f9cd62d0d91219124",
+  "en": "That's why… I just know he'll be okay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ab30",
+  "sha256": "eabb272d733520dc68cfedb03d3602256bac3ea5ab930958447fc16bdc7232a2",
+  "en": "Hiiragi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ab50",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ab80",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870abb0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870abf0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ac30",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ac70",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870acb0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ace0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ad10",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ad60",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ad80",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2870ada0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

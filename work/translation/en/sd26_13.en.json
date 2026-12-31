@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:1b4b2ff0",
+  "sha256": "ae74fa298f6a3e6bb23b4bf31b3210105390025c9100aee9fc46f3c0c27ea472",
+  "en": "Target vessel has folded.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b30e0",
+  "sha256": "7ae26e8449d998986b6bad7de43c480744d2d3844cc929b1d0c4bca156bd8469",
+  "en": "Hmm. So they escaped.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3170",
+  "sha256": "c740d7c7b76037303e681b2e2c4402e5888eab204b3f1bb5d9d9ef1e64b661f2",
+  "en": "We have some rather deculture news as well. It seems we're facing a new kind of enemy, Britai.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3470",
+  "sha256": "36bdcb8eea5b7c1532e17b30125039ffaf3839a564b1941fb049836f26f8643b",
+  "en": "You mean that ship doesn't belong to the women?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3580",
+  "sha256": "efc63bd10c058d3cbc173f163d10482709f4f1d0831f02ee71d326425f1fd103",
+  "en": "Both in the recent battle and in reports from the scouts we sent ahead to the planet…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3780",
+  "sha256": "0ee0ebb4a978a6afe739add8efc0fc8d92b60f3decad4717eefd604c2a800c3c",
+  "en": "We've confirmed numerous Miclone-sized organisms and machines.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3940",
+  "sha256": "8ba4a74dbfdc8ca9ce366fac3098c1edde07e7d633de0a1d9b4bbe8f6b95a7c1",
+  "en": "Miclone size… Then it does seem unlikely the ship belongs to the women.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3b00",
+  "sha256": "1543bc3b362678f3f7153cac708cb1938fadc9e0fd3338465f64fc51d6fc0b1d",
+  "en": "What are your orders, Britai?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3bf0",
+  "sha256": "d28a220ba490c10d34dbf3bce914b818d3e467a6ca7014d82f97e1c6411db279",
+  "en": "We may be able to obtain some interesting specimens. Let's proceed with caution.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b3e50",
+  "sha256": "0177137d97bb94f634402fa34720f19b307b2af409870618603cb47be92f15c0",
+  "en": "We'll watch their movements for now. Just determine where they'll defold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b4070",
+  "sha256": "001be7cb6ea210f2128a60037fd54b7fa43d0b5d68bc4520ea5126a9124ad0a0",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b40c0",
+  "sha256": "aee77ca391e0360e1923a98e34cdeebf5256e850640491d7212b60cc7d08dbdd",
+  "en": "Exsedol 4970",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b4b4160",
+  "sha256": "f98847c5cec404a509292f50e5c2a0b060620c644c8dd2d097f13b01450e55c0",
+  "en": "Britai 7018",
+  "name": true,
+  "status": "reviewed"
+ }
+]

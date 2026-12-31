@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:1d4825c0",
+  "sha256": "0c90eca146bcbd63c21a524c615488a253f9f3cb4ef58c5d7b73a8762fb813c0",
+  "en": "Remember, watch the phase difference when you operate the radar, all right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d482770",
+  "sha256": "b075f050aed07081c0d4e960a238afc33b6ed10d5ea064ce6cc9e5161464df95",
+  "en": "And whatever you do, don't give Lt. Ichijo any trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d482920",
+  "sha256": "f4281b1e8e303239fc529babfdcd929c8e6ee60c4c17374bae36601d914d60fe",
+  "en": "I know, I know! Over and out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d482a30",
+  "sha256": "04b463943e87dafbff5245b9904c5190f89b8a6d24072980b13b49e9acffbc04",
+  "en": "Honestly… Why does she only treat me like a kid at times like this? Sheesh.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d482c20",
+  "sha256": "d96714238225325475cc6bd64652c6505cc12923f4125ff1822d58e31c949c88",
+  "en": "Oh, Anna, you on duty?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d482cf0",
+  "sha256": "77a825d3bab447080c61f291706c5157ea1477222612cb7041adcfa343847a46",
+  "en": "Yes! I'm helping out on a recon mission!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d482e10",
+  "sha256": "003b2b7ccdfc2a9bf39bd4758b219645095124bdf4f09ebb5197166133210f0e",
+  "en": "Hey, Anna. Any idea where that husband of yours is?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d482fd0",
+  "sha256": "2dea82c221184e4dcb42562d66d7ad7d5836b5cb2aae3ccb78b1c3d1f1480804",
+  "en": "Goh? He should be taking cargo to ARMD 2! Try him on the intercom!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483210",
+  "sha256": "3b1a0a6084f97f962d6a998bb5e552147d0d336a8106c26013ade07f01c0b95a",
+  "en": "Oh, Anna, about tomorrow's shift…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483330",
+  "sha256": "0bc8b3490d9c3978866243ac209e4b6b9b5a0b3eccbfde53e8544bc10b3abc8d",
+  "en": "Sorry! I'm in a rush! Ask me when I get back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483480",
+  "sha256": "8ce3b701f523ed6e7b9b098b8f6a38b44e525c85172241b494a135b72d191fa4",
+  "en": "(Whew… There's so much to do around here…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483600",
+  "sha256": "2a56855e5e3fa60b4ace470e76cf254f35cfc0fc2e65de4fefaf62b3fec589b9",
+  "en": "(But I can't let it wear me out! This is a battle worth fighting too! Right, Goh?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d4838e0",
+  "sha256": "e597df0d254421be3723159526d16c4ad061a59b121ff90a0351d17432fda674",
+  "en": "All right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483940",
+  "sha256": "e44a30d778ad05d21d6eaad89c2912ad4f115b627c60a90df9045ff3b2d49555",
+  "en": "Sorry to keep you waiting, Lt. Ichijo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483a40",
+  "sha256": "4fee22e88e782192bed7f1048546aa44ed4304f0b621457ce9d06f9f26e04969",
+  "en": "Wait… Where is he?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483ae0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483b10",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483b40",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483b70",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d483ba0",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

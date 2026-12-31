@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:04d00960",
+  "sha256": "6282fddf3bd18956cdcdd0b05ace98399c2db0311cd03142918af119322a525c",
+  "en": "That's the Gea Garing… But where's the enemy that fired on the Goraon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d00b80",
+  "sha256": "bfc71ae143b1299a191fae1081db1115f77d62aed2d9aed5590cf1c3f71b9f2c",
+  "en": "The Gea Garing's launching its Aura Battlers! Here they come!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d00d20",
+  "sha256": "19e15b66213f10dcafd9dcd21f9cbef1b26d2776aaa7e28ff33b521b43976f8e",
+  "en": "This city too…? Are you going to burn this city too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d00ea0",
+  "sha256": "cd4cb7bc32b738498b98858bd9a1a4b9b81c6784a199d19c9f4be20c1515f848",
+  "en": "Insolent pests! Aura Battlers, swat them down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d01030",
+  "sha256": "243c394ca9998468466584f721d40de340eaa3808e9b23ab0aa96f332edad90b",
+  "en": "What is Neo Roanoke doing?! Where's that Destroy of his?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d012a0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d012d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d01340",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d01380",
+  "sha256": "e30db7655afc5ae98931426954ebf0f716a7b939ef6f92a8ad65a48b3e62608f",
+  "en": "Bishott",
+  "name": true,
+  "status": "reviewed"
+ }
+]

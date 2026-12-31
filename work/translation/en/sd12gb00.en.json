@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:02590a50",
+  "sha256": "8a1fce023b507ff16f1c4026783444ad424aa3e77939c05f39a66b5d7f21b01d",
+  "en": "Damn it! We missed our chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02590b30",
+  "sha256": "1c2ef956e3d6410fe7f5b47125454f1edabf5bf5f10aa2d9dfc213c92d0855f8",
+  "en": "Deploy the ASHs! We've got no choice now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02590c80",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02590cb0",
+  "sha256": "c6aa308fee01fb3e42603368ff8e1a53229ba037249c7ad455198e1918ac77e2",
+  "en": "Wh-What's that?! A mobile suit? Impossible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02590e10",
+  "sha256": "f9674baf544427036eaa83eb1cf312837fc5043cda1990520f2e277352baa74d",
+  "en": "Check the database! That's the one from Jachin Due!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02590f90",
+  "sha256": "8e23dfbf0e1f702f4d205ba7703f1c216e63f48f4a7d9746f69e3e7912f650ee",
+  "en": "What?! Another contact!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02591080",
+  "sha256": "66232ddfa43a5f2fe0c24bfdfc61495b5de13e86d79c9772625ec82da5c0eeea",
+  "en": "Is that… the Freedom?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02591180",
+  "sha256": "6fa6be82a1304d63f0d4e32326421f3a5aa71f9227386ec5a59c41169b4ed591",
+  "en": "Commando",
+  "name": true,
+  "status": "reviewed"
+ }
+]

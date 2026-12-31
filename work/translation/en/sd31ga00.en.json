@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:05e6c120",
+  "sha256": "32a85e6648ab515797b8cee4e2c8d4ce346b79e98a481775df64ac7180d4b61f",
+  "en": "…You're late.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6c180",
+  "sha256": "8ff04b8fe56a40ed82450132fb8bba3fe1575b20ebc86d427efa35e02c6bbcc1",
+  "en": "Gimme a break! We can't all just dive into the atmosphere like you can!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6c420",
+  "sha256": "264de5df358dcd7b2a24fedc64814624520ccac926cdb902fe868d4fa46b2b05",
+  "en": "Even the Argama had a hell of a time lining up for reentry. We made good time, all things considered!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6c6f0",
+  "sha256": "1a94d66330ac9a5d7b935d1fba3976a2da3e7c85c4ce12e5308b41bcb825958d",
+  "en": "Technical difficulties aside, you're still late.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6c860",
+  "sha256": "508e567d76f4aed2456a4120b1ec1f5044eafb4750421d0369b0211aae6b0293",
+  "en": "The Campbell forces are nearly here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6c9f0",
+  "sha256": "9c89b103d56a6e63fd2dac4365656f997e0cb57279195af578a1ae1caf8a3fb9",
+  "en": "Of all the places to land, why a desert? It looks the same in every direction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6cc00",
+  "sha256": "cf69796d32f21e70d3cbcb6b0a5e7417caab46be0368454fadfc0e60376e1090",
+  "en": "How are we supposed to find the containers out here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6cda0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6cde0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e6ce10",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

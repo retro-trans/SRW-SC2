@@ -1,0 +1,219 @@
+[
+ {
+  "id": "03:12a28310",
+  "sha256": "bce7b34018d04c46c2efd56e4b887443d831a4c24fe07aa1e06850aceb1a73f5",
+  "en": "We've found the remains of five Mimetic Beasts. All five bear signs of blade strikes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a284f0",
+  "sha256": "4c0b11ebc66876e209a8913c28c97c63f95258839d166b98e359b593fa65143f",
+  "en": "Hmm… At least the core facilities of the oil complex escaped destruction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a28760",
+  "sha256": "e8ad037c7b1cbc87e658c0c09950f3e158822005a1f271b8545d2b5a6b71c746",
+  "en": "Yes. If they'd been hit, the contamination would've been severe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a28980",
+  "sha256": "db2d2bfd7638e05db8e463b835852c6237f957c62aa8aa7b1e4dfd3bd4376862",
+  "en": "But who could've taken down that many Mimetic Beasts?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a28ba0",
+  "sha256": "dfa4ff9d4f09c99cfa4a6d708750b5a664f3d79987d86d571df7a9d09f77296a",
+  "en": "We don't know yet. But we're under suspicion ourselves.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a28d90",
+  "sha256": "ea47ed20dd99565e0b1a86a4ddf8c5880c7f2ed02743ebab9d202444a2b4c349",
+  "en": "Y-You've gotta be kidding! Why us?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a28f20",
+  "sha256": "7a122eb3a35eee8322f779915fe2754adf5ae53ec8a6a7a8c72e822188955a71",
+  "en": "During the attack, the staff here picked up an energy signature from the machine in question.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a29150",
+  "sha256": "7c6cf6c93766c1b6b73d08d32e1edd482c394838e39ce7f1053c1cab14ecdd6a",
+  "en": "Judging by that reading, it's powered by a Plasma Drive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a29340",
+  "sha256": "1da1bc3e182e54ab336f55db468cd192cc46531064d99539348d2cdd663ae4f4",
+  "en": "A Plasma Drive?! But Doctor, the only machines with Plasma Drives are…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a29530",
+  "sha256": "04adda38d80b04214a9d1bb267f0f3e550709535465243a03eb884f28388c393",
+  "en": "Right. Apart from the ones sealed away, Dannar and Okusaer are the only ones left…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a29770",
+  "sha256": "4d65f1eeef6d7bb4a89c0feb1787fef9fb9f1f66209e3c091a02d16a3cc8ae76",
+  "en": "Makes sense they'd suspect us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a298e0",
+  "sha256": "cd709c5d6a2bf4d9ce4d62ef7d63dba25e339cacd11aae10df83224c85593f77",
+  "en": "But have you forgotten? The Plasma Drive series used to be mass-produced.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a29b40",
+  "sha256": "9b809c449e3e6f9b7b18a98fced7dad6f66fb0ebc6758949778193a352f4ba95",
+  "en": "Several units were sent overseas during the War of the Giants.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a29d10",
+  "sha256": "2f8dfcafec7f08daf889fed1b25e6bdec1ea852373e92864697f215f24daa8fb",
+  "en": "Of course, they were all supposed to have been destroyed in the final battle against the Mimetic Beasts five years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a29f50",
+  "sha256": "0a759caa995c12c139970ce759831ca2a08b3592f4e3dc1fe8a6d1f16fb844a4",
+  "en": "Supposed to…? You mean some survived?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2a0a0",
+  "sha256": "1fc9759d2b0fe4e7c8012de16b82d0c49fc4a9e121ddf94201690abdb35ad236",
+  "en": "Who knows? The fighting was brutal. We lost track of some units near the end of the war, and some records were destroyed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2a420",
+  "sha256": "c04a12c603e67353262d9095dff2e0ad36e4cd2c1a589e55a7b43c1ddb6adb4f",
+  "en": "If someone survived the War of the Giants and has been in hiding ever since…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2a630",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2a680",
+  "sha256": "06d57fad2a6a38a50fc7ff3d82b21ed1dc3a5c4e1ddf31168f952e311bd132e3",
+  "en": "In any event, now that we've established that the machine has a Plasma Drive and is therefore a bona fide super robot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2a920",
+  "sha256": "eddc99d7c905d53db9614e08a1b357923d56c90d0ee515c3160e50c59ae45cf2",
+  "en": "Under the agreement among the signatories to the Super Robot Act, including the Federation, A3 and the PLANTs, Menage Zero will be issued.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2ac40",
+  "sha256": "fc50f691299876740eb1c7330852c16232c53958547f2f9959a9d4d591dc1705",
+  "en": "Menage… Zero…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2acf0",
+  "sha256": "e83ab4139d5ed76d3eaaab0bb7fa1cdc7efe0bb7002897e256ff2e54781454fb",
+  "en": "It's a special order issued when a super robot pilot like us breaks the Super Robot Act and commits a crime that harms civilians…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b050",
+  "sha256": "7a456889edd7bc9d8964a10ec61816ad6881ae906fa55869ab414b1b971ec43d",
+  "en": "A top-priority order authorizing the unconditional destruction of the machine and the arrest of its pilot. That's Menage Zero.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b320",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b370",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b3e0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b430",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b460",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b490",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b4c0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a2b4f0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

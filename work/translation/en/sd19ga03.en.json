@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:03eca100",
+  "sha256": "dd28d86df55283527c4c0626f551f71d1c19b021df1fa3b28f26d237c2d7af45",
+  "en": "Is that all of them, Lt. Leanica?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03eca230",
+  "sha256": "42a49fc92b7f82a8e40eb2fc8fa98bd1f60a1cd631a3ef64937aaf2a260bf0dd",
+  "en": "Yes. No sign of reinforcements. It looks like we've stopped the invasion here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03eca470",
+  "sha256": "98570a3c96235888270a9cf5a27d280f1704bb35a1d529cbc29494a2a580516e",
+  "en": "Oh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03eca4b0",
+  "sha256": "7d93864b86a49f70f30c3cd7c82953b84e17b004adf7f411b997c1eb330a54c6",
+  "en": "What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03eca510",
+  "sha256": "36cac6462fda43abb608ab033a67ee98b71c48439ca743c9ed941df0cac1d2b2",
+  "en": "A message just came in from the plant…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03eca660",
+  "sha256": "7f16de0c73981ea4ddf8d89d85920631d819f4f9db09f6c209bb5a92364ba4bc",
+  "en": "\"All of us here thank you for coming to our rescue. We'll never forget what you did for us.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03eca880",
+  "sha256": "ee1a8b6ee2d803a242e30c10a9e637d71a6ed902302ba17bec65efa7344e3528",
+  "en": "Heh… Guess the whole world doesn't hate us after all. That's the best pep talk I could ask for!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03ecab00",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03ecab30",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

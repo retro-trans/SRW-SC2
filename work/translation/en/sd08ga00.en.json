@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:0186dbc0",
+  "sha256": "de165ab606080c3d80fea429e3b094ab62d4f055b355d5d167390f35c5608ee1",
+  "en": "This Storm Sphere swallowed Drake's soldiers along with the entire garrison where I was abducted.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186de00",
+  "sha256": "d5061dc5c8233f81f66cb885481314f047a62cb5628cdc10b8d0fb4ec2660e4d",
+  "en": "Expect far more enemies than you might imagine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186dfa0",
+  "sha256": "9ab21833896722060840008615c8918cacd6ae8440d5af7d20889e43f4e34ba6",
+  "en": "And… Show Zama.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186e060",
+  "sha256": "ae5f069dafb3b454db7b925cd75d7369be76a5e1822491b81ff7c31f8c8119a4",
+  "en": "Yes?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186e0c0",
+  "sha256": "24ab5a05e42f1d3adcf8b4d7cdc3e9a15aa1660bf3de09b3fe58f8640ecda429",
+  "en": "To defeat Drake, we will need your power as a Holy Warrior.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186e2d0",
+  "sha256": "04c1c6978ce5a80b466f536a95da4b5106b8a4ae3a96f74ae4d8a5bf694befff",
+  "en": "Victory here means getting everyone out of this Storm Sphere alive, yourself included. Defeating the enemy is secondary.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186e5d0",
+  "sha256": "e3ea012ede1a0150d5874fe10b985c285c6837af561a67aa648eb73520f318b4",
+  "en": "I'll find a passage through the wall of storms surrounding us. You must hold it in place.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186e900",
+  "sha256": "75073c533280a46b56639e27a9d93f23be3231a7af5d32187a34881b086829b3",
+  "en": "Me…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186e950",
+  "sha256": "a46f62301f748a9d9910947e73732a7ee4581388162a75c8d21781d7871f9b05",
+  "en": "Only then can we defeat Drake and send our friends back to Upper Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186eb80",
+  "sha256": "6c24d7698f1e42ba1806362e0c7b3610bb9bfc682ad0737aa3441a23069a2e2f",
+  "en": "This storm appears in Byston Well only once every few decades. Miss this chance and there won't be another.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186ee10",
+  "sha256": "704760456cf2fe7969f620888acc6c6d033cb5c626f31bf91653b50d215e9a4b",
+  "en": "Guess I have no choice…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186eee0",
+  "sha256": "1cd40608f26a1ce6a634828f424f9da5cb6cc9c8eb49c58ea1b653e571f40590",
+  "en": "In other words, you're our only way out. Leave the enemy to us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186f1b0",
+  "sha256": "29ffab3d65818515f9002bd3f62576b4bd415207bdc638b602ba914606467bea",
+  "en": "Got it! Just point the way, Your Majesty!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186f310",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186f350",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0186f390",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

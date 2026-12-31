@@ -1,0 +1,289 @@
+[
+ {
+  "id": "03:055adaf0",
+  "sha256": "21c66c08f17a946ee8c73583a4d3a0c6332b5aa552b1718465f7c0778c87a847",
+  "en": "You two…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055adb50",
+  "sha256": "dff7945d8e6d97403efefef48e80a7b36d101f295419a8589aea183e4c181551",
+  "en": "I'm sorry, but we were worried about you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055adc20",
+  "sha256": "b1ffb4417abf927281477cad3d033e1ec27f822037c1759fb7daac774725559b",
+  "en": "Idiots! Then get aboard the Eternal, quick! A second wave's closing in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ade10",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ade50",
+  "sha256": "9d0adf586492a25193ec2b8eacfb64e97b7575b7c840a9fcdd664103d3ea55a6",
+  "en": "Come and get your mobile suits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055adf30",
+  "sha256": "7854725a4a71ff9d14abf6893df24b9eb8cd3d0719a4b5955352535cac8e6e0a",
+  "en": "Our suits…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055adf80",
+  "sha256": "80d1b320199f150b2b892ceeec7dca77bcaeaf72b0316e9daeb5a2823bb2849b",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055adfd0",
+  "sha256": "1a7ef73b1a24b789d4a1a847fea740178e08a6c5eede6bcdf1a7ca0e9890a158",
+  "en": "What was that?! One of those signals looked like a GOUF…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae180",
+  "sha256": "735bb4ea5c004df93c1fde071b152f733688f7537863f88a53b82e0904ec1cbf",
+  "en": "One of ours? Impossible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae240",
+  "sha256": "7e523987e538765daf7aeb66723a79938e8f97c04a964eb57a952b9a7ee741fc",
+  "en": "There's only two of them! Follow me! Take them out in one pass!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae3d0",
+  "sha256": "bd2f5e99e14733f2953bff402f10d8fa54702045d89b1c66fb2de7198994088b",
+  "en": "Kira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae420",
+  "sha256": "1ecc5062a17df558bdb8e5726925c038dadaf57423c8ff7e4c87e44d3e7bbcab",
+  "en": "Lacus!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae470",
+  "sha256": "9fc3466c07bc3a103cf3ae66faaa4250702ce939d234a0978961d810fd2e7267",
+  "en": "Having you here in front of me… I'm so glad.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae5f0",
+  "sha256": "a0e33dd49f00f8bb74f5d6de226871f4a7d5a9e4520146f585a9a512c2b8937a",
+  "en": "So am I, Kira.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae690",
+  "sha256": "94be4c985d9d38e788de2009ef7025fc4113651a16cb4003edfdeafda012b5de",
+  "en": "I'm glad you're safe, Lacus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae760",
+  "sha256": "e830c591068d7991d1d5bea3a242facdb793f93c55c8d9ec956e9d2f0cede6bf",
+  "en": "You too, Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055ae7e0",
+  "sha256": "6f6722da05ebe4768908bcc086bcfa0c02c1746e2f39336814064393d0f4cc58",
+  "en": "Now, please hurry. Two swords await you in the hangar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055aea30",
+  "sha256": "b2be0c5095c5de6e7977705d2246bd0032f06e521425e08b707ca819938f4e03",
+  "en": "Lacus, I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055aeac0",
+  "sha256": "728a9553fdde7c82d8030b5696b3c2078092cb1ffbc634b415e47a630b7b5266",
+  "en": "It's all right, Athrun.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055aeb80",
+  "sha256": "f955db2450562273f25218b2e2e7155c15b1d2744db39e9fbe56d56c335e5602",
+  "en": "What frightens me is closing the door. Deciding this is how things must be, that this is as far as we can go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055aede0",
+  "sha256": "cc2b457f7c8fcddd06285ad0bd29a22bb4822502e45444e20c79e9c045234604",
+  "en": "It would be cruel to ask you to go on fighting when you're hurting so much…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055aefb0",
+  "sha256": "1fb2c9f9d29acec49ef337d5fcc64056c6fb974bb017e710d298546d471f0e4d",
+  "en": "But power is simply power. And you… You're still Athrun, aren't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af1a0",
+  "sha256": "812ced6fcbb5c4cddd6c1462feadacf57074d5e51f4c9869a433a48bb29130e1",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af1e0",
+  "sha256": "25ec98331e303abff78f9b2cbcf8a94616e8908299e9daf4bbe659fe4da885c7",
+  "en": "I think that's what matters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af2d0",
+  "sha256": "3a22ce43c4d23745a5aff42a6edc57e9f2dfa32c98c30493eb7b01ada18486d0",
+  "en": "Hey, you two! Hurry it up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af390",
+  "sha256": "80d1b320199f150b2b892ceeec7dca77bcaeaf72b0316e9daeb5a2823bb2849b",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af3e0",
+  "sha256": "65e3b3000720021517775de9207440b54e73a42a45832952dabbc895a256113e",
+  "en": "CPC set. Neural linkage and ion concentration normal. Meta-motor cortex parameters updated.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af670",
+  "sha256": "41034f914001456f76d2c16e9fecbdad253fcac1383e94ed2ca74f2df1804ae1",
+  "en": "Reactor critical. Power flow normal. All systems green.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af840",
+  "sha256": "8cb0161ee107b24ca508f5f98c213e8e117a3d51f83845711a1766984f5d4b7a",
+  "en": "Strike Freedom, systems online.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055af970",
+  "sha256": "76911cc6bc739d0babefb7fb5ff2e72f293ad8ef09377e1b4c6efe4f24981a42",
+  "en": "Infinite Justice, systems online.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055afad0",
+  "sha256": "df821965805b2688e31ec1a7900c181e28d7fd4986f2f4e098a6947437206111",
+  "en": "X19A Infinite Justice, X20A Strike Freedom, cleared for launch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055afd70",
+  "sha256": "ba54f7f0d531a27cedf3fcfa1fcbca1c2b05013b0b7c97e62aee8d757ad6b76c",
+  "en": "Athrun Zala, Justice, launching!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055afea0",
+  "sha256": "be0bb6ec93c2022f1795269d0064aed1e32fa4072e595ed23ce7d5c952979be7",
+  "en": "Kira Yamato, Freedom, moving out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055affd0",
+  "sha256": "7fa70b5b5157f9459a26cb5e4640e622722b187cb94a1e7d3a694405411231b5",
+  "en": "What…? What are those suits?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055b0090",
+  "sha256": "18c31436cea9c5c61a9991fc429e48fd9d6821479db9c69e0f8f4ef3dd3d9654",
+  "en": "Now I can fight again. Fight my own battle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055b0200",
+  "sha256": "700d023e6761113f8b0e88046d75dbbb48bb65b644f5b7a8a0e032a35b61decf",
+  "en": "Wait for me. I'll be right back. Then let's go home… to everyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055b03f0",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055b0470",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055b04a0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055b04f0",
+  "sha256": "175469ac823740639e6ec112ae29439e4fe404f1ccdf071079df9e6b6cb9e3d0",
+  "en": "ZAFT Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:055b0550",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ }
+]

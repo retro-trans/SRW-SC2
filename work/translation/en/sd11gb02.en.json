@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:022e6960",
+  "sha256": "a17dc3a934ec057b2e7bd8ebbd3dcc1089579c17fb1f16b71590ffacf37f9b45",
+  "en": "What?! Mobile suits from behind?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e6a80",
+  "sha256": "b18b6a51eb085fb3deb70ff0179a9b1ecc31bea1ac2547eeae484d968ae6f32d",
+  "en": "Damn it! They got inside?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e6be0",
+  "sha256": "b3a71309a2cd8437ebe33683caeb5a9bbda89d2be0627c09a631bfbfc4e6eb76",
+  "en": "Oh no…! Did they break through our defenses?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e6d20",
+  "sha256": "9688b50c6ad796f537e6733a6d30a2530f3677a789eaf99ac73568d7b4a551f6",
+  "en": "Tch! Slipped through, huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e6e10",
+  "sha256": "ed2d1407104252ccf510950e31c4802520b9001b21ef15823e1783709781b6ad",
+  "en": "The Titans…! So they did get through…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e6fa0",
+  "sha256": "d9b4e88c3c14001971cbe1ab9802fb4b32c7103885ca8ec7a13ee0e043dc4d2a",
+  "en": "Titans?! What are those fools outside doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7100",
+  "sha256": "7ed36b501fad7764da32aac5b1f9d49b1e73fe6720693c9665c2091fdb06b051",
+  "en": "So they got in after all…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e71d0",
+  "sha256": "ade8c96061ec2543a91bcc9eaa4a3d82a8ad7a7b56908327e549ddb7cae37936",
+  "en": "The Titans?! We're short enough on time as it is!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7380",
+  "sha256": "599eadca35abc71a4b4ac7078f211deedf7318525811ce73365060d038554787",
+  "en": "Those Titans bastards! Knew they'd show up…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e74e0",
+  "sha256": "e853078591fbe712eccf0ee986c2c04777a8ece0545fecf1d576f6d22dfae34f",
+  "en": "The Titans! Just as I thought!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7600",
+  "sha256": "342c28519909c46a54016bc8e29df7a3a52a5b92ebf1d7d100eabd7432a4ef3f",
+  "en": "Oh, come on! The Titans?! Now of all times?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e77b0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e77e0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7810",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7840",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7880",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e78c0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e78f0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7930",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7950",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e79b0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022e7a00",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

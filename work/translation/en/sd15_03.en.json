@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:128f1cb0",
+  "sha256": "2964fecbb3811558c1755df3ca3a02900c9a96f744738c4ab8c6fc18c8718f87",
+  "en": "Suspicious… There's definitely something suspicious about that island…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f1df0",
+  "sha256": "da86b9e5f9bfe4d95e34dcaeb402c3e976051f381cd7e6c3ea006595304c3591",
+  "en": "Mayan Island, a site of great importance according to the data Commander Oreana left behind…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f1fc0",
+  "sha256": "86fcf756b1240acbc3ea67a3cdc72aa2038f2ffd164a512e5f69e14d08252bf8",
+  "en": "Just as we were about to investigate, A3's forces began to move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f21d0",
+  "sha256": "dcf4e068b6c5a50844304520e6cc5b0f769cb2d1b9ca326ae996a17ec1154fd3",
+  "en": "It may be a coincidence, but we have every reason to be suspicious.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f23e0",
+  "sha256": "b2251cdae4393136d0729a0a7e1ee826b5cd00e5d3745b96990a02537596435c",
+  "en": "What's more, the Earthlings' records suggest a major conflict took place there two years ago, over something or other…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f26e0",
+  "sha256": "a16e6556e4dc896181792f482eb83931e5d3ecc04e99324d49bcff3014a817f0",
+  "en": "The records have been expertly concealed, but that very cover-up may be the key.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f2920",
+  "sha256": "795ef5aa6c8181433bce9cd07e417cbf6c69efef960b28004209ecb36b7bf8a9",
+  "en": "There's no doubt… This time, I'm certain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f2a40",
+  "sha256": "71f6b68459dccda2b357293e18b89d494eab83bb60e6c59354d32b776f9aaeeb",
+  "en": "Send reconnaissance machines to the island! Gather more information! Set a course for Mayan Island aboard the Bramble!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f2d10",
+  "sha256": "65bdee2d7bf50fe3dad03affbce95678e840388f750cd3175fe2720fa793c365",
+  "en": "Yes, my lady!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f2d60",
+  "sha256": "40efeff12f52562a7323d8d5bfdb19f5d9ad8d4ba38f806f57ed6feb10ee82e5",
+  "en": "General Dangel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f2de0",
+  "sha256": "0420efc7bbede64adef7fa2d7be495f298354a6fabbbba664cfe6700d3084a5a",
+  "en": "Here, my lady!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f2e80",
+  "sha256": "677150278b023b655903883358838239b00c7778b1a2d70aaf0e40b429ddc920",
+  "en": "If we find anything on that island, we're sure to clash with A3… and that loathsome Combattler V.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f31a0",
+  "sha256": "82b5a6aa713818a604b1303fb16ba892fc1673dd5d3eb4eef4fac507669bec9f",
+  "en": "When that happens, it'll be your turn.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f3290",
+  "sha256": "e4847255c59d9303297fbd68452da6fb2b4000251c5a9c34f7946bf12633127c",
+  "en": "Yes, my lady! I swear I'll make up for my last failure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f33e0",
+  "sha256": "f21d8f18a62a4e8dfb24f0ac4cea60906ef5759ae265121ab82a2fc9bc2f8db2",
+  "en": "You're the finest general on Campbell! This time, show me what you're capable of!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f35e0",
+  "sha256": "c68c8d3dfef3fd42a3c7a16bf7610ac16f9482008c6a504d954e5a63db892237",
+  "en": "As you command!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f3650",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f36a0",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:128f3710",
+  "sha256": "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730",
+  "en": "Dangel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

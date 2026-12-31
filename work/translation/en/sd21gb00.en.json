@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:0474b220",
+  "sha256": "66f6d1d5ef842b7d46639e237f860a0b88da33b73343fda831004e68d4cd86ad",
+  "en": "There it is! The ancient ship of Mu! Mom's in there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0474b3e0",
+  "sha256": "1232aaa5034f38d281abb88fc2b7adcf2ab1a68adbcf2fcabf146b365e837c4e",
+  "en": "Kyoretsu Beast signals approaching from the southeast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0474b510",
+  "sha256": "1425607652d2bbc0251c776f9165cc1e1b9b274d163d0842a94ac38504480977",
+  "en": "I knew they'd come!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0474b5c0",
+  "sha256": "4ea70c8dbef28aa69519f5a96c634ed132b82a53300ab8bb668b412cdb89de5f",
+  "en": "I know what Barao wants! It's the reason Mom had to stay in hiding all these years!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0474b910",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0474b930",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

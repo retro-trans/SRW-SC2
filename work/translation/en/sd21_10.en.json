@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:1682a710",
+  "sha256": "b06f5a17285fbcf3a2ad8e7bdea07268a1fd3ed183261b978029d701f3b7b952",
+  "en": "O-Oh! Ooooooh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682a7e0",
+  "sha256": "0ba77fca8bd0c282539c4c0503f4b83ea091b6004cda9ddc1590b9459ddddf4f",
+  "en": "That tower… That shape…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682a8a0",
+  "sha256": "cf64add543c48681572ba2fa3171fd258b44e174b8cac3259e0d747e2211a9e2",
+  "en": "Lord Barao, I have disgraced myself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682a990",
+  "sha256": "5d9c54c4e46970467cbef45844db4b629c7d7279420651076eff9051c3ae629f",
+  "en": "I suffered a humiliating defeat, squandered our combined Kyoretsu Beast, and even lost my brother Gekido…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682ac20",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682ac50",
+  "sha256": "92c1c6ccefefe30f0ee3d7ab45b618fcf627522668c92368accb3eec651ec09a",
+  "en": "Lord Barao…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682acc0",
+  "sha256": "b767617adc9b94246b2ee440f3bde106c97c46bebe6bc55ef0955771dc8233e8",
+  "en": "What… What is this?! What's welling up inside me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682ae70",
+  "sha256": "33e55f86dde2e87dc846bbe6a6aabd38c20c32a25f6935e9dc69ff3a759a57e9",
+  "en": "Why?! Why is this happening?! Why does it drive me so mad?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682b020",
+  "sha256": "5360360e8c291e7326ca2b6b53960d7e18322fb3b6a0f86b8d9466b8b55e2cea",
+  "en": "L-Lord Barao? What's wrong…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682b120",
+  "sha256": "a5a6e8bf84928ff67f10e02aa5eba74ef3464b6d8c1493ec9f1e5e7929a2df7e",
+  "en": "Barao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1682b160",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

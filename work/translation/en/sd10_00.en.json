@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:0e91c5c0",
+  "sha256": "7f566d2dcd3e56a0562d7760e10528cc1011dc1d2201ae3da117de3c741ce951",
+  "en": "Are these Super Robots really so powerful?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91c710",
+  "sha256": "585a3abf1ad582c5fd572f30166b3ab712c355b8390abb43dee3c080bd830aa7",
+  "en": "Yes. On Upper Earth, a single one is said to be capable of turning the tide of battle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91c940",
+  "sha256": "6a36d4bc161c1f00a17e70360858d68f278f4f8a4a9b89d4c78261482e05ceef",
+  "en": "Are you saying our Aura Machines are no match for them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91ca20",
+  "sha256": "6ab20b80c4ab22588577785231fb3e6f334bdea42a366bd7a8b27c0a2ac47e4b",
+  "en": "The Aura Machines I developed form a versatile system with a wide range of applications, from Aura Battlers to Aura Ships.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91cd60",
+  "sha256": "e11050b6d981355372bc0af027cedb07f3c9792dea0240e4d0f9bcb86bf999c0",
+  "en": "Their design philosophies differ too much for a simple comparison.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91cef0",
+  "sha256": "864ed4a3a256758319a4628e19910c2a91903cbf65c058c281b96baaf4f60e42",
+  "en": "However…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91cf30",
+  "sha256": "5482523f2589c2b98aa35105fc144e70172bfc53a5e00be96959264fdc961745",
+  "en": "What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91cf80",
+  "sha256": "5f7c71db246748ce31b8c633f239dc05b03804f2810bffa18597bdbc07886826",
+  "en": "If we could add the Super Robots to our forces, ruling all of Byston Well under one banner might be within our grasp.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91d280",
+  "sha256": "7a5620a03da9f954814a78310c6e8d2934656e7fffbad4430d67fd5f599f1eb3",
+  "en": "Heh… Ha ha ha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91d300",
+  "sha256": "1fef206d27accbcfaeb8b775355e71a0eb1b94c515eed366bd8601ab93975f50",
+  "en": "Interesting! Then I'd no longer have to humor a young whelp like Bishott.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91d510",
+  "sha256": "6d9f85804c55f0e232d7c4db5bb5a256486f23cac0a0eeb6f1541cc63fa71264",
+  "en": "You said they were heading for Rau. We may have to move up our attack on Castle Tattara.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91d780",
+  "sha256": "7a0d0f5e919e4951987bd41699298bc531db50430c3a5af7412656ef6dea7fce",
+  "en": "Very well. We'll advance the schedule. Prepare the Will Wipps for departure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91d940",
+  "sha256": "5b4ce2d4a131a9bc8e0170d4044fc74df1af849c935bba9ab33832da026b0732",
+  "en": "Yes, my lord!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91d980",
+  "sha256": "986e3217846bff93d34031c1fb0138dc035f10062d0fd64ffe5dafa248aaf275",
+  "en": "(A Getter reactor, a Plasma Drive, an electromagnetic system, a photon engine… Things I'd normally never even get to touch.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91dd00",
+  "sha256": "1558f89965bd8e4da85d9a544c2ece878acbe4b4ccbd64175c2cdadd0fc8d203",
+  "en": "(And now they've all appeared before me! I won't let this chance slip away!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91df50",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e91dfa0",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:04ac2fc0",
+  "sha256": "1a90a97abefc5ff475ca67d2d9c41e5b338d3a76218599b0e195e6ff95f1dc7a",
+  "en": "He's tough, but we've gotta take him down! Come on, Sara! Let's get Sayuri away from this bastard!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3250",
+  "sha256": "13d4df9243c26afdb71e727ce1a642e976a5697111d57311894fe421a668051b",
+  "en": "I know! I'll give it everything I've got to protect the real Sayuri!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3410",
+  "sha256": "abf02b2fddfc791a36ae51db7af48d3f76e753f5af76d0af35d8e13a51e06c9d",
+  "en": "To save the real Sayuri!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3500",
+  "sha256": "a5f619112a7953a82ad4e40d306d5577e93bb6796bba84bce6d3ab51edef8d8e",
+  "en": "(Impressive, A-Force… And you, Cyber Beast Force!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3670",
+  "sha256": "071df6602af6c96552f375f59af1887256176ce81fb3249179bedcf28a568d3d",
+  "en": "(But your struggles are futile. It will be here soon…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac38b0",
+  "sha256": "1d62afd6977a0c194fbb4a29b943d8b5a05cc9e0930ef5d3ea4e1ed43d1dae9a",
+  "en": "(The perfect machine to serve as the core of my new body!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3aa0",
+  "sha256": "f77e9628e1c0128b1b70620c9ed34df75467969900b5efbfd4f5d293a787f669",
+  "en": "All right! Just a little more!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3b80",
+  "sha256": "121ad6a94a3215d5bbad6c77bb34d49e6327d4e26ab44df7a7c4abebe92dc9e4",
+  "en": "Wait, Shinobu! Something's coming!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3c90",
+  "sha256": "4967913359d0e12f76d194d9581c2571c3ca4d7809d64080f435862f58434372",
+  "en": "Something just shot through the entrance we came in by!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3e20",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3e40",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3e70",
+  "sha256": "327f3caf7371b3b74c03b3b1149908db9a28d3d0f0079d9b38b7216162f94ab7",
+  "en": "Sayuri (Muge)",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ac3ef0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

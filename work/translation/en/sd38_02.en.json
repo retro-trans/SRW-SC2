@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:27f1a2a0",
+  "sha256": "6e2fb6ac92e0217b31a8b19ec67215f6204f56eaa56f9ced01312dd316991fe7",
+  "en": "What?! Ayato did what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1a380",
+  "sha256": "063257ccd48ce82721ca1742da79a0832d5b0355d473fdaa28da646a2579adcd",
+  "en": "He suddenly started descending…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1a430",
+  "sha256": "f89d1d632e72c3afd6ae379db8dbc785ff3066dff265c0bbe9bd565df69fcd98",
+  "en": "Kamille! Heero! Can you follow him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1a550",
+  "sha256": "7fc561c49f1c93a2b8d565b9954abd78e5269b770e5a3f5ece395b78536bb039",
+  "en": "The Zeta can't. My wing binders took damage in the last battle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1a730",
+  "sha256": "35fddd3642bf98f5dfcdaa77fb1cf0002d7f156720a14b36fc08f6b4b514c04b",
+  "en": "Same here. My wings are damaged.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1a850",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1a8a0",
+  "sha256": "82e17d914dc1582433f2733cb953f81d35f6e34aec1c9cd78c0e09abcf2c479d",
+  "en": "No choice, then. Keep tracking him on radar as long as you can! Don't lose him!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1aad0",
+  "sha256": "b13a517730e626b9b30101f7ad824e49a5e7cf9b88c91b056140346a92fd3136",
+  "en": "Look, Futagami… It's beginning…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1ac00",
+  "sha256": "61db75a4f64b9082b18b1011fba51966cc3b27a77f9e578e9a2c19e946e2751b",
+  "en": "(Kamina…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1ac80",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1acf0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1ad30",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1ad80",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1adc0",
+  "sha256": "0b956b5a43ed6636e58ead4f7c93e9461996758bb85bde0943eaa9c1b0778553",
+  "en": "Bahbem",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27f1ae10",
+  "sha256": "757b82d91fc22faef7d2e7d3d0ec2d213a93c4c205f02dae5f4827638c75daf7",
+  "en": "Jumonji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

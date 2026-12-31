@@ -1,0 +1,569 @@
+[
+ {
+  "id": "03:24e42ad0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e42b20",
+  "sha256": "459a1a7b715fc186b67630a0a624d243ebefda909bc89af88725e52f83209986",
+  "en": "Whoops!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e42b80",
+  "sha256": "662fa962678155252b8fdc2c4bcc807146515241367c0c18eabd3321c0b7f646",
+  "en": "Oh! Sorry I stepped on your foot, Father!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e42d00",
+  "sha256": "e38143258c4f38a5ed8b1b3da9b3042a5fc09db468e5feff93c8fa385a97dce4",
+  "en": "No… It's all right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e42db0",
+  "sha256": "a3837f1e38fac15a74311b2f3ba607b5fe582c19493956b807487159a4419c77",
+  "en": "There we go. Whew…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e42e80",
+  "sha256": "5ed692d7a0d2dde03900d314a4ec97cd6e5e051a4b04b4875cd9e85ef5e3c5bc",
+  "en": "It's packed everywhere. Corridors, hangars, even the catwalks are full of people.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43190",
+  "sha256": "27216856ff5faa63ce293c688d984cb61b31ef8a6c04ed3f1ed9b5951da9dd89",
+  "en": "Well, just bear with it a little longer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43270",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e432c0",
+  "sha256": "a7da0450d7d73da63165f76e55178a926bfe2f043efca2a8ca1a5aa2f9a013e1",
+  "en": "Uncle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43330",
+  "sha256": "61185c23c010114fc8176a978ef8d56eb486fd6f75524a647d6230a268e33535",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43360",
+  "sha256": "884b9f2a4b5cd9fec9ebebc8d889605f1a624301225bf435372e069848f5d723",
+  "en": "Did you know? That my sister's in love with Ayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e434e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43530",
+  "sha256": "046959b8079f0906a739cc4d259a0201433de19ae4fa1305c26afeec652336e7",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43580",
+  "sha256": "6c3af0199f18931fdc11c954be068b8a5cb261663c03e79e4bbce3eea1f31c46",
+  "en": "Oh, great. So I was the only one who didn't know. I feel like an idiot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43750",
+  "sha256": "9632643072fefe88986beb18b1288599dd9694f317fcffa237969a588a9a7ec6",
+  "en": "How'd you find out?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43850",
+  "sha256": "a7214ff491d24fe70722f19d2569055e5814762d7125735912c6585bd2757374",
+  "en": "I found a photo while we were packing to evacuate.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e439b0",
+  "sha256": "2ad010580c7b2fd19c16380f3ad6fc7c87897c9898e9ffc2df1ea73d6d688038",
+  "en": "From when she was in middle school…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43aa0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43af0",
+  "sha256": "3fe9eb2ab992e569ad8a653ff25c604c91adc5f18099d50b8b4b27de43af773c",
+  "en": "It's not fair… It's not fair, Sis…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43c00",
+  "sha256": "b657539e71c5665df95ecef0b69d6124db63d0f7cade4460d19189a3c64d9a59",
+  "en": "She's loved him longer than I've been alive. How am I supposed to compete with that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43dc0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43e10",
+  "sha256": "bfece94ecee506968b0c84554fa71b126b2b630f45c7cc67c7c710fe736787bb",
+  "en": "Looks like everyone's made it out safely. Now it's up to us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e43fe0",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44030",
+  "sha256": "dd8f9ff6ab201d52b7aac105b861d75b9012f471874db009c8006859add13910",
+  "en": "By the way, Major Yakumo, I don't see Commander Kunugi. Where is he?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44230",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44280",
+  "sha256": "92093c9a6226952c3794596948b3320947a42ac3c4c1d8fa3873a02acf7bdbb4",
+  "en": "Major?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e442d0",
+  "sha256": "2e2cbfc28f9d7e2ee671e45d2cf9c0af63e6ec78e2fa175b6eced24fbb30c3b9",
+  "en": "I'm… acting commander now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e443a0",
+  "sha256": "eb533140f17e3629701fb65eaeb1aede6b3c1d074bdce40f4951d630de3ea92c",
+  "en": "Hm? What's that supposed to mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e444a0",
+  "sha256": "be2cf1a9834a08a90585080e80a85f05d294042098883f08221c6c74c219db5e",
+  "en": "He stayed behind. On the island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44570",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e445a0",
+  "sha256": "f07e419e6e90e046c906125962a4ad2633ab282a511f0e19482b5a8548d88de8",
+  "en": "I imagine Colonel Kunugi intends to settle accounts with his past all by himself…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e447d0",
+  "sha256": "60dafd141e240c2a19315af4b69888d57aa4ddd290477c79fbbe56169e0ddbc2",
+  "en": "You!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44840",
+  "sha256": "2c4dcee3cd61bb21e405ac91db73b54a2766474e0d83411458fdfa609cf45681",
+  "en": "Jumonji, Unified Forces. Formerly Section Six of Federation Central Command.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44980",
+  "sha256": "75c3febc8da77a0a7d6602634d2f6ad6c3dd1b6fa30c1d9fd248ffaf9091fa66",
+  "en": "Federation? Section Six?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44a20",
+  "sha256": "c37298d300273111011d92732f791f58ee21b79392df0f577d9f7da650a21968",
+  "en": "Strategic Intelligence. That explains it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44b00",
+  "sha256": "ebf2a642eae4c0203989d5d422bfeebbc6e9b8704ccf97b7b8876c561feb85a1",
+  "en": "Heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44b50",
+  "sha256": "4897239548304e0a1a771256c389340ed2b0cc7386ba621b1e1a99664459c8da",
+  "en": "What do you mean, settle accounts?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44c60",
+  "sha256": "3aa713d397d61a3021f03337a236eb1fab8216d53a8fe2f41936ced5e3d8d99d",
+  "en": "Did you know Colonel Kunugi had a daughter?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44d70",
+  "sha256": "ae28b713ccdb8572a396a7b5bd672a7d47c511b8cc7c2db13a56d916a48d40ae",
+  "en": "A daughter?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44db0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44e00",
+  "sha256": "9c0cc8d79ab2f93e542a496735defd5411a5600311fbbadf586d546e8a033297",
+  "en": "He lost her in the MU War. In Sendai…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e44fe0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45010",
+  "sha256": "4b7de4ec2b0a1ba324941b447141d10caf392b8eaa2c8f8364ab80e9556d0ddb",
+  "en": "Wait, so it wasn't a Dolem? It was the Federation missile strike?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45230",
+  "sha256": "74e51521a86175c27d70097ef488026a7936c3185ce93b893c28713dafbccf6d",
+  "en": "As you already know, the man who ordered that strike was Kuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45440",
+  "sha256": "599289db13e528245bd5d6d6db7ba47da4026251649a66a3fc564037c923bdcf",
+  "en": "And back then, Commander Kunugi served under Kuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e455d0",
+  "sha256": "4c2c5fdd63f79602af80e2d054e8c811cd13fdf8d888b024409503d0ea57e6b2",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45620",
+  "sha256": "8e8a86f94825fdbafaf7684d978a90e407dd7897dbd05aa9b0df2161625cc57d",
+  "en": "No… You mean…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e456d0",
+  "sha256": "8bcda32d1948ee1916f04615ec1079601a931f946455c18761fd80112e4c8791",
+  "en": "So that's what you meant by settling accounts! Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45850",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e458a0",
+  "sha256": "f41f5674edf750932348ca84bb9efbb20f55b68e1a71852ca1ac370336b2a571",
+  "en": "Director Hazuki! I'm going back to Nirai Kanai!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e459e0",
+  "sha256": "b63312b3a8f96503c7213aa54a3fe119e594021ee92746417101c59a2be3918a",
+  "en": "Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45a40",
+  "sha256": "77a9689f7d4fd182f9b97833986b8d7975e544f8ccd94d713a2e15c811bb6af8",
+  "en": "The enemy's heading for Nirai Kanai, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45b90",
+  "sha256": "1d2aab826ed118374dae0ff77549f577c653cfd9dd0763445636abe8c59010ae",
+  "en": "Then I'll meet them head-on at headquarters!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45cc0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45d10",
+  "sha256": "07bf1bc0856bf44cb2413a751cb487bd94a7ec66fd156b1cfc3073c884a0ccfb",
+  "en": "Very well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45d80",
+  "sha256": "bddacb724fa3f1f8fa0d5d95e750b2e6d29d9db0d9c4514da8a309638b0983c8",
+  "en": "Director!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45dd0",
+  "sha256": "58efe73d90c65aa2beddbdfb72c289359ab5f39257c278aa8d978ae20b50b92f",
+  "en": "The MU have split their advancing Dolems into two groups.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e45f70",
+  "sha256": "1cac4b8306d7feebe0c90f8ecef5705adf8fd2f29ce017cf059547ca3a1c463a",
+  "en": "With the giant Mimetic Beast too, we'd have to split our forces three ways in any case. What do you think, Commander Yakumo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e462a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e462f0",
+  "sha256": "ee4c51df242d0ee577e61db5edcc294c650e02fe2d351c46e697e1ffa1e25379",
+  "en": "Team One, stay with the Lilia Litvyak and intercept the Dolems.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46580",
+  "sha256": "f389199be100f3252ae2d3e7fd857e92a0ffe3560ec61368467a9a7cbba6a34c",
+  "en": "Lt. Hadhiyat, can I count on you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46670",
+  "sha256": "98763ae57ae162ed32ec253aaa20c3dd8ec2a14ea204cfdde9b3b3914f60fd1b",
+  "en": "Yes, Major. I'll handle it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46750",
+  "sha256": "148e84a853561e94e63bbb83976b6de1be7bda365ac6af0aa3b3452661960a44",
+  "en": "Team Two, form up around Godannar. Stop the giant Mimetic Beast from growing and drive it back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46950",
+  "sha256": "591e7e627578952bbf40fb18d7b31ce8973e1a6a6cfbbf5c8877340fa42a9c30",
+  "en": "Count on us. I swear we won't let what happened five years ago happen again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46b60",
+  "sha256": "97e57fbc0221f3291a2d94cd49d8c8545820ea90f72335bfa3f6f49640c25883",
+  "en": "And Team Three…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46bf0",
+  "sha256": "27b99e66bdc152de4355019f5286353612fc0545fc799b83168c983382a94552",
+  "en": "Ayato, take care of Commander Kunugi for me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46cd0",
+  "sha256": "ed1e21b376a18e1bcff4d7bf4af01cc3d19af2cc34df9f5d0eb709ed55cf7c0d",
+  "en": "I will!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46d60",
+  "sha256": "15473db1b6829fc5ec42cd44c98255f4bcbb324a533a148df9e1badc5e099675",
+  "en": "Priest",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46d90",
+  "sha256": "da1fc279b5e2a811b81cecf9df0d572f16afbfe56e48ff7b6e3e7f6ce07313f0",
+  "en": "Megumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46db0",
+  "sha256": "93127419d30dd55b63ee7478b9d2bd40f572c93280862b9e157c3b95fb24cdf5",
+  "en": "Rikudoh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46de0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46e20",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46e90",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46ee0",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46f10",
+  "sha256": "8095b4535ccf5d52abe74e7ebe68424e765c0b632d5efc4da98aa275846a4cc0",
+  "en": "Futagami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46f40",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46f60",
+  "sha256": "757b82d91fc22faef7d2e7d3d0ec2d213a93c4c205f02dae5f4827638c75daf7",
+  "en": "Jumonji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46fa0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e46fd0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e47010",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e47060",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

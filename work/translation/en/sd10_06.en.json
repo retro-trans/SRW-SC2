@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:0f625de0",
+  "sha256": "909376769bb8b5412afb8cba4dedf356584591f00d3eb9c00a301ec4895411b2",
+  "en": "Whew, that was scary…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f625e90",
+  "sha256": "01085f32e80c24b3942c19db153ba6e20c29e399cefbc44cdb688acccfaaca23",
+  "en": "But we made it back safe! And Show and Marvel didn't get sent home!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626070",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f6260c0",
+  "sha256": "172cef5375f389fd49115b7b4ee40edb3d7cc12afac1698e9157d8f8a32c8849",
+  "en": "What's up, Show? Why are you staring at the sky?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626240",
+  "sha256": "d01eb6e1de1365ceb5e0b6d8e10240b7152ded7e12f762662d2aa2a234af305d",
+  "en": "Just thinking… They're gone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626350",
+  "sha256": "5b0727f7669c59d9cea9caf52b75da8e83ae6c7895ef066178b1e2df16af105d",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626380",
+  "sha256": "11d8e20300bfad31933f3103bdb07ed889926aff03e16a6af813be39ade71318",
+  "en": "You were thinking about them…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626470",
+  "sha256": "6ef6bc4c3bdf2a4bb9b45b240606c018b8373593a3de53cd95afaf7d12773aaa",
+  "en": "Show… Deep down, don't you wish you'd gone with them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f6266c0",
+  "sha256": "da0872ab899ba384ecc4a8a73be06cb3575aa7c8cf9bead8218e47991afaf640",
+  "en": "Don't be stupid. What about you, Marvel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626880",
+  "sha256": "2c6c9a9229810a333b8d6b0a12bdad15b0b6f5fc5d561d6114fb50898ea11290",
+  "en": "Me? I don't regret staying.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f6269d0",
+  "sha256": "b4eb17256f772df3db33236e5e072149c23e6fd64dcb0501d19c0f0617cc2b20",
+  "en": "Neither do I. Because I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626ac0",
+  "sha256": "ba067d0ef13ad5010791c7ed86aa3bd46139fcd73dd9e28ed63ca11641e8be57",
+  "en": "I'm a Holy Warrior now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626ba0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626c00",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626c40",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0f626c80",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

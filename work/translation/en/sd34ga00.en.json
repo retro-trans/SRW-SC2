@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:067c1f60",
+  "sha256": "23215c7b9fcb14142394736d49fdc2e750663aafb9f31eeeda5bfbc8b988ee1b",
+  "en": "All right… Just because the guys are on standby, don't think you can slack off, Anna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2190",
+  "sha256": "938c81618fd7da687a1fa74d8b699afc570ce6721abf4a33f8f236165921045d",
+  "en": "I know, Shizuru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2260",
+  "sha256": "1a338e3796a81f4aa01e8722335e3d3dbef4a8099325cb31fd7d39bed14e217d",
+  "en": "Goh… Since you can't fight, we'll put our lives on the line for you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c23f0",
+  "sha256": "caa42dff8650b4ab9c8914d520ab6b6fbedf356d6bf1e337be4cbf1ea8494752",
+  "en": "We can't take away the pain of being grounded, but we can carry on your mission to protect the peace! So please…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2660",
+  "sha256": "133b3719e5a0b4eda76f48738526627f972f8a1bd9d8ae73f24f91f0e7efd42b",
+  "en": "(To protect Goh…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2730",
+  "sha256": "f0f60443aa3773a23cb2924f33e5842b443bbbb9c7c08d78fb874ab79cc0ebe3",
+  "en": "Worst case, it'll be just us women doing all the fighting from now on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2920",
+  "sha256": "1f6de257b641401f662c1332215ac10557bd9fe68952bfd2be7cbd5cedba1619",
+  "en": "Hmph. Maybe it's payback for all those years when only men fought.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2a70",
+  "sha256": "3c724681289792481606eef33976041181a069f26af5dcff5870f485ffc68c21",
+  "en": "All units in position. Ready to go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2bb0",
+  "sha256": "33799408ae7a91b3084281befae63845fcd87b6a27d759def0134c47be2ac960",
+  "en": "Then let's do it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2c70",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2ca0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2cd0",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2d00",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2d30",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:067c2d80",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

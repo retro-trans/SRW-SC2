@@ -1,0 +1,219 @@
+[
+ {
+  "id": "03:014f7f40",
+  "sha256": "bf4f7c33d50e7334648356b54c1acace9823246e933f55858a37e8e69b340338",
+  "en": "Okay, I'm in range of the white one! Going in to grab it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f80b0",
+  "sha256": "f696f52ff1edd5f4da22a1e294fe4af13a5f1c7487d90334a5611da05575a2cc",
+  "en": "Closing on the white one! Moving to secure it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f81d0",
+  "sha256": "f696f52ff1edd5f4da22a1e294fe4af13a5f1c7487d90334a5611da05575a2cc",
+  "en": "Closing on the white one! Moving to secure it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f82f0",
+  "sha256": "5cc8170ac139207c5b6d3af69e74fec9307888f9558538be6b890c8792fc7f36",
+  "en": "There, I've got it in my sights! Let's pin the white one down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8440",
+  "sha256": "75b93ad028da110622d07369f3d7afd7bbd206889bc783409fd70837b418cf92",
+  "en": "So I just grab that white thing, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8560",
+  "sha256": "eb286cfbdf435058f8b63877bf5967dda22feff26311cb7308d7105d3b4d5dce",
+  "en": "All right, I'm close! Now I just gotta catch it, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8730",
+  "sha256": "1b8e2ab8fe7b4848c52faf1159cadb93b6ca191e7ddd59c2d2955704e889e110",
+  "en": "I'm on the white one! Let's bag it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8840",
+  "sha256": "38607e2f864bbe7ef3b997b78258fc66fe5cd56b47fefd2b3a7544e67ac45530",
+  "en": "It's airborne… Can Dannar hold it down?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f89c0",
+  "sha256": "6e2bd733d5c9a9fcd6d2999287b89b1318f7bff01608391b759d3f29cb80fd1d",
+  "en": "That white thing's up in the air! Can Okusaer even catch it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8bb0",
+  "sha256": "1dc89ef5606d8b02c953ca87807f2b0f9a0d02602d2ebb240250b9042809b696",
+  "en": "Okay… I'm close to the white one! I'll see if I can secure it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8d60",
+  "sha256": "472c91bd3a8e450e16bbaa60dd7fdf9b92ff1760c0e813a6cd7ea85477f1a273",
+  "en": "Wait! We're on your side! Can you hear me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8eb0",
+  "sha256": "29419db0d53827e3e7e02c470c55288689b0ae4ccd77175df08e2b77c589e1bb",
+  "en": "I repeat! We're on your side!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f8fc0",
+  "sha256": "149e157cd106b9a75f5645e7b552fee7fb3b9a5dfe3ea0500d80f80811ed266b",
+  "en": "My… side…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9020",
+  "sha256": "3b15f745be394bc69ec99ef696e85c7b72734673e168ad28b0a22454b643f439",
+  "en": "What… What am I doing…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f90c0",
+  "sha256": "59533167d0da4e1c4ba8afaed173f66e6920b6f25b9412a053050ff51244b4fa",
+  "en": "Mishima…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9110",
+  "sha256": "d8f72c2279e84cb6939f3b3fe73c874e7bb620bde42e3e6c8d3be106bebbd0e1",
+  "en": "Mishima… They got Mishima… Damn it all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9200",
+  "sha256": "b1d9f3db06e6efc6f4bda5d3c1d735a03ed835b9d9fd1c7dbabac8d222ab3178",
+  "en": "Wh-What the hell's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f92d0",
+  "sha256": "2f71267236f46bd126dd80699aa9655df9f23350772335303ff7ca56769e5805",
+  "en": "I don't know… It certainly doesn't seem hostile, but…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9450",
+  "sha256": "df4583ef13af3dd6f5bf8b0757cba43fed642cc5df8c7177ada65a5193c4fd31",
+  "en": "Just give the white target some cover!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f95a0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f95d0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9600",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9630",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9660",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9690",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f96c0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f96e0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9710",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9740",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f9780",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:014f97f0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

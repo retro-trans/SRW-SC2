@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:071db620",
+  "sha256": "1b16682cb8cba2323dad49d075469f70e355cde8e87d4163ba7ef886a6483540",
+  "en": "Intense energy buildup on the underside of the giant Dolem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071db790",
+  "sha256": "f1c5ccdf637c27eb5e025428ffc2c623630d8a41c04b872bb800544db7fd0ece",
+  "en": "All units, get out from under the D1!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071db890",
+  "sha256": "d16e797bf5eb9fe4a8077f560c5e376d34e2fa76439cabeb5b707ebde5b2be40",
+  "en": "Heh heh heh… Now vanish, you vermin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dba10",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dba40",
+  "sha256": "dd211526bcfea05be33c64a0db9bd873121bc1843898bf70e3224e61ac44aefe",
+  "en": "That idiot! Didn't make it out in time?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dbb30",
+  "sha256": "07249b95744dabbdfdbe38118b075f2ef858d512a3c74862d409d203513321b7",
+  "en": "Tch… Missed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dbbe0",
+  "sha256": "317ce79b5eb208a2d2039d4405d13edd61d59799fe305252acae9ae8eddb56ec",
+  "en": "No matter. You're not the ones I'm here for… Heh heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dbdc0",
+  "sha256": "99b7e40792972800e60abb2e747107963fb335841492030de3470a3ac28c56b5",
+  "en": "It's just going to pass right through?! Then its target really is…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dbfc0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dc030",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dc060",
+  "sha256": "812109326489e3efd6c32b219c46401832ea529dae15fedbd0aa8824a5166433",
+  "en": "Kuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071dc090",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ }
+]

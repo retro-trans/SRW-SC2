@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:12d36dc0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d36e10",
+  "sha256": "3764eeb989f66767768f6a4153f56df6e2c270360e1a3fab392235aa01d98eec",
+  "en": "How far do you intend to follow me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d36ef0",
+  "sha256": "bf4d40519719772afeb10b40c7801c4282c543bd4308226b0c47ce2c658058a7",
+  "en": "Until I die…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d36f60",
+  "sha256": "01321123dc83e0074a54feaf8233b5216aed6b8f2bd2822da8aa22bca334e409",
+  "en": "I made a mistake letting my guard down around you. I should never have let you get involved.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d371a0",
+  "sha256": "0046fe11773cac144272b6802de34e92d15ba01278d90ae2e892dba8e32c3211",
+  "en": "It wasn't a mistake! I'm not leaving your side until I'm stronger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d37350",
+  "sha256": "8180295bb2534266e32b0b9cbfe70cd01b73430e9f206a15bbc4a40ad9ff3e9a",
+  "en": "What if I'm headed for hell?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d37430",
+  "sha256": "cc914b4b358f11827e8b271dfbb5ec9e645a9f161a5dc16f19007c8317dcb3fb",
+  "en": "I've already… been there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d37520",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d37540",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

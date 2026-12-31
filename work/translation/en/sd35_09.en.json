@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:229522b0",
+  "sha256": "c2658efa380fba3558e910a2194bab18057e8df84e8193efff148e277a497186",
+  "en": "C-Captain! Massive energy reading on the far side of the moon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229523f0",
+  "sha256": "5b94ffc89c5a54ced95f20ea3d7e99f1d0b994d55c58145c21f39b02d7f1eac0",
+  "en": "Daedalus Base?! It can't be… Requiem?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952530",
+  "sha256": "47448c564a96e711b6d27b8b4bbcb43a7bd01001c5a143ce2cc43e35e2f076a4",
+  "en": "Impossible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229525b0",
+  "sha256": "5e10b0dae837a1328faa64dc05baf3e269c1c704a862fc10771ebdbea220f1ee",
+  "en": "What's the target? Can you tell?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952690",
+  "sha256": "c9e7e12753cd6f5ad863787d23db5e5b9685db1c59591b7549aa39c799b2a44a",
+  "en": "L-Let's see… After deflection, trajectory from sector four to eleven!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952800",
+  "sha256": "7ba124076908d8ca4b965ede789414a43c9649941dbccff8269ec71b2b2427f1",
+  "en": "Arzachel…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229528b0",
+  "sha256": "5898b2b009a7b1ea4593e8fd3c91b53de3976c277f260b58b13bfeb991302523",
+  "en": "A-Arzachel Base… Signal lost!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952a20",
+  "sha256": "a487013f99344ae273a0b5414bc740b81a4472ac4b4e75b0328806db5f39d586",
+  "en": "My God…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952a90",
+  "sha256": "06bdce87bbc894f690630e623a4e1e3186b515d3a0c940f7263aedd38ce42b1c",
+  "en": "It's awful! Shinn! Rey!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952b80",
+  "sha256": "778f4864c3e9b405026eb31ffa5dee98537e5cc221aec63d735cfbd35be7b634",
+  "en": "What's wrong, Luna?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952c30",
+  "sha256": "6ddb85bdf079c9e2642219843b7bbb39aa90828a43cac14efccde7e816a003de",
+  "en": "They hit Arzachel! With the Federation's own Requiem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952de0",
+  "sha256": "840ac23289f35b74f8bf6c7a05ef847cf356b49a55284d8019b7bc467daeca3e",
+  "en": "What?! But why?! Who did it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22952ef0",
+  "sha256": "6a21303e581ce3e6a99a1de9095bf1a03fade7e6f5bc70e5d4d976e3c6953ab2",
+  "en": "There were signs of rebellion at the base. The Laurent team put it down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22953110",
+  "sha256": "51287db31cc904311ea3d845dc9b7c40389216fa0dbe279a1704932f9c2cfdb3",
+  "en": "Huh? Rebellion?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229531a0",
+  "sha256": "bbf52aa1212f64cf4e02ef2bb31031dba4d7ded285cfc9f3801dec604c51b132",
+  "en": "Our forces repaired that thing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22953250",
+  "sha256": "2894940cf5ff81baa86528587c2ebcb0f8faa75cbe46f034abd5111f195dd6b6",
+  "en": "It's like I told you, Shinn. Even a good cause meets resistance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22953460",
+  "sha256": "893bdc5b7f4a2a65e39b70a4e0448fa67599cb392a7034fce44671707d1cab60",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229534a0",
+  "sha256": "f84ef2d5626df0fa26fbc9cf83aaba2e7c5fb73082a9122162733bc11288efdd",
+  "en": "They'll come next. The Archangel… the Eternal… and A-Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229536e0",
+  "sha256": "babc81c7a44622df8142c20b0ca64f747f7e2ab2a8db5a2c1008ca8c1e496f44",
+  "en": "This time, we'll take them down ourselves. Protect the world you wished for.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229538e0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22953930",
+  "sha256": "b45b76c7fb44da70ae1381172590b837958ca248cb7c5db87260f678a293692c",
+  "en": "Arthur",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22953980",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:229539c0",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22953a20",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22953a50",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:14694ce0",
+  "sha256": "0d019411508f2027d2e4b70779f6c3b2e52918344e0c08b23febc2fee71f6c5b",
+  "en": "And now for an update on the situation in Area U2.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14694ea0",
+  "sha256": "fa2af170544778bd438edc4c87b44de88f6f661443b52950a231f93c7d16d094",
+  "en": "On the damage to Area U2, a reconstruction zone razed by A3 super robots this afternoon, the government\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146951d0",
+  "sha256": "57cb6d9a3505d1f3676d1aa67ecaea269fa172ead3939bc7797aa375d2666d5d",
+  "en": "No\u2026 What are they saying\u2026?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146952e0",
+  "sha256": "a8717f11884612f187bcd4d39828d14ac5da54a52224ddd8b34f4c7fd6483dea",
+  "en": "Newscaster",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14695380",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

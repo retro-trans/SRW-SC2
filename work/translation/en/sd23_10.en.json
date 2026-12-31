@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:17a565e0",
+  "sha256": "112243e77d30467e74c884d7e02d768245e8da5e189c68e442358148103f728f",
+  "en": "Auel…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56650",
+  "sha256": "459fdc450a66bbb0d5e69d030d96c898366577d202093d36b60e073ad73b5a4b",
+  "en": "Yes, sir. It's been six hours since we lost his signal entirely. I suggest we list him as a loss.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56910",
+  "sha256": "40f20100c2da47649c1fc4c376f86887d404609ad85a6e9f712482fc4730b666",
+  "en": "A loss, huh? Well, I suppose that's what the military calls it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56ae0",
+  "sha256": "f18bc26d5128be3e7d272243d5e4dc34ef42e3c092237e73dac40ce2c7720cea",
+  "en": "Yes, sir…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56b30",
+  "sha256": "97f439e8234bc4c7e4466f8b39766690fa1489e8a6b8ed471c5fd11f1bcd78b6",
+  "en": "What are we fighting for…? Heh. Once we start asking ourselves that, we're finished.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56d60",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Sir?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56d90",
+  "sha256": "bc451d60a46a626bf449a174aa6ce6809b52b711e72b4d760013dabe0ea97bde",
+  "en": "All right. Dismissed. Take care of the other two's memories.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56f10",
+  "sha256": "07fdfc1317adc46e9ec76b162a04132a6aadad7cdf63d23024b24a7edf4e5382",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a56fb0",
+  "sha256": "dee6fea6c43b0ec9801bd75756c1e2e87c177cb1eead674391231354d577730b",
+  "en": "Memories… Memories, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a57040",
+  "sha256": "847d6ef1a16dc3913233c8302f353579f35edf5d8d0924f81e6d25e30641536f",
+  "en": "(This database I found while looking into that man Yukimura…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a57270",
+  "sha256": "27eb73c335b8dd706bdb150a6286d337c98f3de3b4a4171e95882731da9c2791",
+  "en": "(A list of people whose memories were altered. Sting and Stella are on it. Even senior officials and business leaders…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a575a0",
+  "sha256": "c18b2083287b73d63bda10894f1cf09934fd771e3aefd0ff96c1dad46db8ad7c",
+  "en": "(But why does this one name bother me so much?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a57740",
+  "sha256": "6745a57a710e3ae2409538899c06391508a867a8933301ffe9d793d183e966a1",
+  "en": "(The file's blank, and access is restricted…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a578e0",
+  "sha256": "6b46879db1d47d49f49b60c9f50766021b3a49a2497fffcc4350ed9fca62c80b",
+  "en": "(Mu La Flaga… Who is this guy?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a57a70",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a57aa0",
+  "sha256": "c568ac9751ca08659489831106a9db66b5d798b9be07523edda28daee0745e24",
+  "en": "Researcher",
+  "name": true,
+  "status": "reviewed"
+ }
+]

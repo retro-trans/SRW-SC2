@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:10a24e10",
+  "sha256": "d41b844bda60070c490442fff95306c96c2717aaab3904a53a59e2a6b12a9b24",
+  "en": "Quite different from your town… from your old home, isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a24fa0",
+  "sha256": "24957856b8fba3516fef4a50e4fdefec3eb13ecb7f12f371ae4f1825ef779c3b",
+  "en": "It'll take some getting used to. Just relax and think of it as a visit to a relative's house.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25220",
+  "sha256": "e81d08c4846ad0b88dc6cc5b2277d11074d2648f2fb46d7e11a60f986aa0c5dd",
+  "en": "I… I don't really know what that's like. I've never visited any relatives…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25480",
+  "sha256": "f18bc26d5128be3e7d272243d5e4dc34ef42e3c092237e73dac40ce2c7720cea",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a254d0",
+  "sha256": "031c5a4c1cf58c5f88bb99e9693521e208e0d4e734ca77e7550be944df679991",
+  "en": "Hey, Meg. Still a while till dinner, right? Show Ayato around the neighborhood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25710",
+  "sha256": "412fa6c2e1743bdae3a1792571100ccb5075eca0580074ef19e6602e3ecab8f7",
+  "en": "Whaaat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25770",
+  "sha256": "b8aa6703187288cd8bf9f211734b667ede499b215dbcd0402999c3e429f8efe1",
+  "en": "What's that? What does your uncle always tell you…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a258f0",
+  "sha256": "2d47e55cb83fd0586b976ced13a370b2b9af1eee974f7a48d495d0b5026e6c4a",
+  "en": "Fiiine…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25950",
+  "sha256": "f3bc36b5b40f2d3c39e4e419ebe93aeb7b40ea020fa5ae6deba18a8a0204d4b7",
+  "en": "Really, you don't have to…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25a00",
+  "sha256": "93127419d30dd55b63ee7478b9d2bd40f572c93280862b9e157c3b95fb24cdf5",
+  "en": "Rikudoh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25a30",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a25a60",
+  "sha256": "da1fc279b5e2a811b81cecf9df0d572f16afbfe56e48ff7b6e3e7f6ce07313f0",
+  "en": "Megumi",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:0182de50",
+  "sha256": "9feede2e179d2499bfb13267f03b42bfcb2cfe9685b54adb511f494bea4bdf69",
+  "en": "Grrr! You defeated Kokatsu…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182df90",
+  "sha256": "26b051fd8530ad23a67bb6a0d38823ebbcd6cbb1f7f7e622507d04398d9475a7",
+  "en": "Is this the power of Mutron?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182e0a0",
+  "sha256": "7eaa7aa5defb484813d2c9766ab03e1acd43f9f8c05db630aaac26bcbb4b5a91",
+  "en": "Y-You'll pay for this, Raideen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182e1c0",
+  "sha256": "9f9504083747f334ac372a9d288a1b6a1457c590b199946907b3223c91b1e559",
+  "en": "You did it, Akira! But what happened back there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182e330",
+  "sha256": "004474845ef85c3265829d67e0a63696ace196ac6e7c3d076464edc7646d7046",
+  "en": "I don't know… It felt like I was in outer space… But it was so warm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182e550",
+  "sha256": "f438e3c9b2f7191e99887e6c578d3a731a6de4be2d7303b1ed7a37f5c69ecd20",
+  "en": "Dad said Mutron is an infinite source of energy that exists throughout the universe. I think I saw where it comes from…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182e8e0",
+  "sha256": "815396473519603e4ff98c90fad35bfba008247bd6132d8013fb198724d1626d",
+  "en": "That thing was tough. Without Mutron's help, I'd have been a goner.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182eb60",
+  "sha256": "62a8011e193181bbf7cfc89d79d916d01c173318906e40e1b27712cbc6b4e558",
+  "en": "Kyoretsu Beasts… Gohrai Kyoretsu… So those are the demons' new agents!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182ed10",
+  "sha256": "fea3ae400ffa95bcb7a16d27476931df3be12fb6acab7e78d253cfeeaaef7c05",
+  "en": "Whew… Now I get why the brass made such a fuss and the Federation moved so fast.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182ef50",
+  "sha256": "d2dcd54fcc5d081b1e9edff1cccec1a247876c2c76a00344079d6e1d29d006a9",
+  "en": "Eight machines like that went missing, including our own Cyber Beast Force…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f1b0",
+  "sha256": "dbbf4b57e5992225cfea2d15e26fda53c6e86a46f2ea1f13321f757f27244894",
+  "en": "Heh. It's finally sinking in how serious this is, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f370",
+  "sha256": "d3ce6f0811c38051e382ce7385128ed7bc27f3ba4e85d9c112ae7fe5b3a65c7a",
+  "en": "Okay, let's head home!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f420",
+  "sha256": "4b12ccac21eb7a1e0b711e799e5bee9225dcb7e129918771abc32a1c9986a782",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f4a0",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f4f0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f530",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f550",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0182f570",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:00a1f310",
+  "sha256": "856ef46b8e68a15cd21998d2b391aba4a4fd7e468944a1b81da54e5405987ec8",
+  "en": "The Mechanical Beasts are closing in on the transport! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1f480",
+  "sha256": "7977cc4121cb285e27782577268beaf700b49b357380561e51d91f1d9d13176f",
+  "en": "Heh… Looks like they took the bait!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1f5e0",
+  "sha256": "74c54eb306d1204e42efa231914e59a49c0a2471fba9aab9fe51a9e37a5d8d47",
+  "en": "Good! Keep firing as you back off. Nice and easy! Draw 'em away from the ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1f7a0",
+  "sha256": "9245fa0873c9c4d86146f9d24f6706c2eaeadeb2ff0fedb4ea0a7f789de0efa2",
+  "en": "Y-Yes! They're taking the bait!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1f8c0",
+  "sha256": "f106c6bb270e225706414c45e3c706d67521f8591d7c73c0aa1eb3998455e789",
+  "en": "Keep firing as you fall back! Draw them away from the ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1fa80",
+  "sha256": "66cfec4718b7f3879500210e5da45f710c2ddfae3d2e8cf3591ef0a01f568a6b",
+  "en": "Be careful, Lt. Tachibana! Watch how much more punishment your unit can take!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1fcb0",
+  "sha256": "4b12ccac21eb7a1e0b711e799e5bee9225dcb7e129918771abc32a1c9986a782",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1fd10",
+  "sha256": "ee8e1b8c057ef0f5214bec0214a583623a1b0e8114ceb72260db2f146b01ca55",
+  "en": "Ngh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1fd60",
+  "sha256": "266e7fb2feff0d9a5464b2b4207a6b72f2953b319f185e2737f998ad853b825f",
+  "en": "Is something wrong, Lieutenant?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1fe30",
+  "sha256": "964fe30cb5c11277d47eb33ccb02ffd8e3e9eb3913b2b17f4e7fe03d1e95ace8",
+  "en": "No… It's nothing. Just a slight headache…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a1ffc0",
+  "sha256": "9fb1b07c2dc06302ae0b771ab8ef1039e0cf4b76b6f41ac2d98f0613b780ceba",
+  "en": "I'm fine. They won't get me again…! I'll give it my all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a20180",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a201f0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a20220",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a20240",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

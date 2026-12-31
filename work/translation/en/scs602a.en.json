@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:007fc9b0",
+  "sha256": "c1a4729333ba8c6d2d239e30e97a02807fa71fb1fdc917bb9e460a64c93ade6b",
+  "en": "★ Manual Control",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fca40",
+  "sha256": "4ac74b219aa1534369b687a7d3f7a413308be43f65f06f064cd8d528ea884481",
+  "en": "In Manual Control, the controls change during high-speed flight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fccb0",
+  "sha256": "db70de7c268587184622da337d5cb40bc90ac5eac90f5ae267cd43b6b72b4eb0",
+  "en": "Tilt the left stick left or right to turn in that direction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fced0",
+  "sha256": "cdb0bccab552ce31f503c836600ddcc73cac3cb8e29e81f165f5fccc82bfba62",
+  "en": "Tilt it up or down to pitch the nose and change altitude or turn vertically.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fd150",
+  "sha256": "d534cec52688a5da042b76125f3b6cd8b303b201d17826e105eb26229794d423",
+  "en": "A targeting cursor appears when you fly manually at high speed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fd3f0",
+  "sha256": "0fda3bb7344e19a3a31bbc13559e0caf2ddbe672511847184ab3fe65af2824cd",
+  "en": "Your unit automatically locks on to enemies based on the cursor's position.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fd640",
+  "sha256": "815f128d95b29e7fc2fa26181c0b445581ab4f3e0e6e546d000e5cd5795594e1",
+  "en": "If your unit has weapons it can use in high-speed flight, press ○ or □ as usual to attack the locked target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fda10",
+  "sha256": "e6622de7dfb221b355d2609755d2369843268a90c6ab1ef1e2d870951200d0b5",
+  "en": "Some units can accelerate with L1 and slow down with L2.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fdc40",
+  "sha256": "6a34c7e15981694aa60d709dd5fd03661a4f6cca36e5650e2a869f8f13d01915",
+  "en": "That covers high-speed flight controls. Try them in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fde80",
+  "sha256": "55c85d150a0d1c6cfcb7abc01cc07df46eb44a9a802326d687e8843b93412032",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fdf50",
+  "sha256": "5b291afbe3fe98683efcd425491f4400dc9f7587153d3c899a01b1a196875803",
+  "en": "No, review it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007fe050",
+  "sha256": "0e69111022a7a678cb455b3229f3ad290edbd58c952b2675a1ed582256ccc6bd",
+  "en": "Now transform and engage the enemy!",
+  "name": false,
+  "status": "reviewed"
+ }
+]

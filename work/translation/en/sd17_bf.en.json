@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:1467b270",
+  "sha256": "b252a6fdbff6d104ea37b0bfafb967931efd47e9bdf153e5075d6649695465d5",
+  "en": "Honestly! You're all hopeless.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467b3a0",
+  "sha256": "6de549d18b4a90050dcb1b169f102ec1ae7a5a31877b4df65a447ce2360d3694",
+  "en": "Lieutenant Leanica?! You came too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467b4d0",
+  "sha256": "db4f24f23e5dd4df86724060ac8f9c6ee5cc1e0de7daceb586a1abf210d1938b",
+  "en": "Well, what brought this on? I figured you'd be the one trying to stop us, missy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467b7b0",
+  "sha256": "edb23d60c6686af739f9e5d0d24471d299aa393ca0e53d1006bef08dfe2fb2c0",
+  "en": "This was my own decision.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467b890",
+  "sha256": "283bc7d94cea021a588f91230c190b58cf75f5aec3eeea2512a4e7a63d7638bb",
+  "en": "You'll face a board of inquiry too. Are you sure about this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467ba10",
+  "sha256": "377c3e5a8008f567bb1c40dcde5217788411d54c08076cd0d196809115bbe21f",
+  "en": "When you were all swept away to Byston Well, I made up my mind. I was never going to be left behind again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467bd20",
+  "sha256": "0c198c6ba566cb17342e606510a00f7a57c06ffae7724a00e81c3bead6e23ea6",
+  "en": "Lieutenant…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467bd70",
+  "sha256": "576a901ae84248f89ba0bce680679c32f5c9c4a8f97fae828aae7fd04c7193c6",
+  "en": "Right now, our first priority is to stop that monster's advance. Let's save the people of that city!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467c000",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467c070",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467c0b0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1467c0e0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

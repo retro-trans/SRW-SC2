@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:056bc210",
+  "sha256": "9a2315cf1146ffd5a6d864e390847ad2046ab2ab780b5ea7a911a596d26aadb4",
+  "en": "Heh heh… Let regret be your last thought as you're blown apart. All units, clear our fleet's line of fire!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056bc450",
+  "sha256": "5bd6395ecc1f04f9cf85e7a5b135784e533ef1026c0ad16bfba9bf40eeaf9619",
+  "en": "Incoming barrage from outside the sector, sunward! Impact in 15 seconds!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056bc630",
+  "sha256": "9ff5f52243c60d123d303c783588979ed50cbc165b46cd42e15f5b01938cd773",
+  "en": "Take cover behind the rocks!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056bc720",
+  "sha256": "2eefd9bc6913e553bfc8f575f6ab4413c4526fd769995bb65db29b9ad9f07932",
+  "en": "Another volley incoming! Impact in 15 seconds!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056bc880",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056bc8d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

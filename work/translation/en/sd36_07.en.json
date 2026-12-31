@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:24942ad0",
+  "sha256": "aba2d39c854b295ebcef1500cec6c0f4b69611a5334e683cd80a128bace3a234",
+  "en": "Yes, sir. Understood. I'll see to it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24942bf0",
+  "sha256": "d75f2b0182398bfc188c3e0e16292dc9cc3a4573259468dfeb498971578961c6",
+  "en": "The MU are multiplying?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24942c90",
+  "sha256": "aec664d39a15cbde20a0e0a594b29bee70c6d1f6ebc2645a349bb0b9b9d57ffc",
+  "en": "How do you intend to respond, Commander?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24942d90",
+  "sha256": "026aaf2e1a1bd41568b09d54d89acf31ecbdbd8f7fc7abe4e2f21a4e46733e5e",
+  "en": "Itsuki! What happened?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24942e60",
+  "sha256": "fd5f2c6a126bb4fbcc2d743f775d777454572b7a41b83a9d6e85f359c5577690",
+  "en": "Orders from Unified Forces HQ in Alaska.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24942f80",
+  "sha256": "3e46dad8676d4a71e42d9be99edff177a2f0c65e9ae3f7aecb2a622eec7a6b50",
+  "en": "Makoto Isshiki, effective today, you're relieved of duty as acting commander of TERRA. I trust you know why?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24943280",
+  "sha256": "2d36228850be562fbd57e304085852554f28fa832c0228288d283f5eef3b2ae8",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:249432e0",
+  "sha256": "e07e3dae57cadab0be8061ed2acc4a9ff9580c0fe4aa153bfe2427febf327d5f",
+  "en": "You buried the Science Division's report warning of the dangers of this operation…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:249434b0",
+  "sha256": "d708e86581ebe9f31e821f1e95c1652eff74e1d1a86c18be0877b72dd0f3dda1",
+  "en": "Then you ignored the Unity Government's order to cancel and pushed the schedule up. Now look at the result…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24943710",
+  "sha256": "ed1579201779c0859d32e4a1b12f84eb9822b76733ffabee1a1caffd4dddf459",
+  "en": "You… You set me up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:249437b0",
+  "sha256": "47c07acbebdd6e8df6b0d3cde50088c0fcb5d29acc10bb78fad0623e384fc839",
+  "en": "Oh, please…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24943810",
+  "sha256": "176645ef7e3ebd4140d585d7ece09def02bbd0efe4ebf3dbad12a478cfa8b89b",
+  "en": "You did that all by yourself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24943920",
+  "sha256": "b399c7574f50bf3a42967b45644e50719b0ef84fba2d1e0c24b7d57bd3a3bb3a",
+  "en": "You bastard!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:249439b0",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:249439e0",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24943a10",
+  "sha256": "89f48ce511ecb4c55f412caf3900a894472eea52cdf60b9ae3ff8c45fd752aba",
+  "en": "Itsuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

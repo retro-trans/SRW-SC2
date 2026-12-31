@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:0397ef60",
+  "sha256": "c812f9e719f3e667f470f4c566ddfaa27955beace921c5189e8e899210f1ffb5",
+  "en": "Archangel here! The enemy's right on top of us! All units, please come to our aid at once!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397f270",
+  "sha256": "7f09538ed12c5c85dd1347ee413a22690b46197598742b058b3629cc960d0aa3",
+  "en": "Hull damage! Seal the bulkheads!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397f370",
+  "sha256": "f1095aa8adda1087ffd997874167e64736550cdd8c5dfbd24c24fe2f5267b6e9",
+  "en": "Second bulkhead breached! The reactor bypass too?! Repair crews, hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397f530",
+  "sha256": "66d05a929e22946631d8ba796e13387a697f452c3811b4a9ff00041e66ab47fe",
+  "en": "Damn! They've knocked out the Igelstellung!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397f6a0",
+  "sha256": "8aba936f26e4446e57342f897421746f6bf0648270ef797fa2d02d4d1dec8a12",
+  "en": "No good! No response from Gottfried One!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397f810",
+  "sha256": "7010c8c4aa26c943290434ec97490ecf19e45053afe72545f649477629bf9694",
+  "en": "We're hit! Gottfried Two's badly damaged!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397f960",
+  "sha256": "799421d54c187927c28dadae304e14519b104038fc18471c6f1d3b1a0f9d2653",
+  "en": "The damage is spreading from the weapons mounts to the engine room! At this rate…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397fba0",
+  "sha256": "9564bdea8618273c7a0fa7ee2544f38d3ecc2d099a89b48486fa43b5315255fe",
+  "en": "Please… Just hold on a little longer, Archangel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397fd60",
+  "sha256": "c39cfe75642af4d270f56795fc161cb22e6be25831471cbc8737d9c24b569780",
+  "en": "We… We can't take any more! All hands, abandon ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397fea0",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397fee0",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0397ff60",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:03222630",
+  "sha256": "a7f97417c1d57bedc4ac8e2f11d17c29e4336901b961b28f5b9a10938efd939a",
+  "en": "What the…?! They're stronger than they were in Byston Well?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03222870",
+  "sha256": "7231295502f6953e5a1161ee181fd387dc2d2d97ddb472712614afd74e51b155",
+  "en": "These guys… Were they always this powerful?! They've gotten stronger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03222a90",
+  "sha256": "9532fa9e918126c21e4f53f7a1f96ee72e054091adf231defb8e7167f25cc00d",
+  "en": "Whoa! What's going on?! Have they gotten stronger?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03222c30",
+  "sha256": "736d97c74d09b11b977a21a9c08d3fb700b6bcb6643cae168b84f5e52175ed9c",
+  "en": "Hmm…! They're clearly more powerful than before!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03222e10",
+  "sha256": "606d0304e0b9f97368ab1b745eb64cd87348162739b9475d42ced8c98729873d",
+  "en": "Hey, Ryo…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03222ea0",
+  "sha256": "1dfbc05f75770a1ea52ff20f935e3fc4946dc37cd1715eb2e7c81dbbf560871b",
+  "en": "Yeah! They're stronger than they were in Byston Well?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032230c0",
+  "sha256": "f8c01cc5c601f02b11f0693e6241f50c762eb09786849fc0e84fc15b6fc21e11",
+  "en": "H-Hey! These guys have gotten stronger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03223270",
+  "sha256": "1d3a2521e8cecc62bd31557b5166f107f35819b8c9ef8468984c0dcd71fc9ed8",
+  "en": "Have they… gained more power?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032233e0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03223420",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03223440",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03223470",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032234a0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032234d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03223500",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03223530",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

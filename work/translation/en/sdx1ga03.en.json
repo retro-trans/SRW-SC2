@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:07d04500",
+  "sha256": "d9c990f74daf32417d14dfd0c96529c82c3ae1bad3560ff026cb670e7d91f937",
+  "en": "Damn, that thing really is something…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d045e0",
+  "sha256": "921533f9430b23ec9a204822959fa96f8636f17e31b016927c2fadfec1c2ec71",
+  "en": "No… They're just dolls after all…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d046f0",
+  "sha256": "d6007985b1c22658fb1ea2c0c835bf00a1a97ad2583455572d29931ec768a072",
+  "en": "The AEUG pilots I fought in Hong Kong were different. They were alive…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d04950",
+  "sha256": "d7b53e137c474b3bd7f925fe26377766f11de084193178119c1e3433093e4a58",
+  "en": "But those three they call Extended… There's no life in them either…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d04b40",
+  "sha256": "8eaeaf0f9aa7a6dc9f5bae6ac90062fe857c85b3201b258e30447bbc27bd0bd1",
+  "en": "Or am I just like them? Am I the doll here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d04cc0",
+  "sha256": "08d3911942ae59718240c585c439df1939b1d2f435f5b0a1751fc8588371738f",
+  "en": "Ugh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d04d10",
+  "sha256": "32486fd3d24ed55889877d9bc5c2b9530208d79d51164900ae6799dc7e60c5e2",
+  "en": "It's happening again! Every time I get in this Psycho Gundam… I stop being me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d04f50",
+  "sha256": "07f0ef30acdd427f2758171cc222d87085c31b9c6f677793cd0577bdd165d3bc",
+  "en": "It's over, Colonel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d05010",
+  "sha256": "aa39898fdcfb34a07964e73f2a628b4ef48705f0eba91e79e3d7dd00f2942fc6",
+  "en": "Good work. Fall back with Sting and the others.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d05170",
+  "sha256": "78606ab1ecf8fa75c9cdd99e0a7a1c113159df58c0eac71fd5ccb79e2876d8bd",
+  "en": "Roger…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d051d0",
+  "sha256": "8fd01f062551d15690c05ac89d8222a5e8dd393d07e9ebc501bd7640a6416add",
+  "en": "(I want to see Kamille…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d052b0",
+  "sha256": "1b1c593a3d1449888cc5dbf0a985f87c7287c9d298a23128314d819a136f2bff",
+  "en": "(The one who saw me as a human being… who told me he liked my name…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d054c0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d05520",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d05560",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

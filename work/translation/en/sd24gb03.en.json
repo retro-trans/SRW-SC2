@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:04f7f150",
+  "sha256": "e62c43524222351e7fe212ada62bc47f1687d5979f0a161ce0762239430c25a5",
+  "en": "Nemesis 03 engaging 01. The points go to 03.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f2f0",
+  "sha256": "c69c332a6ce0c3280e8a4dd5c2b88dacc5f802b3b69e9f5e314dc6ad1cc03fc9",
+  "en": "Nemesis 06 engaging 01. The points go to 06.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f490",
+  "sha256": "7ec2a43680447f8656376f54d45f7c29cfd69e5f1f2fb90492ea54233632fb06",
+  "en": "06, roger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f500",
+  "sha256": "db71aed4c7e5363236631a18eb0822d00e2f8449689a4f6aea8ff7eb2511777e",
+  "en": "03, roger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f570",
+  "sha256": "2f5724cd8ed7b8b0699817064b1ebd7c278e8e8b90291d0d1e67220ce42f2bd1",
+  "en": "The Gran Garan's clear of the combat zone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f690",
+  "sha256": "f0d512660dcce0428654665ee0e6c2152ed5259f378edbbb103c33b259fd2557",
+  "en": "Good… Now we just have to deal with these guys!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f800",
+  "sha256": "cf3be7fcb6e2b01b3b7512be0d6fea011d713131d5181dc684ba26facabcd517",
+  "en": "Nemesis Pilot",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f860",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04f7f8d0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ }
+]

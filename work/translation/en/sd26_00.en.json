@@ -1,0 +1,205 @@
+[
+ {
+  "id": "03:19fb56d0",
+  "sha256": "854d44c59d6a6950505c0724fc532e8ce4a2af99d0cdf048b580efe1320bc977",
+  "en": "Extra boosters… for the VF-1?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb5800",
+  "sha256": "79b344999314d1ace0c99189248724460ed10ad6bce0d68db9be1fc4c10069cd",
+  "en": "Yeah, Super Packs. Should be some around Warehouse Seven. Dig 'em out and load 'em on the Audhumla.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb5af0",
+  "sha256": "4fd42cf62ccfe6557018180fb3f77a4b8eeaf64945d86924b22e6b4f94930a38",
+  "en": "Wait… Those are just for the VF-1. We'll need a Ghost for Kudo's machine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb5d50",
+  "sha256": "96e07358c70e1b0c04ee7f6f8ee9663faf3809b2d589b36dec4686b9991cfc0d",
+  "en": "A Ghost? You mean the drone? Are we doing the whole assault rig thing again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb5fa0",
+  "sha256": "0eea3c7e9b2a3ff22cdeb0e9a233d8f0daa2786cdc4ade60f30d64ec30c90c61",
+  "en": "Yeah. It'll be another rush job, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb60f0",
+  "sha256": "c2f148975c0183706b5bc8baee1ea650d2311bd9519856cccda4d6a00f9189eb",
+  "en": "Ghost engines can run in space now. Just the thing for your VF-0.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb6320",
+  "sha256": "7cb335b7de3b4e816343812b7f0048b25f8a73cf4f02ec53a96c92a4e581b52d",
+  "en": "Space?! Wait, are we going up too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb64c0",
+  "sha256": "74c0b278070fcc66c5c47160964c0ff343a60dab0cf624ff764228535637df4b",
+  "en": "Of course! Why do you think we're in such a hurry?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb6640",
+  "sha256": "11b9fad1140484945e181ab234f8ae7fd8e2e451aefe3de4bb020d1c1696fa74",
+  "en": "I don't know if we'll make it in time, but we're going after the Macross. Hop to it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb6870",
+  "sha256": "05003ec88f198efa635ef04e34518a3292b2072c6a752156f6771eed87961b97",
+  "en": "Y-Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb68d0",
+  "sha256": "8be187bea8469918ab008ba47a46fa5255f05c0e0c98dbe10e03e0d77ab6e8a3",
+  "en": "Zechs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb6930",
+  "sha256": "83f82da0c4cc2a12a7d6c202f79fb1491d85adf046949b0e48116df98f822523",
+  "en": "Noin! Thank goodness you're safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb6a50",
+  "sha256": "29a511a0cbf82c8b5142b538907c29a5fa536fc95b79c9784838bbbe5bea1ed0",
+  "en": "They rescued me at HQ. I was being forced to direct the enemy troops.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb6c40",
+  "sha256": "734532864461f98a0e10147c6aabcc25a07664e91be2b748a51cd17e344ae395",
+  "en": "I tried to resist, but with so many hostages…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb6e50",
+  "sha256": "5426029f8cca188e6003c982e69a804fb405702dc59fdb6697bf9a89cd0d9305",
+  "en": "I understand. Say no more. I'd have done the same. Just knowing you're safe is a relief.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7100",
+  "sha256": "d392899e63d03d7c5078f5923b908b9c8600e7b701a6b779a880c71d321586e4",
+  "en": "Zechs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7160",
+  "sha256": "fc492e8090e9fb05182518de055a8fcab56735f2d131db419aad7ecfc204a422",
+  "en": "We're going after the Macross. Will you come? We could use a pilot of your caliber.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7330",
+  "sha256": "5980a4f11497cf8bb264870fc5bb88758b4f12cc31594ed0d8d0c3a01c54d2c8",
+  "en": "No… Once, perhaps. But the way you fight now, I'd only slow you down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7590",
+  "sha256": "aabcbd7a155ad627f9a0622bbe2e5195c12529cb79772e9a849f2f3ac801d6a9",
+  "en": "I want to be with you. I want to fight by your side. But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7790",
+  "sha256": "c61f2bf103f216e53258a5c34151b8a4e9e545b8e2f2a6665425441007885264",
+  "en": "If A-Force goes into space, you'll need someone here on Earth gathering intelligence.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb79d0",
+  "sha256": "2c2f690048cb84b5c6547a63d6f3a15caf4aac3931c2e51049983270323ef9e9",
+  "en": "I feel that's where I can fight in my own way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7b60",
+  "sha256": "344c80e126991915fd76278fd825f0543d2f6192df3cb9dec055458e8d03e8a7",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7bc0",
+  "sha256": "8e76ca9bba95053ba428c1bbb3463354cb67ac477d8a45cc77b6a8dc52e1322d",
+  "en": "But remember, however far apart we may be…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7d50",
+  "sha256": "86045b642e986f9b08d64fe03aba23ed2c9ca8b0ff418d494a2bb757752c7560",
+  "en": "Yes. You and I are still walking the same path.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7ea0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7ec0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7f20",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7f70",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19fb7fb0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

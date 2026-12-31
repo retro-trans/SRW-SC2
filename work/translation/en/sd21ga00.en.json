@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:0459b420",
+  "sha256": "b69795643ecb928f01b9f6cea161254be72ede27724f6ff3631616de137a0c90",
+  "en": "What's that?! A heavy Destroid?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459b530",
+  "sha256": "6d92aa0e2df85795510bab8b14e7d2dabfb36c3f88a9d1b292cf19e6cfa4a91e",
+  "en": "A Monster?! Is that what fired on the Macross?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459b6c0",
+  "sha256": "3e8ab9d0f63a94d79f366bf44532e7129569ab5bc243cbed2c668b7fc06690aa",
+  "en": "Tch… I was hoping I'd never see one of those things again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459b860",
+  "sha256": "2770a865b30fd4f9a481004ee77421655ff9a59dae2bcdd8501a30e8dc610bef",
+  "en": "Commander, wh-why would one of our own weapons fire on the Macross?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459ba10",
+  "sha256": "145eebb6c7bca9cfbb53a28584c464ba37ad2c4b3410db7eab53a72d3838cb52",
+  "en": "How the hell should I know?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459bad0",
+  "sha256": "20c9ed27757a4ea5f2a1f23fe28cd57b0d7c53a549fd1bd8c099161317727b84",
+  "en": "Whatever the reason, stopping it comes first. Right, Commander?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459bc40",
+  "sha256": "4648183fdd0658304e2e7fbaf9150c003419076113c94ced0f06fdd77598964a",
+  "en": "Yeah! Move out! Hit it like you mean to scrap it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459bd80",
+  "sha256": "aae674d167e12ceb27ec322c5425939d5ab352cdb9df2794702bf15067ce1997",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459bde0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459be00",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459be60",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459beb0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0459bee0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ }
+]

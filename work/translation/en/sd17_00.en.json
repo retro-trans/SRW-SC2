@@ -1,0 +1,331 @@
+[
+ {
+  "id": "03:13d2b4c0",
+  "sha256": "7a55d02f27791418ebbcf2eda42f2946342b118014ff5a6420f7153ca51347a2",
+  "en": "Understand, Masato? If anything happens to me, you're the only one who can carry on the Shikibu name.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2b730",
+  "sha256": "6b095ea9cce57825f4de81eba42be262fa5c507fa23d958ba53d47eed13e9fca",
+  "en": "It's time you stopped playing hero and came home!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2b8a0",
+  "sha256": "29b23382a9715f19a4d1b306b61b63697d3cea083f2c6f1d3a7f29d6763a53e8",
+  "en": "I'm\u2026 I'm not coming back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2b980",
+  "sha256": "6f5e213dec800c51075058d168ef73ce64d8d9d6afb1734e16bd74eb92cad9de",
+  "en": "Masato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2b9d0",
+  "sha256": "960e0376bdd94eab8990228739611fb31f7f7373fd789c1e5764eee00dbb1363",
+  "en": "I don't care what you say, Dad! I'm not leaving the Cyber Beast Force!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2bb20",
+  "sha256": "2302a1d9fe6724bdf3150998194785ce18769f83b9704c6a95d6f34b837ec106",
+  "en": "You\u2026 You ungrateful son!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2bbe0",
+  "sha256": "dd84e05385327f8627a6b32674e964a86ac1d8dc1ef7fddc09ace9c105c726d9",
+  "en": "Shikibu! Hey, Shikibu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2bca0",
+  "sha256": "1a4d7c59392114f9260118b7ad6b495ce39659dfbc48aa22fb7e0b44da118317",
+  "en": "Huh? Oh, Doctor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2bd40",
+  "sha256": "6a8d84910b023573112d919803fc001bbaa3f7162b23ec2e81d24c670a4a0045",
+  "en": "What's the matter? You don't look well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2be70",
+  "sha256": "a7cdabade17af90a88293f5cc1a17ae97e04dd3f8f00d7f3fa8e8b9f25e9e393",
+  "en": "It's nothing. I was just thinking about the last time I saw my dad.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2c0e0",
+  "sha256": "9cd127b43b2163b54acbef3399cba08e2aea9ebda7e17111283e7c6c474e7494",
+  "en": "Your father\u2026?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2c150",
+  "sha256": "6f1411b971dae651ef1f0a8627e3f758a8d11dc8053de6f20b2207de25017f1e",
+  "en": "He's the most stubborn man alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2c260",
+  "sha256": "05b450da03b0a415a7c38e22dcdb2ed41080e8ffc73bc6215023dc1265f99023",
+  "en": "He still treats me like a kid. Says what we do in the Cyber Beast Force is just playing hero\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2c4c0",
+  "sha256": "61615dfe398cb364753ecacc29f163de4ca19d5057dfb91311301a50661efaa5",
+  "en": "Every time he opens his mouth it's \"Take over the family business.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2c5f0",
+  "sha256": "7cddb429a72f023285137f694f2bb50b5c51296c3bb421e51b6c009288deec20",
+  "en": "He's the one who should quit. Get out of the arms business. All he does is make tools for killing people\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2c8a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2c8f0",
+  "sha256": "49f4c6c2e78b5261b1e43b29c372a570145115f05d7d0a50ded1b58c0cb8ee43",
+  "en": "I know an outsider like me shouldn't stick her nose into another family's business\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2cb20",
+  "sha256": "9bbe3be0b50a83f7ee193ef8f102ea60f06f7ab33037e61b601c5d799a8f380a",
+  "en": "But you shouldn't speak so harshly of your father.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2cc90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2cce0",
+  "sha256": "62de98af9531230ce1181b0d518b819cbda836b65fecf908c8125a343ca791d2",
+  "en": "Was I out of line?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2cdf0",
+  "sha256": "19b1e9c09a40f912632eb6e9b47aabc5e47df035890bda2f24525504c54d7d45",
+  "en": "Sorry. It's just that I'm not entirely an outsider myself\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2cfe0",
+  "sha256": "c2acb2ea737f95af91ee1257535c0f940ac1e755ee3637dc9cb5e32ea40a938f",
+  "en": "Huh? Dr. Aoi, what do you have to do with my dad?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2d0f0",
+  "sha256": "efd7c1079f0afe9fc9de06abe15f7f6951938818e9cd8c36b65c789d36daba32",
+  "en": "Shikibu Heavy Industries is the main sponsor of Dannar Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2d2b0",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "\u2026What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2d2f0",
+  "sha256": "58e74b6543ff40e5e5c40e9cdfac9ee011b4c1891da29ee9c014307fc58e6eab",
+  "en": "And it goes well beyond Dr. Aoi's operation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2d3d0",
+  "sha256": "d237c478fda9dc04c587c2ba68b350d250076499b6469c21602b9903c2c0478a",
+  "en": "Photon Power Lab, Saotome Lab, Nambara Connection\u2026 Your father helped fund almost every pioneer of super robot research.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2d760",
+  "sha256": "dff9321187b8f1bed61faeb4c71d59d73ccd6f5d516811e0a5d691d163f40f19",
+  "en": "That's right. Without a thought for profit\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2d860",
+  "sha256": "05c26e51532f01b4579069cf4d479f5ea9010b32c3380debe95f0d1a514eef11",
+  "en": "He stood up to everyone who objected and quietly kept all those labs afloat. That's your father for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2db60",
+  "sha256": "0d12203a35e9a95358850e1ca9f01a1d4c8fa6fae3f4719376d94f78326f095f",
+  "en": "Sure, the arms business has a bad name. It's hardly a line of work people admire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2ddc0",
+  "sha256": "5dae4735388281ef3dd54ef270eac76492c14a2e3b6fd87b9e86526d345dc898",
+  "en": "Some people do play dirty, stirring up wars just to sell more weapons.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2e020",
+  "sha256": "cd18459a4a974f3cb64b5ef1f7c3e6b13e5f10ad98a871a494920a6cdcdf9e95",
+  "en": "But your father's different\u2026 At least, that's what I believe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2e200",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2e250",
+  "sha256": "67a12577561dec6f47f0a45532afffa396deac9dcffaa218d3d94f91f0fe4329",
+  "en": "I think he's hard on you because he worries about his only son.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2e450",
+  "sha256": "1b946eb82fa5a652462a251eafd26f76aed7d47386848085e6bb81c5e7949129",
+  "en": "Believe it or not, I know a thing or two about being a parent.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2e620",
+  "sha256": "073521165b4fc10b3bea3c4c8cab89b84f0ec168e00a6930885f363507d5b472",
+  "en": "I see\u2026 So that's how it was\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2e700",
+  "sha256": "2d1101bcea736d65e3557e43a7a722bd7f54dc9fdffb0db7a73b809fc2b59756",
+  "en": "Dad\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2e750",
+  "sha256": "0b9697785669e6423f7e32467e782793b49dab71c675622ea8da0526bbe5b5b9",
+  "en": "Thanks, Doctor! Next time I'm back in Japan, I'll try again\u2026 I'll sit down and talk things over with Dad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2ea00",
+  "sha256": "75c4edb73880b56acdb57d67166ec760c5a8ab61d680d36b69d0ee16acb1e31e",
+  "en": "Good grief. Parents and kids\u2026 It's never simple, is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2eb90",
+  "sha256": "aad43658bd38056da06848628a8733b25729178124153313c8fd264a74386a5a",
+  "en": "Parents and children\u2026 Dr. Aoi, what about Anna?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2eca0",
+  "sha256": "efcf63dbf08bb8b2b14a751308c4a4a12b63cd654e25e764f6659882f476210a",
+  "en": "Oh, she'll be fine. Once she figures out what she needs, she'll come back. I guarantee it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2ef80",
+  "sha256": "fa0e6267859ff5cd726c17a154d33b35a4eb7237bd5eaae85f72380840606b9b",
+  "en": "Right now I'm more concerned about\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2f020",
+  "sha256": "46665f0a269707d34c8eb70dd9ee2653111f26fa25912c90b4f21936883a589e",
+  "en": "Mira?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2f0b0",
+  "sha256": "73eba88b326ef16ff46763bd374f8d08822816510b7db56203e3bb4fcd4e7b25",
+  "en": "Yes, though I'm afraid we'll have to leave this one to Goh\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2f2a0",
+  "sha256": "a80b55862b7f5ef6ff2089b025cafed6c675b0f2305944e4622aee7d583da295",
+  "en": "Masato's Dad",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2f2f0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2f320",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13d2f370",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

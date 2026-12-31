@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:011c04c0",
+  "sha256": "189b5389c32cbcafd2913b751f8e060f4acfba70f2290ff559e938af788feb0f",
+  "en": "All right! We changed its course!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c05d0",
+  "sha256": "e28607438371100b630cca04b0e7f2ce04bbab111bbcd4d9e5de05b024580824",
+  "en": "That's not enough. As long as there's a chance it could hit Earth, you must destroy it completely!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c0870",
+  "sha256": "d0195322dd6cd500b750a351a36cfaf41f12c1fb63eaf36c269c185450c6f8cf",
+  "en": "Even a rock that size could do serious damage if it reached the surface!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c0a90",
+  "sha256": "c704df238ff8d7dad3466d37f6e6d763c4f285bde66e3a29d9b13023b58243b5",
+  "en": "Got it! We'll blast it to dust!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c0bb0",
+  "sha256": "9e6e1c7e33f2934e52269ffd1216253582fd69571a6cdc7eff9f3f6c85f5ee55",
+  "en": "Lt. Leanica, can you give us a damage estimate in case any of these rocks hit Earth?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c0dc0",
+  "sha256": "795bdf31ab2b9385da94a3a8c735919fda09a1f8a36f31007ed9411e5589ac41",
+  "en": "Yes! I'll put a gauge on your monitor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c0f30",
+  "sha256": "eaf2141b30d43e41312ab0a82a6d875134683d1f37c0edb1bc8bdaf2110c8919",
+  "en": "Second wave entering the area! Six small and medium rocks incoming!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1130",
+  "sha256": "4e4159005e74512eedb49e40f04a5065cb90c7330a1309046b5ceb2392b03c8d",
+  "en": "Third wave incoming! Some large rocks in this group! Make sure you destroy them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1380",
+  "sha256": "9aa7f0a3bad2c7ff169167b4a4cea8a7b98d03899a602e39905819eb05ba44eb",
+  "en": "One rock's beyond interception range! It's going to hit the surface!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1560",
+  "sha256": "8cb5b2e028c53534c5b0637caf13c61c1cd132df86ca1b88ed3d523ef0d1a76f",
+  "en": "Damn it! We missed one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1660",
+  "sha256": "d1d2f9ee394904381c8056cba4de409c4bfa29678311c530f38175643072ccfd",
+  "en": "One rock has passed the interception limit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1780",
+  "sha256": "a2c8bffcc4cfd5ad978da603c5de048647e1bb60f19a32078a1b5e2b2db99a2b",
+  "en": "A rock got through! It's falling to Earth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1870",
+  "sha256": "dd478391313de21fa27f32b003f2cadac24d387c6c6c1cdf95cdd80bf6cb67b0",
+  "en": "A rock's past the limit and on a collision course!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1a00",
+  "sha256": "edd553cd06aef286b9f6efe7d9f62dbf9616328452ae240403031391ff8bcbfa",
+  "en": "Oh no…! Another one! We can't let any more through!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1b60",
+  "sha256": "982b1d101f25ce9342d83e210cb194a0b43bb557e9eac347c63dbcd474558a5e",
+  "en": "Final wave incoming! Mostly large rocks! Hit them with everything you've got!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1e10",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1e40",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1eb0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011c1ed0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

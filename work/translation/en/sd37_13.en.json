@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:27d2c610",
+  "sha256": "2361a137dfaa2f032627ede54b4056eb080c48b12f9bb768c1baefe25e09a734",
+  "en": "The hard part lies ahead…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2c6e0",
+  "sha256": "7e1113d5919f71ad34081a815855fead340a5adb8a9def52a262433545c18de6",
+  "en": "Indeed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2c730",
+  "sha256": "b1c3de6e7835ead2bd8de919de02da3d781818f0ffabab8675d2dc18af59b9d0",
+  "en": "In this galaxy alone, over a thousand fleets must still be operating mobile fortresses on the scale of Boddole Zer and Laplamiz.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2ca40",
+  "sha256": "5040c4edda9e5cc1ba0b5490f8e391f9829c5c510a40aa66ed1682fd798c7a1d",
+  "en": "True…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2cab0",
+  "sha256": "4b9be6cfcc093cd3827cf6f9cc8999cf03705e90e21340d27f9e49a6952ad4ad",
+  "en": "But if a single song could do all this… we must put our faith in the power of culture.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2cd40",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2cd90",
+  "sha256": "ebb0d2925d9e369c0aaa6eadbac619ff219a01e71aa76d2bae1866bf80753752",
+  "en": "What was that song, in the end?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2ceb0",
+  "sha256": "36625b8c9cd1d5f331229cec9bd2f472671992ce8063ed36b58f40a455df43bc",
+  "en": "Just a pop song.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2cf50",
+  "sha256": "86b4c14549652c0296c44965d70b734daa09c7fe357fafe9f8f29a7e0fce8440",
+  "en": "A pop song?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2cfa0",
+  "sha256": "80d7df63840fa97fdbe68fcb311a001330cd0284829b8b986a5927ca05e9f0c4",
+  "en": "One that was popular in an alien city… tens of thousands of years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2d0e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2d130",
+  "sha256": "2a1b6bbe8c0412ad6e08989c88dc5650d7322ae27f80e9b5b45f328003d00f23",
+  "en": "(Just an ordinary love song…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2d240",
+  "sha256": "aee77ca391e0360e1923a98e34cdeebf5256e850640491d7212b60cc7d08dbdd",
+  "en": "Exsedol 4970",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2d2e0",
+  "sha256": "f98847c5cec404a509292f50e5c2a0b060620c644c8dd2d097f13b01450e55c0",
+  "en": "Britai 7018",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2d370",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d2d3a0",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ }
+]

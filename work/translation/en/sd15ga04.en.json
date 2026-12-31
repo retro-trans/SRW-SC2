@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:0300c500",
+  "sha256": "40739cede0476ffffee2acacbc527f7f43360e4fb94201ab656854eac69a8ab9",
+  "en": "All Mimetic Beast readings have vanished!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300c5d0",
+  "sha256": "f92cf81c2fbb4ac1da1099a3ebb6b0b03f2fa8f2a796ea8aa916e8d44fd6476c",
+  "en": "So you're not the one either…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300c680",
+  "sha256": "547c85a0eda7b76f3506ed5bf737724feb10232a86fcfcb1d596488e3789eeec",
+  "en": "That's it for now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300c700",
+  "sha256": "421e370f2d167f6a7c8b1c6bb4275d04eea5bfb7e1034b17ee1f04e84580fb63",
+  "en": "Ken…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300c750",
+  "sha256": "9c9a9b8d49da6eddc4beac912e07225f780480d82e4fce62a3792a18ad711efc",
+  "en": "Wait! Don't go, Ken! Take me… Take me with you! Keeeen!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300c970",
+  "sha256": "d0e3fd81206ffa45396df151b3144e9c2cf334b1271ce21fe12e05686e14661a",
+  "en": "Lou! Don't go, Lou!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300ca90",
+  "sha256": "0200752a7e5ebd3263e26076ef545c011748864c4cc1bdb274b8f84ea2372f17",
+  "en": "Grrrgh!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300caf0",
+  "sha256": "3ed893bcc323fb279d155f34bdb91ae9966b758fc1beb664c2abf760beb79326",
+  "en": "Again! Yet again! Am I, Dangel, still not strong enough?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300cd20",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300cd90",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300cdb0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300cde0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0300ce10",
+  "sha256": "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730",
+  "en": "Dangel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

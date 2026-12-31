@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:078e4eb0",
+  "sha256": "dd98b2a8827c494f3513c2e7a0152c66a56272381da775b824d6cc82680159e9",
+  "en": "Energy in the enemy's main gun is dispersing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e4fb0",
+  "sha256": "253c5d3d01e4c712654b6ac8bd56fb054aa3b66d756510932f6607c1321942d2",
+  "en": "We made it through that one…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e5080",
+  "sha256": "dc6d961c2871a254d977ffd429d93e2fb9676545d3f9665ea3192bb29d6537ab",
+  "en": "No… Too soon to relax.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e51c0",
+  "sha256": "9abe15e40f73c2ef1da4e17fc2a386469a4f192f78e4c4bfde638241317b5cd5",
+  "en": "They're coming at us in waves! All units, switch to intercepting enemy craft!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e5360",
+  "sha256": "609bc8e22bdc8266f67cf315e6d66318ce1a3a5c8bc4af6b1fd6b88f111826b8",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e53d0",
+  "sha256": "965e94915c424c80f86af2d0b0433acf9e94292c8ec57d00826a87cb68002bd0",
+  "en": "Enemy main gun charging!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e54c0",
+  "sha256": "3a691737770aaf2c6afd34be1365e19e57efc36db36c9afed41b75f353730bd8",
+  "en": "No time to evade!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e5570",
+  "sha256": "8dcaaf2c2075b04dba9d4fbdf96eae2f0450c829d49b49cd2b11ae8427c6def1",
+  "en": "Gah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e55c0",
+  "sha256": "8f38b6a3c9479b382fed58bf0e82fd6d1a0d80f70a2d015d18b50654f27f0b40",
+  "en": "Is this the end?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e5690",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e5700",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:078e5760",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

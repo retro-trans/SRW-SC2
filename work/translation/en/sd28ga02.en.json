@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:05858240",
+  "sha256": "5a1e994a7eb57dc946dd396746411944ad05790722fe4ff73a86f23e4884c146",
+  "en": "Hyahahahaha! This is the best!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058583b0",
+  "sha256": "a8f477835844222ae8316fafdc040ef6a116b8a41e607c6724029b59aada19ba",
+  "en": "Come on, you weaklings! Hurry up and die!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058584f0",
+  "sha256": "b489f96de747776a5146b8b1924557c3d37fa4e0f0bf0ab4b54ca122685d97b0",
+  "en": "He's… one of those Extended we fought before!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05858660",
+  "sha256": "e7018a4f3d0993510f8c2e72e0a4e6e26a39840d3c3cbb2bf03950c17ca123a9",
+  "en": "I can see it now! You're just like I used to be!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058587a0",
+  "sha256": "a11edc269ac5d9078eca48bdcb40b7fd32fe3cbc868139ea697dad0ee768fe5c",
+  "en": "A puppet forced to fight, controlled by a system you can't resist!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05858930",
+  "sha256": "7a2bb30b5b6f79f1aa8c87e7f716c9ff7e35733c632e69feebbcc8c482e605ac",
+  "en": "Then the least I can do is end it myself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05858a30",
+  "sha256": "142ae1feff96b152a0cd2bc5fc67487b4ea34d15ef1d4f4aa75595ce033e5d54",
+  "en": "Quit your damn yapping!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05858b50",
+  "sha256": "53fe804572aa3f9fc11ba76249b0479f35cfd4a91cce9f5f5856944c31d6aee1",
+  "en": "Come on, come on! What's the matter, scared?! Bring it on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05858d20",
+  "sha256": "d16eca309a7145146c5c91a4029e948b3d492289a03692382db90a5e7296b288",
+  "en": "That voice…! Sting?! Is that you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05858e20",
+  "sha256": "d535a2b32d07995d65bdcd0ca4fbe23fa1fa78da751f18921e4bc345b00e15bc",
+  "en": "Huh?! How the hell do you know my name?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05858f80",
+  "sha256": "58b3ce7f572bace3c1218ce3778769497fb5dd7bfd56a9a934990849fd3308bd",
+  "en": "Stop it, Sting! Auel and Stella are dead! There's no reason for you to throw your life away too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05859230",
+  "sha256": "efbb5bd0fa88eabd92c5c9c845171133a244accc928d34e9601bc0d48b8fdf57",
+  "en": "Quit talking nonsense! I asked you how the hell you know my name!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058594c0",
+  "sha256": "a47a1f39b12f697fa32d35da2edb8e8162c221e4677f3146b680b795cbdecaf4",
+  "en": "It's me, Neo! From Phantom Pain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058595f0",
+  "sha256": "4f526cc508aa90433e3ede751aa399b96e0376ab3cf5771ded29cda0fa8f9f76",
+  "en": "Huh? You… Phantom Pain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05859720",
+  "sha256": "42814976f0e21be2e03fa94bb7db336b3fc46e09db9fe6ab5b3a96d71fd0f9f8",
+  "en": "Heh! Don't make me laugh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05859820",
+  "sha256": "939956f9a97d7f1fac410bb07ad6c0e1b8e6efcb75256ac50fca888016ddabb8",
+  "en": "Phantom Pain's MY code name! Mine and mine alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05859a20",
+  "sha256": "1afde3b01486b2ca0b22f2502fbe0b960e6036252d529f5d7a82ae2238f22e77",
+  "en": "Damn… They've tampered with his memories again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05859b20",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05859b80",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05859bc0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

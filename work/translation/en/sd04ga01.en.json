@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:00d0a690",
+  "sha256": "9deb8b182186dcea7286da63a08280aa138b25c50787ee14fa8cdd3d358d900d",
+  "en": "What's going on? All I see are Mimetic Beasts. No sign of the Mycenaeans.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d0a8b0",
+  "sha256": "6d4139ffce82ddea29dde3ff162f5ee71cd770bac2199b869da4ffa400c92e0d",
+  "en": "Was our intel wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d0a990",
+  "sha256": "778516f06eea2387c9c2806738324c84a51e71e950c7af92a83fd5a57b94ebf4",
+  "en": "No, Tetsuya! It looks like they've outsmarted us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d0ab70",
+  "sha256": "0c7ada33d7d7d192233784685b6590c01ce030f114acde516a556532e4d100b0",
+  "en": "Damn! They circled around to the landward side?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d0aca0",
+  "sha256": "8dad5365449f23c4ce03cdf16b21d4431d748420d98c6b6e8a375d0ca8b60c52",
+  "en": "They've got us in a pincer! Son of a bitch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d0adb0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d0ade0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00d0ae20",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:0ab8a2f0",
+  "sha256": "e983ecea9ac1aaf558f2936bc8df585276603b4fcf17effae916f77de82e5f97",
+  "en": "Now that we've got the place to ourselves, let's get to the point, Ko.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8a4e0",
+  "sha256": "30dd1d10866fbb39eaed2d30131edcf48d7984c0daeb7422e45bf3e5f2e5621a",
+  "en": "…You knew?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8a580",
+  "sha256": "ebde83ea80e998360ff7ad5f6e38b0793615375be4d8777a8500334be0a52ee0",
+  "en": "Of course. I noticed, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8a610",
+  "sha256": "a7971dd5c42dea9a562e9083861a34304b2a60d7c23e8b0badd5349a3754acba",
+  "en": "I can never get anything past you two.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8a6f0",
+  "sha256": "2363c3c6b27487102c1977a479c6939070c8ed936c158291d1accfea59be68e7",
+  "en": "Drop the formalities. What's on your mind?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8a810",
+  "sha256": "146f9894e3f96c9028bd1c6ca7789ce42f95fb26af2c152a4b2e8ba6104cb342",
+  "en": "First, Professor Soga's motives. Why build something like this now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8aa70",
+  "sha256": "6f95ba2ea39e380f959d3f2a512a2f5c902c2d7de5c5e59abb3eafdc708a5db0",
+  "en": "Good question. To prove his theories? Or to get back at us…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8acd0",
+  "sha256": "c4a820cd179c70ff03026dd41f61813920ab8708d66c63db1fb8c8e25deef8d5",
+  "en": "Then there's the question of funding. Brilliant as he is, the professor couldn't have built that thing alone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8afc0",
+  "sha256": "f054cf565ceec7078d93d450e43b2cb90cb2c42b19c1466fc059f00d42be07d6",
+  "en": "After all, cost was one reason we turned it down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8b170",
+  "sha256": "fe725da0a89012a07b1ccf9c63d1ec9dd9adeaaf653b0b4dfab631679026066c",
+  "en": "Who's backing him? What do they want? Yes, we'd better look into it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8b430",
+  "sha256": "625bee3d1a6609a0de563aba21bd068f1a04b44a685d1daebcd79bc4d4585315",
+  "en": "My last concern is Tachibana.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8b540",
+  "sha256": "f6cab3e3f2d638e285da52e6bbd5abf20edc27fd60ef5c29be492e0dd47adc44",
+  "en": "You always look out for your people, Ko. For all the thanks you get.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8b760",
+  "sha256": "991c9217d13ac7c7cd253014c9885367cf699ca15da98fed2676e4c9d69612ca",
+  "en": "You're worried about him, aren't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8b830",
+  "sha256": "07a9de6ae8f01b155bb16dc203c7ec910eebbc6a978216a8051277f1f7812e43",
+  "en": "Neural feedback is your specialty. You know better than anyone how easily a pilot could lose control…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8baf0",
+  "sha256": "f2f8cccbe99f86b3edbc353d3f3fb7d50d8a612583eca5a17ee1e22d86b2ec47",
+  "en": "I believe Habakiri's first pilot lost control and strayed into A3 territory.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8bd70",
+  "sha256": "d52d2a9074e8be74184c9e42c417ae35a34b675ff7283b6c02578ba7a69022cc",
+  "en": "Tachibana seems to be adapting, but if the same thing happens to him…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8bf80",
+  "sha256": "98f69e5393efa61cfeb0bbd02aaec7bf75d12a86b9c0da5ae8a26ab40339d843",
+  "en": "The Super Robot Act would oblige us to kill Lt. Tachibana…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8c170",
+  "sha256": "7f53e7ea7132a739230f1e87d84fb583e2cd25640da37caa5b97691c8707fe8e",
+  "en": "So even we scientists have our hands tied…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8c310",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8c340",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ab8c390",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

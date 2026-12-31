@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:06f62840",
+  "sha256": "09cbbebd6c845b1f546b64bdf6c861fbc79763d3c36c3892de4ed07090951a9a",
+  "en": "You filthy traitor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f62940",
+  "sha256": "b1bde4ea42664a30d57f470449cae297ac697e01de3866aedb4c3eda88db2c70",
+  "en": "Shinn?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f629a0",
+  "sha256": "65467ae3632ab82b8effc9aca90b7cae9c4bb601d50b56bca23d23665bbcfd79",
+  "en": "Damn it! How can I lose to you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f62ae0",
+  "sha256": "943265c08fb8f04b1e6b40a32b3091b36aef63302d0e7ebc843bc2295b9c87ed",
+  "en": "Enough, Shinn! Stop fighting with your mind trapped in the past!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f62c70",
+  "sha256": "0114a2a88c0a3356f37415c6787eef0def6adf91a8fe44cbcc1b182bab9663d8",
+  "en": "Nothing you do will bring any of it back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f62da0",
+  "sha256": "21f61596d33029cfe75533d33701908d86f65928325c074bcdca1c80c8d6221e",
+  "en": "Wh-What are you…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f62e10",
+  "sha256": "b967847c577c9ec641a69da1c5bba46910963ccc15afff4375e7d49871e2bcc0",
+  "en": "Are you going to destroy the future too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f62f30",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f62f60",
+  "sha256": "e69f96ac72c080761fa99fc550495a57a2d1b14aa6f753130fa4c54b79cdfaaa",
+  "en": "Is this really the power you wanted?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f630b0",
+  "sha256": "ae1cb8c57d5c2f2d4893d3fdc3a3b0aa503d8b30f91a3809f6b4b93b9de5b33b",
+  "en": "Ghh… But… But!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f631b0",
+  "sha256": "43de9e9e1b0bfcac34479303497e62aa2cb570c0d7ac049864b090f061034f8b",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f63260",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f63290",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ }
+]

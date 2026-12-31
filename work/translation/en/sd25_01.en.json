@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:18c45c80",
+  "sha256": "3e7522cc7c30d7d52d3e3458b0efd222d6fa0530c58775ee6fb9a8efb296140b",
+  "en": "Given the Federation's control over the flow of information, many of you may be unaware of what has happened.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c45f00",
+  "sha256": "f47bd44f0cb59ce5e96c015a693b3fd5c158e050efdda14f82eb686581f54e65",
+  "en": "These images were taken today in the cities of western Eurasia…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c46090",
+  "sha256": "19c118aaf71a8ea0eb462a0a5b05d6b2f7eae45d39ad8ceec61312159b244f05",
+  "en": "As a massive warship from the Federation's ally Bishott and the Federation's own colossal new weapon invaded.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c46380",
+  "sha256": "b5561e4859037be4e83de7a3beb18db83b14f28845cc9be8da3e8e353ff314ec",
+  "en": "What is this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c46420",
+  "sha256": "7d807630b6a4b205ad48f3f9e1a404033214b4792909e73dba3198db2aa8e178",
+  "en": "Stop it! Cut off the broadcast! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c465a0",
+  "sha256": "3d39b437dc0146c1b01f9f680807cb09589129e1c1b79cecd6f375a3212c068c",
+  "en": "They struck without warning, burning three cities to the ground with their inhabitants still inside, unable to flee.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c46880",
+  "sha256": "db4c213e70f5ba7d428d46671071d70c5a2b1a9c3a9ab5ea969bc8c95f2bba47",
+  "en": "We moved immediately to stop them. Tragically, despite our efforts, many lives were lost.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c46b60",
+  "sha256": "111c2be2064fdc13b5dd694b034c1325de291cc83e3e33569ebff2f58e69263f",
+  "en": "Earth's forces attacked cities on Earth. How did it come to this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c46dc0",
+  "sha256": "c1ac399b77113e176add2b6fd8be9eeaffe3aa10135ca1365e2f0deadd2a0b6e",
+  "en": "Stop it! What are you doing?! Get that off the air now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c46fb0",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18c47020",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ }
+]

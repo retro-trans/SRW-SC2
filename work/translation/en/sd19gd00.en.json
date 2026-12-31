@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:0410ca60",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ugh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410cab0",
+  "sha256": "9b88ace36f625d0711fd11a6dc3f384107a1834410f03b4dce11fd94a9457a14",
+  "en": "Of all the times for this… headache… to come back…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410cc00",
+  "sha256": "6488530349bd0969f23a329a727e7439677cc8c1bd8960fffec101e59b9df4d2",
+  "en": "Every time I swing my sword… the pain gets worse…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410cd30",
+  "sha256": "9f7845b1472204f8f6b81a40ca19d0ce311d2bba9fc4c1e0ee4025172864294a",
+  "en": "(I know, Habakiri! You want to keep fighting!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410cf40",
+  "sha256": "33aefbd832b94a29cb089de0acffe3460dd5e2a2ff1d162cd5b81896b42f4ffa",
+  "en": "(You're trying to make me move… like some bloodthirsty killing machine…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410d1a0",
+  "sha256": "af5ba16d41b474acd063c3604d720c02996bda5953a75905b20eae3fb98da586",
+  "en": "(But then we'd be just like them, Habakiri!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410d330",
+  "sha256": "c179491d6adcc4d5bf032461b02855a705efe28980a811849ea290e439284efb",
+  "en": "(Fight blindly and people die. You may want to turn me into a killer, but I WILL bring you under control!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410d6b0",
+  "sha256": "faa678362b8cd4556ad4a0f90b0d6beca408636376a3a8bdb355557735b8093a",
+  "en": "(We can't let any more innocent people die because of us! Not one more!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410d960",
+  "sha256": "4872a2226c943b171ed38a82a084d46961de3eca83a4391fd4a9080903dc765a",
+  "en": "I can do this! The Zeta Gundam's even better than I expected. Now I can really cut loose!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410db70",
+  "sha256": "89473fff23579b8682b15c5d12fac2339469e4918b5e8d4134bf1880b6e0ba3d",
+  "en": "Seven years since I last piloted a Gundam…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410dc90",
+  "sha256": "389a4254b1aac0f43135e073710540817635f9fc34351be08a8a4b04b4d91d81",
+  "en": "The Nu Gundam's handling beautifully. I can take on anyone in this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410de80",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410dec0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0410df10",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,478 @@
+[
+ {
+  "id": "03:24a9ff30",
+  "sha256": "3e88e380e0079de84e105fb58e9e139ba01933348dc2d5eb6960582b1b2453a8",
+  "en": "I see. So Commander Kunugi's been reinstated.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa0090",
+  "sha256": "9061dfa62e19260ebef8b98fd4f1ec9daa5610b223bb01af53f66dfef8e2ebfd",
+  "en": "Yes. Former Inspector Makoto Isshiki was removed for acting on his own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa0260",
+  "sha256": "83528647ab07cc3a2a7ee4378177705bc77f3749fa889e8ece8232ecaa68226c",
+  "en": "The White Snake was so eager to see Kamina tried, and now he's the one facing a board of inquiry. Ironic.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa04e0",
+  "sha256": "2e89785c8dd81334ca874c60e4058bccb92fe3199a1ed7211048b3e383f0d426",
+  "en": "So what now? We've still got the same problem on our hands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa06c0",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa0710",
+  "sha256": "92ab32d58edca13b0726ce2636bf982323b49d4d792eb0bb3c3c379c33341ca8",
+  "en": "Another city just appeared over Hawaii.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa08d0",
+  "sha256": "6099cf0013a130d3c00e96dce92ead999720ae99afec14087cd3b786282effad",
+  "en": "The cities keep multiplying. At this rate they'll cover the entire planet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa0a90",
+  "sha256": "8362c4deb2a1ff59480a4ecbf1617a70216436aa8b3e88cd80224f60ee91ebd8",
+  "en": "We could have a global panic on our hands. What's the Unity Government doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa0cc0",
+  "sha256": "9fb320e5772cc94719f1f8dcc3ff5a7962f6429adfb22819775343d87ec3f923",
+  "en": "Enforcing a strict hold-fire order for now. We consider it highly unlikely that those cities are weapons.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1010",
+  "sha256": "f31b2a179a3a5809f99f5e711a56b6e6fc532a222340e32529684f9e70056e37",
+  "en": "But then what? At this rate the MU'll take over the whole planet!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1290",
+  "sha256": "5f0dd639d259990aa5cf407f088b57026bfe71b65e04abad2977fc36b0582560",
+  "en": "The reason you won't let us attack the cities… Is it what happened fifteen years ago, in the MU War?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1580",
+  "sha256": "5ddde9267a5720747aa0708fa7e56da22699dc231a9c035edf238a164ea98c1f",
+  "en": "Yes, it is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1600",
+  "sha256": "3676ad22856d6fc06d79a149b9789bdae1842bf3cb2556427b6674ef614c40f6",
+  "en": "What happened in the MU War?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa16c0",
+  "sha256": "d2c24ff8adca1c93283741d50622f87eacd09fb036896cdbd5c0f2aa5460ab5e",
+  "en": "Akira, Mari and Anna would've been babies back then, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1890",
+  "sha256": "c7f6158b04bf1e72ce74f27de0d231e0985dcd0e39d3ebcbd976fdfa818ac2ef",
+  "en": "We weren't much older ourselves. We know the basics, but could you go over it again so we're all on the same page?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1bb0",
+  "sha256": "19323783035a0d8da2e4f6270ec2e74d544a7c18ee07d0b5da3935a58e4db052",
+  "en": "Yes, I suppose I should.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1c40",
+  "sha256": "f91f07529a77f2b4a640132156dfe7c5c81845001a0026a356d1b385be1ffa2d",
+  "en": "Um… Now that you mention it, we covered this in history class.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa1dd0",
+  "sha256": "c46a47252f2a2c011623ace8ec29be0e4f3019f4a49a8315a853db7db6bc68b0",
+  "en": "Fifteen years ago the MU Dolems launched an all-out attack and dealt the Federation a devastating blow…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa2090",
+  "sha256": "6579e0c04fecd0be0cdf4cef53a5699e76179134c7c058e32c1bcde19232903a",
+  "en": "Was there something else?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa21a0",
+  "sha256": "9d4a2700346d883d5bca30d280e4cd838994819b5d00a01bbf89f44634003608",
+  "en": "The trouble is how it started. We humans were the ones who struck first, attacking a floating MU city.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa2410",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa2450",
+  "sha256": "58aa5e10058372850059fec29357b56ed567a6e9b6bfe8ee1d6bc63428d496fe",
+  "en": "We hit the MU city over Sendai with a tactical nuclear weapon, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa26a0",
+  "sha256": "fee169113e2c34362eb46621e4a0344113e1c1188f8b88e6429250bcd1225125",
+  "en": "The MU retaliated, wiping out Federation bases around the world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa2850",
+  "sha256": "2013b0e4520f842a6c9970cd39ecfac0ca2ecffc4191c8d23781945f4be26546",
+  "en": "After silencing the world overnight, the MU eventually sealed Tokyo inside the absolute barrier and shut themselves away…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa2b20",
+  "sha256": "a7abbad87a2444e99882fbae5322c11728ee05e7f948658392e73edd6dc2230e",
+  "en": "That's how it went, wasn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa2bd0",
+  "sha256": "5f04c0bc27db1ee4ea84dc356b4127b37c37d888bde3b7e468cb7112c50c6ee2",
+  "en": "Yes. Weakened by defeat, the Federation lost what held it together and began to fall apart.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa2e30",
+  "sha256": "1e643e2b9a038df7c379a91b3df8ca19c508cb9d50686f541bf5bd02e1808470",
+  "en": "Each nation raced to develop weapons of its own, desperate to find a way to fight the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa3130",
+  "sha256": "9a72c52ac8a284cdcd585926ac1377be5773bac20518f8c66e8295f0c7ef4af8",
+  "en": "That's when they developed mobile suits and Destroids, wasn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa3360",
+  "sha256": "58324838c774f7c8b6ac43464bb9b7fe19fbcf89cd7fa28db78037c652acae46",
+  "en": "Yes. Then ten years ago, the crash of ASS-1, the Macross, sparked a full-scale war.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa3660",
+  "sha256": "d75b51ec2173d5f9871c256b095c8a33312315542146c80f3ce1ea1314de358e",
+  "en": "The scramble for the Macross and the Principality of Zeon's subsequent war of independence both grew out of that arms race.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa3a10",
+  "sha256": "a55e0b98edad99e776e041b3f012ff267847669e434db55784535d0802743f2e",
+  "en": "In hindsight, of course, all that money flowed straight to Logos and built up their power.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa3d60",
+  "sha256": "5dab0044caba46e816ddb2944fbd4cb41a2d7f10870fcca6684873c36cb64ab0",
+  "en": "And the fighting dragged on right up until the peace agreement we just signed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa3fc0",
+  "sha256": "ab3cb4f683272ef5e9f458981101799e9f3d1d26b20ae533b36a28b8aa2ce930",
+  "en": "Federation tyranny, repression of the colonies, discrimination against Coordinators…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4190",
+  "sha256": "fbc1457fea9c4874acbbdf6aec7fd9f5608548009e5be73cdac9bd67ac0c6212",
+  "en": "Even if the seeds of conflict had been there for ages, what made them flare up was…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4460",
+  "sha256": "6ef6a95429c13f82452eea1596c286c02dd56bb978cd513b43ce1dd5482a8f76",
+  "en": "That first strike fifteen years ago. That's what you're saying, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa45e0",
+  "sha256": "a52bec1333a962beb6aafa881df12b17484e555323d1b314d648744d4b27b3c5",
+  "en": "So if humanity hadn't attacked first, there'd never have been a war?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4840",
+  "sha256": "7eda9d88bf2a907056f8c313621874e68816a1a7ae2e72142aeb3d22036a39e6",
+  "en": "There's really no way to tell. History has no room for what-ifs, as they say…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4a80",
+  "sha256": "f0971faa1682e3e588d512c1a4633522d9dbf003aca65c6bfa5e571ea8582094",
+  "en": "Hm?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4ac0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4af0",
+  "sha256": "662d78548833afbede62de5bd5e4c558d6d1e32d6df031bf01baec099cfdc34a",
+  "en": "Heh… Heh heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4b80",
+  "sha256": "c0ea6b2405ac009e2ddd3d097c84d6abba2f60cf9b1fe3665911693830edb55e",
+  "en": "Wh-What the hell is this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4c40",
+  "sha256": "3e9925cbd31d61a58e6be9ae0b2b042b51ec9f1859463ff71b7b6d17bb9d276a",
+  "en": "A hologram?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4cf0",
+  "sha256": "8561ca6aade76bf74112222aeb961b9ad6d044753bd5cd21337a23d905261d08",
+  "en": "Ladies and gentlemen… Consider me a special envoy of the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4e80",
+  "sha256": "c6075d49759f8baad609d54b4c0a0576b7fc6bbd6b5589a170ada3dd5ffdc735",
+  "en": "An envoy of the MU?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa4f30",
+  "sha256": "a0b536223fa2f352cbfb6fabf903bf9cb2e8e2b14a5d7e6414fd5562e5148fcc",
+  "en": "We have been freed from our prison of time. You have our thanks for your help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa51c0",
+  "sha256": "c81749efb3faf6c9fe8eb97bbe0daf66a2293bc493a7581add0ceab5dacdbd0c",
+  "en": "And now we command you to lay down your arms and surrender immediately.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa53b0",
+  "sha256": "cc32b4ca41c68be8bd20d95c4e0b90c53c740065dab530a38dd89ed7501296ef",
+  "en": "You have twenty-four hours. Refuse, and a great calamity will descend upon your heads!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa56f0",
+  "sha256": "41ff4588b04794ef860efb4e889a7315dad65a98170de80a5ef5b3603b26fb9c",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5790",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa57e0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5800",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5850",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa58c0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5910",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5940",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5970",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5990",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa59d0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5a00",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5a30",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5a60",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5a90",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5ad0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5b20",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5b70",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5ba0",
+  "sha256": "812109326489e3efd6c32b219c46401832ea529dae15fedbd0aa8824a5166433",
+  "en": "Kuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5bd0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24aa5c00",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

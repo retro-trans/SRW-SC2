@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:042f5840",
+  "sha256": "c1721193e3fb027b49bc4e90b386c8ccda27c7880989da1569cd97b4efa86d29",
+  "en": "Tetsuya… Tsurugi…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f58b0",
+  "sha256": "833c41f6f8c90f45a5a6a2dfaa597e316c0bfec71416fd552ff6aef7f81f88d6",
+  "en": "Great Dark General!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f5930",
+  "sha256": "1e7e34bb260943e8e39ce248d62aa02b0151b7700813b34ccb832e993e22a40d",
+  "en": "Great Dark General, return at once! You must withdraw for now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f5af0",
+  "sha256": "cc9db3bd11578706f8f316a842d7aeff64f6b1cefc2e98c008f577ee8508dc5b",
+  "en": "No need… All I need now is a warrior's song to carry me through the torments of hell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f5d60",
+  "sha256": "432229491670c7d8ba4585196677393a14188f6ecd09a177b61b199315846bd5",
+  "en": "Bwahahahahaha…! Ha… ha… ha…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f5eb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f5f00",
+  "sha256": "375bcf9be793eed3a18850eaa380c4590191d0e7524155cab1ad932e97864053",
+  "en": "Great Dark General…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f5f70",
+  "sha256": "44bc06cb408859e9814d19d6df5c20721946cde1fd2262a3507f7816c8e5a7df",
+  "en": "You chose the wrong path, but you were a valiant general.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f6120",
+  "sha256": "2c8e564953bf2a0293cd80cfcbb68dce4d29bee9d9295ed81ac5d9a2cd1d69ed",
+  "en": "Great Dark General",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f6180",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:042f61b0",
+  "sha256": "3d200ea76eec0cf6c1173fc1a98c2073b3b912db4908f45d4f831e69cb4578ee",
+  "en": "Mycenaean Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

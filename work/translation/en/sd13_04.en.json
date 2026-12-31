@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:1188e860",
+  "sha256": "0975199db71fd2a0f3127f0439253838a783927f9c8796b918db70d1fde3de46",
+  "en": "Repair report, Captain. The engines are back online, but we can only get 40 percent out of them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188eac0",
+  "sha256": "e022fad309a4966d9dc369fb18fdf2d14f44a6bd0dfae01afdfa93dfef4c763d",
+  "en": "I'm afraid the repair crews will have to keep at it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188ec60",
+  "sha256": "5514a017bfb9b0ebad65177dabaaa69d970c99d1290c70961cd788f6663b479a",
+  "en": "Arthur, do you think Orb will fire again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188edb0",
+  "sha256": "4aeeb58654c9bd42ce0c3b30bfa18f83dfe808e0a1ff413f633f13b1cb970c5a",
+  "en": "Well, they've done it once. They could do it again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188ef40",
+  "sha256": "5465e3d816986239af8a1befb37ab46b4f82ed4dddd792478c5abb81bc10815f",
+  "en": "Still, we're in A3 waters. I doubt they'll be too quick on the trigger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188f170",
+  "sha256": "bb658c0de9e2f9a727c2a995904bab68ede45b220612d00f04161db73d2111ae",
+  "en": "That goes for us, too. Meyrin, any word from A3?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188f310",
+  "sha256": "eb15b97e2bd415ee8d4fd804e34f300099d8f5616870e4ae4b49adc7a0491ab6",
+  "en": "Nothing yet. In fact, I think someone's jamming long-range communications.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188f570",
+  "sha256": "fba011800386456f7ec6362f4e9a984d9d55e125586a28aec6ab0f225a4dba8e",
+  "en": "Jamming? What's going on here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188f6c0",
+  "sha256": "8f7c2c8391c597e639b43b9be169a9e541079676c472550dc88afa5b8133f830",
+  "en": "All I can tell you is that the signal's coming from inside these waters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188f850",
+  "sha256": "8149b188c03bd777f335e8149af5a08c33c540b166f66cf3943b1189da28e426",
+  "en": "Captain, at this speed we risk being surrounded if we stay on course.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188fab0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188fb00",
+  "sha256": "6c9f9109f26867b842ba1737804dfe7ad55089496450503bb6b83b25b6c3e677",
+  "en": "Thirty degrees to port. Line up the Tannhauser.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188fc60",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "\u2026Ma'am?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188fca0",
+  "sha256": "997c50925512188c5ae8d36cec9dfe9857fdba64f271f5bd9d8957289941681b",
+  "en": "We'll sweep the lead ships out of the way and stop the Orb fleet in its tracks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1188fe40",
+  "sha256": "40be7c887f78f6c39b66ed0ae0b355f18735e2488669a63aa6e06b87ec80dd81",
+  "en": "We're in A3 waters, but with comms down, we have no choice! All hands, prepare to engage ships and mobile suits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118900f0",
+  "sha256": "fb7e7177a327ae0eacf2e2087efdae0ff5fd3e09e391a360a97740248d22a00a",
+  "en": "Y-Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11890160",
+  "sha256": "b45b76c7fb44da70ae1381172590b837958ca248cb7c5db87260f678a293692c",
+  "en": "Arthur",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118901b0",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:118901f0",
+  "sha256": "61c7e3c8bc665111e042ea9dfd24497ece31059faf64836f07601def47d4e550",
+  "en": "Meyrin",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:054f0900",
+  "sha256": "f071343d36bc4207d04f7f588c80733215a94df8287564926e14a3cf714fdc54",
+  "en": "Hah… Hah… Is it over?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f09f0",
+  "sha256": "d26e3ac24f7a4d6f9b8f9d4e5c60e5b153f94de5a2de88e63e2fd9d390162389",
+  "en": "No enemies in sight. All that's left is to take back the Macross!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f0b70",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f0ba0",
+  "sha256": "02cbed46353e698f28799b886b23dd5c594dc30ba83b803537d0361fedbb823e",
+  "en": "What's that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f0c00",
+  "sha256": "f03a461507d698c5ae6cb5e52ab1ad982e607b9ed01677a99c1af4d4ae2b5189",
+  "en": "Don't attack! He escaped with the detonator! We need a little more time to disarm the bombs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f0ee0",
+  "sha256": "03afc609834b6f1697f8d554d3fa206aee948bc6e9a700bff86eb4506a963aef",
+  "en": "Lt. Hayase! Then everyone's safe?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f1050",
+  "sha256": "509bb3f807c59ab52d4b3f3dbaf99fe5f59faee536a9207a218927175787d3eb",
+  "en": "Yes. Somehow…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f1110",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f1150",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054f11c0",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

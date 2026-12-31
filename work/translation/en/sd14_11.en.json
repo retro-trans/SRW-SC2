@@ -1,0 +1,268 @@
+[
+ {
+  "id": "03:1231ddb0",
+  "sha256": "635cdb8fdbb254309698815a3f90c92df6779c35b566c87b21cfd1aed046f38f",
+  "en": "Are you sure that's everything? That's strange…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231df00",
+  "sha256": "c95be3dbc6b6e38ec6e290d8d65d5d6827109d4e0f2685427b79a18e30d3faa5",
+  "en": "It should be. Mari, anything on the sensors?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231e090",
+  "sha256": "1932002cb780dcdaccf46e2bfb90a380c3b66241efaffcacbf1ab12648bec221",
+  "en": "Hmm… I can't find anything else. I think that's the lot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231e2b0",
+  "sha256": "a83efc1784408b714e602f380dade4e55d3e33c5d0085b46e0fee4fbcf7bc67d",
+  "en": "But the numbers don't match the number of Fossil Beasts we took down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231e460",
+  "sha256": "6a5d8c98b02d79d3aca4e62519b876c4854e533daf067b163156c5a9fdf91ae6",
+  "en": "Well, even the mightiest Fossil Beast is just a pile of rocks once we beat it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231e670",
+  "sha256": "d0c4650da3bd66b72907843c904cf01644f926e86605b273856fd76e87620ebe",
+  "en": "Your sensors probably can't tell them apart from the bedrock on the ocean floor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231e840",
+  "sha256": "f568f2f73241cdb04b6de23e25c6f2d929cb2e64201ea20c2e7db7c54f817fba",
+  "en": "How rude! I built Bluegar's sensors myself! They're hardly that cheap!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231ea90",
+  "sha256": "97dc73aa4ae79b8e6e1d2ff13c3d76a1a992c68d173b16758f2c40821c2e03be",
+  "en": "Well, if we can't find them, we can't find them. It's time we headed back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231ecb0",
+  "sha256": "833f85b9022de2f3c6ca8b2729b24419669a3eeda6435294f74019d007575141",
+  "en": "I suppose so… We'll take it from here. I doubt they'll reactivate anyway.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231ef60",
+  "sha256": "555b73600bb159499e5d062d99e0683b8cf657342c5edb2f23194d6b4d5ac6cd",
+  "en": "See you, Professor. Give the director my regards.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231f0c0",
+  "sha256": "1055608837af224a6f0c056254a74e4480630e3ef5262aad5763c7465586c524",
+  "en": "Oh, speaking of which, where's Dad? I haven't seen him…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231f260",
+  "sha256": "e3fdbb06d1135ffb7d82466eca29923ee3c2744afdf124c6f444d1d91cee90e3",
+  "en": "The director? He's been with a visitor for a while now. Some shifty-looking newspaper reporter.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231f530",
+  "sha256": "f5b9867ef5be7bfacd85bbcc75ed5f5d06e5fe0e833db86a82224263a2bed233",
+  "en": "A reporter…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231f5a0",
+  "sha256": "cafd118fdf2b1e9a8ba620eeece3cb2a401166a881d7e5afe66da093464da223",
+  "en": "And that's how it works.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231f640",
+  "sha256": "e9268e05e3e6355eb8bb29c0ad9e884d9683bc3e0dec2b861926277d517cbb67",
+  "en": "How the Demon Empire breathes life into rock and clay is still a mystery, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231f8a0",
+  "sha256": "db63ae75f6010d015c533403766e00b777ea16fd6a1ea02b49244f9d474f02b8",
+  "en": "Dr. Hibiki could tell you more. Unfortunately, he's abroad on a research trip at the moment.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231fbc0",
+  "sha256": "e263d021fbad0ec4ee8441953596ae0190947fd747bc139ffb6ccd7c356f4f07",
+  "en": "I see… Well, this has been most enlightening.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231fda0",
+  "sha256": "186008cbb2462b98ab335a7862cfb9340cf64ee80c341e2b60c80585f4d44f77",
+  "en": "And the remains of the Fossil Beasts Raideen's defeated so far… Where do those rocks go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1231ffc0",
+  "sha256": "0dea97d1c39f490f676a82ce8d8d4d6a3f049b8e570ebf1c62db6948734003e2",
+  "en": "At first we brought them back for study. These days, we leave most of them where they fall. They're just rocks, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123202d0",
+  "sha256": "0f3eafa39a3111e64ce80676d9ee0ebbbe1d5de9648275a229929e7b3eca179c",
+  "en": "Once we've checked every last one for signs of reactivation, of course.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123204e0",
+  "sha256": "3d9fccfd9221c540187405c416d58ea3f2a58bfdc6ad80bfaf5c983866d3b44e",
+  "en": "May we wrap this up? I'm rather busy, you see.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123206d0",
+  "sha256": "995dec774c1afafc3eab7766731c054b5f099344805c8de3f05b7b40c2387ddf",
+  "en": "Oh, my apologies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123207b0",
+  "sha256": "37c49137b324317a7b29dfbf4e959c847d88176b2c9852082d7663c745a61c64",
+  "en": "I hear you had quite a fireworks display out here again today. You certainly have your work cut out for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12320aa0",
+  "sha256": "189fe04abda89a2cdb6272c9f1993acb2fc17d35aeb9d0eb977cee9782a7b30d",
+  "en": "Oh, wait…! Just one last question, if you don't mind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12320c20",
+  "sha256": "a702be828ae89e251d7e8ca0a243991551e0331c3f47e7fac12a24c43038538f",
+  "en": "Go ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12320c80",
+  "sha256": "cdf917a61ae9c3fb4d4c800a55c7cc1e9b42c27d0d857d64a68b345eff23039c",
+  "en": "It's about the companies that invest in your research…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12320e00",
+  "sha256": "ed67ba172c9262734e19975162f3cd74bb4465112363dd8256b3bc75e69e3c26",
+  "en": "Quite a range, isn't it? Big energy firms, air transport, electronics… All sorts of businesses, really.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321130",
+  "sha256": "a54228f1a0c84bb15f137e52769972b2c5f7aacec4660bd7fb960e29f21fd05f",
+  "en": "It just goes to show how many sponsors have high hopes for our research into Mutron energy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123214b0",
+  "sha256": "f556d25a91bb1c45a99df66ef825a01051781c27a849be1bebf49b3429e29cfb",
+  "en": "I see… But did you know that all those companies share a single parent organization?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321740",
+  "sha256": "10c86a2042570c329db66748fb503adb55024e4d105c2a70e2ec3e9741d74fba",
+  "en": "What…? What's that you say?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:123217f0",
+  "sha256": "58ceb682e1abbef0baa5e345779bd9e3a1b419a667fb2a9cc6ec7dc1a9be87b6",
+  "en": "Oh, well… If you didn't know, forget I mentioned it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321980",
+  "sha256": "cd979f1d5b8981091d0f766b9b4c11ad59055ccd8b3dd228e5be46d3fd2fef50",
+  "en": "I'll be on my way, then. Thanks for taking the time to talk to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321bb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321c20",
+  "sha256": "ec467416a3936b1a106dc41e9e189792d5adff00df3aea3dca2473d957845039",
+  "en": "Sarumaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321c50",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321c90",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321cc0",
+  "sha256": "8a9da15f5f8e1858ab79f01dac6a71e2eb1bb04c534e5fda28df11aab2d91ccf",
+  "en": "Higashiyama",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12321cf0",
+  "sha256": "8095b4535ccf5d52abe74e7ebe68424e765c0b632d5efc4da98aa275846a4cc0",
+  "en": "Futagami",
+  "name": true,
+  "status": "reviewed"
+ }
+]

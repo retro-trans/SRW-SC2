@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:18d69b50",
+  "sha256": "3befe82cc997503b06dd31670691acb5bc956ecd4fec2b0fe53de2fc75ab917e",
+  "en": "(A-Force is nowhere in that footage…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d69cf0",
+  "sha256": "ac68075c111ad283054793929defa38416b1884b888146b18bee1a6af9236db0",
+  "en": "(Chairman… What are you… What are you trying to do?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d69e40",
+  "sha256": "b248e416ffcb06f63234c5bfbae5385fc8e651578e4db416035d8b5ee64c37bc",
+  "en": "And yet the Federation brushed aside our outstretched hand of peace…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d69fc0",
+  "sha256": "5f7ac90eeeff62c17c8080be4aa2bedd17770ae1a5d05abcb587031a03ee8a4b",
+  "en": "And burned as traitors all those who sought peace through dialogue! Even the children!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6a2f0",
+  "sha256": "aafe493e202bf0446b6218ff306d9dd43d84228a1e82c35a2b6060b4e2e35a71",
+  "en": "Hey, the whole world's watching this, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6a410",
+  "sha256": "388be904c4acf31bdd93449a493cd62225c590dfacd4af095d48dd28e53d4336",
+  "en": "Yes. This will turn the world upside down. Gil's changing the course of history as we speak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6a630",
+  "sha256": "98533053f2db3deefb287c823f138f1e5bc4a033d73590490762f57ae5e08096",
+  "en": "Hey, Athrun! Isn't this incredible?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6a780",
+  "sha256": "17914e754cdb3bd4625e18e426bea1a30fc452287e7ac73241b8a8bb232fd619",
+  "en": "It's plain as day! Now everyone will see the Federation's really to blame, and…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6aa00",
+  "sha256": "60ea7e479678dd9d47016f73252413c443c475e68ab1102707e97c31959e0cfc",
+  "en": "Athrun?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6aa70",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6aae0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6ab30",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6aba0",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18d6ac00",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ }
+]

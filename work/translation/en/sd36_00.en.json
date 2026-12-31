@@ -1,0 +1,219 @@
+[
+ {
+  "id": "03:24487e40",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24487e90",
+  "sha256": "dff11596f522dc4399cfa1a498c298b1147ec9c0825f835dbbade26b69e5e5fb",
+  "en": "Let me hear your voice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24487f20",
+  "sha256": "0b805ad267d4a82017c581cfeccfc008d921277ebabc0ce65df958a7928ebe63",
+  "en": "What will you do once you've heard it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24487ff0",
+  "sha256": "c704f5cfc937c1a21f16a9622da8995d8ef6df4cd32e76320b4bff721ea07db0",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488050",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244880a0",
+  "sha256": "0878cd1e326bdcc79015d7cc9ada16d27fd9ddf434a0c24abe3b97355e4438f2",
+  "en": "Naim Mema Nekva.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488170",
+  "sha256": "58bb1d85655ea3aba5df573184eda1eebc15ed2ee227a274c2c509f445b089dc",
+  "en": "Espa Masa…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488200",
+  "sha256": "44f5b6ad83e6f0bde1403da9c06944a63f1f90b2cbe3698a4fe20c19e0b26bb1",
+  "en": "Thank you. Will I see you again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244882e0",
+  "sha256": "40e4e380d2a2765d60dd411f9923592be1ee3620cc45c03a44ea81230adb5636",
+  "en": "Yes, you will.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488350",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244883a0",
+  "sha256": "1b8ad8ab26dd301438f8b21ef51206d32aa80c5a30fcad1e87777adbf7aa3e1a",
+  "en": "Awake at last, my sleeping beauty?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488490",
+  "sha256": "99439a83d2b9c37fe80481a1327016b845e1e35407be6c4842dc2a43c1c3eadb",
+  "en": "Ernst… I had a dream. I met her in it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488600",
+  "sha256": "255970a1082034b3bbaefcf095a90534a60013b18cee4d36f2c0d554a61fcaca",
+  "en": "I see. Was she well?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488720",
+  "sha256": "1a0de5200da539751d3e682cb0ed22f9fadb98e70d8773581282aa67d842a51c",
+  "en": "She'd grown up… Past me, and past the age to be an instrumentalist.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488910",
+  "sha256": "edd4e7b0d91af3d8e0a7a9239361b960fdfd0b7a178fdf08b3f41536faedd764",
+  "en": "She never became an instrumentalist. You're about to turn seventeen, aren't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488af0",
+  "sha256": "071e601b3a1874000865d318d6c8df8caf2dc6930b26b3226cdeb1281410bd3f",
+  "en": "I already have.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488b70",
+  "sha256": "7f007fc89873b72b9d3c450e8441376f5583fef0aa1e1a88e28c2ead46097ab2",
+  "en": "Then you too are eligible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488c50",
+  "sha256": "3ababc5232c09a09a012bdc2587520f0be79b0374453b7ea80ab83c9d81e0b0b",
+  "en": "What would you have me do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488d70",
+  "sha256": "45fb0bc2fbbb35816894b7257dc5de8c9337ce27c8db63f7c072774f6bdd6000",
+  "en": "Play beautiful music for me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488e60",
+  "sha256": "f7cf7d060ccc25758cf6fd1bd59dd5bfea9656f3554b1d4d189e1575dbd6fc1f",
+  "en": "Of my own free will, my Naacal kin?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24488f60",
+  "sha256": "10a840d300ad2e9348d0af1dfeb5898c19a03090921e0816af0aa8451d76e4e9",
+  "en": "Of your own free will, beautiful Ollin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24489060",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244890b0",
+  "sha256": "0e5170d712d2b87ceef463d23fdf841760b796b97d13aeb1d5691257cba5e1c3",
+  "en": "Helena, it's time to get ready.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244891c0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244891f0",
+  "sha256": "5e8c989864b4034407d9fe0d7e02e8f78f0862a3b70fb2356af129e91417b166",
+  "en": "It's your turn now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244892b0",
+  "sha256": "4ba53cbe116ccb76ee2021fcd76f88c170750df74ea14b0da76753019c4c9e68",
+  "en": "Come along.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24489320",
+  "sha256": "3b05ea67348422f86b658db728ecc8a31b2c0feb121a4b5f0186b7f93cae5c00",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24489390",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244893c0",
+  "sha256": "3cf1714e5c8190f08b05e5a2adc38f6297130cc8137699c62e13e83add65b4a3",
+  "en": "Quon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:244893f0",
+  "sha256": "0b956b5a43ed6636e58ead4f7c93e9461996758bb85bde0943eaa9c1b0778553",
+  "en": "Bahbem",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24489440",
+  "sha256": "b8b015e178207dbb8f858c1bfb6d4b84e6beeb45c98b94d0d6c3710d36443ee5",
+  "en": "Helena",
+  "name": true,
+  "status": "reviewed"
+ }
+]

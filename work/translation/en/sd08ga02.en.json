@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:018ed040",
+  "sha256": "e7210de143cb23cdb1b4ba54c3eba5a562a05793b64433ea72f47a18660cba1c",
+  "en": "A Vierres…! Todd?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ed110",
+  "sha256": "c1af8605db43a19d451ade32a874f9471e2c23d1c8ed9efad24bf4f95216f77c",
+  "en": "He got dragged into this Storm Sphere with me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ed2b0",
+  "sha256": "753120de8b12220e820b99fa5fcd22aeb6bf627270146c7fdff04b8ad15df5f2",
+  "en": "Sorry about the venue, Show, but this time you're gonna die!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ed460",
+  "sha256": "b65f79bc01b86c98b2150345c1c23c7cfe702d035661a9c2362b143221c379c4",
+  "en": "Ghh! Todd! The only thing getting stronger is your hatred!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ed610",
+  "sha256": "8dbe799022511dc57521cc95075ed8222427b349ed8010f4988cc53f8601d01b",
+  "en": "What's wrong with that?! I'll show you who's stronger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ed780",
+  "sha256": "79388bc5b3d6cbecfc91f95b1243a5e2dfbc67284c6a3182d497e6c59aee95a0",
+  "en": "Haven't you come to your senses yet, Todd?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ed880",
+  "sha256": "5be3d0d764631345fd96c726df4966d68648a0aad617059741bd3c95c999d0db",
+  "en": "When'd you get old enough to lecture me, Show?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018ed9f0",
+  "sha256": "3d63212e44321d98747839e885eb546ec0bc29cf1a5d9ee25816acd82d9c8191",
+  "en": "At this rate… Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018edac0",
+  "sha256": "8372be0008396e7db9af331dfeb0fe2345f4cc2da45b98dd8f77c3b851c022ec",
+  "en": "Running away, Todd?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018edb70",
+  "sha256": "3f20a7a8b22fbd193c5d59eb90ffe1ef797534b23413275f946373c14f6d7168",
+  "en": "No need to pursue him. Focus your strength on our escape!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018edce0",
+  "sha256": "92ef13e8750fbdc46aad19b0f17e0322583da0dfcbeef914bffad96cccbfee2a",
+  "en": "…Damn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018edd40",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018edd80",
+  "sha256": "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660",
+  "en": "Todd",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:018eddc0",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ }
+]

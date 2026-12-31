@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:14645bf0",
+  "sha256": "a71fbf8873e4524f64e848abc150ab0f88961547d1c5316cf484a86795b2a84c",
+  "en": "What…? That happened to the whole super robot team?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14645d90",
+  "sha256": "b1e6b89a85331203c699fb29cb613c56a084549060f782f570d7e8a5a5b30e62",
+  "en": "Yes, it seems to be true. We'd better hurry back too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14645fa0",
+  "sha256": "7e459ca4a9a59d80ed94b37dc08440c95c8b2cbc6026187fa947b27f96fa25da",
+  "en": "Show, Marvel, you must go with them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14646160",
+  "sha256": "f770c0e27509a1c41120a10ecc72e428949c2b40f325f5a46180571c5fabbf43",
+  "en": "Lady Elle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146461c0",
+  "sha256": "dd9bc4c37458089aecea1fba549487a99ca9f9f646ac743376a923a030b79356",
+  "en": "But that will leave the Goraon undefended!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146462f0",
+  "sha256": "67f1782c87f57cda8d3b67ec31fecae2d262a92c287101166a2aa22a8eb3329a",
+  "en": "Until we can contact the Gran Garan, we'll take the Goraon farther south… and seek shelter in the polar region.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146465f0",
+  "sha256": "8cefdb7a57789998e7f0ddf619c27bf1a8c95594e872afca251cea3458ec988c",
+  "en": "Even Drake can't afford to send troops that far.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14646840",
+  "sha256": "6519dcf8faa3a5bc07d7010a29eeabef3c317108b9f3bfc0bfbd09c301141288",
+  "en": "It's the people of A3 who concern me. If we lose them, this world will stray even further from the right path.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14646bb0",
+  "sha256": "52247a5175c41243cf90c9cffedc587013ee315b1a1e33d953485cce7ef13905",
+  "en": "Is that what your spiritual powers tell you, Lady Elle?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14646d30",
+  "sha256": "180c7b538a9ca2e81690acc2aaa851fbd444aaf3deb808f79a8f9d3f4f195024",
+  "en": "I don't know if I possess any true spiritual power…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14646ec0",
+  "sha256": "650645089d5707358916f320affac5ef874fafb914c23c88636dc94ce75214fb",
+  "en": "But when I saw that red-haired woman, Jeryl Coochibie, I saw something behind her.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14647110",
+  "sha256": "49404d249fc53317bc2c0ed6c576eb3e4b0f7042c625a2b93ead1b44402bbd9b",
+  "en": "A sky swallowed by an evil aura… A world shrouded in darkness… A future where all ends in despair…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146473c0",
+  "sha256": "407c9530e182d59df63a6bf8046e80826917820f44356373d3297a7ddf6bea4d",
+  "en": "We must… We must prevent that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146474c0",
+  "sha256": "457ec02cf53d9b45e508938a7143dc2e610dbdb8258480374da3e6c562d358c1",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14647550",
+  "sha256": "3a5ad26311e586d546c7783fe306cca691d90219370503e6d326895f241f2166",
+  "en": "Stay safe, Lady Elle. As soon as we've done what we must, we'll return. I swear it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14647780",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146477c0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14647810",
+  "sha256": "b233479a383bf6019eebd08af02ffabffd4f674e0c05a16befa5ca21fa245cb8",
+  "en": "Elle",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14647840",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14647880",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

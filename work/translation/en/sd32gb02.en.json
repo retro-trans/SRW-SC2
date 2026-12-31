@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:0629f670",
+  "sha256": "3f339d07d92d02f0f7e7c66b7167d6592d1327ef87ae5a55c67477b3b261a810",
+  "en": "Losing ground?! The Bramble?! I, Janera?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0629f830",
+  "sha256": "5ebcf6504a2a8b0fb94bcd9d5a4c3a2b1d9ce88a1f00164706e0682451e67969",
+  "en": "Blast it! Warchimedes! Get out there yourself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0629f9a0",
+  "sha256": "9fbdd90e5731a666fc7c725766a98399c7f5b5ee0661d28243ad4207f93efd26",
+  "en": "Yes, my lady!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0629f9f0",
+  "sha256": "effe5c49b6ed48319d49dc69ee0585a3ad9152e196bcec9e71ec8c431b4626fa",
+  "en": "(Lady Janera… You truly are a terrifying woman.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0629fb50",
+  "sha256": "f0a23f1da2eaa150eb6a4f83b114e1c121d0e3b474da37c4967756e9127c2351",
+  "en": "(But I am Supreme Commander Warchimedes! I'll be no one's pawn!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0629fd30",
+  "sha256": "0d469f9ab1b7bfb936c0184bd3188655a2d30a372b4de2fce03e2e697e795968",
+  "en": "(Watch closely, Dangel. Watch your brother fight!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0629fea0",
+  "sha256": "65305a854998c22777b3a2a3c0b610514a39b778790e495ef7be714effc80578",
+  "en": "My Darkron! Gah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0629ff80",
+  "sha256": "1eb45e255224fa0db15582f61ec1b81539e277d5b8e473a399759a37698aadfc",
+  "en": "I… I barely got out in time…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:062a00a0",
+  "sha256": "eec75e396f186e4d205b5e4a74c86e5db9bff6a6e4162c0883847f576ee2de3a",
+  "en": "That tower! If I can just reach that tower, I still have a chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:062a0260",
+  "sha256": "150755bb539bdba8258a067f9cb5b345ffd9388de920a565c8ce60e7dee12ba1",
+  "en": "Ugh! A-Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:062a0380",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:062a03d0",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ }
+]

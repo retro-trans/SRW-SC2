@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:040cd610",
+  "sha256": "df14f6d461129213feb25f272bd0e0554da0e4bf2ed7da69c431cf3f960c569c",
+  "en": "This feeling…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cd680",
+  "sha256": "295bfc87a4eff62f61e3fb703d44204187365870b2ec773831aa42a4705bffa9",
+  "en": "I'm back! Back where I belong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cd830",
+  "sha256": "54037d73118942fc08a241f350d47c8422b7c0aea35e25a6314a37d7650c827b",
+  "en": "You did it, Anna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cd8c0",
+  "sha256": "3a268a18ef5c1c48133a5067a74adebef5cc4b1529f67daace9a02a122791099",
+  "en": "Anna…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cd910",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cd960",
+  "sha256": "9b590872b00eed846ed34da628047d6194b6ed49fbba371a11801b73597f1b10",
+  "en": "She's out cold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cda10",
+  "sha256": "f325c1142492094d9f95521ff648dbd42309c87e2dc3af9adaacfc849d53b91e",
+  "en": "Want me to give her a little electric shock?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cdad0",
+  "sha256": "79285b0c6f6a675758787ab277574ecc0c223671c6b093fcda78456524a58760",
+  "en": "Nah, let her sleep. I'll stay with her till she wakes up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cdcc0",
+  "sha256": "499545f40101cbe3b0c5db93e80f2acc81ca1be6903f5a01eae3f411b74e9c31",
+  "en": "How's the city?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cdda0",
+  "sha256": "550d02d96e78d0941ab0ee216d070d01f77740e57d371544adefed13fd38ea49",
+  "en": "Safe. No casualties reported.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cdef0",
+  "sha256": "7b44df8066fc0e7e8f24b0da12108aa16fd9828a8e336e4c56b7965238028ed5",
+  "en": "Good… That's a relief.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040cdfa0",
+  "sha256": "1e8eaaee1ba7775451b3426629a245d044322f0e11cc6a0a4523dc1161d71e84",
+  "en": "Thank goodness… Everyone's safe…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040ce0d0",
+  "sha256": "ccf4716f32017142a831e517354d608c0a23f00b3a22e6f5ba07b4e06047d873",
+  "en": "Welcome home, Anna. This is where you belong.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040ce260",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040ce290",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040ce2c0",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040ce2f0",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ }
+]

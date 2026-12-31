@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:24e60880",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e608d0",
+  "sha256": "e39b39e7efad2f676c26495b046bee0556ea00f885db4b455d23fbe6e37f6569",
+  "en": "Sister, you've come back to me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e609e0",
+  "sha256": "6ee2a8c2d8c63a107a56f6526cf04e4af5f6fe5de11402fa666d5d1085a488d0",
+  "en": "Maya… We meet again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e60a80",
+  "sha256": "062f5505694b33f03d5be62ed1f4cd9cd6518b72fe292939cf4c6de656625a72",
+  "en": "Oh, it's Shinon Mel Balam.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e60b70",
+  "sha256": "159576281fda78fd2a8a28d8557e97325f8538ab0b67180964ac163adc1cb8b9",
+  "en": "Yes, Quon Al Padis…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e60c80",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e60cb0",
+  "sha256": "a6e9f624a7c8485ab42b895e3f62529c73fad37e23a257b5135d40ece6c219cf",
+  "en": "That tone, so rich in indigo, sounds dull and muddy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e60e10",
+  "sha256": "8f71b994ebd4d4a7000f77a35b150c92ff83f8301af5b227727b85f456392bec",
+  "en": "Why? Hatred clouds a person's tone, you know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e60f70",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e60fc0",
+  "sha256": "cbf913148b7bc2918f77dfb03fdc41a315aa29f577ab2a4d7ec9d4a0b5b2640b",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e61010",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e61070",
+  "sha256": "3cf1714e5c8190f08b05e5a2adc38f6297130cc8137699c62e13e83add65b4a3",
+  "en": "Quon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e610a0",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24e610d0",
+  "sha256": "bd3957cd771b099ae4513cbc027aa2847d6ad7f5f2000ae58905253a36af21c1",
+  "en": "Shinon",
+  "name": true,
+  "status": "reviewed"
+ }
+]

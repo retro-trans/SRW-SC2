@@ -1,0 +1,569 @@
+[
+ {
+  "id": "03:22c8a5c0",
+  "sha256": "2f02c63a53330357b95bfc64a3561026559245185446adb9fc3b248c33f4d36d",
+  "en": "HLVs four through seven, payload separation complete. Recovery team en route.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8a7b0",
+  "sha256": "d336805d68074646a4cfd35bfd2a5efb55da4a59dc544104a5dafdd1ce2b14f2",
+  "en": "All A-Force units, proceed directly to the Archangel for landing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8a9a0",
+  "sha256": "ad705ff0b70d9e7025696cec90b057a457da049b552b81135f5d287b9fbb6c07",
+  "en": "Hm… Hayase?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8aa20",
+  "sha256": "dfc961dd552a079acbd9dd5c2e94cb4dbbd496ca15f2bcc1362fb22d71a03c62",
+  "en": "It's been a while, Captain. Lt. Misa Hayase reporting back for duty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8ac50",
+  "sha256": "b2609858d7777da65d573f57d9df5e7b6565368766bec2ff2c774595229c84ef",
+  "en": "Welcome home, Misa.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8ad10",
+  "sha256": "0fe8165576fe04390442e3ea0bbb8a8b0107efa54e0fb2a7804e6631e581a85d",
+  "en": "Honestly, I couldn't believe my ears when I heard you'd been found alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8aed0",
+  "sha256": "23c7e5436cde02ed38efa748feea39c654ac4c309e002a290117cbbc76b02931",
+  "en": "Surviving that, then turning up at the bottom of the sea… You're tougher than you look.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8b140",
+  "sha256": "ae49177fc2a5d3f6fe4d9016e09f65fd7cfbee1a65ddffc6900c740d9b24768b",
+  "en": "No… I owe my life to Lt. Ichijo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8b2d0",
+  "sha256": "558ac50f20b130df83962f482801f986a2ba46bc2a04380f2c9d8c0876963bd1",
+  "en": "My, my… Now there's a change of tune.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8b410",
+  "sha256": "7ecb88f9c3155221e3d4e88609c989697cdb632636b2918f3504b3eb7d701dc9",
+  "en": "Still, you picked quite a time to come back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8b5b0",
+  "sha256": "c7c6002d199c5a7c124080d499d835427a9eced2e97089535ca45774b5cb3767",
+  "en": "Yes… I know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8b660",
+  "sha256": "ebf0e233f3b566e40b8eabdce44be8370ca9737085e3cd34d3b6dd7312f58c7e",
+  "en": "Hey, Captain. Looks like we finally get to fight side by side. Wish it were under better circumstances.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8b910",
+  "sha256": "880dcf1e0aed73cd683a73a365e8076e8337224a2e13ce3e935aba801d0a4662",
+  "en": "Yes… Still, it's good to see everyone looking so well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8baa0",
+  "sha256": "394e0e6155305552c867612088518354aa1d8b54ea004961984f3c39140da0e8",
+  "en": "It's funny. No matter how bad things get, seeing A-Force always gives me hope.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8bd40",
+  "sha256": "79f2a86d2404f6510017537a36c0a728b4ecf527039eef96586897bb60128eae",
+  "en": "But to think ZAFT would use Requiem…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8bee0",
+  "sha256": "b7e39578296d491e823f00393c082eb1a9af4a95291caf42f36b08d6b9a80de1",
+  "en": "Yeah, so much for destroying it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8c010",
+  "sha256": "f3129feee15c82bec89991d40d5df8aa65eb95fe7ef473b2a4e4e572a63d570b",
+  "en": "Weren't the Federation space forces at Arzachel working with ZAFT? Why fire on them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8c2d0",
+  "sha256": "ab9113f6dbb7b50782a273e4bd4d9991c88ca6bb51becfbc2889c939f7a003e1",
+  "en": "They just put out an official statement.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8c3e0",
+  "sha256": "75344dbd396d7f91f69b521b7fe5bf9a215614fec3c5ade13941956f756e46ba",
+  "en": "Supposedly a few Logos holdouts opposed to the plan were plotting a massive terrorist attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8c630",
+  "sha256": "44c143e48a10b4bd32e464b3ee3e84d353c7c33137d7a7392491a4e7366e71b9",
+  "en": "Huh? But I thought the last of the Logos faction had been wiped out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8c800",
+  "sha256": "a0975464221231d2a59fe8b6c1366f9c739ebac1d02cfb82bfdafb3e55a55270",
+  "en": "The way things stand, if the PLANTs say white is black, then black it is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8ca10",
+  "sha256": "2a09d14bbae1aee57a3f550e1ebfc246ab7d6661810f06151d63d1b2844847ce",
+  "en": "Besides, if even Logos was against it, the plan looks that much better.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8cc60",
+  "sha256": "a9b5f0911d7c86c5f2ae72fa0126e0d7f13ebddd8fe866399333681267d1a739",
+  "en": "Heh. Efficient as ever when it comes to manipulating the news.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8ce20",
+  "sha256": "e5167d6cb82df94f91854a37142d9486097094e067fbb0c3b0563f5657ab3de4",
+  "en": "So that pretty much wipes out what was left of the Federation Space Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8cfd0",
+  "sha256": "2a79cdce38e99c6a86e3f78a0eb4ea72685130d6de8d09f0c12cc8f6dab7a854",
+  "en": "Does that mean we're next? Us or the Macross?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8d190",
+  "sha256": "98c34bd7a027721870e44317a428c4b189a0406bac01c3b6e1d63a28c4c060e5",
+  "en": "We might be, but I doubt the Chairman would target the Macross. As long as it stays put.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8d440",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8d480",
+  "sha256": "818fcf900c1e95c98e7dc36ecd90695fedbcf2e3bf0803d97a65cf08c5b1aa99",
+  "en": "Even he must realize how vital the Macross will be when the aliens come back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8d7d0",
+  "sha256": "bfa98323c776eb519b6b9ff785e90e7ab0b37e7dbdec2434b01a61298f3dd8e9",
+  "en": "His biggest problem right now is the one country that keeps urging other nations to reject the plan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8dad0",
+  "sha256": "2851d0b5b94ea7c7c1ddc85222d173a9fc3f3baa76f5e44e25e623cdea7bf3ca",
+  "en": "Orb!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8db30",
+  "sha256": "cac15d519ba2bd6e736367bddf2019ff2b4349fe9e237d9daf4c4f4b70ce4539",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8dbb0",
+  "sha256": "6f8f4141f4d18323d2e2b48cf018bd4f5cac332082887a026b30b7c76aefed6d",
+  "en": "He doesn't have to fire on us. Crush Orb and he can spin the news any way he likes. The world will fall in line behind the PLANTs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8dec0",
+  "sha256": "5d72a938ed3936690a47d8bea5341f62dda89cd160d4ce441e2d5021595a7588",
+  "en": "And we'll be the ones left out in the cold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8e010",
+  "sha256": "67b315c8169b0c314d63af68953353e16402936d2562837dcc67196714c80944",
+  "en": "Captain, contact Orb.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8e0e0",
+  "sha256": "10e5099e49ef3afeee5c417a9849e075973bfe3ae145a55c0196544ae9e16b7e",
+  "en": "Right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8e150",
+  "sha256": "d491b68d041769ee5b0ef1aa90c34acaf2bf0c8529d02dacdec0b0cd961b21e9",
+  "en": "Damn it… We have to stop Requiem all over again before they hit Orb.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8e420",
+  "sha256": "7f5182e5525668fe848841d870e23b0fd250444316c0ec5cd87ad2b74074caa2",
+  "en": "Hell! Can we get there in time?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8e530",
+  "sha256": "f8e7887432ea754f67f146896ab0fb81189e1d582eb490968f6d99772bddc393",
+  "en": "We should've secured Megaroad Base when we had the chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8e7b0",
+  "sha256": "a158c8b4d0be507d1ba736e3b08dcccf104b3284aea70391c1081fa954512ba6",
+  "en": "Even Requiem can't fire without power, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8e9b0",
+  "sha256": "f563bfaccc89b83f90b8f23a693df3b4aa8d99e8818e000e02ed9d10b83df030",
+  "en": "No point dwelling on it. Back then we had the giants' fleet and the Bird Human to deal with too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8ec00",
+  "sha256": "a95e1f1db93cb4a2ab56846a57ef762ab6e4489316b618b8d00f595e2fbce496",
+  "en": "And Yukimura and Logos had decimated A3's forces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8edd0",
+  "sha256": "e23c958dc6afc98bea30e418833ccfda02f3e21aaab343601e0a7462c7fd69a7",
+  "en": "Still, there's a sliver of hope. I hear one of the reactors was damaged when ZAFT took Megaroad Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8f100",
+  "sha256": "9a8c7f53ec11f16a31cbaf805b43831af400789ef9cc347431c564230a162763",
+  "en": "That means it'll take a while to recharge.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8f2d0",
+  "sha256": "012a6048105baca110c998703b362bec3bada1b36fa9620b6ca2fe0160e03781",
+  "en": "So if we hurry, we might still be able to stop it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8f400",
+  "sha256": "7aef2adf492b062dade00e2f1cd4d16e94d706014fc1420af6d1145a4527e582",
+  "en": "What are you talking about? That's why we came all the way up here, isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8f5f0",
+  "sha256": "e9e8f0b6689b9568bbd350cdeb511fd473affbf9f3cfe3b33e90f077e3f0c12d",
+  "en": "Well, if we've got some time before they fire, we could use the Macross's reaction missiles to take out the relay stations…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8f880",
+  "sha256": "e4c02a0d3a7bdb7e1862c9dc8c43248c55419a21a4cc1a61d57bb5ea5ef323ef",
+  "en": "I'm afraid we can't do that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8f920",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8f960",
+  "sha256": "8dc5f6b22fc09298ca8f822ac9c0c7474a70d4ddb688d49fa18c355845026854",
+  "en": "ZAFT's fortress Messiah is already moving toward lunar orbit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8fb90",
+  "sha256": "8c7edf5b71f6228d5503bf4c532c4576893e66949597318f0df1f51b5c611db9",
+  "en": "We've received word that it carries a smaller version of GENESIS.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8fe20",
+  "sha256": "81b05d92c2ba1fcd3b92215cf8e26546681f86e6fff4161cd953c5e815fe48f4",
+  "en": "GENESIS?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c8fea0",
+  "sha256": "cb99e317cdb90d7e18622479413d31369eb81e8c3b8b9068ceba5bf7d7062b95",
+  "en": "I see… They're keeping the Macross in check.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90000",
+  "sha256": "265861690923ce344b760adb4e431c9034e12c10e16237b0e6ef96118a3bd155",
+  "en": "Even the Macross couldn't survive a direct hit from the GENESIS gamma-ray laser.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c902b0",
+  "sha256": "5cfcc7491a0aaba0641e0c51b00b9f23216490f11ed494500974a1c7e14ef726",
+  "en": "Yeah, and without Fold capability, a ship that size would have a hard time dodging.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90520",
+  "sha256": "d868db0775b13b9e8dafc842ef18d8ac2a6d76bf0f118f101ae0cf36725f1364",
+  "en": "Then our only option is a lightning strike. Right now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c906c0",
+  "sha256": "811a6facea07c6b614983845abe0bcc4c82a062b2306244a5af08cbe6bdfb15c",
+  "en": "Us and the fastest ships we've got.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90810",
+  "sha256": "7e7aea2f82ffd257abb3dd26e4836719dde196816fea60333e762a923a19ee29",
+  "en": "In other words, the Archangel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90900",
+  "sha256": "087c6756d1fe689f35154554b2497bd88c8298b7ecf0d075f75619db95e0ba7f",
+  "en": "And the Eternal. Commander Waltfeld, let's return to our ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90b40",
+  "sha256": "5b6df3af046377343e693fc50f5c67f907185add11ccbeef2a5dd69828c4c55d",
+  "en": "Right. A-Force, get ready to launch too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90c70",
+  "sha256": "575379b03e7a05dec5ace5511d710a381c91464102ea66c1242d0eb1d3eaca74",
+  "en": "You got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90d70",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90de0",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90e40",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90e70",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90ea0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90ef0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90f40",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90fa0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c90ff0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91020",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91050",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91090",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91110",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91130",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91150",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c911a0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c911e0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91210",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91230",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c91270",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:22c912a0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

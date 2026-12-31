@@ -1,0 +1,184 @@
+[
+ {
+  "id": "03:051e5ec0",
+  "sha256": "27e1799bc2da17b8e5b88646dd9a4863628bc9d924fa0059ece7710fb7a65901",
+  "en": "Athrun, what are you doing here? And that suit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6010",
+  "sha256": "5ea63dfae08b596ae4f15b34b21ab110e38fd4576692bd98daeeede68fa491df",
+  "en": "Is ZAFT after you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e60f0",
+  "sha256": "0c85403383033bc8259e4d6c62fc626db3e84e0ab6787c3eaa2a3988356254ae",
+  "en": "Yeah, I'm afraid so. But you're alive… No, we'll talk later.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6350",
+  "sha256": "fb391aa4d180e9677e40ca957064f338a32759e4342d4303b65865cc308ebaea",
+  "en": "Meyrin… My passenger's hurt. I need to get her to safety. Let me land on the Archangel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6610",
+  "sha256": "af501bb43967edb2b8edd438b1fda40c58c502ab4c5782101fec54d96e4eab6e",
+  "en": "But right now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6690",
+  "sha256": "849901048e49dcd6b4b65c18c7823e3060b6b3e8b28124871b23b50c4f399d6d",
+  "en": "This area's about to become a battlefield. Drake's forces will be here any minute.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6880",
+  "sha256": "6392e7924b22c77a0d25aa73e574174f134880ca912c57ceaaf3d03e119bf511",
+  "en": "Damn! I picked a bad time to show up…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6a00",
+  "sha256": "c485a276c9a2bc3ee6185c9b2868419e95227278bb6ec7ce3d4f7ec7fdc70f31",
+  "en": "Land on the Gran Garan for now. Lt. Leanica, guide him in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6c30",
+  "sha256": "df2842d7a3d094a5f3c2cd6db744fecdc86d517f110a179ec3040699ea078c04",
+  "en": "Roger. Sending you landing coordinates!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6da0",
+  "sha256": "150754cdb4b63fbf1dbe8d1c2185d783b82705e991a89df515e3835f73d68a20",
+  "en": "Damn it! He got away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6e70",
+  "sha256": "36492f177cc05d1acc0c8bf3c9df6cfc3290528f054d38d90688a6f1dec00db6",
+  "en": "Rey! We can't…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e6f30",
+  "sha256": "3ae67e438121af2f12caf8ace4416fde7cc6ecebde8fd4713b1cbf00c22da84d",
+  "en": "Yeah. Looks like that's as far as we go. Return to base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e70b0",
+  "sha256": "150754cdb4b63fbf1dbe8d1c2185d783b82705e991a89df515e3835f73d68a20",
+  "en": "Damn it! He got away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7180",
+  "sha256": "64f56b0bfa8f017488939a292f52302a93aed87a5079c671f560ec4b8e7c2805",
+  "en": "Nothing we can do now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e71f0",
+  "sha256": "a759a299f93c5909c644b5d5746d5f17d6af901e9294b8e60b979bca5beec209",
+  "en": "No good! We can't touch him now! Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7370",
+  "sha256": "689f75ea8a3ab5ba8d660f0a75fda811fb402d532914347018176c1aaefc2ce2",
+  "en": "So this is our limit! No choice. Shinn, withdraw!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e74f0",
+  "sha256": "d80bed5a2c2c3685ef4dad6832e9e55f6e0e76321a608ffedbb7fc4a26000abd",
+  "en": "Gah! Too much damage! Rey, I can't keep this up! I'm pulling out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e76d0",
+  "sha256": "068765c053b709cd45193d3a46e0e3ad65dbdf44fc36ea1102fee2647e862ff9",
+  "en": "Thank goodness you're safe. Were those two the only ones after you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7830",
+  "sha256": "cb9483c2bfe83c6bcbb3b069249fbc798ff23505440040d0ef8db479e942d559",
+  "en": "Yeah… Sorry for the trouble. You saved us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7910",
+  "sha256": "43527f8644014535cc61c2ba87e7583b47d40e4601c4f20f1366e487d5b4ad91",
+  "en": "Talk later. Drake's almost here. Make your approach now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7b50",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7b80",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7bd0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7c10",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7c80",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:051e7cb0",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ }
+]

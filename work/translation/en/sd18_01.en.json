@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:146aef00",
+  "sha256": "2589bd4690721ebfbf6feec7a3313e40af02925da6606dce1ea404e5d62a594e",
+  "en": "Captain! What's this on the news?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af010",
+  "sha256": "302a3e7ac474e13a5b44394f1af7d24553ff1c946cee6d4aee14a4f1434e6bd7",
+  "en": "Anna?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af080",
+  "sha256": "3c8854d7137516e786c21d3348f0c81bacd0363d1f9b6f38f6c966007e8dda86",
+  "en": "Where on earth have you been?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af190",
+  "sha256": "8010686d91393b474c9896fa5b50d704347da21e214112b5ee6279c9e3c6cd2a",
+  "en": "Everyone's been worried sick!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af260",
+  "sha256": "006ed09e14e04b9e135b038fc832171c634b16effb83bc2226cd4aa60bcca045",
+  "en": "Never mind that! What about… what about the news?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af380",
+  "sha256": "a988a1865fdeaa4bc36fc883651419219c867a05157248529c10d76c889706ee",
+  "en": "You saw it yourself…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af410",
+  "sha256": "a1c6519bbb2330fe019f0f4209b540a3cc30f304c84076b2ca7cfe38925e6497",
+  "en": "But they're being framed! They'd never do anything like that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af5f0",
+  "sha256": "e689753718e10cc2a9a4af45dfbadec0a8d252bd83ce7cd6ec4bf428c23650aa",
+  "en": "I've got to… I've got to go too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af6c0",
+  "sha256": "83ea35024ff09b0d2c8424da2aa54d5955bdbdde32a14c438a2c8d5f55624b79",
+  "en": "And where do you intend to go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af780",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af7b0",
+  "sha256": "3b2210999c684995b9285ee3ba43eabf90fb2c41dfcd1e5d384d20a9aaccb845",
+  "en": "(He's right… Where am I going?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146af950",
+  "sha256": "64d17c06432684fb99c56724be7159a36d5dcdb1c6c0f97f5422436b6e0bde12",
+  "en": "(I ran off on my own, and here I am still acting like I'm a pilot… I knew better all along…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146afc00",
+  "sha256": "b660ba8cdbab825c209366f9f267e35a872e689a1dd5d0f8643f691994038ec1",
+  "en": "(But then… why do I feel this way?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146afd00",
+  "sha256": "20d11fd9940bcaad32231410a65a148293f2fbcf5571bf6f3ba85637683d766e",
+  "en": "You won't change anything by going there now. But if you want to find your place again…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b0000",
+  "sha256": "c8e28b00b930b22dea1bb5320a0dd7cf392d88cf476d27314a580a264e632119",
+  "en": "My place…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b00b0",
+  "sha256": "9e184836cfa1f600ce1c34e2134e374c271cc3bfc627a78b8b1d6f3d944dac70",
+  "en": "The doctor and Fujimura asked me to give you something if you came back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b02c0",
+  "sha256": "43a30249579746fd0899bcc55a66c797c99c6c396deb031dfd6f4133be03c13c",
+  "en": "Is this… a data disc? From Mom and Shizuru…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b0460",
+  "sha256": "ed4838aadafaae71bcee99579d0645dae31f106424420bdb69a5f83bf6c27603",
+  "en": "Yes, it's a training program. If you can clear it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b0630",
+  "sha256": "b2553b7becdbb6e206885b1a43248807fa5cc85b7f612d29c34100c11e8587c6",
+  "en": "If I can…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b06b0",
+  "sha256": "968e0e5bb88389831820033425d29dce9a3cace9e4d0fe16fa48e35e3a817d23",
+  "en": "You'll be able to help them again. That's the message the doctor and Fujimura left for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b08f0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b0940",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b0970",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b09a0",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:146b09d0",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

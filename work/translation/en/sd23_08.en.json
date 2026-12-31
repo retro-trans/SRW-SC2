@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:17876c70",
+  "sha256": "559f678d46f0ca3c28ae8fdcc89345da6c98302570cb1200fe151f938a004ac0",
+  "en": "I'm sorry, Sara… I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17876d50",
+  "sha256": "49759f2a455b2036174460825d6a7c066c7388649fea4423065c1747ef9f05d8",
+  "en": "It's okay. Get some rest. We're taking the scientists to Nambara Connection next.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17876fc0",
+  "sha256": "7be72900530def3226a5dbe1550ebe17c63ff942d8070a1e9ee6b1b202d44b9a",
+  "en": "Dr. Yotsuya said you could stay there a while to recover.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17877280",
+  "sha256": "1fa62353bfa6884c4b047a19684fa7d98806ec51003853b25d4cbd3cb154e32d",
+  "en": "We're on the run. We can't stay with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17877400",
+  "sha256": "2bf731f336c72f09bed0fe8589af0d9c6eaf4bd514c0d07f138060703900cc65",
+  "en": "I'm so sorry… Um, Masato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17877510",
+  "sha256": "481f9fbd1eef4d24a5363cc6521bb73482210d36ed56595eab50437c61f2d0ba",
+  "en": "You're a victim too, Sayuri. The ones I really want to get my hands on are that bastard Muge and the merchants of death.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:178777f0",
+  "sha256": "c1e0f84182ca123da8ab36313e0337167d7b7727c2df9666daaf3f8b92269ac7",
+  "en": "By the way, who's this Dr. Yukimura in the communications log?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:178779c0",
+  "sha256": "61aae51d1382f8d0d0ea97dfdf4bb19375aff12690e20dc6e9c4665df184a1be",
+  "en": "I'm sorry… I don't remember much from when Muge was controlling me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17877bc0",
+  "sha256": "81818be05f076e0229c42e8a6eba07474ac6ce3ac5b00806f826fe974165febf",
+  "en": "Yukimura, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17877c50",
+  "sha256": "1ce1714791e0b99f993cfd773740c92e48dd09c7d40a0424fd3149310818b52f",
+  "en": "Sayuri",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17877c90",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17877cc0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

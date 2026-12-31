@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:0eec2fe0",
+  "sha256": "91df92ad8135940d76dc7d8880208a0d76dea36fdae660851c96fbc17188e8a0",
+  "en": "Well, Shot? What is Rau doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec3120",
+  "sha256": "8be96d727d404d356c2b5e4c5a713f06bcdfba33ef07abfb111111b3cbb4ad11",
+  "en": "They're massing troops in the Karakara Mountains, but I daresay they're too late.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec3330",
+  "sha256": "e6e6cffb536cd920688e64bd9b9b84664cec2969df2dc7a776c3660c2a4e14db",
+  "en": "All that remains is to see whether those Super Robots appear…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec3470",
+  "sha256": "5eaaa4576111235a7dbc0094bcbe225ccd83c79c4943324df790576010c967ba",
+  "en": "Heh heh… You sound almost eager for them to show up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec35e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec3630",
+  "sha256": "dcadc62517215df03a1be59119283eade8a12648006c09cf7023226fe8c8d369",
+  "en": "No matter. Once we're through Karakara, it's a straight shot to Castle Tattara.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec37c0",
+  "sha256": "32ce4d9732be65d8d5753ec0ba8758175eb8ffa3cb0059559c9b60f156872bd3",
+  "en": "Let's see if those Super Robots can catch up with our advance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec3990",
+  "sha256": "b22880099058417b3af84cbdc5660f7352e1ee46ff19057d5ba300c6f6fb0f70",
+  "en": "Tell the vanguard to make haste! Rau shall fall!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec3ac0",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0eec3b10",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,562 @@
+[
+ {
+  "id": "03:1103e900",
+  "sha256": "d5fdaae3a8d402062c0795b2a8ec23f27128b269d5abd96b27745ae6b66a1ffe",
+  "en": "I can't believe it… Major Blutarch…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103ea20",
+  "sha256": "be3787e69fb61d13b58c6a7068babd41e139c69c368de1c2ce56dcb14a3db6ab",
+  "en": "We need to muster more forces… If only to avenge the major!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103ebe0",
+  "sha256": "23e8febe2edc2b39e3982064838b7323a53020ac0feea56426cfadc301c00133",
+  "en": "Where's Lieutenant Murasame?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103ecb0",
+  "sha256": "d6f165eeceec2d6bcbf3935a2ed36fd00ef13d18cd7b4239a11e4a6f15ba11c6",
+  "en": "Well, sir… She went into New Hong Kong alone, said she was going to scout out the enemy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103eeb0",
+  "sha256": "0969c982bb14a1a1a06f1a8815508e4aa86e9cd8417cd03e205aaf67291df7c1",
+  "en": "Off on her own again! Get her on the line!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103efd0",
+  "sha256": "5a00b2bc33563a2eed9b12d4645743864659ea7a3af92629562fd68d82950c9a",
+  "en": "He has to be here… That pilot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103f0e0",
+  "sha256": "40824181a3ca0dc6636adf03f1869da96af56092209c3449e3bf5566c538fcd3",
+  "en": "Lieutenant Murasame! I won't tolerate any more of this insubordination!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103f290",
+  "sha256": "6c65688ba2dc88e1de26987e95709029060052acebb09aaca119f5ec7a07b599",
+  "en": "How could anyone who hasn't flown the Psycho Gundam understand how sick it makes me feel…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103f480",
+  "sha256": "c58211631df9523c4e314b520f3c854c89dadcacbdbfeb7e98d45c4653cf5634",
+  "en": "Do you know what it's like?! Like snakes writhing inside your head!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103f640",
+  "sha256": "3739ecc2a015632c738047549d044b21514a46c1968a87c6872b4d735d7e3b5f",
+  "en": "What the hell are you talking about…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103f740",
+  "sha256": "40f3c24a6be91d5f648437b92816a96ce4cb80cf9a8fe66bfcb70ed81aa466b7",
+  "en": "You could never understand… that awful… awful feeling…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103f8a0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103f8d0",
+  "sha256": "7e3b6c50aebb811d0dc3ddc9cea507a0be139f6d3376e70cb52e5bbf5bc00f5a",
+  "en": "Well, that was quite an interruption.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103fa00",
+  "sha256": "17adee3d45b4b5d0e02c674bf115acfc7e0b91a183359dc97d1ffc497fd505e0",
+  "en": "Our fault for assuming we'd shaken the Sudori.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103fbe0",
+  "sha256": "e7bbfd393501f804f1798df198f2747d144c2d7bb7e613164b8f44fccea4c7a4",
+  "en": "Still, thanks to our enemies, I believe A3 now understands the gravity of the situation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103fdf0",
+  "sha256": "6fba1da0951368433e85566921046a58ecb024852607a250f1553b55d0670c8a",
+  "en": "You always find a way to use everything to your advantage…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1103ff70",
+  "sha256": "62638b4e936ec73130de1011230b7cc5e36434a5869b37922210e9637ea5a9ec",
+  "en": "Speaking of which, what happened to the Gundam pilots who helped us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040140",
+  "sha256": "967309146c5c23866513b8b021af2838c56b0f95e08372b576dbc3a4ca6c0ba3",
+  "en": "I hope we haven't put them in a difficult position…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040290",
+  "sha256": "0425f566064625be7f17f42fb4e75d234abef658bcfb3eb77f4a779da472a72b",
+  "en": "I hear the New Hong Kong authorities have appealed for leniency. They'll probably get off without a reprimand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110405a0",
+  "sha256": "3a1993afe0e2ae0f7e345f8226acaaf87b151073a3c52309b527cdb0d5f2a771",
+  "en": "The enemy made a mistake announcing an indiscriminate attack on the city.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040760",
+  "sha256": "1ab24075f301be3f030b0489fa24b03e5923a48a54be88270fcc44cb0573b262",
+  "en": "By the way, why didn't either of you attend today's meeting?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040930",
+  "sha256": "f263d0811926b1abc9bbbf6b10322628b3ee505a18b3a30a363ccc4985e1c360",
+  "en": "Just what Kamille said. If I'd been there, you'd only have used my name, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040b40",
+  "sha256": "5ca54850824b5bb1232a7f668f4fe9329b75901231e15f44caf6b822d4adc9f5",
+  "en": "Unlike you, all I know how to do is pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040cd0",
+  "sha256": "3ef9bf45f0f6ccf92413651ea24fdf2858cbae0f315f93926ec61d49a8a0d97f",
+  "en": "I'm just a pilot myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040e00",
+  "sha256": "1e0e9b342ae1fa06afaa4ebcc54b00a0680be5630807900dfc32252ee72b3b04",
+  "en": "I wonder… So, did the negotiations go well?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11040f10",
+  "sha256": "62cefe9329775dfdd84f313bc3c8f45b63b6feddefde4d4e80d54d08e87fda94",
+  "en": "Yes. They've reserved judgment for now… But A3 will act.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11041100",
+  "sha256": "50ab977b13c3e240edc5ac2709d0dd38a692512a800ac1881ba6acb21abe5697",
+  "en": "They know humanity has no future if they're so busy preserving the status quo that they ignore what's happening in the world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11041460",
+  "sha256": "0075e9fe4dedc4458bc4b429cc974b23974c054ffc0b3db29172ba5562da455a",
+  "en": "Especially now that Axis has AFOS, the very thing A3 failed to contain at such terrible cost…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110417a0",
+  "sha256": "b419f18f6f7836999d4b1cdbaea815c27eb00ec1ead50a161b06bbe17a372e6e",
+  "en": "They know the danger firsthand, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110418d0",
+  "sha256": "a935942e8689170625af80f23f129ff50f5c479ad89a09cb68a67ff824535e03",
+  "en": "At any rate, it's only a matter of time before the A3 assembly approves the alliance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11041aa0",
+  "sha256": "d2d74c06f15a083b3be22a033089800cbfedc520214e11b7695cba11c9c61f89",
+  "en": "Everything's going just as you planned.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11041be0",
+  "sha256": "e8d1eb48112360209648d8b15ddb3d2a02046921338fa311f21a070284145d1d",
+  "en": "I don't like it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11041c90",
+  "sha256": "f6405e58a40b11f1eb23204a79d63fc13f8402d8fc1188da8f417dc45cdd0bd2",
+  "en": "Oh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11041cd0",
+  "sha256": "c1b0f72ec38fba18763a88f5b08b0194bd8652ff4cbf72efb10f15b5d1c14c63",
+  "en": "It's just adults looking out for themselves. All that talk about joining forces to protect Earth is just for show…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11042000",
+  "sha256": "bd172fd3f9f102e958a76f5c010ccdb3dee1267921f3bbffca9161f913f418b8",
+  "en": "Captain Quattro, you don't want to help them. You just want to use their power!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110422d0",
+  "sha256": "11478abc18c887d656f6708ca5c34d54ee3d15837f8903e575192ef215758112",
+  "en": "You pressure them to get the upper hand… As long as you get what you want, who cares about anyone else?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110425d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11042620",
+  "sha256": "0af0bcfdc853de74a1a378b68f53d4e49e7bde7e23ae8ec176f108eefc1ee92e",
+  "en": "I've wondered for a while now… Maybe you're all talk. Maybe deep down you actually like war…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110428d0",
+  "sha256": "f7067a4c537425e80f6657fb026996f7b9cc36b25d751d09b550cb54eef27f68",
+  "en": "That's enough, Kamille.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110429a0",
+  "sha256": "dafabc1948f7f09b61bd8474aaea272fa867f2abeba7ae50b0a083cfd5bf046e",
+  "en": "You're just as guilty, Amuro! You know exactly what he's doing and you don't even try to stop him…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11042c70",
+  "sha256": "813a9ad841c8fe45abe323fd82ec10b043db54e3c847571431eb7bc98fccb27f",
+  "en": "(Amuro…? So that's Amuro Ray…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11042da0",
+  "sha256": "92dff6d38c5c044542af52c309d0e12269cc8445c9c01bfb61cdc41fddc52ddb",
+  "en": "(Then was he the one piloting the Gundam Mk-II…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11042f60",
+  "sha256": "74415b539704585deaa974737ad93a31a2703e304a7d43f72c430bcd6741a87d",
+  "en": "(Was he the one who made me feel so sick…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110430a0",
+  "sha256": "d3b16984fffdfcb64de2912196b8fadc3fad6600fdae5a36fa759bcd3bb7fb43",
+  "en": "If you want to fight so badly, let the AEUG and Karaba carry on just like before! Fight your own damn war!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110433b0",
+  "sha256": "729e0f757bafcd5ae4a6bece8040afa2c9db76af4d3ebb17470b363ea97f8828",
+  "en": "Hey, where are you going, Kamille?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110434c0",
+  "sha256": "7285e7df9c5b69089f950b4f6f13f15e5a8390d6f12bed43ec6a3cad9ca6771c",
+  "en": "Into town! Unlike the colonies, Hong Kong's a beautiful place!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110436d0",
+  "sha256": "62b3541b450bb4967c786aaffc27e149b132ec5986709e4c4c62858a12d36816",
+  "en": "Or it was… before it got torn apart…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11043810",
+  "sha256": "ba23d6bf47b61d5c73944decda49e9c8d3d769a830ea3aa14f47a0566104bb4d",
+  "en": "Wait, Kamille! Let's talk this through…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11043940",
+  "sha256": "d721434336c05de3fad1c73b493d6e468e01d83db69b3e55ff12e369fea66049",
+  "en": "You have no authority to stop me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11043ab0",
+  "sha256": "26994192acdc97f48249360436f308605591a4a8d9ce017749e142e7d50ba629",
+  "en": "Kamille…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11043b20",
+  "sha256": "3fa6334a32578502f73d3bee9aa6c153d5883d8a33bec1c7375a1dc0d85559f3",
+  "en": "Let him go. He's young. I envy him a little, actually…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11043cd0",
+  "sha256": "c679a90acde93df40effcabf1a2b54d3abf5af1bcacaf5f0c10ccb417f1a0f2f",
+  "en": "Never thought I'd hear that from you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11043de0",
+  "sha256": "5b7c84d7b13d7fcd4e68ef1cc1446cc5ad256421233ad76ca577fff16da4f3d0",
+  "en": "Surprised?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11043e30",
+  "sha256": "0ef41bbc228b4a26eece331b942b93dcbe2abaa545ffbcb49f3fb294768ee231",
+  "en": "To me, you're still Char Aznable. That's all you'll ever be…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044040",
+  "sha256": "60df1d7451aef592fe4c4f6598be145d9778c6b280e73135417dcfbc44e4d3b5",
+  "en": "Hey, you! Can you give me a lift to the old quarter?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044150",
+  "sha256": "763d06749746b8ba034bde633132d1c76c0e904caa7865eb14d45526fc161e1b",
+  "en": "Huh? Oh… Sure.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044210",
+  "sha256": "5c2816900a01fa73a78b5a26cef4b467d43b1ac13a6426a6fc680a25600bd7ae",
+  "en": "Thanks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044280",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110442d0",
+  "sha256": "0cdad94803bf91c86f0d851fe719065f30b65386d4e998923f63597462c9226d",
+  "en": "Friends of yours?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110443b0",
+  "sha256": "fd8e721784ea17e14a582e83827bfb34ccf73c5da63bf7020b2efedc8fb16eb0",
+  "en": "I don't know any adults who only think about themselves…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044590",
+  "sha256": "151da1adb8a4f9c763bddd424acb3d081841295410faeaac0932e863443ac9fc",
+  "en": "Oh… Is that how it is?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044630",
+  "sha256": "3ad8b1fa3dedc50acf29ab5fb3d5d39a46cd683b245a1b27fac1e5c930e756ed",
+  "en": "That's how it is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110446a0",
+  "sha256": "3d168bc01b78ae5312bfe83945b222d1b803cf0fa4eb5470070afa5cacf5009b",
+  "en": "Hee hee… Awful, isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044730",
+  "sha256": "f0ccbe29bc7381c32795eebdf37d97659dd9f12155a1d233739de1d3e7a8b4da",
+  "en": "I think so.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110447a0",
+  "sha256": "fa8ac30e16ac0f2fcefbc0235f784c56601c001e9b9641ea225962b0dbefef7c",
+  "en": "I'm Kamille. Nice to meet you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110448e0",
+  "sha256": "2e23bc0545d5f9d3b497ca0cd6d3ed46cce00288db5984798f25de68021e1538",
+  "en": "I'm… Four Murasame.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110449b0",
+  "sha256": "16f2b0ba73c08019f446ba916e30bd6699b98f06253b0f0f4ba25c032eb8e094",
+  "en": "Four Murasame… That's quite a mouthful.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044ad0",
+  "sha256": "e13025687ca1b600299e5d8ca1cd1b123e22c97b6fbd2f028616b227ffa296f5",
+  "en": "I can't help it. That's the name they gave me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044c60",
+  "sha256": "eefbc6fd59d1b26a9a2477734e17fe40f832ac4c40fa53a630b253f808b7887e",
+  "en": "Kamille, huh… Yours is such a gentle name.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044da0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044df0",
+  "sha256": "b5cb030ca6d6417423f7ac2de75e864bd22f19c893bcffdafac31b6f8cf0c1bf",
+  "en": "Hee hee… You don't like your name, do you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044f10",
+  "sha256": "81599030c6eb2b7b234eb3750013bd0a965619539f8d5a39c5ff4d77ea338ed7",
+  "en": "What makes you say that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11044f80",
+  "sha256": "b0fd462a5263e5118273c6d0877a60f67147b570273ef722c0226436feb53f75",
+  "en": "It's written all over your face.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11045020",
+  "sha256": "2df81edf42fd3de48d665091dcd505ec1997355ec4be9014651e081f449c6a63",
+  "en": "Is it…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110450b0",
+  "sha256": "53f3c9b981c14a2de25ea1df1207b2a807f0200f0fff4563018657e3b8e84736",
+  "en": "Wooder",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11045100",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11045180",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:110451c0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11045200",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11045250",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

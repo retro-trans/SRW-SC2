@@ -1,0 +1,205 @@
+[
+ {
+  "id": "03:15e77780",
+  "sha256": "10af6a8bcc7a024d6348ba5d01a7154c5ddc365b60f7603ac2c02ba8d7fe1d04",
+  "en": "So that, uh, Gran Garan's safe? That's Queen Ciela's ship, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e77a40",
+  "sha256": "f06b52d16a6a5c50ea1d443853fe0317d1c8748293d80bc2adc9a88b18326a1c",
+  "en": "Yeah. Apparently she's in northern Europe now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e77b30",
+  "sha256": "0ba0f3566031c6c1a474666d4febe933ff18ca835e7a5f895e4f0b012c1cb751",
+  "en": "Is she safe there? Hasn't the Federation been branding the Gran Garan an invader?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e77da0",
+  "sha256": "a26ebb1069eca254027ee0eb2245240d394b86c2fe9ee0fe72968b3024373b30",
+  "en": "Yes, but Lady Ciela's letting her actions prove them wrong.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e77fa0",
+  "sha256": "ca36448999c85c3cec5c7572c339d2eb0a06f97fececebd3a134e083ad7a4867",
+  "en": "She's helping victims of Federation oppression and Drake's raids, and rescuing refugees in the war zones.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e78290",
+  "sha256": "73f53f775a25aabcf31e0e2aa2c42686af099dedbb65a2f1ccf53c9fc4572048",
+  "en": "The Kingdom of Scandinavia's given her shelter. It sounds like she's won the people over too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e78510",
+  "sha256": "8a2f019650ae48bbcf91e4d4cb8f8aef3b295ece727acfd13220a60b13a04876",
+  "en": "Heh… The brutality of Drake and the Federation probably helped, but she sounds like quite a woman.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e787e0",
+  "sha256": "a3f05b04fb953f253431e8363dc11387af649697e9e373a9b43b788247a6ae54",
+  "en": "I don't know how much of it's down to Lady Ciela, but the resistance to the Federation is gaining ground across Europe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e78b00",
+  "sha256": "d06a00d29527e242cff4da2fb7672cbc9c72469c0ffc80ece4d8f1937228637c",
+  "en": "Lady Ciela said that was only possible because of all the work the AEUG and Karaba have done.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e78e30",
+  "sha256": "c3d4a714667c54085b64b39b5ab3c5b6635abce1a28f1e2a26f9517662c7a008",
+  "en": "She knows about us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e78f00",
+  "sha256": "b576b38607d49abfa5d1b2805da004f4695768eeaadab2d1baa491b41ad57b01",
+  "en": "Of course. That's Lady Ciela for you. She already has a firm grasp of the situation on Upper Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e79110",
+  "sha256": "f9e70119097f471700489ea80454c6abfc5e5539d5588dda451b0d0cedbf1876",
+  "en": "She sees how the world works and shows her people the way forward. It all comes so naturally to her. Born royalty, I guess.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e794f0",
+  "sha256": "c60aa3cd719aa9a4a4cb3becb981afdf05df83a0b0af9808c7b499670fb463e5",
+  "en": "Anyway, once we bring Princess Elle's Goraon into the fold, we'll be able to coordinate our efforts much better.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e797b0",
+  "sha256": "4f1d012024c8f5da00e9c01f8a895de50558d6e2f14e5e71deff41fdcf282dc1",
+  "en": "One thing worries me, though. Lady Ciela heard something from the resistance…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e79a40",
+  "sha256": "eb04c9e0969a10cdbdd16e8a26637bd557f9f73d89627ebc09109128721fbc50",
+  "en": "A covert Federation strike force is apparently planning a surprise attack on A3 HQ on South Ataria Island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e79d40",
+  "sha256": "5b6e53d3d7a0a0c5f0b9214efa7d37d80a7806776942829b3f82d127310bfa8d",
+  "en": "A strike force? On South Ataria Island?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e79e30",
+  "sha256": "529adabbc0863aab9fb7501464cfa01f2f7f9e0cfa2150996df6798116a0eaf9",
+  "en": "Again? Haven't they learned?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e79ec0",
+  "sha256": "686778e50bc51cfc1e157053fc08be2ee5136fcd684b0419316a78a6edd7c666",
+  "en": "Hmm… Our departure left HQ's defenses severely weakened.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a0a0",
+  "sha256": "379aadf7c4b0a159a139e33a83e87b88ae9e20445758f7b9b6bc003212939d65",
+  "en": "Whatever this strike force is, I doubt it'll go like the last time we defended the island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a360",
+  "sha256": "b57e37d199ea18b0faf64e86d8ae3a524d4e922ca75f646145999ddb72cea5b4",
+  "en": "Captain, does A3 HQ know about this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a440",
+  "sha256": "3e4c56a779f63599e27808e6f31167730151c8cfbb4283fbca33bc68c3e803b0",
+  "en": "I don't know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a4b0",
+  "sha256": "3ba92c0cf6b768ed2cffdced93f95fe0fc2f79647435cb6230059919993e5717",
+  "en": "They may have picked up on it, but if an invasion really is coming, the Federation will have imposed a blackout.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a780",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a7b0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a7f0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a830",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a880",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a8d0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15e7a910",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

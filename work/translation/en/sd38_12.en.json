@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:28e4f6e0",
+  "sha256": "ded2a535e7a42935ff538198f1587dd796799bb36bee8268bf3c31e94fe2504a",
+  "en": "Wh-What's that light?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4f7d0",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4f820",
+  "sha256": "f4c227a7d34511b02e27e885b805f5198e388b7537ae8ccd02b77204032af499",
+  "en": "Perhaps it's begun while we've been dragging our feet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4fa90",
+  "sha256": "31657c4e243c0f7a28a86919418a2102b2242a9e28b68271e97b9fb7242a7d8f",
+  "en": "That's… the light of the tuning?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4fba0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4fbf0",
+  "sha256": "4a1951a926de213ef8e749cba0c6cbb43e53b60cd7aa4021c5ec74e4258f4de9",
+  "en": "We may be out of options.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4fd40",
+  "sha256": "dca8aa6cc43b0b2acddbd35e2f0aa6d2ee717daa4a5cc28f72ac186b86adc0d8",
+  "en": "But surely we're still allowed to hope.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4fe90",
+  "sha256": "a39a2b923be71ddc2328d5cc9b1c522cb853116f5a90bc1b8fa84dc28aacc5da",
+  "en": "Let's get in touch with A-Force!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e4ffd0",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e50030",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e50080",
+  "sha256": "754d0cf72e2b51283f0b31990ff5805799864337073751b45a8520da16791898",
+  "en": "Dr. Saotome",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:28e500e0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ }
+]

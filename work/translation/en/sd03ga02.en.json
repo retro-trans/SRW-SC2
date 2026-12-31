@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:00c0bb80",
+  "sha256": "67959f5dedce3a31b3e7a15c9cedbf08833c8082071e75866125cadb72de3e54",
+  "en": "It's huge…! So this is a Magma Beast?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c0bc80",
+  "sha256": "3d05af073400005d56c3e9fca53bae99fd54c5fcc1458dc1f3b5e4e9c4b1c423",
+  "en": "Size isn't all they've got! Stay sharp!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c0be50",
+  "sha256": "cef5c737fcde4cb1356e8ec553ec1c6a59453a432427b93bb63ce5485b1fe3ae",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c0beb0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c0bef0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

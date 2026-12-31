@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:1b11e410",
+  "sha256": "2cbd067b8d9399330f158f7b305fc98dd7b839fd60f956d84ac9781da55c6914",
+  "en": "A space fold?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11e4b0",
+  "sha256": "3cf92cf5e19210ec1c25cd611a47a13a647df15b82b2f21925649e9dddd13322",
+  "en": "Beats me. Apparently this ship could do it from the start.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11e6a0",
+  "sha256": "4aa56dfc5731acf370beb44f1b053a716e17bf3e506c7d1caae59f32f8315d92",
+  "en": "Uses that fancy gravity control to fold space, swap two points and jump a whole lot farther than we could fly… or something.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11e970",
+  "sha256": "53b1dfee80a18e19b104e514aa987b50cfeae643c599175b7a490b868d0eee84",
+  "en": "Like teleportation, maybe?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11ea80",
+  "sha256": "87a1cdf9843651a7cad967bb30fd42c8608c39e9c9f3d3139f70f7bbfc31d44d",
+  "en": "Whatever it is, I can see why everybody wants the Macross…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11ec30",
+  "sha256": "809c4d99c23b9b5f758f5b53f5a423c15a57c8b84f97cad8ef00f19c44cf502f",
+  "en": "You said it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11ecb0",
+  "sha256": "5b19d24f044b5f7a54d4fccfa2fb5c2e8ba65fec543f64ce1793325da4bacb4f",
+  "en": "Whoa, no time for this! Morimoto, Hayashi, Tonko! Get the locking clamps down on every unit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11ef60",
+  "sha256": "d2ed7e34d4cbe60f2e60973ac2094f6e059865c37c5b1a5b4281303ab08e128e",
+  "en": "You got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11efd0",
+  "sha256": "52d792cba6bb641d6472f6111de236dcd5e3da968cef2adca54eebac098740e3",
+  "en": "Oh, we'll help too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11f090",
+  "sha256": "7d0fe4cbaaf7579c5122d6dd472a892722958de699d57726af31c16551620d9e",
+  "en": "Thanks! I'm counting on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11f190",
+  "sha256": "3c1f3a87deea8c44c06444348ccb166689e489a9c6f767a510c18312010e87c0",
+  "en": "Yanagisawa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11f1c0",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11f1f0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11f220",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b11f270",
+  "sha256": "eabb272d733520dc68cfedb03d3602256bac3ea5ab930958447fc16bdc7232a2",
+  "en": "Hiiragi",
+  "name": true,
+  "status": "reviewed"
+ }
+]

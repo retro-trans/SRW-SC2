@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:01577280",
+  "sha256": "083223b87923d097ccfa79b34bc53681294552fbfb6cbf44601c2e1aea3a05fc",
+  "en": "Damn…! This one's in a whole different league!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577410",
+  "sha256": "79f7171c6af62c689d575d0060f0dc39ce15c7422efb9e06a616cb0a82556737",
+  "en": "Ghh…! Those others were just clearing the way… So this is a real Dolem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577620",
+  "sha256": "9c9ecbe551aa899cf62294b97ce411c12fe2ee35348d766993930a34ac6e5cf6",
+  "en": "Is this the Dolem we've heard so much about?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577700",
+  "sha256": "8c06e9a0b8d894b578648f5b222da44aa16df1f74b5a276dad0b577252654730",
+  "en": "Watch it! This one's way stronger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577820",
+  "sha256": "14f8da7dfce6d998b82faa974a6674d25b86d0e6f38362256ab3c9b219f3a840",
+  "en": "That blue one's a real piece of work! Don't underestimate it, Hyoma!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577a40",
+  "sha256": "cf3e034294794a32ed6eb1461acf74cb56fb6f97ea7325e4730c217dd0e1430d",
+  "en": "I know! Guess the others were just the opening act!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577b90",
+  "sha256": "cb1fe12dfb1a715bfc09dde5ec7fcec6c0e19d3ad633eb43579a9841915eef71",
+  "en": "So this is what a Dolem can do! No wonder they took down the Federation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577e30",
+  "sha256": "9e9565781461e2b25a3d54ada8e38b3a0d343fc5fa173a31d7f54028ac7d145f",
+  "en": "What the…? Hitting it feels like punching dirt… or rock…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01577fe0",
+  "sha256": "cc1b3d970100fc7ecc301649fd345725c5a6d0d7e81f7031ab2524d05e7e5b57",
+  "en": "I-It's so strong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578050",
+  "sha256": "f75dbf807ecb0454ff7e5ab113548f6d9945b3237fb4f398fcc0496c4b2191b5",
+  "en": "But if I stand my ground… I'm a robot pilot, too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578240",
+  "sha256": "931c8df38518a58d2481a013e4b89719fbd902024cf6e904da0c7d0419b2001f",
+  "en": "This one… I'll never forgive this one! How dare you… How dare you hurt Mishima?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578400",
+  "sha256": "da6067ba0147d762b196787812000730384b5987716a94da4b73dcf35bd5087f",
+  "en": "S-So strong! Is this the true power of the MU?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578570",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:015785a0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:015785d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578600",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578630",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578660",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578690",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:015786b0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:015786e0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578710",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01578740",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,345 @@
+[
+ {
+  "id": "03:0bb062b0",
+  "sha256": "05ed20266959c7c3ddb822bc5b726c389d2bc7589268b0c5f4bba93015026c8d",
+  "en": "So we're on standby here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb063a0",
+  "sha256": "c3014a07d82d1dfe7fec813a32a857113d81bcd6692f89cf0f42fcf33334a500",
+  "en": "Man, what a sight…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb064c0",
+  "sha256": "ecd43acee2848f5254033a614d355d03a23463d9547b6eb54fbfa3d2a0e8f965",
+  "en": "Eight Super Robots in one place, with all the restrictions international law puts on them? You bet it's a sight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb066c0",
+  "sha256": "433fe7af6b561e33f11f7b6a1da7b27f1b73eb60fcb452ca9679a3815a81d3a3",
+  "en": "Yeah… And check out the view over there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb067f0",
+  "sha256": "4b11300ff1c239f5d79121fc4c9583dd3c297d30c382af40d1a20518c43a910e",
+  "en": "Tokyo Jupiter… A whole city cut off from the world…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb06960",
+  "sha256": "fed9e8d84ae4ba61c1d051cfcc564c66e120352842f17e88c9eb19ebbf176e39",
+  "en": "It sure is intimidating.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb06a60",
+  "sha256": "61bbc39557755ec16b93979e26abd9002750ea8d82fd142a9da3f14e4a1b95e9",
+  "en": "That giant wall marked the start of this whole era of war, after all…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb06c90",
+  "sha256": "f1f0c35e3d69ca5278bc42381040193cff52e4209c601c8b30b0c52f5c1d19f6",
+  "en": "Really, Goh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb06d60",
+  "sha256": "2cfe8f587506faf30a922ade8864daf664b22e003bcc2e4998c932e9deeb2afc",
+  "en": "Come on, you're still in high school. Don't neglect your studies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb06f70",
+  "sha256": "d5c866aec9dd37cb4b32c449861e2f300f05b7632b51e6cd61e4f0ae03a391cd",
+  "en": "You promised you'd keep up with both work and school, remember?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb07090",
+  "sha256": "6f754dd287bf160c07f30afa22076970f9e1af949f69f5eda7e29301020408eb",
+  "en": "I'm not neglecting anything!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb07190",
+  "sha256": "cee5db3ccc802a9369651beabacbff77eb89457985401a6a1daeef323028a7ad",
+  "en": "Though I might've slept through that part in class…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb07370",
+  "sha256": "1e199d17f3a67997d2c35fd2012fd322820c98dae4b19f8f7c55318741296787",
+  "en": "Then you're not keeping up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb074e0",
+  "sha256": "c5a6f1a7216b44046aa58ef45a893e6797c0f875963c803d24ed2fabd284122a",
+  "en": "Easy, easy. You mean the MU War, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb076b0",
+  "sha256": "304efa667224f50e928539031b4aacc4a4f6d7318998094314f21567f961c8cf",
+  "en": "The MU appeared out of nowhere and wiped the floor with the Federation overnight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb07900",
+  "sha256": "81e9af3020caa2348bfe74e087191018167950a238a889361f03ae01efc498b6",
+  "en": "That was fifteen years ago… I wasn't even born yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb07ab0",
+  "sha256": "d8d5e69850b8d91e3f3b62761d440708abe9b42c40c7d02e3845362a28771004",
+  "en": "The MU dealt the Federation a crushing blow. It lost its military might and its hold on its members. Many nations withdrew.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb07e10",
+  "sha256": "29a3c3c375f474a1752a057eb26f326cc18e1e14182a32120a24a6b5e40b38b3",
+  "en": "The arms industry boomed, and conflicts broke out all over the world…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb07fd0",
+  "sha256": "06d5a1f7cbd229df9958b66134a159ac74fd71ac17bbadb658b8d9fb68fee19e",
+  "en": "One theory says mobile suits and Destroids were developed because every nation wanted weapons that could stand up to the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb08330",
+  "sha256": "883ecc0f56805578139ec2bf3bf99029e59956a3814b4105b9c5a8f0caf141bb",
+  "en": "You know, I heard something like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb08430",
+  "sha256": "b4fb07ca5596ede0f2c396441c5afb4c37b958996a5b8b37795ee2b88264ba33",
+  "en": "Rumor has it they deployed so many new weapons in the war over the Macross and the One Year War to field-test them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb08740",
+  "sha256": "d4395a74b514c8d727f11d0a8e01e7a62549c0a13a3d667ccb2ba85adfcb5594",
+  "en": "Tch! What a load of crap…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb08850",
+  "sha256": "7834eb3f2dc7adefb2961d744e2705e066a32c7e274f740e2824b05b2797ed29",
+  "en": "Those MU bastards shut themselves up behind this wall right after the war, didn't they?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb08a90",
+  "sha256": "76bd5a61fd28bd66efc5fa5a4515005c8f77f1be628581ef2fd95c61be470d41",
+  "en": "Sure, the Macross crash and the Mimetic Beasts might've changed the course of history…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb08ce0",
+  "sha256": "29a34a1faf1fcfab2b29fa3e6be3e04d61cd8ada55848d90c53fd579942e13ab",
+  "en": "But the MU have been gone for fifteen years. We've spent that time wrecking the world ourselves because we love war so damn much.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb09090",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb090e0",
+  "sha256": "66f0489253e617db7a658ce59d40cc7cad581ec1ca7ba801dcc331ea368d1e94",
+  "en": "Well, all that stuff's over my head.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb091f0",
+  "sha256": "24808c7ac46368c5ba941b78149108418fd279b0f395c7d23cfb0e1def309d34",
+  "en": "Hey, Keiji, what do you think? Is Tokyo still there behind that wall?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb09400",
+  "sha256": "79c42d48a772b3a360305c9bc6147bb0c277a533e055c713c0b0534f99d647c7",
+  "en": "I wonder…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb09490",
+  "sha256": "cd33b34d7d4f85d109b81585448233c6115080c9668a4e24fda03e8c318b1369",
+  "en": "Most people seem to think Tokyo's in there, just as it was fifteen years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb09730",
+  "sha256": "853133f993d62fc91dc4b6f76dc80227bf66b750242f29225e68bbe0ef18ac70",
+  "en": "Then the people who lived there might still be alive, too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb09960",
+  "sha256": "f3f996c4f3fb3bc49a7fced845f0ac762935750504d03778cdc4ea01ee41cb28",
+  "en": "Most of the places wiped out in the MU War were military installations, right? Civilian casualties should've been low.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb09cd0",
+  "sha256": "f1e1e5cee597b66ce42fee218d90c0ecd160b802a0220badbc069d07f1d54aeb",
+  "en": "But all over the world, people have been cut off from friends and family in Tokyo by that wall…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb09fc0",
+  "sha256": "158a9130f6a1c257eaacb5d90013eed3c240af072362167951a142173f61675d",
+  "en": "For fifteen years, all they could do was wonder about the people on the other side…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0a190",
+  "sha256": "0a29216f1730906c91ed425121781967428377db5ff25355de956ad5f77138f2",
+  "en": "I can't forgive the MU for causing so much grief.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0a380",
+  "sha256": "0ef0899ceeeb2536bcee2972d40032ee0cb4625d5cf59fcddb7d2b6695413aed",
+  "en": "Heh! I knew you and I would get along.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0a4d0",
+  "sha256": "cbdc66c8a91a4340862cfc22c499121a72536995db09a69f6103687ccc7c4dfb",
+  "en": "If all they wanted was to shut themselves away, they could've picked some empty land. Why drag Tokyo into it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0a7e0",
+  "sha256": "7c5aa02aad342ac1976196aaf36bc19235caf153b4e0dc76d35d03bd894d2aaf",
+  "en": "Fifteen years of wondering about someone on the other side…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0a960",
+  "sha256": "53ea56ed0b65c8d6c86b0d6b0e9350a3fceb3041e0b92c81169f5a6a2eb3e6b7",
+  "en": "That must hurt…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0aa30",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0aa60",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0aa90",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0aad0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0ab00",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0ab30",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0ab60",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0ab90",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0abb0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0bb0abd0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

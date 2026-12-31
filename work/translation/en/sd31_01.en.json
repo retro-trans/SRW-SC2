@@ -1,0 +1,324 @@
+[
+ {
+  "id": "03:1f9ae6b0",
+  "sha256": "a9db86ab916097e27e8b510b5eb559dace73d71f1a2cc59105411f6559e8010c",
+  "en": "Think Keiji's gonna be okay? He looked pretty bad…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9ae890",
+  "sha256": "26dba1efc0def52f3b244202d2910a29174fca2e318d77d8b138af64d3eeef5b",
+  "en": "He's been pushing himself to pilot a dangerous machine that puts a terrible strain on him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9aeaf0",
+  "sha256": "b13efd8989d3ef7e0bbb5b85746b88a17b181191ac0946d118b7f7c0bf342b7d",
+  "en": "If this breaks him, that's all he was worth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9aec90",
+  "sha256": "683bb77333fb86eea5389296764ecd7800dc93dbc74ea4d521e7a88336fe6091",
+  "en": "Cold as ever, huh? Still, it's true there's nothing we can do about it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9aef40",
+  "sha256": "989000d7082f804e66aa67142196b93d1252de6d7dd9dbd03b722f09a1e0f242",
+  "en": "If he's truly strong, he'll get back on his feet. Either way, worrying is pointless.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9af1a0",
+  "sha256": "22b046f798789d837cfbf0f66ef3f4790fbae75f5b05ec86a47a1e16791ced4f",
+  "en": "So what are we doing with this thing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9af2b0",
+  "sha256": "6d7ab0cd38770636ab12667a15e22b8caa5b2ba619e771f113d9d4bdb0c809a8",
+  "en": "They said something about waiting for Sara to recover, then running some tests…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9af4b0",
+  "sha256": "b28c670b04ee2964c6429f3c6798ffaed7aa62038a74edfa6564f7190863ae52",
+  "en": "I hear the plan is to take it to A3 HQ for examination, then lock it away under tight security.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9af760",
+  "sha256": "d6ab88a6d67db01a2c2a58ac5ef9fceddd9f4e779f130136bed20f3d6a5a0603",
+  "en": "Like Haman Karn said, we might be able to use it as a weapon against the aliens…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9afa20",
+  "sha256": "c0109777b20aa8fcedfa4dfad0a2d1ddf8949cf36cb875415b44b592c23e6f39",
+  "en": "But personally, I think the Bird Human's power is more than humanity can handle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9afc20",
+  "sha256": "ab26bf2f9bc5b8fb946756421b659027d4646eb05e36f09d1e967a682fe3a049",
+  "en": "I'm with you there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9afc90",
+  "sha256": "5243a77b94730bb4297b138fb24faa89083d121c923d47df54e7dc391d3adfc4",
+  "en": "Still… Even in pieces, that thing gives me the creeps.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9afea0",
+  "sha256": "61a70e2b46922df439c1fcd420e41e5835f768c60f349a6e2e1ea9d64e6807be",
+  "en": "It's not gonna start moving again, is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9afff0",
+  "sha256": "e1a79116157fca5a9082d3bac3e96132b749a84fedf8d842021f02af87c32e49",
+  "en": "Major Focker said it came back to life after tens of thousands of years with its head cut off…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b0340",
+  "sha256": "f66c7265d21baaca88feeea6936a5d72ecb7f759f5145c232252142ae1a90cbc",
+  "en": "That's why we have these special containers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b0470",
+  "sha256": "a638270bc0fb5ddec191ef71540c8ee7e3a099a75c98a4640aabb07e1ba1aa6e",
+  "en": "Each fragment is sealed in pressure-resistant resin. The outer shell has multiple layers of special alloy. We should be safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b07d0",
+  "sha256": "bb53ffd3d84ac37025e78e910cdde94f6aeb1b5d8824de7ee888c224f2e82257",
+  "en": "Hope you're right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b0880",
+  "sha256": "be5261df9a68968425c063c50850e8785dcdec194d771e091923d6a1907b5f21",
+  "en": "Hey, if they're that tough, why bother with a shuttle? Why not just drop 'em?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b0bc0",
+  "sha256": "c00f15dbe41445b894de2a85023a8792fb73cd87beb661e279106d4d836ec109",
+  "en": "They wouldn't burn up on reentry, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b0d10",
+  "sha256": "328d6fd4a88e2b3fa7b9c715ec67a366c4c48d265551158046efa34c539f3c66",
+  "en": "Are you nuts? Think how much damage they'd do down below!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b0ed0",
+  "sha256": "e46256f0e26e0267b6c7592899e62f9e19298ad34a3e2e063d1a2534e1eeee46",
+  "en": "Give me a break! I was kidding! Kidding!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1020",
+  "sha256": "b4f2599616475616777b8b64e80d80d1b2bb648598f78b97785897d01f2e59b5",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1070",
+  "sha256": "1932fcf4a82a56506f82ca1f666908e399e4a1db99d6332490fd8a7aba2749ec",
+  "en": "I-I said I was kidding!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1170",
+  "sha256": "8e7a6cce9bb75be71c792481c19fba8f3b80c3305fcde96078a872d570f41950",
+  "en": "Idiot! Never mind that, Hyoma! Look down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b12c0",
+  "sha256": "b8b92ad8230235de9493b3cfc623af82b37c1f176dd360061e481810b5e54127",
+  "en": "H-Hey! That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1390",
+  "sha256": "86c5d95b03ded3a94394c0ee923799282d76dda896c9db00c2b4fd17b727459d",
+  "en": "A Magma Beast?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1450",
+  "sha256": "1625ccd0909eff112856212779a55dc0ac5c93d324d01f9c5dcf1c1563c730a6",
+  "en": "A friend of yours?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1540",
+  "sha256": "38a6a1f5f0aedcfa0e67a194709ecec169498d03285062070ac32566c60e5219",
+  "en": "Like hell it is! Damn it! Daisaku!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b16e0",
+  "sha256": "67f88c2e564630500acae3d8e62fbd5db365e4a2d461c245204aff56cee689b1",
+  "en": "Leave it to me! Big Blast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1810",
+  "sha256": "d94132478904f36808e4d6ede083798578b0288fe1e7e8e37d3caca6e4ba2207",
+  "en": "Heh! Serves you right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b18e0",
+  "sha256": "44f0afc882c47e793fcd0d3d0d054931a4dbbfc3be0f71119da42e2d174f646e",
+  "en": "The containers! What happened to the containers?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1a60",
+  "sha256": "1d5e737082c6ace6f9a203c24dcb6c1758e150ab23915558e0f56fec89bcc9c5",
+  "en": "No good! Most of them fell out of orbit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1bc0",
+  "sha256": "9a72055debb5041ee7163f6b640579130ec21a7740700a1cbe392fd2961b7b5c",
+  "en": "That's bad! We've gotta go after 'em now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1d00",
+  "sha256": "dc2d91cd01e7573c8e1264a4915533e70fefa97d2108d8d520dc72a36619cd06",
+  "en": "Don't. Unless you want to burn to death.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b1e70",
+  "sha256": "f6069e049bffec8c708deaf77cfcb8bf5ee13899f98a3a1e2a657605e83aac83",
+  "en": "Even we need reentry capsules. Zero's the only one here that can follow them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b20d0",
+  "sha256": "4c47aa6ec97a34ee649a6bc63e7787a2fa2a4d6e908628a9074e8d3fb57cf7e5",
+  "en": "No choice, then. Mission accepted.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b21d0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b2200",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b2240",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b2270",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b22b0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b22f0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b2320",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b2350",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b2390",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f9b23c0",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,331 @@
+[
+ {
+  "id": "03:02695400",
+  "sha256": "1b5056873418e4874bfb57fbea688931af6318b4730d61fd0850e9c54fe23fea",
+  "en": "Well? What's happening with that jamming from A3?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026955a0",
+  "sha256": "42ec67960e1a294119e5d1282b0b93c365215425e0b9815ccd2ef1ced1c2eb53",
+  "en": "It's still going on. Long-range radio's out, but we can just about reach ships in the area.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026957f0",
+  "sha256": "80bf179e3ad85f4739490762c682c367fa9ced854c56c1eaa95c2f44a32ad72e",
+  "en": "Honestly! First they jam our radios, now they send in troops! What does A3 think it's doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02695a70",
+  "sha256": "81101005a2de9ed7fe7295e4bb2e703b2622501ec25b708996e14105af51d1f7",
+  "en": "This is an outright act of aggression against Orb! An act of aggression!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02695c40",
+  "sha256": "78eb24ab0b5e9dadd89c48a3e189e29a5adec8eac28a637814e75726703efc80",
+  "en": "Now that we've sided with the Federation, A3 is our enemy. Wasn't that your decision, Lord Yuna?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02695ea0",
+  "sha256": "76803b295a90d13caeb7d656d15abdec4b866a959a814d0f1f569b47ed2e4b44",
+  "en": "I-I know that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02695fa0",
+  "sha256": "034898ee560a21a6b08a7b5ebb2e051e35b91524eafabf60159a099ff1984559",
+  "en": "We do meet under the strangest circumstances.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026960f0",
+  "sha256": "9ce66b0c17d5977a1ba8c20d550dbad14dc1ad1c0152e3dc61125336fb679bc5",
+  "en": "Zechs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696160",
+  "sha256": "a1aa790f63a6474c7d52e5d19237b763d080449aa23b4e327743aa797d0b7943",
+  "en": "Reinforcements from A3… Thank goodness. Our message got through before the jamming started.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696370",
+  "sha256": "560e6374a0f27d6ea56345f456a70d18a8b542c8b2859716d4287a90b75b6357",
+  "en": "We're going up front, Kira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696420",
+  "sha256": "6e17079769c6fffc3a49d6c0a3081b3ce99e0c3142abc517141a3b77180db0f6",
+  "en": "Cagalli…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696480",
+  "sha256": "6059514af7bc9c1d96bc6325d0d1b3cc1cba9459694ffa0ee5ed47222016555b",
+  "en": "Comms are bad, but up close they should be able to hear me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696610",
+  "sha256": "6405c67f5d0fe042cad0a476e86888cb0b93848ddae9bc1b7bed40a285594c68",
+  "en": "A3 chose to fight. But Orb has to find a different path!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696800",
+  "sha256": "6846cdfe4451485bb0a830273c91e6961b9d74abdfd61fc43d8bf787b0df78a7",
+  "en": "Orb has no business fighting in this war! Please, Kira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696a00",
+  "sha256": "e7cb5446823d67b56506e5f9cab7ec1809c57e104897f38fe6f770c372a8235b",
+  "en": "We took a wrong turn. We have to start making our way back, even if it's only a step at a time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696c00",
+  "sha256": "6be305f10b2aa9f17b968ccc26955cc045f41322c69fd6acff912dc74d9f80a1",
+  "en": "All right, Cagalli. We'll back you up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696d40",
+  "sha256": "9ad54dd49aa92ff3f6366d1b0410bfc58fe3ce7d4d6dbb20db15606eb4c8ceb2",
+  "en": "Lady… Cagalli…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696dc0",
+  "sha256": "d949d3d7d27207ea5aa6b9ca88a75bc7be776fd5cd76ced430816e58a837849e",
+  "en": "H-Huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696e20",
+  "sha256": "d91fbb5a702dd0199beda53c62f5ed7aebb2f7ce845bbbe97f83834c5a17a958",
+  "en": "Yuna Roma Seiran… Care to explain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02696fa0",
+  "sha256": "4c43b9a09a9029331aa2c043178a84474d5d7d0666c320b638a98b17221a35dc",
+  "en": "Ah… Well, you see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02697050",
+  "sha256": "7454096d7316b3dfba131bb9cc77b8a9261f2dc50725186b773716262cb2e990",
+  "en": "What is that out there? Is that really your head of state?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026971a0",
+  "sha256": "49a8cdeb6573c2ffb6fa240978a857e72b2b639cca6c748b5a4f89a52f01faa4",
+  "en": "Uh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026971e0",
+  "sha256": "6447162c46a95410612347fc3a0f54d359a3e6fd2d1aa26bc70bee4291e67a46",
+  "en": "Then why has she turned up now in that thing, of all things, ordering your forces to withdraw?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02697430",
+  "sha256": "652dba54c69977e3cec86d328960bab3eb69195691320f3891c74f5822559366",
+  "en": "Um… Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026974a0",
+  "sha256": "c4340967780abe53e7b28b982369d1f8dc2fdec6be81b5de6b80a8a48938b981",
+  "en": "I'd like a straight answer, right now. Otherwise, things could get very messy, even back home in Orb. Don't you think?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02697770",
+  "sha256": "cbaa261e4be74e5d7c9036f791d866b57d869da93c527757da3c390fbe0857c0",
+  "en": "It's… Well, what I mean is… That's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026978a0",
+  "sha256": "5082ef42067edba359988b6737bf0e21b3901cbaab54d7f4dc23eb7984538fab",
+  "en": "Oh, for pity's sake! I've never seen that thing in my life!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:026979d0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02697a00",
+  "sha256": "a33894b431ff7225b006521695e6ae72bfddb63e6dd20833a46ad60ec72cfb8b",
+  "en": "Lord Yuna! What are you saying?! That's Lady Cagalli's personal crest!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02697be0",
+  "sha256": "99144a5f57c376891723b15d4cccdfc3ff775d3d96a72a150a476a57836aaa88",
+  "en": "S-So what?! How does that prove Cagalli's in there?! You can't possibly know that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02697e90",
+  "sha256": "6cf210aba01993aadbda5f6890ce4f1f900da38ba03ce9c1af336effe9b9d999",
+  "en": "But her voice…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02697f40",
+  "sha256": "0c0a203ade800190b5e19fa6e33e0f239b64e5457cda3f6dffdf66bb7792c4e3",
+  "en": "She's a fake! An impostor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698010",
+  "sha256": "41fdd7aa4f0a056f6dcd73eb03ecd1f747a2c91686bfca1cefd15d3d659262a8",
+  "en": "I can tell… I can tell! I'm her husband!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698190",
+  "sha256": "af87f95d781d9315f1a14f14ba46edd9b95ba7c5e9067da95261b645955fcf3a",
+  "en": "Lord Yuna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698200",
+  "sha256": "24958a8267d66d278053036ba08361b08c32b87ade3b8000626324818290ae69",
+  "en": "O-Or else A3's controlling her! They're the ones jamming us, you know!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698460",
+  "sha256": "f9a65562dd5e8bc2f9932a2d0f4410efdb64a709291a3ecaa8e26d24f710c2d9",
+  "en": "The real Cagalli… MY Cagalli would never do anything this ridiculous and make a fool of me in public!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698780",
+  "sha256": "320a405806f998ba1967820b7332b2acc93dd63d6195ba52dd5dcdb518bb974f",
+  "en": "W-What are you waiting for?! Have our forces attack too! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698900",
+  "sha256": "a783368d973ac0062d2e17afa77d2a65682af25138f06b5590bdd413ca9a2c38",
+  "en": "But, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698960",
+  "sha256": "b15d4735357a5d1e2f508a67af27d3d477e42821e6fc4aee0bf7384727d54c20",
+  "en": "Attack the enemy right in front of you! Or we'll get another earful! We're part of the Federation now, remember?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698bf0",
+  "sha256": "92ef13e8750fbdc46aad19b0f17e0322583da0dfcbeef914bffad96cccbfee2a",
+  "en": "…Damn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698c60",
+  "sha256": "36783de1d5d743fa7a557d96d8b3dfea1ff7acea4d555f9d3dc70ea7f6950b5b",
+  "en": "Yuna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698ca0",
+  "sha256": "5edb2ad087026b16390754710f9cadd71dfa12ed639afea4a3965cbaf8f5816e",
+  "en": "Todaka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698ce0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698d20",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698d60",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698d90",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02698dd0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

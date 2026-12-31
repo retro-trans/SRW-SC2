@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:05d17d80",
+  "sha256": "2e0dcae531356197ac3cf7697094a8bb01630d86512ea4c12cff112fe3710d0e",
+  "en": "Damn! The Qubeley can't take much more!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d17ee0",
+  "sha256": "77788aedb734003bdf66c99fa15656d07fc13d69dffb7ad4abcdbe9fd69a93b4",
+  "en": "It's a little early, but I have no choice…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d17fd0",
+  "sha256": "a0242b8059cb98b82e1111a181ac9d5f57c85c04b5d8dfbccae8c2a79758c32f",
+  "en": "Raise the control system's output to maximum!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18180",
+  "sha256": "9fbdd90e5731a666fc7c725766a98399c7f5b5ee0661d28243ad4207f93efd26",
+  "en": "Yes, my lady!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d181d0",
+  "sha256": "12cf39ba98068dd4bab33def3138abbc8e2e2ea89fb10a97aa298d80244b8316",
+  "en": "Are they going to activate the Bird Human?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d182a0",
+  "sha256": "689ea91629326e7e9780d9311b6d99390a18a9a05e76d3a28e776542663e73bf",
+  "en": "Like hell I'll let you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18330",
+  "sha256": "e12ee9c416cd73237625da289a63f4c8591a9eb0410b6c92a2ae56bb3d1651f5",
+  "en": "Enemy directly above us! Celestial Reactor detected!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18480",
+  "sha256": "4c2c5fdd63f79602af80e2d054e8c811cd13fdf8d888b024409503d0ea57e6b2",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d184d0",
+  "sha256": "dfb888126b17a934221f237d20fc34d3bb37a220166a6399f9e13ddf6e7cd9cb",
+  "en": "That's Ascalon! The last one! Is it him?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18650",
+  "sha256": "6756d042c537651f37ee9ecebbae5b43243766c9b87962297ca3812c8b61642f",
+  "en": "Gah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d186a0",
+  "sha256": "2118be06e2df733440efbf87a7b55017023a2b00b40a89d31c499ef9a2192b5e",
+  "en": "Not now… Not now! That pain deep inside my head…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d187f0",
+  "sha256": "7c70728476cf163d7a40f7b29dd9ebbbbc4bbb05916420f722e53a5f646f2b94",
+  "en": "Yukimura?! What could he want at a time like this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18960",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d189b0",
+  "sha256": "e8b492790ea6fe833782e4ccc872542e6f930b5b6266d56c237d2b17676cbfc9",
+  "en": "Axis Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18a10",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18a80",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05d18ad0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

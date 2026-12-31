@@ -1,0 +1,1967 @@
+{
+ "02:0015f1d0": {
+  "en": "Zeta Gundam",
+  "index": 0,
+  "sha256": "138b6e38349296ae706502b06b08d3cc5de2cf6c5de86f4251357ebc40abad15"
+ },
+ "02:0015f230": {
+  "en": "Wing Zero Custom",
+  "index": 1,
+  "sha256": "447f0353f08b71cb071b826f0f877a2f29ba304116e6f5395d3efdab75a67623"
+ },
+ "02:0015f320": {
+  "en": "Deathscythe Hell Custom",
+  "index": 2,
+  "sha256": "8f21827b5707d055032a5a96de174577b625670cdc4ac8d79ea709fc49dc76b4"
+ },
+ "02:0015f420": {
+  "en": "Altron Custom",
+  "index": 3,
+  "sha256": "cffb6bf593ae3d6d7b55aff5fff85dedf68025047c80a2de56d5730d9eacdc28"
+ },
+ "02:0015f500": {
+  "en": "Sandrock Custom",
+  "index": 4,
+  "sha256": "f8a65002cf2a80965e52268fb5702df6062a6fa0c9a7a2c566806561774420fa"
+ },
+ "02:0015f5f0": {
+  "en": "Heavyarms Custom",
+  "index": 5,
+  "sha256": "442c78dd53b09712f1a4d9ee36a9596ba49ad80d479ca9004beea46cd9ae8d45"
+ },
+ "02:0015f6f0": {
+  "en": "Freedom Gundam",
+  "index": 6,
+  "sha256": "871612375c2adaafc6fcf40158cc2f447f3da546ab054144a6104dfe5303aa26"
+ },
+ "02:0015f790": {
+  "en": "VF-1S Focker",
+  "index": 7,
+  "sha256": "fac798746bcce877491e884170ffc09c500fd10fc40afd9f238208e01cae3d1d"
+ },
+ "02:0015f860": {
+  "en": "VF-1S (S) Focker",
+  "index": 8,
+  "sha256": "eb2f60e2bfd9ca35f21aa914b8637209aada72d866c1660fc4accab0de685219"
+ },
+ "02:0015f960": {
+  "en": "Dunbine",
+  "index": 9,
+  "sha256": "7ffd32390461a31a0d79eba790b55a92456ba41590a986799e8c0997d7581067"
+ },
+ "02:0015f9c0": {
+  "en": "Billbine",
+  "index": 10,
+  "sha256": "15148c97ef568986fc53cd4f76e1d85b9c290f63e18eb210a20e1406ffa0307b"
+ },
+ "02:0015fa20": {
+  "en": "Mazinger Z",
+  "index": 11,
+  "sha256": "55217b81d17bedf2cc99671a113f22d9daf68afc3e385b206dbc170de0fee916"
+ },
+ "02:0015fa90": {
+  "en": "Great Mazinger",
+  "index": 12,
+  "sha256": "e0b65a0838cf60363d32b57b296920576f282823f137c8a2cb9621dd94fe77f8"
+ },
+ "02:0015fb30": {
+  "en": "Getter Dragon",
+  "index": 13,
+  "sha256": "e35c59a75813efc0bbfef8bec3102df877662141632afb19f8fbdba4f8c4a784"
+ },
+ "02:0015fbc0": {
+  "en": "Getter Liger",
+  "index": 14,
+  "sha256": "e12e2c5b89a318cc09ea377ddfbffc188cdbe839a6ca625326cb27eeb477f29e"
+ },
+ "02:0015fc50": {
+  "en": "Getter Poseidon",
+  "index": 15,
+  "sha256": "340532ea3a82d0207eacfa2dc6dda84673fc01f32ab519fd3ac63ebadae29c4f"
+ },
+ "02:0015fcf0": {
+  "en": "Combattler V",
+  "index": 16,
+  "sha256": "36ed5a196afac49151fdf904c6578170519b8e412bcb9e1cfab81538e3aedce9"
+ },
+ "02:0015fd80": {
+  "en": "Raideen",
+  "index": 17,
+  "sha256": "8f16056b0dd6da2968f347efc466e7e604b2a84270539cbdab1e73e72dc0fe03"
+ },
+ "02:0015fdf0": {
+  "en": "Dancouga",
+  "index": 18,
+  "sha256": "99d0fb4058828191d908b0c41c1391935713ae2896cfd7490b173da97586f897"
+ },
+ "02:0015fe50": {
+  "en": "Nousjadeul-Ger",
+  "index": 19,
+  "sha256": "226dffca7deb1ba4b7aed64e0f576865625379f896c799253648488a8266da06"
+ },
+ "02:0015fef0": {
+  "en": "Queadluun-Rau Milia",
+  "index": 20,
+  "sha256": "d588aabf959eb6d98c84e803eaeeee4881b37fdd0c2ca183101ba7fb225b2e31"
+ },
+ "02:0015ffd0": {
+  "en": "Serpent Gatling",
+  "index": 21,
+  "sha256": "7eb5b672ccbf8710878021d630e9feadc0f9f7ccbc2c8d35b8c150e1ae30b046"
+ },
+ "02:001600a0": {
+  "en": "Marasai",
+  "index": 22,
+  "sha256": "82bb6d7783f049f92a3461c6cde07e952110d5f37ccddc3bc9d58da8f49371ba"
+ },
+ "02:001600f0": {
+  "en": "Leo",
+  "index": 23,
+  "sha256": "a17fa26e78a9bcf334433e80130a461fd191d8ad57872421c4909206f5510eb7"
+ },
+ "02:00160140": {
+  "en": "Stronger T4",
+  "index": 24,
+  "sha256": "bb6292496667c595e9e5782f3aa38c514a1ec628de200b5bc77aa5fc8a5ac86e"
+ },
+ "02:001601d0": {
+  "en": "Genocider F9",
+  "index": 25,
+  "sha256": "9b5555f638f8ec5a4c61bca68d12976e46352576eef380b0d7f8149ad1a74bea"
+ },
+ "02:00160270": {
+  "en": "Tallgeese III",
+  "index": 26,
+  "sha256": "3dd80e1c0dff9a92cc9ed542d612136beac4fdc623c0f2387edc88c90ffac21e"
+ },
+ "02:001602e0": {
+  "en": "Guzard",
+  "index": 27,
+  "sha256": "17c9161c7ffc910dd0bb71e4bbe42bcc6e440524201e9d14a18ebc1f77d83ade"
+ },
+ "02:00160330": {
+  "en": "Gunner ZAKU Luna",
+  "index": 28,
+  "sha256": "34acd47b5a9faa6354b3af4df889325654d1b7e877dab5b21c27c29b75e76b12"
+ },
+ "02:00160450": {
+  "en": "Blaze Phantom Rey",
+  "index": 29,
+  "sha256": "e1ed52a13687b29813f40541e11afa94e03852a2a0481b7afdded6e764975db6"
+ },
+ "02:00160550": {
+  "en": "Slash Phantom Yzak",
+  "index": 30,
+  "sha256": "4dbe593a55364f131c0504dfa5fb48a859e4eeef9bcb9ac776d948db587f6284"
+ },
+ "02:00160680": {
+  "en": "Force Impulse",
+  "index": 31,
+  "sha256": "b319a138b2ce1c1e32ce5d51c3b1d65423e9332decca794a4a1e8bf715d14eed"
+ },
+ "02:00160760": {
+  "en": "Sword Impulse",
+  "index": 32,
+  "sha256": "fe99d567264f457dfed13d7062f8819680a4829996666ca31cb69a830cb099e8"
+ },
+ "02:00160830": {
+  "en": "Blast Impulse",
+  "index": 33,
+  "sha256": "b992eb3dfcdbff5f4e3ee07ad08d45ceca4668d4b7ac2f22516f46ca8aa9da40"
+ },
+ "02:00160910": {
+  "en": "Saviour Gundam",
+  "index": 34,
+  "sha256": "94895047a589b9b3709dbdde48803af4ff906050c685d8a8066e1afe96a22b69"
+ },
+ "02:001609a0": {
+  "en": "Destiny Gundam",
+  "index": 35,
+  "sha256": "da9bd31a33bc5c31a5174d0e4a6d8fa7e693ff83553118b9a0cd0e79f29239a8"
+ },
+ "02:00160a50": {
+  "en": "Destroy MS",
+  "index": 36,
+  "sha256": "1f4de3bab2e8de4b64bb80475fc057a6fdb231ab5a2fa9063292bc97188bae72"
+ },
+ "02:00160b10": {
+  "en": "Legend Gundam",
+  "index": 37,
+  "sha256": "75ee0b5383c749ce0fe8f53119bdf21907a2560165b2fe1feccd3e15e9ba1ab3"
+ },
+ "02:00160bb0": {
+  "en": "Garada K7",
+  "index": 38,
+  "sha256": "66d7b7640dcb1f7f7c013efc58d68f827f124e512ca0f424ec4f2d617396f572"
+ },
+ "02:00160c10": {
+  "en": "Doublas M2",
+  "index": 39,
+  "sha256": "ad89aab9c0766b37a94e582d968a111289a6eef8c82421fb25a33aaa2692376b"
+ },
+ "02:00160c80": {
+  "en": "Haribyun V6",
+  "index": 40,
+  "sha256": "3f4634765becaaf240781985a40c03e21d8804cbea5241f4a20c21d5f4e82d8b"
+ },
+ "02:00160d10": {
+  "en": "Gratonios",
+  "index": 41,
+  "sha256": "102d754d24c0d28b05d1498f485c36c608ece033af9d5a7cc1483ad2b1d93221"
+ },
+ "02:00160d80": {
+  "en": "Hercules",
+  "index": 42,
+  "sha256": "9e9da43e44f374ef99bb8ed46a8dec366e0e9f16de7a59c47cd9c7858dd89d4d"
+ },
+ "02:00160e00": {
+  "en": "Buttleras",
+  "index": 43,
+  "sha256": "a5ac4331182bf90cfec76c0ac6928c977aa7ac7f17856fbebc9cde6c2d41ffd9"
+ },
+ "02:00160e60": {
+  "en": "Great Dark General",
+  "index": 44,
+  "sha256": "9c1c9f66dce66b9945580f93b34962f4c7636062d1d4b34179dfa6bbd2bdf618"
+ },
+ "02:00160ec0": {
+  "en": "Mazinger Z",
+  "index": 45,
+  "sha256": "55217b81d17bedf2cc99671a113f22d9daf68afc3e385b206dbc170de0fee916"
+ },
+ "02:00160f30": {
+  "en": "Zeta Gundam HMR",
+  "index": 46,
+  "sha256": "6a5f08d68d96f2b2d02ce66b9ed64b41edbd6aa259c9a76e775121801c05f0d2"
+ },
+ "02:00161000": {
+  "en": "Hyaku Shiki",
+  "index": 47,
+  "sha256": "fbdf560be399f1d3bb2d32bdc9273725a646e1a7d7f71ea977f1c8edf73e93b7"
+ },
+ "02:00161030": {
+  "en": "Gundam Mk-II",
+  "index": 48,
+  "sha256": "725e8bc13db548c5438ef73edc3b8e2156cf34ff5aa2c9c694256b1616cf3887"
+ },
+ "02:001610c0": {
+  "en": "Hizack",
+  "index": 49,
+  "sha256": "e8acb71bd11c7b476e6d166c7e45bf10227e3d76c9a97a562be82d9967131453"
+ },
+ "02:00161120": {
+  "en": "Asshimar",
+  "index": 50,
+  "sha256": "8d33899eb2a573bfe5bbc0019e1f475c1a6b23092c297eef37e5c0c777fc7a7f"
+ },
+ "02:00161180": {
+  "en": "Qubeley",
+  "index": 51,
+  "sha256": "0c6ebb0212d301585a313340e99bdf93675fe1f67bb188f04add42cb005df597"
+ },
+ "02:001611e0": {
+  "en": "Gaza C",
+  "index": 52,
+  "sha256": "0eebcc271426646aed396a45e8c0b90d66bee0142c11388fa062fa1414d20698"
+ },
+ "02:00161220": {
+  "en": "Hambrabi",
+  "index": 53,
+  "sha256": "7f8646a244365b1f8bf3dd78a84f73c902e61574e06ffe9f0468d1d7f551f3ac"
+ },
+ "02:00161280": {
+  "en": "Psycho Gundam",
+  "index": 54,
+  "sha256": "ce2999aaedfd22a5f86bd86de200ef640114b705bcf7e3874bb944179dc47d7f"
+ },
+ "02:00161300": {
+  "en": "The O",
+  "index": 55,
+  "sha256": "75c77cf6b59c87b760cbc4827aa05df471c8de08bdac5d51736f7dfb4db7acbd"
+ },
+ "02:00161340": {
+  "en": "Rick Dias",
+  "index": 56,
+  "sha256": "005a05861ad2731089e0f165a48606f35ddf370b5fba7fa97acbb9fe3d0e52f4"
+ },
+ "02:001613c0": {
+  "en": "Nu Gundam",
+  "index": 57,
+  "sha256": "40d595870a39b176978784c2d64ac6686b95e78ec78545284c77596639af8c34"
+ },
+ "02:00161420": {
+  "en": "Abyss Gundam",
+  "index": 58,
+  "sha256": "038d3f49820a2ee516925e8368982ce62bf7694f42a629c0b9bde81d05663418"
+ },
+ "02:001614a0": {
+  "en": "Gaia Gundam",
+  "index": 59,
+  "sha256": "2f2eab19442915fc333445d7497f1ed15ece94233a9bda00fc50d9c64a501dde"
+ },
+ "02:00161520": {
+  "en": "Chaos Gundam",
+  "index": 60,
+  "sha256": "daf6862e1684442213d937756d228411fbc0530f01c4ad00c627aa912ab3d990"
+ },
+ "02:001615a0": {
+  "en": "GINN High Maneuver 2",
+  "index": 61,
+  "sha256": "037899fae9da62dcbb08708321a4009304e6c7fe7b3082ed5d49b30e822407ec"
+ },
+ "02:00161660": {
+  "en": "ASH",
+  "index": 62,
+  "sha256": "180a3ede9386199b17aa084547dd85f0603e1e660ebabf00b705a158da05a330"
+ },
+ "02:001616b0": {
+  "en": "Godannar TDM",
+  "index": 63,
+  "sha256": "16e092ac68f493dc61b2e6212d745d41e86f077466644b589769e1121a70ec98"
+ },
+ "02:001617c0": {
+  "en": "Godannar TDM",
+  "index": 64,
+  "sha256": "16e092ac68f493dc61b2e6212d745d41e86f077466644b589769e1121a70ec98"
+ },
+ "02:001618d0": {
+  "en": "Godannar",
+  "index": 65,
+  "sha256": "5ae8a9bee3322ab51f2aea78e81c9aad6106181f957b596172ca2c39348e6b41"
+ },
+ "02:00161940": {
+  "en": "Go Okusaer",
+  "index": 66,
+  "sha256": "f7199435f72c90b8e43ec436da6c6899273d13e91d8cab85dafaa6f5a6852fc9"
+ },
+ "02:001619b0": {
+  "en": "Neo Okusaer",
+  "index": 67,
+  "sha256": "25bf7c42985856ed4baac184dae2dc3001e0a59c5aeefa846e2aa5305d67f392"
+ },
+ "02:00161a20": {
+  "en": "Blade Gainer",
+  "index": 68,
+  "sha256": "13fac63f4d822459fc4d9a21ef52daa6961ab6da80b22ddd48bb804c9be9cb29"
+ },
+ "02:00161ab0": {
+  "en": "Celeblader",
+  "index": 69,
+  "sha256": "006be44790d3c06ba1e560c7984c9ea2f039ba3ba3a8becacc29901d32ea8850"
+ },
+ "02:00161b30": {
+  "en": "Cosmo Diver",
+  "index": 70,
+  "sha256": "369210bab25964eb0a1a544e8c70c49c3af0fcbdd233a5e482098d5dd40450c6"
+ },
+ "02:00161bb0": {
+  "en": "G Gunner",
+  "index": 71,
+  "sha256": "4478060e2fe4a314c7457fd7a08b9f0c0fb84b339d4bcabd1e3a557b1c2b8d5b"
+ },
+ "02:00161c10": {
+  "en": "Core Gunner",
+  "index": 72,
+  "sha256": "f922bd119b9d55fa0d6c5a125edf8189149404ecc49a41909dbe35b07870505d"
+ },
+ "02:00161c80": {
+  "en": "Mimetic Beast 16",
+  "index": 73,
+  "sha256": "f0c9d3a698b9a7206c352faa5c16c25feecfde66f656fb5cb0e9bf803c6305e8"
+ },
+ "02:00161cf0": {
+  "en": "Mutant Mimetic Beast",
+  "index": 74,
+  "sha256": "b271ca7fb26ba97259ffbee06dd44e92ef4795ac0e6bd9a65077e830afae13a0"
+ },
+ "02:00161d80": {
+  "en": "Burrowing Beast",
+  "index": 75,
+  "sha256": "6197a8c7fa4c3a3b0da1c3f5d10a5117f957b616bdd6a1d4c5fde6537079f7f5"
+ },
+ "02:00161dc0": {
+  "en": "Small Mimetic Beast",
+  "index": 76,
+  "sha256": "f37938231f013a233aa447aacfed2747bedc3fc54a0d24c746256bdfa8b8daae"
+ },
+ "02:00161e20": {
+  "en": "G-Zero Gunner",
+  "index": 77,
+  "sha256": "dec64d3eef140b8bb7e9ff15c27c95a5ae4e7ae07096243bf2948e9977bd8127"
+ },
+ "02:00161ea0": {
+  "en": "Core Gunner Sniper",
+  "index": 78,
+  "sha256": "889ff8dc06c7b0e6ef3d8fa9a1aa5132d44f9169531990408fd5a9a751682184"
+ },
+ "02:00161fb0": {
+  "en": "Drumlo",
+  "index": 79,
+  "sha256": "816940c78959efadfa9dc45ffba6c5b6d40edb8d0adf2e6eade1fabc5f6601f6"
+ },
+ "02:00162000": {
+  "en": "Vierres",
+  "index": 80,
+  "sha256": "7f6965631f2e8b1bc6ea5cd0ed1ff0dad65d01dcab862fd665f723905691f9db"
+ },
+ "02:00162050": {
+  "en": "Leprechaun",
+  "index": 81,
+  "sha256": "c17eb91521ceac8d56434bdbb3e5e428682b67eb63b8833530bc30399d172415"
+ },
+ "02:001620c0": {
+  "en": "Zwarth Black Knight",
+  "index": 82,
+  "sha256": "7246308b08469ece70d6378f61c8b70d11452dfc5b828065ee1e70d35e05c829"
+ },
+ "02:00162170": {
+  "en": "Wryneck",
+  "index": 83,
+  "sha256": "5be57f84b891e33f950349c812cd2ead9df0681d198c96d0156f768e80bac910"
+ },
+ "02:001621d0": {
+  "en": "Hyper Leprechaun",
+  "index": 84,
+  "sha256": "dcb3f59d483ea6768c96185eefc804dfde116979053127ca2bf9723838852f2c"
+ },
+ "02:00162280": {
+  "en": "Hyper Wryneck",
+  "index": 85,
+  "sha256": "a995b8d56861627a19e8c33ad7d752c7ccd36bed37d780d784c56c1949cee496"
+ },
+ "02:00162320": {
+  "en": "Regult",
+  "index": 86,
+  "sha256": "54f104c9feccb3b20cc8faaaed59555f0293ea4c189a1dc9649223ff7327b173"
+ },
+ "02:00162370": {
+  "en": "Regult Light Missiles",
+  "index": 87,
+  "sha256": "27c6e6d77710e99dc7522829b6795fb6206d6c092c95c724ae23c195f9a15162"
+ },
+ "02:00162470": {
+  "en": "Regult Heavy Missiles",
+  "index": 88,
+  "sha256": "6d1c5d354c963154d08f1f1083e804dfa5774b55a9058a00485972b0fca012e4"
+ },
+ "02:00162570": {
+  "en": "Fighter Pod",
+  "index": 89,
+  "sha256": "24a280d2bab04fbd86c1808c16a5c881668541236b4306c11adaf9d11d7828ca"
+ },
+ "02:001625d0": {
+  "en": "Queadluun-Rau",
+  "index": 90,
+  "sha256": "35d6b126122ccbc5d9f696d88175b03b9cd8e49b6bcdf6b70b714323adaeba60"
+ },
+ "02:00162660": {
+  "en": "VF-0A",
+  "index": 91,
+  "sha256": "04e4bc49e1fcfc2f3af8f8882f679e9fee7605e3fe3fd65df5ec240101e0d06e"
+ },
+ "02:001626c0": {
+  "en": "VF-0A Assault",
+  "index": 92,
+  "sha256": "78a32e456ba9de1d3ddb5711d50627aa7a29c3b256663f7718084eaab1122199"
+ },
+ "02:00162780": {
+  "en": "Destroid Monster",
+  "index": 93,
+  "sha256": "c698bf81c4f864768a410c8d05fc89c4eaf14ac1e245bbfa8304b066b98ccb61"
+ },
+ "02:00162850": {
+  "en": "RahXephon",
+  "index": 94,
+  "sha256": "da2ce92b3b2ee21682d40b46e01c6e3379f3d00a77a494a8a7f24679610ecb09"
+ },
+ "02:001628c0": {
+  "en": "Vermillion",
+  "index": 95,
+  "sha256": "f51e20f20b6a22a7c769c46c6cb92b8cac5b77d33e7c6a5437e58fe8cd3b2951"
+ },
+ "02:00162940": {
+  "en": "Dotem",
+  "index": 96,
+  "sha256": "fc2a0d0d50e72c9498302c904ef484a1a90d85577775d3d64c3687ff2bbfb8bb"
+ },
+ "02:00162990": {
+  "en": "Allegretto",
+  "index": 97,
+  "sha256": "869d745c7962ebb16bbc084b1002a159440363737c9986f7c4518388573792ee"
+ },
+ "02:00162a00": {
+  "en": "Fortissimo",
+  "index": 98,
+  "sha256": "192119dc34ea7501ff5729b45c25279d8949fda9082158f7ed55f0bb36ab1040"
+ },
+ "02:00162a70": {
+  "en": "Obbligato",
+  "index": 99,
+  "sha256": "bdda77de7d46c3e7cc00b30182ed4a7daee42326ab0e18974c53f0ec3f64b587"
+ },
+ "02:00162ae0": {
+  "en": "Vibrato",
+  "index": 100,
+  "sha256": "983881d4ae1bd0fc33ec3dcfb111425339616bbb7d6fa83f65d55e6b6c06c75d"
+ },
+ "02:00162b50": {
+  "en": "True RahXephon",
+  "index": 101,
+  "sha256": "7ddd1f4c8d663c176708a391e04111c3e4f7a4570d115bc9cc82ebd3ec837471"
+ },
+ "02:00162be0": {
+  "en": "Bluegar",
+  "index": 102,
+  "sha256": "f16ff16129cf3b1f65afda1d21f70c459fbda048dc59a8016e01f3c8d7246a16"
+ },
+ "02:00162c40": {
+  "en": "Drome",
+  "index": 103,
+  "sha256": "cf08e94bd0ef70cc208d6456f2386c1e8fb91120c766f60e17f612f7fd2d647c"
+ },
+ "02:00162c90": {
+  "en": "Kamagira",
+  "index": 104,
+  "sha256": "dded6fdb5388e6cd83368e0604f74a3116119ea8d3028ff8e78f13501387b2a6"
+ },
+ "02:00162d20": {
+  "en": "Garda",
+  "index": 105,
+  "sha256": "05fa6f2725f2699875d45b30561be197d48ef308cd3f78bd1dc9cdc22f404196"
+ },
+ "02:00162d90": {
+  "en": "Kokatsu",
+  "index": 106,
+  "sha256": "10f9d12a2a7bfefae82c47642d46035fa44232d26a491ec87c88c0bfa5133d52"
+ },
+ "02:00162e10": {
+  "en": "Leizal",
+  "index": 107,
+  "sha256": "898e33bf4e6b3445c1eadc91405091c0d8bcff72b36ccbd76bbe63e31b7f8911"
+ },
+ "02:00162e90": {
+  "en": "Gilmora",
+  "index": 108,
+  "sha256": "c5e1b7c512cbbce30fbc99b01c08de42c3edc86d6b5296cd56b4ce8f22f8f40a"
+ },
+ "02:00162f40": {
+  "en": "Mecha Gante",
+  "index": 109,
+  "sha256": "82f74c54b0e7e7e0bb68e192b67f3c3df809600ab32be0c84da29f5589a4b839"
+ },
+ "02:00162fa0": {
+  "en": "Demon Emperor Barao",
+  "index": 110,
+  "sha256": "54ecf1f224d504cefa5538326d4918a9bb1a8d75eb7b222cb912c5690b5cf3f5"
+ },
+ "02:00163020": {
+  "en": "Banger",
+  "index": 111,
+  "sha256": "f4bb668aaa0bcc4ea17352899f1a986493642d1cbff767ee4ec05fc737ffb9da"
+ },
+ "02:001630a0": {
+  "en": "Magnum",
+  "index": 112,
+  "sha256": "bdfda3c9cd12cf8f187ad031233ceda26717f942e0f8f4ee889648395467b225"
+ },
+ "02:00163130": {
+  "en": "Gil",
+  "index": 113,
+  "sha256": "a656e97459175ffba81b87816f3ebb20110197a327966d9ddefbf17a9d212b54"
+ },
+ "02:001631a0": {
+  "en": "Gadon",
+  "index": 114,
+  "sha256": "7b167909b25a54087051e2d4544100af3d1bbe7c623614e33928a36c7e937922"
+ },
+ "02:00163220": {
+  "en": "Great I",
+  "index": 115,
+  "sha256": "acd54db300dbf4d4a506cc8a3722edf418a9b5fa470ce3981678fcadc252f42b"
+ },
+ "02:001632c0": {
+  "en": "Great II",
+  "index": 116,
+  "sha256": "dced02ea2def03c28dc18530265a18c4d2fa88da19e0d07657d399734f685fd0"
+ },
+ "02:00163360": {
+  "en": "Darkron",
+  "index": 117,
+  "sha256": "00cfca8f5b96c283045c87966cafcefa989c023094189f125418791b57516163"
+ },
+ "02:00163400": {
+  "en": "Windam",
+  "index": 118,
+  "sha256": "2e649facd8be8c7a8db0ef4f61db04a6f02ce38f0608faaaf4908f35f1bb3798"
+ },
+ "02:00163460": {
+  "en": "Windam Neo",
+  "index": 119,
+  "sha256": "f976b77976db37a5da17b12f529679ac33d1c9a28dda3a6e77c2a66993835d3c"
+ },
+ "02:00163500": {
+  "en": "Murasame",
+  "index": 120,
+  "sha256": "df9452ac10a02206ee06a75516116389ecc140983e82003bbb86e345314b8d85"
+ },
+ "02:00163550": {
+  "en": "Strike Freedom",
+  "index": 121,
+  "sha256": "556c3c444fb9ff6b11a3940868ecdb1c29fc42352aa657c0b77d8edc162c9124"
+ },
+ "02:00163640": {
+  "en": "Infinite Justice",
+  "index": 122,
+  "sha256": "6cef9787b543d8c0524f573b6424190948b3208e497c7c48e384278019b16dc9"
+ },
+ "02:00163760": {
+  "en": "Akatsuki Oowashi",
+  "index": 123,
+  "sha256": "4b63706266e20337037100c470297542412d787884777493911d5171f4579980"
+ },
+ "02:00163840": {
+  "en": "Akatsuki Shiranui",
+  "index": 124,
+  "sha256": "46a63f425d05a21b407a9486b2349fbb5f57c9e330794434f5fdb07edc7a44e1"
+ },
+ "02:00163920": {
+  "en": "Strike Rouge",
+  "index": 125,
+  "sha256": "74e83b475beaad3130e024bf3fb6222c769c6c710722e0fa4005ab400cdae8c1"
+ },
+ "02:001639c0": {
+  "en": "GOUF Ignited",
+  "index": 126,
+  "sha256": "5b411fc427e8ecb2e46e247cc9db9c4affae6a8e3c773bd041785a7ae7861e67"
+ },
+ "02:00163a60": {
+  "en": "GOUF Ignited Heine",
+  "index": 127,
+  "sha256": "0428882d245a6b83aeb9911623fb8fc441b7748bd97c28ac97d0302d84f98390"
+ },
+ "02:00163b50": {
+  "en": "Zamza-Zah",
+  "index": 128,
+  "sha256": "7d83395fbb58487ad17e22c92f97da001d2360218e5d484eb91675bfd826e91a"
+ },
+ "02:00163bb0": {
+  "en": "VF-1A Ichijo",
+  "index": 129,
+  "sha256": "629f3c30fa7560243aadd277db23637cbe0db7a3f5447122d6d566a521a89346"
+ },
+ "02:00163c50": {
+  "en": "VF-1A (S) Ichijo",
+  "index": 130,
+  "sha256": "ade773655b5405bfb91cd4f08be96863afc8b1829595ff7cddb3d24f9742ed48"
+ },
+ "02:00163d20": {
+  "en": "VF-1A Max",
+  "index": 131,
+  "sha256": "ae3c198ffa685480d5e4edd1c4ec8d7f97ed156d975d08809628ad9ab191bc98"
+ },
+ "02:00163de0": {
+  "en": "VF-1A (S) Max",
+  "index": 132,
+  "sha256": "98fb35fed1f344ff168170b9a48d74389f0151d3ae05074b9c08ddd1e6dc67b0"
+ },
+ "02:00163ed0": {
+  "en": "VF-1A Kakizaki",
+  "index": 133,
+  "sha256": "4ec1b0e441c397cb3fa0328e64a7325f8872cc9aeba5d808536b686027f66224"
+ },
+ "02:00163f70": {
+  "en": "VF-1A (S) Kakizaki",
+  "index": 134,
+  "sha256": "b736ee0f49df79d326cf4774692c036cdc910e13c987b691c1ada701fabc3b54"
+ },
+ "02:00164040": {
+  "en": "VF-1A Standard",
+  "index": 135,
+  "sha256": "84c117211ae6a8f60980b5e557acffa7a853f69ca3e94bc171b7a87d6eeeaa3d"
+ },
+ "02:001640e0": {
+  "en": "VF-1A (S) Standard",
+  "index": 136,
+  "sha256": "3b4975e7487a20be9004cc1a61564e6b1f936969558d76b5891c40d2881ef836"
+ },
+ "02:001641b0": {
+  "en": "VF-1S Ichijo",
+  "index": 137,
+  "sha256": "4f7f3ef8e6223c722594dd1b3b89dd35f2500e94e30c28a315084c95223cc221"
+ },
+ "02:00164250": {
+  "en": "VF-1S (S) Ichijo",
+  "index": 138,
+  "sha256": "a8971a43c2acdf38b5e8f91eab3cdf8211621f6f014dd5d30e8875f7bc14a59c"
+ },
+ "02:00164320": {
+  "en": "Gunner ZAKU Warrior",
+  "index": 139,
+  "sha256": "14689cabf460b041be73edb1ad6e999c41edc81ca356989b1a6b272c9a3fc585"
+ },
+ "02:001643d0": {
+  "en": "Blaze ZAKU Warrior",
+  "index": 140,
+  "sha256": "75e55981cb2407a310f6b78d6c78753baa595768b508e8b52962f3cc220b22c6"
+ },
+ "02:00164490": {
+  "en": "Slash ZAKU Warrior",
+  "index": 141,
+  "sha256": "771f9abf670e9ea8910225c2d3fe48547419a1e44b2001c41b1012aaa70ecb3f"
+ },
+ "02:00164560": {
+  "en": "Dancouga",
+  "index": 142,
+  "sha256": "99d0fb4058828191d908b0c41c1391935713ae2896cfd7490b173da97586f897"
+ },
+ "02:001645c0": {
+  "en": "Metronome",
+  "index": 143,
+  "sha256": "d0658427cfcfcfa62077680bbc85b90f0f390faa0fc700111b0e0fd32737b3da"
+ },
+ "02:00164630": {
+  "en": "Serpent Beam Cannon",
+  "index": 144,
+  "sha256": "12d01682139a341868caaea926f908e250de737c7427276d61a09fb5fd0d579a"
+ },
+ "02:00164730": {
+  "en": "VT-1 Ostrich",
+  "index": 145,
+  "sha256": "19e01480748eca0742322cc79b1c77d031cc2724ef5aadfc8eddbb15bf9c3ed9"
+ },
+ "02:001647e0": {
+  "en": "Blade Gainer TDM",
+  "index": 146,
+  "sha256": "2248903ad39de07f547ed77555405c89d3d78ce5f8264ff63b4f5d577425ae23"
+ },
+ "02:00164910": {
+  "en": "Queadluun-Rau Max",
+  "index": 147,
+  "sha256": "9c02b6bbc1bde62c6e4191f00215c847db791dc86a34604db3eaa7d964b29240"
+ },
+ "02:00164a00": {
+  "en": "Habakiri",
+  "index": 148,
+  "sha256": "24f2a95ac87894905a7edfdc7f98e658de074f4ae9f863c5cfc30da51f7fe7d1"
+ },
+ "02:00164a40": {
+  "en": "Ame no Habakiri",
+  "index": 149,
+  "sha256": "f4d55cf78a924194847efe694d6a1d7879b43239ac71ac4f2cfb08f241c058f2"
+ },
+ "02:00164a90": {
+  "en": "Ascalon",
+  "index": 150,
+  "sha256": "f482d2501fdee339844b152db26424a7693c19aaba8418a29f48ce10884ffbf5"
+ },
+ "02:00164af0": {
+  "en": "Azoeb",
+  "index": 151,
+  "sha256": "59b1f328b91e5fabee07e7673bcfd4682d523c084d0c959790857ea45413d6c4"
+ },
+ "02:00164b50": {
+  "en": "Habakiri",
+  "index": 152,
+  "sha256": "24f2a95ac87894905a7edfdc7f98e658de074f4ae9f863c5cfc30da51f7fe7d1"
+ },
+ "02:00164b90": {
+  "en": "Hover Pilder",
+  "index": 153,
+  "sha256": "e959dc68bf46f3144943fa473b9d8e1bf69a6560ec4388767b21a37a428333ee"
+ },
+ "02:00164c20": {
+  "en": "Destroy MA",
+  "index": 154,
+  "sha256": "65b4fa36aff6bf7055055b45d1841f27aeea90e71af028dec4f74cf9833196e1"
+ },
+ "02:00164ce0": {
+  "en": "Rock (S)",
+  "index": 155,
+  "sha256": "5df781c799df26f48c0e4d295e442e7eb559b6e54df03d31f20ce1ab8a9e20d1"
+ },
+ "02:00164d40": {
+  "en": "Rock (M)",
+  "index": 156,
+  "sha256": "a03b0bcaa1fab8611fd2a03223165955209d87adb8522b0337a9bae23ed3401d"
+ },
+ "02:00164da0": {
+  "en": "Rock (L)",
+  "index": 157,
+  "sha256": "d31889f68763536c173733d8d1ecd7663847306ce6603cb94d98ebd3292e37f6"
+ },
+ "02:00164e00": {
+  "en": "Cutter",
+  "index": 158,
+  "sha256": "c7a948b16b274f82456fcc5d05ae0f115fd0cb3527287289f77094f3f96fd6f0"
+ },
+ "02:00164e80": {
+  "en": "Godannar TDM",
+  "index": 159,
+  "sha256": "16e092ac68f493dc61b2e6212d745d41e86f077466644b589769e1121a70ec98"
+ },
+ "02:00164f90": {
+  "en": "Godannar TDM",
+  "index": 160,
+  "sha256": "16e092ac68f493dc61b2e6212d745d41e86f077466644b589769e1121a70ec98"
+ },
+ "02:001650a0": {
+  "en": "Godannar",
+  "index": 161,
+  "sha256": "5ae8a9bee3322ab51f2aea78e81c9aad6106181f957b596172ca2c39348e6b41"
+ },
+ "02:00165110": {
+  "en": "Go Okusaer",
+  "index": 162,
+  "sha256": "f7199435f72c90b8e43ec436da6c6899273d13e91d8cab85dafaa6f5a6852fc9"
+ },
+ "02:00165180": {
+  "en": "Neo Okusaer",
+  "index": 163,
+  "sha256": "25bf7c42985856ed4baac184dae2dc3001e0a59c5aeefa846e2aa5305d67f392"
+ },
+ "02:001651f0": {
+  "en": "Blade Gainer",
+  "index": 164,
+  "sha256": "13fac63f4d822459fc4d9a21ef52daa6961ab6da80b22ddd48bb804c9be9cb29"
+ },
+ "02:00165280": {
+  "en": "Celeblader",
+  "index": 165,
+  "sha256": "006be44790d3c06ba1e560c7984c9ea2f039ba3ba3a8becacc29901d32ea8850"
+ },
+ "02:00165300": {
+  "en": "G Gunner",
+  "index": 166,
+  "sha256": "4478060e2fe4a314c7457fd7a08b9f0c0fb84b339d4bcabd1e3a557b1c2b8d5b"
+ },
+ "02:00165360": {
+  "en": "Core Gunner",
+  "index": 167,
+  "sha256": "f922bd119b9d55fa0d6c5a125edf8189149404ecc49a41909dbe35b07870505d"
+ },
+ "02:001653d0": {
+  "en": "G-Zero Gunner",
+  "index": 168,
+  "sha256": "dec64d3eef140b8bb7e9ff15c27c95a5ae4e7ae07096243bf2948e9977bd8127"
+ },
+ "02:00165450": {
+  "en": "Core Gunner Sniper",
+  "index": 169,
+  "sha256": "889ff8dc06c7b0e6ef3d8fa9a1aa5132d44f9169531990408fd5a9a751682184"
+ },
+ "02:00165560": {
+  "en": "Blade Gainer TDM",
+  "index": 170,
+  "sha256": "2248903ad39de07f547ed77555405c89d3d78ce5f8264ff63b4f5d577425ae23"
+ },
+ "02:00165690": {
+  "en": "Boss Tentacle",
+  "index": 171,
+  "sha256": "8e268bbe484a5dde0cb86add65a2feeb146f9db10ad0c5070c32147ac5c26ffb"
+ },
+ "02:00165710": {
+  "en": "Vierres Galamity",
+  "index": 172,
+  "sha256": "a0146d957e0aab4820e5cd622df68bd2382dd53d15d8cbce92be6aa97323eed1"
+ },
+ "02:001657d0": {
+  "en": "Zwarth Musy",
+  "index": 173,
+  "sha256": "9bc236578d03c3101f7b6dc10788d86067155155014c0b23b563e13b56e6a5df"
+ },
+ "02:001658a0": {
+  "en": "Spriggan",
+  "index": 174,
+  "sha256": "8e801e0fad87527b742168b0bdc22f38a79a3739ef6d0dcd42f5a57e35048ee2"
+ },
+ "02:00165900": {
+  "en": "Large Mutant Beast",
+  "index": 175,
+  "sha256": "f03b305eb339197f3ace75a33259d2598850a1cf903ac0bdbf6b7117604393c5"
+ },
+ "02:001659c0": {
+  "en": "Ancient Mu Ship",
+  "index": 176,
+  "sha256": "4b793a94ee530c5318ed40df111e96fd4250477592e6aa21a998957d25473a8f"
+ },
+ "02:00165a30": {
+  "en": "Fake Dancouga",
+  "index": 177,
+  "sha256": "8a064a425984866319863a0cf39ec9ba18b8ecc79a39435be983a7dfd3bee344"
+ },
+ "02:00165aa0": {
+  "en": "Gunner ZAKU Dearka",
+  "index": 178,
+  "sha256": "535d6ecc3f61aeb8813ededdce0597e813be3be7bcb69e8fecb105b61339ddbd"
+ },
+ "02:00165bc0": {
+  "en": "GOUF Ignited Athrun",
+  "index": 179,
+  "sha256": "0e3ad40d78f1cad63dfc909568c3ad581e08f1e5e0761a7e674f04835d8cc549"
+ },
+ "02:00165cc0": {
+  "en": "Destroy MS Stella",
+  "index": 180,
+  "sha256": "6b48f1772fc2cdf07eb61c8e5bb71f13db2fbf4fdb653518bf51e119c2204186"
+ },
+ "02:00165dd0": {
+  "en": "Destroy MA Stella",
+  "index": 181,
+  "sha256": "434972e56af440c2df87630bb28568106665bcec5199d4fba088123ee495f7ed"
+ },
+ "02:00165ee0": {
+  "en": "Destroy MS Sting",
+  "index": 182,
+  "sha256": "8d8101de4ab22fbdcd9e9d1f1f125eb6c95c9d148e9de4169a13b7fe4f847d62"
+ },
+ "02:00166000": {
+  "en": "Destroy MA Sting",
+  "index": 183,
+  "sha256": "0b54c74f8767c515d23f9f3286f18426795d69c43131e91345bde5384e20ba73"
+ },
+ "02:00166120": {
+  "en": "GINN HM2 Sato",
+  "index": 184,
+  "sha256": "a7967087978a171b6f71b887e96e44d92675bbad798b0c5443e5f1bc889cce6f"
+ },
+ "02:00166230": {
+  "en": "Asshimar Buran",
+  "index": 185,
+  "sha256": "b53240a5f6e8cf3ae4e04b72b57be0c2c2ddd51642823d1345d7805ae925ec75"
+ },
+ "02:001662e0": {
+  "en": "Hambrabi Yazan",
+  "index": 186,
+  "sha256": "869a86d799e16da5ce374280af89231d9b4eaa6834b7967e28978e3090833097"
+ },
+ "02:00166390": {
+  "en": "Haribyun V6 Gorgon",
+  "index": 187,
+  "sha256": "38669c3b8cfa8ca8b0ace3874435398ab7f1842eb2fb130757d5a6f2484a114a"
+ },
+ "02:00166480": {
+  "en": "Leizal Gekido",
+  "index": 188,
+  "sha256": "1fd815ba64ef1062deec0f8e74cd5672a66eaf3d11ada6853dc16697471dbabd"
+ },
+ "02:00166540": {
+  "en": "Gilmora Gekido",
+  "index": 189,
+  "sha256": "c84ad37765bd7c45df35fc84807a01d3392175f7806d52da816e3fbe3387ee5a"
+ },
+ "02:00166630": {
+  "en": "Gil Dangel",
+  "index": 190,
+  "sha256": "4a85f28d69b2ae0c4fc49c3b7e5259f68ae708fa8bf6dababd755b5e82c32de1"
+ },
+ "02:00166700": {
+  "en": "Great I Dangel",
+  "index": 191,
+  "sha256": "f966f300a92f461a62bdab9bfce0565ec60f768832ad5cf9ae3c7f0746d5799d"
+ },
+ "02:00166800": {
+  "en": "Guzard Muge",
+  "index": 192,
+  "sha256": "3cdb36d015684eaea0b6f676c92f8a80e1872bfdce93d9a19f6d18acf4118dd8"
+ },
+ "02:00166890": {
+  "en": "Vierres Todd",
+  "index": 193,
+  "sha256": "43a911a1dadab59bc16a4e91e932b8f48c13f98a9962b8d2ff9353543e8532d6"
+ },
+ "02:00166930": {
+  "en": "Leprechaun Fey",
+  "index": 194,
+  "sha256": "d33427a3db96b954d81c621ba99cb7e0628bbd22000446ba3169fec574cf0f25"
+ },
+ "02:001669f0": {
+  "en": "Leprechaun Allen",
+  "index": 195,
+  "sha256": "bb31f55745d647755f6846e15fcdf49d9c192429318b141d6dbb49a42c6c50a0"
+ },
+ "02:00166ab0": {
+  "en": "Leprechaun Jeryl",
+  "index": 196,
+  "sha256": "4867c5ec06336cf54645b6c023e41ac94d92797da478819607702e7b0131132c"
+ },
+ "02:00166b80": {
+  "en": "Wryneck Todd",
+  "index": 197,
+  "sha256": "53f1d9f24ff87803b866836103b1c399d3efe29d7a2cfec18ba243369de90776"
+ },
+ "02:00166c30": {
+  "en": "Vierres Dar",
+  "index": 198,
+  "sha256": "685743edd65150850b2b05176cbe06a04d1b8b6f75ecce70e93143d5c89b9dbb"
+ },
+ "02:00166cc0": {
+  "en": "Vierres Niette",
+  "index": 199,
+  "sha256": "6f49271b51f35fe706debdcc1f6050730d73243502cb5d59d793c946b265adc0"
+ },
+ "02:00166d70": {
+  "en": "Ascalon 07A",
+  "index": 200,
+  "sha256": "8d9c88a59d8c2744dd1d5e0249901b79c521f19e200c7346aba51abd475a85e8"
+ },
+ "02:00166e00": {
+  "en": "Ascalon",
+  "index": 201,
+  "sha256": "f482d2501fdee339844b152db26424a7693c19aaba8418a29f48ce10884ffbf5"
+ },
+ "02:00166e60": {
+  "en": "Ascalon 07A Infected",
+  "index": 202,
+  "sha256": "f61ce52d48dd9413f3ddacb8753141dd6f94efe9fc58c678fca8a555ae504a5b"
+ },
+ "02:00166f30": {
+  "en": "Blaze ZAKU Athrun",
+  "index": 203,
+  "sha256": "6bde3204bd5694d2d8fdb3b2c07158c1f25e57116b84b9bf8a04dabd31f211eb"
+ },
+ "02:001671e0": {
+  "en": "Nirai Kanai",
+  "index": 204,
+  "sha256": "23e3d319d2a974ccde0d4dbdd0fa929f43dcd0751f5ca7af0713b085331f3790"
+ },
+ "02:00167250": {
+  "en": "Sky",
+  "index": 205,
+  "sha256": "54202c119d22f1d7edb1110e7b2b7e351dce0c40c0e27957b59cb7dc99623590"
+ },
+ "02:00167280": {
+  "en": "Fortress of Science",
+  "index": 206,
+  "sha256": "531578593e79a7fe73349392faa2831adda8b7538a41d1a5be3e33e42f3de109"
+ },
+ "02:00167300": {
+  "en": "Desert",
+  "index": 207,
+  "sha256": "964ef1304a7050147f926c07690a151c74f30be804653e1d0a3883317af672f6"
+ },
+ "02:00167330": {
+  "en": "City",
+  "index": 208,
+  "sha256": "122ecf15147c6beea3edeb2102031c8ebe3bd4b119aae409f5f31cc9e78fab5a"
+ },
+ "02:00167370": {
+  "en": "Space",
+  "index": 209,
+  "sha256": "c9663eafd5f8da2911cf6b5c46fea84d92a62e2fcadad1a91c5cfd530cf8efa3"
+ },
+ "02:001673a0": {
+  "en": "Complex",
+  "index": 210,
+  "sha256": "b62bf8cb271cf86a3c5d2eb9f65bc6e9b53561a55106aaa28da3a82d756020a8"
+ },
+ "02:00167410": {
+  "en": "Shallows",
+  "index": 211,
+  "sha256": "039815228a898b01c127b60b5b1599b0c2c173de50ba39c0010318ae275b5df5"
+ },
+ "02:00167440": {
+  "en": "Wasteland",
+  "index": 212,
+  "sha256": "1c5fed5ad4b84863089e6bfa8be8cea2d9bf4edc2dd171bb267e4d66be71a155"
+ },
+ "02:00167500": {
+  "en": "Land / City",
+  "index": 213,
+  "sha256": "4b331730731139dcb85570c31791da2f49414ea64182933d10d034a68c4f54f2"
+ },
+ "02:00167570": {
+  "en": "Air",
+  "index": 214,
+  "sha256": "1abd349e8adc2b3aa828a9289c3b280647d62ba6325fe38ca3a931c714c1c933"
+ },
+ "02:001675a0": {
+  "en": "Land / Water",
+  "index": 215,
+  "sha256": "3f4b62b352ef72f887c5e38347b28b4ef35d63152628d3bdfdc8d1e3e2c0b3c5"
+ },
+ "02:00167600": {
+  "en": "Land / Desert",
+  "index": 216,
+  "sha256": "cc9d634932ab5319cc63b7d29a455e10afbe92bb52edc6e3cae0f59db46f5abb"
+ },
+ "02:00167660": {
+  "en": "Land / City",
+  "index": 217,
+  "sha256": "4b331730731139dcb85570c31791da2f49414ea64182933d10d034a68c4f54f2"
+ },
+ "02:001676d0": {
+  "en": "Space",
+  "index": 218,
+  "sha256": "854b41ea546441b624f31d7e14977b072e1c4690050e70c90e9daf77e258d95b"
+ },
+ "02:00167700": {
+  "en": "Land / Wasteland",
+  "index": 219,
+  "sha256": "ebbef968996cff73518cfaf5bfcd47c182322c5461b0b73b4bbbce84a90c582b"
+ },
+ "02:00167760": {
+  "en": "Sea / Reefs",
+  "index": 220,
+  "sha256": "0cc7e2c66208c304553f494508c0ee7facbf6672534f055a457298f3a52e30e4"
+ },
+ "02:001677c0": {
+  "en": "Land / Wasteland",
+  "index": 221,
+  "sha256": "ebbef968996cff73518cfaf5bfcd47c182322c5461b0b73b4bbbce84a90c582b"
+ },
+ "02:00167b40": {
+  "en": "Area",
+  "index": 231,
+  "sha256": "0b886b3a900f6ec086dc28e18fd01c0720fc4f094ecaeefa68d72f5e99943cbf"
+ },
+ "02:00167bb0": {
+  "en": "Lv.",
+  "index": 232,
+  "sha256": "5339c0c4bfb60ba2edb605236ef212a61ff36e5d57e82564612549e65b799e19"
+ },
+ "02:0016ce20": {
+  "en": "Spare",
+  "index": 233,
+  "sha256": "760b2ada50885999925025858fc44db8965969d2d4fd4e8f1086f8f74a54c76a"
+ },
+ "02:0016ce50": {
+  "en": "Clear A first.",
+  "index": 234,
+  "sha256": "2f4811cf2e5a6571ec024dae00b7ab10bc840500b8375e29fecffe47810f4afd"
+ },
+ "02:0016d020": {
+  "en": "Clear B first.",
+  "index": 235,
+  "sha256": "800d31bae4843c2215887ec331a9e01f917ba8b6077034a7f29130a626c7a4f7"
+ },
+ "02:0016d1f0": {
+  "en": "Clear A and B first.",
+  "index": 236,
+  "sha256": "f901a3dccccb61a7cc4295fdb38308da1f9134cafb2d8490d267c48fe4456bbe"
+ },
+ "02:0016d3e0": {
+  "en": "Clear C first.",
+  "index": 237,
+  "sha256": "c47d5de40cf9a7a04053212b0f3cd00e8484881d144a50589fda0ee324ac8899"
+ },
+ "02:0016d5b0": {
+  "en": "Clear A and C first.",
+  "index": 238,
+  "sha256": "b7301fe0d36fa74cebd9ea4e5929fc1bb9fa20ec33c7f2a5d3f03a0bdeba0d8a"
+ },
+ "02:0016d7a0": {
+  "en": "Clear B and C first.",
+  "index": 239,
+  "sha256": "9ccea22ed78265013231906c8198cf83345dd13d5a72967fc72d3e08ad6ee1c3"
+ },
+ "02:0016d990": {
+  "en": "Clear A, B and C first.",
+  "index": 240,
+  "sha256": "e11567b0d730a6c120bfccaf084e830c476a065bf8bed7175e60eaad6f52fd4e"
+ },
+ "02:0016e250": {
+  "en": "Island in A3 Waters",
+  "index": 241,
+  "sha256": "4846de78d9593cd66bc281a7df6719fce8c9e54d13a52619ca56e227dd83f240"
+ },
+ "02:0016e2f0": {
+  "en": "None",
+  "index": 242,
+  "sha256": "2b3ef16daeebd02f37fa0dd3cd864c7495245129b0fc00f1565a4df978394429"
+ },
+ "02:0016e370": {
+  "en": "Protect the captured unit",
+  "index": 244,
+  "sha256": "da82933bd316f2bc2050c11e9653a085d0cd2cfbf193f215b0a2e8fb35a2aaeb"
+ },
+ "02:0016e3f0": {
+  "en": "Defeat the enemy",
+  "index": 245,
+  "sha256": "595a8608277ff31f2d0d9721b0f25843d1dfeaa0763254edcb03911b00cdbc8b"
+ },
+ "02:0016e460": {
+  "en": "Land / Old Base",
+  "index": 247,
+  "sha256": "a8c3b93e8df75d15d375e58a55ae56ece2c9976bb41189560dc2547540e67349"
+ },
+ "02:0016e550": {
+  "en": "Few",
+  "index": 250,
+  "sha256": "3f86114827cdbb07ebb0a47bf5449913f24e8b8407325a08ded5ade59671ae33"
+ },
+ "02:0016e590": {
+  "en": "Rocky Shoals",
+  "index": 251,
+  "sha256": "6d7c6e80f8e7ab29eab28915295e3b394c02d8296150f9606ffdebe728fb9750"
+ },
+ "02:0016e600": {
+  "en": "Get the Pilder to the transport",
+  "index": 252,
+  "sha256": "7166e9cfb42c4e7fc63f3f67bedfbb79ec1af204f84acc46bff40af9bfd13076"
+ },
+ "02:0016e710": {
+  "en": "Sea / Shallows",
+  "index": 254,
+  "sha256": "ee73059aa5583f65915386efcefd25bf495f4f19939d2bb7d590bb23cece23c8"
+ },
+ "02:0016e770": {
+  "en": "Storm Clouds",
+  "index": 255,
+  "sha256": "ae1c3738f83bb4c4b42666cbe39c5723f40ed2de1e862327038e2988239ed6c3"
+ },
+ "02:0016e7e0": {
+  "en": "No long-range radar",
+  "index": 256,
+  "sha256": "32cc217e71d5222cbeb72c5e335bbce23bdb150e3bb092bb9eaa2b1bfe439047"
+ },
+ "02:0016e8f0": {
+  "en": "Find and repel the Magma Beasts",
+  "index": 258,
+  "sha256": "49689678cbaef4011f9efd24738769db737cdab58bb580d9496ab90ffce6c325"
+ },
+ "02:0016e9d0": {
+  "en": "Air",
+  "index": 260,
+  "sha256": "d6c466be0ea3e7449ad86e6e0f8921139821c174dbae6d14e9210fcb23e4ec28"
+ },
+ "02:0016ea00": {
+  "en": "Flying units only",
+  "index": 261,
+  "sha256": "acb49c3b192d0525105c7cc92cb8144a19aa585d8dc0c3618ab5529b20794031"
+ },
+ "02:0016ead0": {
+  "en": "Fortress of Science",
+  "index": 263,
+  "sha256": "69b03b85aac804ca95044ad136c61631ebb8443d89829b63136b7189bcc206cc"
+ },
+ "02:0016eb70": {
+  "en": "Destroy the Mimetic Beasts",
+  "index": 264,
+  "sha256": "d238b534a19bd9d15965ca563ba2b91eb7c4a9c561b494189fa414df1c411853"
+ },
+ "02:0016ebf0": {
+  "en": "Defeat the Mycenae forces",
+  "index": 265,
+  "sha256": "bfebe506a8c01a77e1e457c4df890445cd7ecb1d084e7536a97b35c381d2762f"
+ },
+ "02:0016ecb0": {
+  "en": "Land / Underwater",
+  "index": 266,
+  "sha256": "19269b397ff3fca9158583c6e73f4aa3ae8a0aa829f84337f9f361b42cc602df"
+ },
+ "02:0016ed30": {
+  "en": "Off Dannar Base",
+  "index": 268,
+  "sha256": "f3451b5e82dae6ea3be16662edc27d4ea6518893d84ba6aec5f696060ea37065"
+ },
+ "02:0016edf0": {
+  "en": "Junius Seven Debris",
+  "index": 269,
+  "sha256": "278b29dcce627457b1a7b982b4691ee3faa5a0eded87e1ebc4e415f0a7a2ef2a"
+ },
+ "02:0016ef00": {
+  "en": "Guard the Meteor Breakers",
+  "index": 271,
+  "sha256": "395d3810000b1441b7f00721f88866575d888db80e1ce9723b72441a4d612b38"
+ },
+ "02:0016efc0": {
+  "en": "Defeat the terrorists",
+  "index": 272,
+  "sha256": "a2bf67603f441e735d61840f90a5d88791f003bff3c95de9d57a6863a8a28baa"
+ },
+ "02:0016f050": {
+  "en": "Space",
+  "index": 273,
+  "sha256": "570b1ec2c43eb90d6a4e3e187f567afa6e45fab3eb7c9b104972628a4fb14a7d"
+ },
+ "02:0016f080": {
+  "en": "Space units only",
+  "index": 274,
+  "sha256": "ca068acd8063122bbe60ec18bd537fe8757fdcc7d5b6a0cc0c8a74f3b0799e03"
+ },
+ "02:0016f150": {
+  "en": "In Orbit",
+  "index": 276,
+  "sha256": "6101318716e468fb1666adf6d45ca73cda30e14802afea58c2ca7ad2968e1609"
+ },
+ "02:0016f1d0": {
+  "en": "Destroy Junius Seven debris",
+  "index": 277,
+  "sha256": "f26f4a4eb84ca1308be0df650d4de2ec19b37dfbe11f764c4d0c119cfeaf8a61"
+ },
+ "02:0016f2a0": {
+  "en": "Edge of Tokyo Jupiter",
+  "index": 278,
+  "sha256": "a413f127d9a3e6c9739d0bfc770200db4ae8b7d206eecfb8cc083b1fbb9f9501"
+ },
+ "02:0016f420": {
+  "en": "Secure RahXephon",
+  "index": 280,
+  "sha256": "e61fb8caa05da113e56894710a901b8e5fa7c578ee2da3e0a8a70a256e884cc9"
+ },
+ "02:0016f4c0": {
+  "en": "Land / Ruins",
+  "index": 281,
+  "sha256": "165ca7f46e4daee2a05d303c191605face3d32cbbd9925c34e688c3f6f56e7ec"
+ },
+ "02:0016f540": {
+  "en": "Over the Pacific",
+  "index": 283,
+  "sha256": "62cbf70925b8e7bd3db7c423fd22928a7786d5d12f327009ef1d1d4d1e02429f"
+ },
+ "02:0016f5c0": {
+  "en": "Defeat the Demon Empire",
+  "index": 284,
+  "sha256": "2fd10f8e48d7fac25d083429386b4fa2f27c61f32d1113ff6a8ca6b62bd16b94"
+ },
+ "02:0016f660": {
+  "en": "Byston Well / Storm Sphere",
+  "index": 286,
+  "sha256": "42c55bf6b419cb597bac3edd95ae1935cc36cbcce4d990a96ab6372af524c084"
+ },
+ "02:0016f760": {
+  "en": "Escape the Storm Sphere",
+  "index": 287,
+  "sha256": "3e0e904a668464f4de8bb8ecce247e7f1a991db2fadf562ea100dfbbb8be03d8"
+ },
+ "02:0016f7f0": {
+  "en": "Defeat Drake's army",
+  "index": 288,
+  "sha256": "fa43544235d68192d8c8ec0d8dca2e0750cd919f11579bc5c293cc91577deb2c"
+ },
+ "02:0016f8d0": {
+  "en": "Surface",
+  "index": 290,
+  "sha256": "e727c71f0faafd90de9c735180d6f90269305f4ce02363c4ddcf9af2d06f88bb"
+ },
+ "02:0016f900": {
+  "en": "Medium",
+  "index": 291,
+  "sha256": "790a456c3d5674bf723b295c9eb526d5511524a985fe5572d33a28997abeb5a1"
+ },
+ "02:0016f920": {
+  "en": "Off South Ataria Island",
+  "index": 292,
+  "sha256": "a78754ce6a100c43ccd385f38cda07e6dc9c26e92f8ea573bdb27b6a4ead046e"
+ },
+ "02:0016fa20": {
+  "en": "Destroy enemy ship guns",
+  "index": 294,
+  "sha256": "c4bfab4b431ca7da8718e97d3f66a76e61fa38e03411721e85e77d19fc7be5f7"
+ },
+ "02:0016fab0": {
+  "en": "Repel the enemy",
+  "index": 295,
+  "sha256": "02cf6650ecda08c7df09d238f7c3c808f986121871b85af2e4730bd44a89a3be"
+ },
+ "02:0016fb00": {
+  "en": "Sea / Air",
+  "index": 296,
+  "sha256": "3a8d4cb90d1b87ba6652e089d54b7f74f9527a9c0690872f7d68886c1786a58b"
+ },
+ "02:0016fb60": {
+  "en": "South Ataria Island Interior",
+  "index": 297,
+  "sha256": "35c63c6aeac1f0b9443e90ae569eb41d4741d8b5776cf0373797a3b2f019d55b"
+ },
+ "02:0016fc20": {
+  "en": "Repel the invasion",
+  "index": 298,
+  "sha256": "3450c088d978f7430f7e7ac14df8d6696aeb76cae5d9d58e7ec4d65085f82f99"
+ },
+ "02:0016fcb0": {
+  "en": "Byston Well / Laas Wau",
+  "index": 299,
+  "sha256": "024fe3ab76c0c65e594a1727d468d4043780b6a5839ec9f8e738d52a366cd7ed"
+ },
+ "02:0016fe30": {
+  "en": "Rescue Silkie Mau",
+  "index": 301,
+  "sha256": "55ab099e5a0ced7fc52ca2abcc4667a620f4f57656253e41c4d1fbffb7469a00"
+ },
+ "02:0016ff40": {
+  "en": "Byston Well / Karakara Range",
+  "index": 303,
+  "sha256": "fc25996dee92e7d5a39d77aa45314745c2facd211758b6df6900c43b3ef40cea"
+ },
+ "02:00170070": {
+  "en": "Repel Drake's army",
+  "index": 304,
+  "sha256": "69dc2287111e25569c140c406aed606c0e291cbc871065cd85316f9aa0ba5e02"
+ },
+ "02:00170100": {
+  "en": "Near Cosmo Base",
+  "index": 305,
+  "sha256": "0b50ebf9b80899f99eb781721ff2fe94d827531b51a6fd5fe91f6b67ae8c590c"
+ },
+ "02:00170250": {
+  "en": "Stop the invasion",
+  "index": 307,
+  "sha256": "469e413c626e5e3427a20eef8bb61b34e299d94f89aaf7ae59d53d515dabd62f"
+ },
+ "02:001702c0": {
+  "en": "Inside Cosmo Base",
+  "index": 308,
+  "sha256": "805fe21da40445232842cd6a3ce28fdf4d01433eefc8331166df96b2d7e86174"
+ },
+ "02:00170370": {
+  "en": "Reach the engine room",
+  "index": 309,
+  "sha256": "eb830f9f090ac640f700284070f908a7066a7d377034807d0e282c667e052cc6"
+ },
+ "02:001703f0": {
+  "en": "Indoors",
+  "index": 310,
+  "sha256": "df88454f9fb39be8a8c82bf6446bcad74affc9384e2b7a26e99bbfed5a58073e"
+ },
+ "02:00170420": {
+  "en": "Size S or smaller",
+  "index": 311,
+  "sha256": "4e198e256944276db460b7a6d45f40f01467bda8fccb90be6904f4ef78b6bc50"
+ },
+ "02:001704b0": {
+  "en": "New Hong Kong City",
+  "index": 312,
+  "sha256": "f80ecab22db83e80ba6b7d16af20b87df04ea7d46c614221530a31e036bc04d6"
+ },
+ "02:001705e0": {
+  "en": "Repel the Titans",
+  "index": 314,
+  "sha256": "24dea9219cf3c2951b9dae0fc036215008cf5ea6fab020d44f1844f0ebeeeb3d"
+ },
+ "02:00170680": {
+  "en": "Many",
+  "index": 315,
+  "sha256": "f0d6670c9bbca4f3f33f83ce77df636d59ea7acf36b9e1159d134f6f8d732822"
+ },
+ "02:001706b0": {
+  "en": "Orb Coast",
+  "index": 316,
+  "sha256": "cbf5943997d477ffe6095c40c6bc160dc3c30d084048e47c7b81beafed603c9c"
+ },
+ "02:00170740": {
+  "en": "Guard Lacus's hideout",
+  "index": 317,
+  "sha256": "0fa1c2cc3334e7cb3460ad84e3587629542319122a83d5d483feb455ba34e41c"
+ },
+ "02:001707e0": {
+  "en": "Repel the ASH squad",
+  "index": 318,
+  "sha256": "a298c3e70dee3c423a17a837be93510370ed457b92c2b4effaa2c61ceefe0418"
+ },
+ "02:00170880": {
+  "en": "A3 Waters 1",
+  "index": 319,
+  "sha256": "741eb1f70d3530df4975ef2a3fdf5a6ab53b5e2dce22d938616efb7e3a4189f7"
+ },
+ "02:00170920": {
+  "en": "Disable Orb's forces",
+  "index": 320,
+  "sha256": "5e3d6302586cc3187bb20a2901e7525394ab0234dad9b7121dcb5b46283a7f59"
+ },
+ "02:001709b0": {
+  "en": "A3 Waters 2",
+  "index": 321,
+  "sha256": "ba286fedfb069815a28114b65fc2cf233a4dbb1e9ffa18915784f4b8856116b6"
+ },
+ "02:00170a50": {
+  "en": "Escort the Archangel",
+  "index": 322,
+  "sha256": "9d8b665a6fc063f9046ed461d2a51cd67fcf3da35093987dbd60d6808e853b72"
+ },
+ "02:00170b10": {
+  "en": "Repel Federation MS",
+  "index": 323,
+  "sha256": "9347a8a81239a3073dffedea51cddfe99d9d7c04bb511ecac61474ca2a23280a"
+ },
+ "02:00170bb0": {
+  "en": "Find and disable the jammer",
+  "index": 324,
+  "sha256": "bbcc4b8441465cbc01adae89ad1cc5e04c69efbfa4f93cc0fbd89ed83055fb0d"
+ },
+ "02:00170c80": {
+  "en": "Small",
+  "index": 325,
+  "sha256": "ce06944a5d0950c5376ba8d8d177f90090045b17cc7bcbd2f316a134e3b27e19"
+ },
+ "02:00170ca0": {
+  "en": "Island Coast",
+  "index": 326,
+  "sha256": "b5ce966eebc42c8c799343c02d0ec67fdbfcf30c19c2da5512098b1ba6d50706"
+ },
+ "02:00170d80": {
+  "en": "Repel the Demon Empire and MU",
+  "index": 328,
+  "sha256": "e6609e440efac6254bc0e85b43fd5a19e12a60f1db6eea481d3ef3a90c9e4d5c"
+ },
+ "02:00170e50": {
+  "en": "Offshore Complex",
+  "index": 330,
+  "sha256": "b0f60d0e9965cc25e5ed8722ba808a80136947b07372749cb63c9e6c443c30ac"
+ },
+ "02:00170f00": {
+  "en": "Repel Mimetic and Magma Beasts",
+  "index": 331,
+  "sha256": "880a3907961bc96ea6d5a2cf8b781f15846d704bfefe9c6cb4c28facf4d2e43f"
+ },
+ "02:00170fc0": {
+  "en": "Defend the complex",
+  "index": 332,
+  "sha256": "148f03e607740a0ee579ab6ab53544da0ed2090054321233da17ce585ee42fcb"
+ },
+ "02:00171060": {
+  "en": "Over Mayan Island",
+  "index": 333,
+  "sha256": "8d731f90ff1fdfa7d87c637c1dd2387b0cda05db6651453173a148100052c982"
+ },
+ "02:00171110": {
+  "en": "Clouds limit visibility",
+  "index": 334,
+  "sha256": "8f0bc4167fa846de9313f1428ff2f5edc1e25b0fc00acef5c95cdf121d8918fe"
+ },
+ "02:001711b0": {
+  "en": "Pursue the enemy and rescue Mao",
+  "index": 335,
+  "sha256": "232646a6abbc9e4db8cf9a94c80727b03db53852e427440a2053a1872a66b73e"
+ },
+ "02:00171260": {
+  "en": "Defeat the Magma Beasts",
+  "index": 336,
+  "sha256": "41a216bfb166fdb5c80614cc5947034ca1d1c8262572e825ba6244cbad1ba005"
+ },
+ "02:001712e0": {
+  "en": "Over the Harbor",
+  "index": 337,
+  "sha256": "79b00ea045ae265bbbbb7d57bc365f3cbaefef9cc89254815a0fa568fa1ccc57"
+ },
+ "02:00171350": {
+  "en": "Join Dunbine",
+  "index": 338,
+  "sha256": "f71909079ab180b0bfbdaa5812496892503ef0ed473f0031ccb1506de49e1412"
+ },
+ "02:001713f0": {
+  "en": "City Outskirts",
+  "index": 339,
+  "sha256": "0adb40bbe151ab6f1496de999b71e5da93742fca653c90e604b87ad6437f1622"
+ },
+ "02:001714c0": {
+  "en": "U2 Urban Area",
+  "index": 341,
+  "sha256": "610cc37f9b3665b01a2ba47ba923e6f179e7efe1ad01299299a3fae0f62ab3c2"
+ },
+ "02:00171570": {
+  "en": "Stop Guzard's advance",
+  "index": 342,
+  "sha256": "a6322fb50616c7c182ab822394f5b1a82430ffe7bb410e4c4b6f6643da2282df"
+ },
+ "02:00171610": {
+  "en": "Super Robots only",
+  "index": 343,
+  "sha256": "456903401fe9336d3a40742e8ab86938fada8897c9c3df1bcfd10b53acad4794"
+ },
+ "02:00171690": {
+  "en": "Canyon",
+  "index": 344,
+  "sha256": "b472f6e46f131500b222d081615ddbfbbe56a7cf2f93ee95740bb97abd6612e8"
+ },
+ "02:001716e0": {
+  "en": "Block the canyon",
+  "index": 345,
+  "sha256": "3e168ad6ccfdb67ddd3bc720a4841b3afdd1c98c345ea4333c6fa2f263f8c8af"
+ },
+ "02:00171770": {
+  "en": "Real Robots only",
+  "index": 346,
+  "sha256": "5549f4ff7972ea26d6ad10dff84997001d26b33135cb8a963891317eaaa900e0"
+ },
+ "02:001717e0": {
+  "en": "Strait",
+  "index": 347,
+  "sha256": "3897302e923cd3d01b59ee5b4ef3e354f063be9a343be5c6e603e118c2759914"
+ },
+ "02:00171830": {
+  "en": "Break the blockade",
+  "index": 348,
+  "sha256": "9b975523ba6017b5f17fd67298a459f9be1b41debf51f9e6dfca4e69397002b2"
+ },
+ "02:001718c0": {
+  "en": "Volcanic Island",
+  "index": 349,
+  "sha256": "9fe6862cf6506b0c0ebb8143d05b83441924f5c4c5309522db7b87e4a46900fb"
+ },
+ "02:00171970": {
+  "en": "Seal the enemy base entrances",
+  "index": 351,
+  "sha256": "83bce56e94ca493a9faaaf6d17814f626539fbab9f3b589db502d7d29bf43bd3"
+ },
+ "02:00171a10": {
+  "en": "Chemical Plant",
+  "index": 352,
+  "sha256": "c747aecfd48a008881f866dd510d0ecd93055d05bb6513a51bb4d69aea19be7a"
+ },
+ "02:00171a80": {
+  "en": "Defend the plant",
+  "index": 353,
+  "sha256": "a4e21942e9e93f52c4da37eb3e640aad0da6f9726313264d20c8d779850542e9"
+ },
+ "02:00171b00": {
+  "en": "Defeat the Mycenae Empire",
+  "index": 354,
+  "sha256": "d02aa4e9e2d909f40483319f63bab9fb011896d715dab671343930100ff1f769"
+ },
+ "02:00171ba0": {
+  "en": "City",
+  "index": 355,
+  "sha256": "011004991af4bca0c6e63457b3773a6814ed7859613220b980b7ad913bed34df"
+ },
+ "02:00171c00": {
+  "en": "Repel the Mechanical Beasts",
+  "index": 356,
+  "sha256": "4327f69b4feac58f947d4fc823e24ad0d623d6e6b18d44ee72d1bee3f0f36bb3"
+ },
+ "02:00171c90": {
+  "en": "Guard evacuation zones",
+  "index": 357,
+  "sha256": "491641ba74d3d6c92b169a7e6a0cec6d891af0f50adfd2b129222b4511694263"
+ },
+ "02:00171db0": {
+  "en": "Near Dannar Base",
+  "index": 359,
+  "sha256": "7591dcad868a062fe824ee0c85acfc4d0307fabca84686cd4ebce0946f7a328e"
+ },
+ "02:00171e70": {
+  "en": "Keep enemies out of the city",
+  "index": 360,
+  "sha256": "d2e8663cc620f0c5c72807030f19a79dc571502eab3f5a805080b8436d646c5b"
+ },
+ "02:00171f60": {
+  "en": "Rescue Dr. Kabuto",
+  "index": 362,
+  "sha256": "bdcb9bb64f01c505e089461633c028b1f0ae85b31603974c5f9a592dad998a46"
+ },
+ "02:00171fd0": {
+  "en": "Defeat the Great Dark General",
+  "index": 363,
+  "sha256": "962f8f45104149a63cb01a499cf11af54e225a1354150c2e4ea87f6354bcd885"
+ },
+ "02:00172060": {
+  "en": "Mountains",
+  "index": 364,
+  "sha256": "5edce37bccda9fb6981c4f0e9503ce7f58d9ee82d9800de15905e60f905e16e9"
+ },
+ "02:00172110": {
+  "en": "Escort Audhumla",
+  "index": 366,
+  "sha256": "71dc0412384198004f039b7371139d4c5edbdfb33ef976abf70aa18060c8a952"
+ },
+ "02:001721a0": {
+  "en": "Break the encirclement",
+  "index": 367,
+  "sha256": "3980b8a817f391b48532c2677bb9e4836409ff76f4bea29f542dfe98b24a700a"
+ },
+ "02:00172230": {
+  "en": "???",
+  "index": 368,
+  "sha256": "977fac32878406c7056c357abdaed9cd6c543ad2c9b1225f639a1c1629584a4e"
+ },
+ "02:00172270": {
+  "en": "Off Mutropolis",
+  "index": 369,
+  "sha256": "acbd29da9f4bf9d8c66a9b24ba3db6bb364138d02ef175c245706b6b9dd64df2"
+ },
+ "02:00172320": {
+  "en": "Guard the ancient Mu ship",
+  "index": 370,
+  "sha256": "aba4e24bf2cf06b49ae94a7f26184ea24b5f520d4e530f29597bddda1fe8600d"
+ },
+ "02:001723b0": {
+  "en": "Repel the Demon Empire",
+  "index": 371,
+  "sha256": "b6dd87ab804590f1424df13a2b0005dc776fe66916cc8bc72dec1a59f1b17c90"
+ },
+ "02:00172430": {
+  "en": "Pacific Ruins",
+  "index": 372,
+  "sha256": "d6a055e79fcd5739d0efed8803d8405a58933012958a4703bae5e6922072a347"
+ },
+ "02:00172530": {
+  "en": "Defeat Demon Emperor Barao",
+  "index": 374,
+  "sha256": "59f1937ee0806a90accb0efb48ddae631bcc7caa1f803c20e3cc7e3602550fad"
+ },
+ "02:00172660": {
+  "en": "Japan Central Bureau Underground",
+  "index": 376,
+  "sha256": "e8fac3ec8f5197c381a3ff54106eabff9cad8ed20473620e7db2723bf3d42ace"
+ },
+ "02:00172740": {
+  "en": "Reach the far end",
+  "index": 377,
+  "sha256": "d1d4b6727b006ded0ba602a091f08fced2213c43d3fc2b719d8034bc8ba491a0"
+ },
+ "02:001727c0": {
+  "en": "Ground units only",
+  "index": 378,
+  "sha256": "83d5e6ac0b6ee97c0099945f1a05a92876739fe7fec3bbbae8b4bd6ac923b454"
+ },
+ "02:00172870": {
+  "en": "Deep-Sea Ruins",
+  "index": 379,
+  "sha256": "728c3dbf1dbd7f6f2572e1ddfc1406b04ec99f3ecda547fd722bac1dfe17498b"
+ },
+ "02:001728f0": {
+  "en": "Underwater",
+  "index": 380,
+  "sha256": "8b735c645f26c8ea07840753d0a40f6c0b1a0f0a64d1ce934fa1fd4412be8d2a"
+ },
+ "02:00172920": {
+  "en": "Aquatic units only",
+  "index": 381,
+  "sha256": "2bf0e3438026b6fb4e5af3a662c02af5e1a3b9444e7af3359be1b6af44576253"
+ },
+ "02:00172a50": {
+  "en": "Repel Bishott's army",
+  "index": 384,
+  "sha256": "ab23695ea4beefd86546a324b05803e329e4f0015e21873f9a78af5c71fc3dbf"
+ },
+ "02:00172af0": {
+  "en": "Escort Gran Garan",
+  "index": 385,
+  "sha256": "e82e45f35e5f405c291a451e14cc066029d4eb2854677c4157096ac2a7022ae9"
+ },
+ "02:00172c00": {
+  "en": "Protect the GOUF Ignited",
+  "index": 387,
+  "sha256": "1ba363c5474a78afa8cf95786f0b6286853f2b88c3835238d35a000f3d52bb56"
+ },
+ "02:00172cd0": {
+  "en": "Destroy the Will Wipps",
+  "index": 388,
+  "sha256": "de291ecd7b693c3b5ebfaf5c8879e1f405906862fca4f2aa0b28eb84286265ea"
+ },
+ "02:00172d90": {
+  "en": "Mid-Stratosphere",
+  "index": 389,
+  "sha256": "7d40bfd85c504dfcb736010f4019d559227759e8cfb20f754ed6c3dabe962fd7"
+ },
+ "02:00172e10": {
+  "en": "Outer Space",
+  "index": 390,
+  "sha256": "c83de16d606058576044d7002d127fb4303ecb5e057dc5012853ef6aa279353b"
+ },
+ "02:00172ee0": {
+  "en": "Escort Eternal",
+  "index": 392,
+  "sha256": "e31437a2cb0d8a1bc8cd9833b590eab6104d82fbdcd0a52c441e4b1d310ce08f"
+ },
+ "02:00172f70": {
+  "en": "Debris Field",
+  "index": 393,
+  "sha256": "84bab8c65649ae43d2cb751c9fefcb032bf5fb229d0c79d539d4a9d968670ab4"
+ },
+ "02:00172fe0": {
+  "en": "Defeat Haman",
+  "index": 394,
+  "sha256": "8ce92001d206ef357835140e4235ec9cf4ec14ee1e315744e2c06322968ed5e4"
+ },
+ "02:00173060": {
+  "en": "Lunar Surface",
+  "index": 395,
+  "sha256": "b108a9eb814aa25ca2baa891a0e42e7262caeff69dacd00f6cedf75b6da5c2e8"
+ },
+ "02:00173110": {
+  "en": "Destroy the interceptors",
+  "index": 397,
+  "sha256": "50853c643033c8792c0f089b01eed8096bb19db64c9c7eb21b28e921c0a29518"
+ },
+ "02:001731a0": {
+  "en": "Inside Daedalus Base",
+  "index": 398,
+  "sha256": "3ce4a2d8fb2e59d03d48f2e51350c1c5ef57793010ca4414e0a5149c1e9fa9ed"
+ },
+ "02:00173260": {
+  "en": "Destroy the control core",
+  "index": 399,
+  "sha256": "c211ce7bf68db5f56b42c0bb666be8031d5490de12d5ced9418ab4e7f11402c1"
+ },
+ "02:00173320": {
+  "en": "??",
+  "index": 400,
+  "sha256": "7b2c1526fb056571e960e3f6cd4f8f6db870448440d103b4abf3548bb03444eb"
+ },
+ "02:00173350": {
+  "en": "Inside the Giant Ship",
+  "index": 401,
+  "sha256": "1af8db39d472954d05d73b90ea8e1fc9cc6726d4b4c0b6ec09221fb3512fbd04"
+ },
+ "02:00173430": {
+  "en": "Find the missing units",
+  "index": 403,
+  "sha256": "821331ca0c12f3787303697240ff228ecc6cab5e1d8e941b5aa3fde42a6394ca"
+ },
+ "02:001734d0": {
+  "en": "Escape the giant ship",
+  "index": 404,
+  "sha256": "5e8aad8c82dfe750cbe8e2db945f98c78ef1967d34c4baae87c44518d7d58eeb"
+ },
+ "02:00173560": {
+  "en": "Defeat all enemies",
+  "index": 405,
+  "sha256": "4313555a9a17498a110e66a331d53bd99adcac3fb053e77b52b1365c802988fd"
+ },
+ "02:00173610": {
+  "en": "Defeat Axis",
+  "index": 407,
+  "sha256": "35703da2956549e54620ec0b96a84ebf0fbf445bd4f0220c4f71e97e8ba197b8"
+ },
+ "02:00173760": {
+  "en": "Desert",
+  "index": 410,
+  "sha256": "5c0e5084abd81de27facf29af5cb4deac71fbf14b2918a81ca6e5908b93b126c"
+ },
+ "02:00173810": {
+  "en": "Collect the containers",
+  "index": 412,
+  "sha256": "c119e37567c6063f9290862c2d4029b66c4d0454f71dd2cbad7c1b9d13570372"
+ },
+ "02:00173890": {
+  "en": "Destroy the Magma Beasts",
+  "index": 413,
+  "sha256": "aec0bafce67f5315128b0e1bee9733197e120fbc5a185ac5b64fa8eb162e9870"
+ },
+ "02:00173930": {
+  "en": "Land / Desert",
+  "index": 414,
+  "sha256": "0ae1933e2b804f39d98c8688aa72f893da955c81cde1f806360b794c6551517c"
+ },
+ "02:00173990": {
+  "en": "Over Aokigahara",
+  "index": 415,
+  "sha256": "7d730993ef56aadfa24c7fb2ecf71c568834736ace82f9490246cdff9b15ec7c"
+ },
+ "02:00173a20": {
+  "en": "Contact RahXephon",
+  "index": 416,
+  "sha256": "4cf1241a1649f4ccc82470072ff64b36d40152191a58f8111ed8a9742a7e664a"
+ },
+ "02:00173ad0": {
+  "en": "Repel the MU",
+  "index": 417,
+  "sha256": "7b7aa2ed3d4d7d03f2c6e8daab8d904b9f1888084d4b05ef8e123bd9abb14457"
+ },
+ "02:00173b30": {
+  "en": "Above the Risen City",
+  "index": 418,
+  "sha256": "dee110a31adf658c433f8038066772b626a561cf103ccbc217ff94a981402563"
+ },
+ "02:00173be0": {
+  "en": "Destroy Fortress Bramble",
+  "index": 419,
+  "sha256": "f1ce3cbd2152a664ec1f2717b57d722f1374f2cb303bb37bbc3d9ff18af3b756"
+ },
+ "02:00173cb0": {
+  "en": "Regional City",
+  "index": 420,
+  "sha256": "6d738238a42352d59d29cbdf0d6d5e1bfc7da04e46a15a462d0f4382e6fcc7b8"
+ },
+ "02:00173d80": {
+  "en": "Repel the Mimetic Beasts",
+  "index": 422,
+  "sha256": "06a0e4cfc1e6667c081a5694141486e757a4a7ba70c998d17bf93ff2ce8de9be"
+ },
+ "02:00173df0": {
+  "en": "Mining Facility",
+  "index": 423,
+  "sha256": "63b4fac9c6a35eb340f513bb2d8d89a1b26a40be8ddcc4b43cdde82bb9b4c08d"
+ },
+ "02:00173ec0": {
+  "en": "Defend the mining facility",
+  "index": 425,
+  "sha256": "359557e6d212ec6f3489e516cdd65b6408e06c18a735f2968a647ffa417e8972"
+ },
+ "02:00173f40": {
+  "en": "Far Side of the Moon",
+  "index": 426,
+  "sha256": "9e7258493dda121384f053d3a083af12e72cb01c4e629fb33a2d2bb4a1483e16"
+ },
+ "02:00174010": {
+  "en": "Repel ZAFT",
+  "index": 428,
+  "sha256": "3c421ea5dd1382fcc97748d5ba9e657ec00744f3b78e905f0c052ce388280a3d"
+ },
+ "02:001740a0": {
+  "en": "Above Daedalus Base",
+  "index": 429,
+  "sha256": "c9c84883c6076b4c2892793aee2a4a69ef3440176852788e26ccc994051616f2"
+ },
+ "02:001741c0": {
+  "en": "Sink Minerva",
+  "index": 431,
+  "sha256": "ee4a24b416e66058156eb76a5388edf8b9c238c1b8d6e0b09b9e35be8fbc6b21"
+ },
+ "02:00174240": {
+  "en": "Airspace",
+  "index": 432,
+  "sha256": "5bb5f9b6d748622ca68a0fc798bf402f9dac1571391d1b7236047e547d006ef4"
+ },
+ "02:001742f0": {
+  "en": "Defeat the MU",
+  "index": 434,
+  "sha256": "f1573a5b1b1fbd1d5a749047b07978bc8b0758cba5f413bc68152ac13ad1f868"
+ },
+ "02:001743f0": {
+  "en": "Destroy the Super Mimetic Beast",
+  "index": 436,
+  "sha256": "45c098709f5ef326341ec60e4cc3544b5a790e8a179dd002ca6ea8e6f008e89c"
+ },
+ "02:00174470": {
+  "en": "Land / Sea",
+  "index": 437,
+  "sha256": "a874c3e1f2bcfd1e0fb52877ab3b56f33b1f6200b5f48be79b715ca12f251f64"
+ },
+ "02:001744d0": {
+  "en": "Nirai Kanai",
+  "index": 438,
+  "sha256": "d86c435ad150969d9f4e74f9bb64f39e4760a6d7296bb6879cf58683b1aa2f1d"
+ },
+ "02:001745c0": {
+  "en": "Defeat the Zentradi",
+  "index": 440,
+  "sha256": "4398541ebda455d0ce643924d7e50aff6a8a7505b579dac09d993f4f6fe7cf18"
+ },
+ "02:001746b0": {
+  "en": "Inside the Boddole Flagship",
+  "index": 442,
+  "sha256": "0fd448144252f737fb38d8f754bf43d2b5d9f0805d8973fb4d49b91c6883dc41"
+ },
+ "02:00174750": {
+  "en": "Size M or smaller",
+  "index": 443,
+  "sha256": "27fba3e683b69b36d57349115e6ebaac6e6f1f42ef14db6ecd0a68fe4f0f1560"
+ },
+ "02:001747e0": {
+  "en": "Chaotic Space",
+  "index": 444,
+  "sha256": "861ca3dd44422c29f461c20c5607395165878a9c1eefeacd6b02cfd81ea70e2f"
+ },
+ "02:00174850": {
+  "en": "Damage zones present",
+  "index": 445,
+  "sha256": "6f5c6bf26e0681fe6bdd306101adcff3fcad7e1e878ba6364c88036ec4733c98"
+ },
+ "02:00174960": {
+  "en": "Defeat the last Nemesis",
+  "index": 447,
+  "sha256": "db8719b9c23c162fa3f3477455381e245b28b4bcdc9a18610686e21516362071"
+ },
+ "02:00174b10": {
+  "en": "Wasteland",
+  "index": 450,
+  "sha256": "43f5d34f5f8b20df344c0a2c7f5422db30f1807b7cdbb43fc5443c97294b87f4"
+ },
+ "02:00174b60": {
+  "en": "Preset units only",
+  "index": 451,
+  "sha256": "83abc7d50199583cd6bc8ca00c95db935347effeeb0bb4ed3d9ae663c5cbfa5e"
+ }
+}

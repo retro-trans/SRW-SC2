@@ -1,0 +1,604 @@
+[
+ {
+  "id": "03:1174c1f0",
+  "sha256": "ff41348dcf931d7fc0cfa3ab9712b4b2719f259624db2abc8624c2cc9a36d413",
+  "en": "How's his machine?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174c290",
+  "sha256": "a1a1dbadf7694a6b418c46edf4d00702bbe8df76d35d6a4e9d1346678b009984",
+  "en": "We're just about stumped. The mechanics are at their wits' end, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174c490",
+  "sha256": "d438c1a9fb2baa5f8dec885a7fda9d4ec018c1b086501f95daa2d290af951b7d",
+  "en": "Looks like all the major components are rigged with explosive charges…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174c6a0",
+  "sha256": "205c5e74a2f5388031b9d76edf40fa0b00ac2741ca681c6682d793c446eb24fa",
+  "en": "Explosives?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174c6e0",
+  "sha256": "e637312232c87a3c99e027dcfb55ae1e7801c541310f0a9a3ab93089f5d73dbf",
+  "en": "Probably for self-destruction…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174c7c0",
+  "sha256": "304dacedec0af4d30bda4257647a46bddf5e926638f884b900a6dd71b749d194",
+  "en": "I'm sure they're safe during normal operation, but what kind of man would climb into that thing…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174ca40",
+  "sha256": "635fcf648b4257af188dde2031be0f0afed0500c16c3b7b560fc7b7a339a8ba8",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174ca90",
+  "sha256": "bf060c1a313faa6063d0795c15003a024e4eff313f1ee3166987ae17ccff0fc9",
+  "en": "What were you thinking?! How could you do something so stupid?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174cc00",
+  "sha256": "806894a43b557d1235b801ff32a2f0d97708b0bbd7dbc90b352247962f2eb68d",
+  "en": "Kidnapping a head of state from her wedding makes you an international criminal! Are you insane?! Who asked you to do this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174cf50",
+  "sha256": "16d5e8f2b4cf3cc23c11925eb8b288e2e6ff0d112274974b2002300fabb59008",
+  "en": "Cagalli…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174cfd0",
+  "sha256": "4a0a789ab83f60a7a3c62febcbbb6ab5c75466b2914044012c8b06c2364883c4",
+  "en": "Well, yeah… I know that, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174d160",
+  "sha256": "783c4dff48b097408a6ebe2afac5cbec9a6ed74cf3b98c28604a0e8eb717209f",
+  "en": "The way things are now, if even you start doing stupid things, Cagalli, there really won't be any hope for the world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174d4c0",
+  "sha256": "a59ef9247c56364d704eebcd97036c765755123b555d68832c5c45f8edccc501",
+  "en": "Stupid things?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174d550",
+  "sha256": "a700741382d754aec05357b14e9b048940f6fb9d0d6f52d0320d8f99e4abd83d",
+  "en": "Kira…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174d5a0",
+  "sha256": "08e06aab1e6495524c0fde7016340e46f4f59a17f0f972f2c9d7eec53d3290e3",
+  "en": "It's okay, Lacus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174d650",
+  "sha256": "2455144c0cc3d8d4e3e2d0e9ad3801fdd3adcc0e8e34982014255ebec1d60b4c",
+  "en": "What's so stupid about it?! I'm Orb's representative! You think I didn't agonize over this? I thought it through and…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174d950",
+  "sha256": "cc75f9bd4d27f622009b9274e9a8a6ed02538953438d466b437a40a0f4f368ac",
+  "en": "And made up your mind?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174d9e0",
+  "sha256": "2080fc5c22cd147aa72a8ed80986fda7cfea7a3be7f2801ece3c193fd7a7fabd",
+  "en": "Do you honestly believe allying with the Federation and marrying Mr. Seiran will be good for Orb?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174dcb0",
+  "sha256": "1944733bbbf10ad911962808831123dff29b9c0b3c1215ce1cc71c50aba52755",
+  "en": "Of course I do! Why else would I marry him?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174de40",
+  "sha256": "8991b0b9650f9740bf6f88d3dc3b572056448523143e40aabad6324d46acdc07",
+  "en": "Yuna and the chiefs are right! We can't let Orb burn again! What other choice do we have?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174e170",
+  "sha256": "56f447bc338e72696bdb294a35c0955ff4190dae4157c4153b6a46fa609416ac",
+  "en": "But as long as Orb doesn't burn, is it okay if other countries do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174e2f0",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174e320",
+  "sha256": "1d79b96d9020b75f45b2928e6ebf54d54875a0c0c263c7bc77f96516c23ae637",
+  "en": "What if one day Orb ends up burning the PLANTs or some other country? Would that be okay?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174e570",
+  "sha256": "4f748cfbd860d79ae85eef1993a4bde875a683e7e037e31888cd9710d8bfed38",
+  "en": "No… Of course… But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174e650",
+  "sha256": "866d7ae4a490d9c934148f1f41debd5e1f869170c2b50b42c06af87e40b523c8",
+  "en": "I know how hard this has been for you. I'm sorry I haven't been able to help… I just thought there was still time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174e9c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174ea10",
+  "sha256": "0dd0e119f8ea0e85f75886799bf9fe22877fedb59cafae7ca2cb41db3465ccfa",
+  "en": "It's the same for all of us. Take the wrong road and you won't get where you want to go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174ec10",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174ec60",
+  "sha256": "e9e32bd3c87653ff91ab067a75513634832d69b36b9bf663f50c06f05c48c5c3",
+  "en": "So come with us, Cagalli.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174ed60",
+  "sha256": "85467ecb294cf35f380821a6c60971f36b4f37bd6199a770f26406a3187f6fc9",
+  "en": "Kira…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174edb0",
+  "sha256": "c0389f6a6612249347f152a689515c242dce01c241a8998b7f10f4968c0416de",
+  "en": "This time, we've got to find the right answer. Somehow…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174efc0",
+  "sha256": "5f7f4efbd5399613d2b79d8170363e723f72514d8fd9986ab611cad942b77d28",
+  "en": "And what about our other guest?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174f0e0",
+  "sha256": "60b3266d604bef4c240182a423e1e53d1fc7eee52fc4e3af15815dea5ce7e32b",
+  "en": "Oh, him…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174f160",
+  "sha256": "16ac1ec3ab02cfb32cd262a5869fc463179516569b065c6fbb8a4e515b1ad0f4",
+  "en": "He's under guard in the brig for now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174f270",
+  "sha256": "2ae52ce2d93b1c35d82345002ad7a402c5986d28a3dc3ac44aa4266054697a5f",
+  "en": "In the brig?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174f2d0",
+  "sha256": "15004680388a953165d9913fe1c588bb919c43b071e4da613716edac303b1a8c",
+  "en": "Yes, he saved us. Whether we can trust him is another matter.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174f4f0",
+  "sha256": "46f16ff179dfff1b7000e3d05632a04d986bfd404ba6871c1b80d519d1210b3b",
+  "en": "One of the saboteurs from the Natural colonies who brought five Gundams to the Battle of Jachin Due…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174f7c0",
+  "sha256": "592fdec678d90e3eede97a4f9336edd0f414c5b687360d521eb3b2906b581f8b",
+  "en": "They tied up a good chunk of both the Federation and PLANT forces. That's how we managed to break the stalemate.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174fae0",
+  "sha256": "30ce9e474e5d1db3fa0098c7b20c17866bae068df63ade885d14e41fb222e289",
+  "en": "So we do have some history…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174fc20",
+  "sha256": "15d7b25cb95cae5d5fe1b1c603179ea806978910d3d97adb9bf42ac8c746daa3",
+  "en": "But we've never met them directly. No identities, no personal records… Just two conflicting stories.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1174ff10",
+  "sha256": "ffc31bf026ea1cbf1639366481775da5ba7f115df75b432ece7ba93a7337d2d3",
+  "en": "Were they warriors fighting for peace, or just ruthless fighting machines?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750140",
+  "sha256": "0d311ad74ca2d8424c2540dc1013afc4e91d4384aafc209167ce6c06caacba25",
+  "en": "The Federation, at least, calls them terrorists.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750300",
+  "sha256": "128a1cc2317c1d5387ffce64150637ca2daecfa2dd95be52586c2b2c623483b7",
+  "en": "Their physical abilities and reflexes probably match a Coordinator's.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750500",
+  "sha256": "49cd087ef9f765066e575a53334b662d2f6c6c2815df7d72eb6d570b9df2cb12",
+  "en": "There may be some truth to the fighting machine story.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117506b0",
+  "sha256": "0e82255b6fb5c24a8dfd74563c4659d8588d7dd94a01dbeb2162b154ec193fc3",
+  "en": "But I believe they fought for peace, too. Captain Ramius, if you could see your way to letting him out…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117509b0",
+  "sha256": "5560a34e7d65394fdc9ac5f84e049c6526f35f450ffdf93a2efb5df930a9b5c8",
+  "en": "What's that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750a10",
+  "sha256": "43bb6d40213fd4ed56c22f913db27a05d69c9cca774fa576917158a3cc9da866",
+  "en": "An incoming call…? From this Gundam?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750b40",
+  "sha256": "3549a4684539b66fa60d91dc60520e08eba9ec7f2bb33a651e15edede2177bce",
+  "en": "Don't touch it. Without the decryption code, it'll explode.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750c90",
+  "sha256": "9a764bdfd3be829aeea4c768815f88643d13fcd9f4e167d93a5ac140aaa3e5a1",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750cd0",
+  "sha256": "5fc1a63f7918cfeb45197b0acb28ef11666b9f92a82d98fdeed8fa58611ce755",
+  "en": "When did you…?! How did you get here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750de0",
+  "sha256": "e9cf88e0d7d187c8520f6f15a5d4d61cb75fc2d1885a4d60f3f6bbeb14b5447e",
+  "en": "Well, now… I put some of my best people on guard…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11750fa0",
+  "sha256": "70a3bddffb0359add5cef77bb3ca178777a3cb56cf5b75a3605e3e206a294844",
+  "en": "Sorry. They're asleep. That call's for me. Move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751190",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117511e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751230",
+  "sha256": "1faeed6f87e895cfcaad7c5a55406286ba9a3e0812a2a6e68095a2f2131093ee",
+  "en": "Doesn't look like good news.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751340",
+  "sha256": "5c12691e41cd986d9afbbec9712a210d4febc9f2adce34a592c9822f7a0cfefd",
+  "en": "No. Can I use your tactical display?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751450",
+  "sha256": "e2f4ce5b4f1a24f9bf3b497b5df6cc75b8a312d6550e55fc46d23b00f3c55933",
+  "en": "What's this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117514b0",
+  "sha256": "678082188c635e902cc9506c7cd64432fa2d19392474cf27a7f64f302096d795",
+  "en": "A3 waters…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751530",
+  "sha256": "f669398d3e2829abf846f45f9e254b5943cc655492ba8be0259a1c424cf103c3",
+  "en": "That's the course of the PLANT battleship Minerva. Orb lost track of the Archangel and resumed pursuit of the Minerva.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117518c0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117518f0",
+  "sha256": "7b2d51ee7562d7db68931a1e8d5e0335101a833f4b5c8f4fc5d9a4c3020f320f",
+  "en": "The problem is what lies ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751980",
+  "sha256": "b4f7d589224283a8be99ca98929cd41efadb59be3e554a8a437cd9933050515e",
+  "en": "What's that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117519f0",
+  "sha256": "66974a3cbcee728f22f5480f9740d008e7cebc687e1ffb5ab7e4e2a70e6d306d",
+  "en": "A Federation fleet is massing across the border on the far side…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751b70",
+  "sha256": "3aedfb6b118a4994569e400c280420d9b2d5f6417c7642ccc1a97a939023c239",
+  "en": "Storm clouds are limiting visibility. And the damage she took leaving Orb seems to have forced the Minerva to travel by sea.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11751e80",
+  "sha256": "17c89ce99fbc3e345bda1cc9763716bc8a3e64c8b0db9c9c888815fdb3ad1b17",
+  "en": "They don't know about the Federation fleet… Is that it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752030",
+  "sha256": "adacc1412b3ec7f62f928a9b37caff21d99941e10164889bd112bd12fa692194",
+  "en": "Heero! Where did you get this information?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752130",
+  "sha256": "3897577135a6f7f8f2a3d4f0d73f71d35fee27236d3b004651414f9616bd9f60",
+  "en": "The intel came from the AEUG. A3 sent the message.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752280",
+  "sha256": "838cedecf37317e614129fa5bdabb8881099449e77c745adac7845dd89b833a6",
+  "en": "A3? To you personally?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752380",
+  "sha256": "2052f7ab216a288e2f46dc6deb41436497d32c1682c0fefe84aae03130fd6555",
+  "en": "Seems I have some meddlesome acquaintances at A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752510",
+  "sha256": "76cc4c91a1331ff5ee48e00f91f5e5b720d1c6a23f75b6f952ce5edc7a7fddfa",
+  "en": "What will you do, Captain Ramius?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752610",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752660",
+  "sha256": "da372d0abee812c32621ab3fcae5fb524337c4f426fb64426ea3be518c9a64ab",
+  "en": "If A3 denies the Minerva passage, Orb will catch up and we'll have another pointless battle…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117529d0",
+  "sha256": "e89200548bc8af1f8bc16f23c09b9577ec02af01c5dae705641bdf0ef6e15196",
+  "en": "That's not all! Even if A3 lets the Minerva through, will Orb back down the way things are now?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752cb0",
+  "sha256": "c4c40db26c9405b5211852156bf236ea25958884df74f2175159a52619421c6f",
+  "en": "Orb and A3 could end up fighting each other!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11752e40",
+  "sha256": "0c4d6659cb398c18848c2d25421aedf7703ab3cacf9e7e3f30a89fa46100642a",
+  "en": "And once the Minerva's through, the Federation fleet will have her surrounded…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11753030",
+  "sha256": "a85363d64365ed79511025c3b499495e30217001ba26dc738acb9bc228f7b912",
+  "en": "And so many more lives will be lost…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11753160",
+  "sha256": "176f5c0c41fe3caf747a60ca214cbac9c1b97722f479d9dc29e7d61aeb9a50ef",
+  "en": "Captain Ramius!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117531f0",
+  "sha256": "55a5f57aff999f3d3b86b585dbfc448e21a98955b6ec9eaa712788b0a71d8ffd",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11753240",
+  "sha256": "bfccbaddba66aa5f939c41b097b401a5e714ed860c3364f3daecf9f1120c984c",
+  "en": "Heero… I know it's a lot to ask after we locked you up, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117534b0",
+  "sha256": "0ea653d0ac9e4154095260288cd177a8183204ab4010cb789b2987b1f9b7a511",
+  "en": "Could you put us in touch with those… friends of yours at A3?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117536c0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11753710",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11753790",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:117537d0",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11753810",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11753840",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ }
+]

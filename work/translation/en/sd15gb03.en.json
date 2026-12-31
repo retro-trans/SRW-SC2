@@ -1,0 +1,289 @@
+[
+ {
+  "id": "03:031a2350",
+  "sha256": "2aef84034680c200c4f5baceaf75ce28d9916a55ba4b907aadf732cbf94b24d1",
+  "en": "Everyone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a23b0",
+  "sha256": "00c5c1e5d1726c6d52cb7f349c3e6721cfbba2449e5b9327329a43c844f7e4e2",
+  "en": "Are you both all right?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a2470",
+  "sha256": "4d70d1a546c76d411fc4700258355f347689b54d4ff931e74ee71865b043b46a",
+  "en": "All right! Now that Koji Kabuto's here, your fun's over!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a2640",
+  "sha256": "4cf49c106c96c792addcbaaf5ea7f919790a190fe858964d64e8bea207390ced",
+  "en": "You all right, Lieutenant Kudo?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a26e0",
+  "sha256": "17972e55ced4b14d422bcfe7110f792e826fa6afffc35f6005e7c12be802f43f",
+  "en": "Damn Magma Beast! I won't let you have your way now that I'm here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a2860",
+  "sha256": "c0336002325ef1ae1efef71402a5168b4cf139cd6dd1410c072328a8637f889e",
+  "en": "Lieutenant Kudo, are you all right?! Leave the rest to us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a29b0",
+  "sha256": "ca6f803cdd0afacbcd2e3694e4636e0dadd853280c9f3bc7cfc7b0bc59f0dba7",
+  "en": "Time to tag out, Kudo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a2aa0",
+  "sha256": "d1639c3c9a18ebb515bee533e15f7b66e2d32d21b6df8724c27883001c94d1bc",
+  "en": "You Campbells are up to your dirty tricks again! You're gonna get it now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a2cc0",
+  "sha256": "dbba9ece8b731f484837e778ec66fde838923015f052319867fda93f6931372c",
+  "en": "Heh! Pretty cheap tricks for aliens! Get ready for a beating!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a2ee0",
+  "sha256": "5798a9b06545b50cdca4c557b4e6a976beac03afb0be324591a7520646477b6c",
+  "en": "Thank goodness you're safe!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a2fe0",
+  "sha256": "5d00abcf4f34f95ef288b8f6476989c3a1a6d583ac7cbff67fa29b0b6175e534",
+  "en": "Let's go, Raideen! No mercy for anyone who'd kidnap a girl!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a31b0",
+  "sha256": "2dbe644b9bdbc180be1648919668ca1140ae8a404b32f5cffd102308a4658485",
+  "en": "Sorry for the wait, Kudo! You just had to go charging off alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a3360",
+  "sha256": "d74475affe717d295998ea5c3d13664235d58df7dc0a3160b1e1736656d7bb97",
+  "en": "Skull 11 to Skull 2! Lieutenant, we'll take it from here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a34e0",
+  "sha256": "76ab4d0d28be6f0dedc0039cd0fec35c6120cb77993f7afe90892ee340caa260",
+  "en": "Uh, Skull 12 here! You're not hogging all the glory, Kudo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a36e0",
+  "sha256": "a1a9e215740d38ca139feb95ec1e9d39cbf2f9be8f6e84e1f4fd982ba009c158",
+  "en": "Nice work. Leave the rest to us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a3820",
+  "sha256": "6ee635d14007ea02f1e7768614b031e556a0b9e4d1ae3b7d414fff379debf4b9",
+  "en": "We've got this, Kudo! Fall back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a39c0",
+  "sha256": "f56dea5eaa055201d2ee37e0e30d2ed1a6f82582bce779c5bb5de4a10963d537",
+  "en": "Heh… Just the warm-up I need before I take on the MU!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a3b40",
+  "sha256": "995adf59aa12d640893712289693c1c9c7ff4a278ef1b70b96bccb1a2cd96f18",
+  "en": "Sorry to keep you waiting! We'll take it from here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a3c90",
+  "sha256": "40bfd4a4d75093c851033aff860821526a2a3394bc2bb2f1627476f7d571ec06",
+  "en": "Are you all right? Let us handle the rest!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a3d80",
+  "sha256": "06cb2c1fe3c0ac097e5e9390d53d59b42d73e0f7a7b49a7a5034b97f37e34e19",
+  "en": "I'll take over. Fall back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a3eb0",
+  "sha256": "ed155fa07e259158d977fa1bf614b9d2303ca785095c66b945af8ed469107389",
+  "en": "We'll handle this! Lieutenant Kudo, keep that girl safe!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4060",
+  "sha256": "4cf49c106c96c792addcbaaf5ea7f919790a190fe858964d64e8bea207390ced",
+  "en": "Are you all right, Lieutenant Kudo?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4150",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a41a0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a41e0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4210",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4240",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4270",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a42a0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a42c0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a42e0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4340",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4360",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4390",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a43e0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4410",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4460",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a44a0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a44d0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4510",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:031a4550",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:05c96710",
+  "sha256": "aaf1bdf1e9a0d41aaf737972e6470f0df2d9719b645f25dac4d3fd96fbc384d4",
+  "en": "Closing in, are they? I see they've done their homework on the Gaza-C's weaknesses.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c96930",
+  "sha256": "c3a3ec026e88442709306655c7a5d2ec2f117292f116dbbe5c1d5ee9d49868f8",
+  "en": "But I expected as much! All units, spread out! Put some distance between you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c96b40",
+  "sha256": "96319754909bc70d4ad2043e3c46c6fe3bbc84ccee68665e3633b22dbaa619f2",
+  "en": "Sara! Sara! It's me, Shin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c96c40",
+  "sha256": "d82c1461708bebf397a11ed4500f847bb9b9df50bfcb4ce3c3031f1c78debc35",
+  "en": "Damn! Guess it won't be quite that easy in space!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c96df0",
+  "sha256": "72d06b06e7fd479f51edae97e87c8d8b15961539de682c444888b5a72e4e4fdc",
+  "en": "Don't underestimate my Qubeley!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c96f50",
+  "sha256": "b12b34f2d4bf6c97dbdd91646eb9197674492f8c4ecbb32f4e58641934194f83",
+  "en": "Don't shoot the head! Sara's in there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c97080",
+  "sha256": "812a44dd9f887af4b203b82151f3a751214d670a9f0d4f924b2f98197984c4d4",
+  "en": "No! Sara!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c97140",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c97190",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

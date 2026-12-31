@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:020eb870",
+  "sha256": "97ca142c20dbec2d11179b90fa9501662db3dd94cec5324a5fd1945580018f74",
+  "en": "We're in trouble!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020eb8e0",
+  "sha256": "e8aa78f5de05c37300792b2b81bf84d90445f9d2b26d7f31f9cf21ecacf25057",
+  "en": "Marvel? What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020eb9d0",
+  "sha256": "92a5b01fb78882b4037d3811d07215fbad8c7d9129f6c12c8ddf0bed2eaf4c68",
+  "en": "Word from Rau! Everyone, get away from the Will Wipps right now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ebc20",
+  "sha256": "7d470900ca57cc0924404e71b20c51c5714fde85c41a28d2d7e17c18a1fa3193",
+  "en": "Wh-What's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ebcd0",
+  "sha256": "5288cd967ee9b7102c7de58e8c4b2374e44b9b9f98dd17f5ef059091d09af8da",
+  "en": "No time! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ebda0",
+  "sha256": "a110d32552e48b833533af35f0eb90d39718a98a30408f10f17f4a69a05618b1",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ebde0",
+  "sha256": "02cbed46353e698f28799b886b23dd5c594dc30ba83b803537d0361fedbb823e",
+  "en": "Is that…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ebe40",
+  "sha256": "6870e77a0828828b203cb6abb003b503de74eaf1835a8ea2c3a88e2009ee479c",
+  "en": "Gunfire from the Karakara fortress…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ebf40",
+  "sha256": "ae4e4d17209ec1b331fcc79dbfc1b46fb7c7a38e447f466f871cb2e574025027",
+  "en": "Will Wipps, fall back! Damn it! We were so close…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec140",
+  "sha256": "46f3fa5e19dce98667a7a804aa826b6f7a451116131a33ba1f6fa858ae16165a",
+  "en": "Is this… the shadow over Rau that Princess Elle spoke of?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec2a0",
+  "sha256": "c4f458a03430e2f053c7bf7d83e260e67d50758ddc5e367f3a2f3bd2558537bd",
+  "en": "Damn you, Foizon…! So you've finished that battleship, the Goraon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec490",
+  "sha256": "a1cb8435fe72905c762cf4848a6fcdbb40cb1bd24dc590edfed2d62175115aea",
+  "en": "Signal the fleet! The situation has changed! Fall back to the first operational line!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec6a0",
+  "sha256": "65607ac4650e52d3a9991d2a4bbe58fc4cb0defa592acf3ad780a80eccfcfe3f",
+  "en": "Yes, my lord!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec700",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec750",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec780",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec7b0",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:020ec800",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:041cde70",
+  "sha256": "c01a653dc184b0bdbabeb5c8dbf4e8122e881c2ac92d4462c60638fc69ad99c8",
+  "en": "Engaging the enemy! Jamming their radios now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041cdfd0",
+  "sha256": "8154d4c1ec5b4a249a315ba1ee3854e50c7118eac3db2b3b5934637bac4fdd11",
+  "en": "Bring it on, Warrior Beasts! Jammer on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce130",
+  "sha256": "f966d9a0dfc842ec923429476408946e16ac67d0f5700bef2c4055d29f8fa4b6",
+  "en": "Enemy engaged! Jamming their radios!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce220",
+  "sha256": "afb3fe3fb0c8e5e986ebfe3f8db3b21a7693ab9ec3bd0cc019c564821cbdb54d",
+  "en": "Jammer on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce2c0",
+  "sha256": "186b215e4dc08c2578f6156a5ffecd8b63479d909149f33bc8485e5edcae4e4a",
+  "en": "Found another group! Starting the jammer!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce400",
+  "sha256": "5a6541338275f1be6c9bd09ac1b2157fbbb52ede638d4d7e3709cb9a329a0944",
+  "en": "All right, jammer on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce4b0",
+  "sha256": "293073e42d830471e885d2f30c0269e2357e6909f6784f0aba2b1b22ca991f6b",
+  "en": "Did we make it in time…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce550",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce5a0",
+  "sha256": "4c376720b9f3b2d117bd3242430386da3cb99a5fc9fa3bbb66421e623a2f5b36",
+  "en": "Whew… Looks like we're still in the clear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce700",
+  "sha256": "8ee0ff7d5643c3c0348968c8cb9c75e0cba9a83320e087427e6f513512725e8f",
+  "en": "All right! Let's keep it up! On to the next one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce820",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041ce850",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

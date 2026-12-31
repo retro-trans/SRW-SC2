@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:120710b0",
+  "sha256": "38ce569058b9e3d3f668bf9ebe284e177aecd936910e34a112cfc11964394992",
+  "en": "Wahahaha! My big brother isn't much to write home about!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12071220",
+  "sha256": "25868f4144bd4e7adb77cc9f738599f0e0cea6c5d4dcb2693da6ab244793dd77",
+  "en": "No, that's not it. Yes, my brother's quite formidable…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:120713a0",
+  "sha256": "be6d85d5c9fcdbf8d1bfc1c1ff1f53500ba60f79dac1069a940a8b923b92630e",
+  "en": "It's just that my Kyoretsu Beast Leizal is far too strong! Gahahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:120715e0",
+  "sha256": "18efc2c171584aa63409162be9a31fd250d52a393122d446d02b5d06c9a5d53c",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12071620",
+  "sha256": "a5c33da8ade034eadd90a8e8b03745228e215ebfe5781177dc1127a2af70843c",
+  "en": "Wh-What's that sound? How irritating!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12071740",
+  "sha256": "9b61648db6153703d6aeb1dc875a04d86ce47644c201d0cb7e462a4f676d97fe",
+  "en": "I bet it's my brother…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:120717e0",
+  "sha256": "1f456f6f61c5ad3bb7938e472fd445d9afe19941784e3d45d7931f778266b579",
+  "en": "He put on such a fine show of taking defeat like a man. Now he's so sore about losing to his little brother he's trying to get in my way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12071af0",
+  "sha256": "643102e91ecdd459030437da55bf32338aca988b6ce2b8114d7d87ee3a3282df",
+  "en": "Hey, brother!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12071b80",
+  "sha256": "3154a52cb379487a5463f58c84faeb02746f1d76f1b7a12c834b4632685ebd7d",
+  "en": "What is it? Back in disgrace already?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12071cd0",
+  "sha256": "0f3502f429159b11a26b3ea09d97ab6f075a4cfa8c783aabcc4e507f9bbb9404",
+  "en": "Don't play dumb! Stop that noise at once, or I'll show you no mercy, brother or not!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12071f10",
+  "sha256": "091ebe1021008b7d4e67630b193847bd953f810e54dedef932450154fff044d3",
+  "en": "What in blazes are you babbling about?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12072010",
+  "sha256": "eef0408202c761abd7b7dfac8497318e56ad1b3846e2cbc8a8f0e818865ebfbd",
+  "en": "I'm busy researching ways to create my next Kyoretsu Beast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:120721b0",
+  "sha256": "53867ab734caf424e6858b27c0dec1b3e2b1a9d46659af1c72ac02d71b45a4fd",
+  "en": "Listen, Gekido! Lord Barao may have declared you the victor, but the likes of you could never defeat Raideen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:120724a0",
+  "sha256": "e93023a99908a2145486ae60b6b7277c0d47297cf67b3096985bc71bddfb4435",
+  "en": "Next time, I, Gohrai, shall triumph! And it is I, your elder brother Gohrai, who shall destroy Raideen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12072740",
+  "sha256": "feb288b3196371235a26955a37281dbf920186c6d7ab7cd5b87034983518171d",
+  "en": "Grrr… That brother of mine! He failed to defeat Raideen, then lost to me, and he still has the nerve to talk big!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12072a10",
+  "sha256": "f9899bc0ffc281d402de27cadfe358b2e5c1911a92f43d8d422e41b81cc21437",
+  "en": "But if it's not my brother, what's that sound…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12072b80",
+  "sha256": "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47",
+  "en": "Gekido Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12072bd0",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

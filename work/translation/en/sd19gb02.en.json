@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:03f89b50",
+  "sha256": "e6ce7e9833b76d89428344230447ac72f8d8f834c359d640d97bcdab85d1d072",
+  "en": "Multiple mobile suits approaching from the south! It's the Federation pursuit force!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f89db0",
+  "sha256": "e2b6f68b064fdfb71edceb794e68461ee7d78a28a1032741d43822caedf222e2",
+  "en": "Damn it! Why now?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f89eb0",
+  "sha256": "4ee25343091f97bfa198ce773891adf94362fbdb0b95db8ebd7350a46e62f3b2",
+  "en": "What are the Feds thinking?! They'll only make the damage worse!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a0c0",
+  "sha256": "661f4235a731abb765df600ae6aac8915c75cf08a0d0ca15d98bcf6c2956a075",
+  "en": "So civilian safety comes second…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a1e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a230",
+  "sha256": "f6ae8d9ca4f0b97604a96848beb409e4902cef3b743acff455c969df17f80c5c",
+  "en": "The Federation's still doing this?! They're just like the Titans!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a400",
+  "sha256": "c20c060ced723740ced8fe9b45f7e529b8fff80e1db92372dc16c3f19199b14e",
+  "en": "As long as we humans keep fighting each other, we'll never get anywhere. Why can't they see that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a6c0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a730",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a760",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a7b0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a800",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a840",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f8a870",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

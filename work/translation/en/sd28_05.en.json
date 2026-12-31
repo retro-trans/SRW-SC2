@@ -1,0 +1,590 @@
+[
+ {
+  "id": "03:1d07def0",
+  "sha256": "b9973b7fa3d9638cdfdf14fba0f2759c8261dcb3d3abf7bd3796065da4da15e5",
+  "en": "All mobile suits aboard? Good. Super robot team, return directly to the Macross!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07e160",
+  "sha256": "dc9debafd630c6ba8011439629b3eb58b06d7a0904b069a1a08d0b88e20d2950",
+  "en": "Full speed! Get us off the lunar surface! Keep watch in all directions!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07e2d0",
+  "sha256": "23e69db880da082d58edf2776ef5d610dc0989333e0ed105449e7685857d5a49",
+  "en": "Captain Bright!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07e360",
+  "sha256": "b4a406053647e23931708975463a0109054fc63026c53722e276f2f63343dfc6",
+  "en": "C-Captain Bright, aren't we moving a little too fast?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07e500",
+  "sha256": "c4e1cc00040968874034356e05e4141bc2a8cb63eb966dc0d59ee59c555d3f70",
+  "en": "Leave the ship to me, Lieutenant! Every life aboard is in my hands. My job is to bring them all home safely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07e7c0",
+  "sha256": "a0db6c2190137602ae28f450e9f7de5aac6e28186938bac8b4cee7f73e52eb3e",
+  "en": "But why the rush?! We haven't even finished securing the mobile suits…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07e9f0",
+  "sha256": "0a5c145954816808c6b6dda851b061defd0c65787a8358b0c491c45b1cec240c",
+  "en": "The ZAFT fleet's closing in. We're leaving now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07eb90",
+  "sha256": "8082328e498f440541e3bb8cbe2879016aba9e30b1aed8d01443097cd8521af1",
+  "en": "This is the bridge, Lieutenant. Pilots belong on the flight deck. That goes for you too, Amuro.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07ee60",
+  "sha256": "6d72e7c359359b80b22af2299bdbc8a42b95e0a99f5fa5eccf14571531f3c77b",
+  "en": "Fine. But I'd like to know why we're in such a hurry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07f020",
+  "sha256": "d937e79f772ee54bc67f6782eadba5fac91ab0d1642a71f543056c276fd3941b",
+  "en": "So would I. Logos was our common enemy, wasn't it? Ours and the PLANTs'?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07f220",
+  "sha256": "01aa5f9679182a401126e6ad204dd0d81f4aeae297cd1a2a8551aa3213c64aae",
+  "en": "Now that we've defeated them, wouldn't ZAFT take a different view of us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07f4a0",
+  "sha256": "fbc49b3a55a9238d404cf9dd995e4e20eb584f945fa4d00ddb62ede67e9840c5",
+  "en": "The PLANTs exposed Logos in that propaganda broadcast.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07f670",
+  "sha256": "c51febd86a59a37cb1754163150daea6642431aa7d7cc347ba328a0bab0bf759",
+  "en": "But they've said nothing about the attacks and traps Logos set for A3. They haven't even tried to expose those.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07f9c0",
+  "sha256": "f0a0d5b60988c09a27c0bcb16bca19b1bb90da2934935366fceb4e4db187fa16",
+  "en": "Maybe they simply don't know. But we can't rule out the possibility they're doing it deliberately.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07fc70",
+  "sha256": "116a287566c367d77f91dff7d3ef464d9bfd302d915da71ba16e950b53c1e294",
+  "en": "Deliberately…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07fcd0",
+  "sha256": "5d85b24754a23ade361fda58aa664dbccc253624cd7ef4b832903e7d6821a669",
+  "en": "They have no intention of letting us clear our names. Is that it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07fe50",
+  "sha256": "93ff7a7796544c9748309d8c8b7a61a1e0482bda910732d47958929b21d3c271",
+  "en": "Most likely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d07fec0",
+  "sha256": "7f84f6f27460314c9bb723ef5d5d9bfb1da8f8aaea255cc940fb9fc2a84d4567",
+  "en": "Ship approaching from astern! It's ZAFT's Minerva!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080050",
+  "sha256": "67aecf0e31f15e4b1068ce8dd734e025d7f804aa3e487499b1b3918a7063d394",
+  "en": "Passing each other by…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0800d0",
+  "sha256": "f6ef4a1ee8dc28fd56439e994b8814015a5d56c10c84e8c854078db56a224b4f",
+  "en": "So we pass each other by…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080150",
+  "sha256": "5e3819e67b9721551a70b1fa4ed751e13ab13f17f82781fd9e9003971ee47010",
+  "en": "They saved us once. Then we fought them time and again as enemies, and now they've saved us again. Fate works in strange ways.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0804b0",
+  "sha256": "9c75d520aab20cbcc8be660060dbb6f898d432444b552993f1948c7566f9c55d",
+  "en": "Captain, I recommend we bring the Tannhauser online at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080630",
+  "sha256": "5355cad0df3c36f9c5c53528accf67895c5c0782424f2fe78c3f2ac39a737678",
+  "en": "What…? I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080690",
+  "sha256": "ce61393a0e0446e7f97a1fb73901d9b5de721f237ea31aef60c980a53f486bc5",
+  "en": "Rey?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0806e0",
+  "sha256": "1adca5065491a60455a73232ae97d758b3a12e0440a20c47a0ac72a2eb3ac5a8",
+  "en": "There's still time. We can shoot them in the back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080840",
+  "sha256": "086ca38b13ed66a49ee1d8d2be4d3113f2905072eb9562ca5863d520d087eb6f",
+  "en": "Do you realize what you're saying?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080980",
+  "sha256": "b8f2d0cf3cba36282e6fbcb05ca457e6731e936e44f27fc37ddb790a61b8e30b",
+  "en": "They only wiped out the remnants of Logos by force of circumstance. They're still our enemy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080c10",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080c60",
+  "sha256": "a480e35d7147a5e92eca3a07f15b1934a9d15bf6f944fd8a094f0b429899904a",
+  "en": "Permission denied. We didn't come here to fight them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d080e20",
+  "sha256": "5e09d078f16c657ddc900622610a508ef3a386bee8dd4259caa352126db6f014",
+  "en": "Gil… The chairman hasn't rescinded the order to eliminate A-Force, has he?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081070",
+  "sha256": "7375b9f92c166765742cdccc0a6fe04341ef92ef734ad974c1cb47bfd29ada92",
+  "en": "Regardless. This discussion is over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081170",
+  "sha256": "cc0232bf8b46d7074a43552880077e82cd317a829eed01517f1a7d7a34f6d543",
+  "en": "Arthur, set course for home. We'll leave the cleanup at Daedalus Base to Laurent's team.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0813e0",
+  "sha256": "f8a060dbfec31c45a635d34f2efd967ba36eb4c056b7db1e976b631e9174ad14",
+  "en": "Y-Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081450",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0814a0",
+  "sha256": "4720429a63d2cc148d05dfb575fb1cd4e0939352703305d7da01793a110ac756",
+  "en": "Hmm… It seems that battleship won't fire on us after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081600",
+  "sha256": "2fa7d97f005fbaa257b6bdbf793cdc9a80a351c6e3d12a89bef61b0fc359e29a",
+  "en": "Huh? But we just saved the PLANTs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081770",
+  "sha256": "ed6be1e20f61c6542f9301b28f13ffb7eb8bc4e586825f3c521b0d34665552a0",
+  "en": "We're still enemies. It wouldn't have surprised me if they'd opened fire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0819a0",
+  "sha256": "e69f0ff3d40954a2545257d2f77c396597ea75b0bec37b3640a8fc33a3e908eb",
+  "en": "Even you, Elvy…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081a90",
+  "sha256": "8204faae80e91a9c20ae324bc178f5cfd9a9d49e08ef95fb2110186a0b8ac603",
+  "en": "Afraid so, Kamina. That's war for you. And soldiers, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081ce0",
+  "sha256": "134bdfa093360acd84b2eda825464fe88035dc202f5b74e5119d170f076c7ffa",
+  "en": "Then I never want to be a soldier. Ever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081e80",
+  "sha256": "71bcb2c271c00631d8742fb058a035683ae18bdb198c060580634c4fd979f383",
+  "en": "Even if you did, I wouldn't let you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d081fc0",
+  "sha256": "af6a9d0629ac4d00135689295e76b46cf8922f09b0c4c388a7dcc2758f580921",
+  "en": "Discrimination, prejudice, envy, jealousy, feelings of superiority and inferiority… Pretty lousy reasons for Earth and the PLANTs to fight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d082380",
+  "sha256": "055b4b680c49fe45a4874d0078e305e9c1e7bcb9b1db86c0df44ce943a845541",
+  "en": "Oh, we're the same. We get jealous. We feel inferior sometimes. There's not a saint among us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d082680",
+  "sha256": "4504fd7a13f8ce8ccdff3dae4a7ac493d6af81430f04f96c8124fa2eddd7c3bd",
+  "en": "The problem is the forces at work that let those feelings grow into conflict…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d082880",
+  "sha256": "6d9acb3ac3fd3fa323d4e70bfb5ed5a18bb5b2a547829e601f99ec02fd924c68",
+  "en": "Naturals, Coordinators, Spacenoids, Earthnoids… We're all human to begin with.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d082b50",
+  "sha256": "04e71632fab43e1203abe346f60638fce67fc6fe1cc7c80c7b5f6498671807b2",
+  "en": "Then people whose souls are weighed down by gravity, like Logos, and men like Scirocco…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d082d90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d082de0",
+  "sha256": "18c7db219bda1d18e6d6bb158216f896fedee119df5a4a5c52346d9e1c551632",
+  "en": "Kamille, Captain Quattro. About that man Scirocco mentioned…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083070",
+  "sha256": "2725c16eaef88337a1a547880cbfaed8255e926180cfadffebecee7e3af2d83a",
+  "en": "Ah, yes. Someone whose talents even Scirocco acknowledged… I must admit I'm curious.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083270",
+  "sha256": "740cb4d3c4d3b6522fa843e4e2eaf535155dec28e27109bb6a90932429676bba",
+  "en": "I think he meant Chairman Durandal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0833f0",
+  "sha256": "b53bf9b724adae137e68d5bb17af5ac07823b7ba2f8f9fd3587791981bbd68ab",
+  "en": "The chairman of the PLANTs?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083490",
+  "sha256": "f63731063c661836e5e1f23dbaf0e1a79dc263b72c1bc8806468dd98dd8e5ef5",
+  "en": "I overheard a secret conversation between the chairman and Scirocco. That's why they came after Meyrin and me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0837a0",
+  "sha256": "b88d58d4ee37a715d08ddd107e219484ff404f34faf199296d54b529a60894db",
+  "en": "Interesting. Tell us what you heard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083860",
+  "sha256": "60df1d09ff41990ed865324148ef81713aac380b2014068dc35e85c8c8d2b474",
+  "en": "Well… They were talking about some kind of plan. I didn't hear any details…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083ae0",
+  "sha256": "becf865d8d5c81bbdd458f5763f337263c53bd12b212adeacff072c2aade25a6",
+  "en": "Scirocco and Chairman Durandal…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083bf0",
+  "sha256": "1e8018a0457f2beaffa2f84cf49bc9f799f45dd55fb0d6897fc19b1c820448ec",
+  "en": "But doesn't that strike you as odd?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083cc0",
+  "sha256": "2b87a2950a90e28368f8db955ec6f2a91ebdd9fca61b03a18a90b29f3a7abcfc",
+  "en": "If Scirocco was backing the PLANTs, why fire on them? Tens of thousands of people died!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d083ff0",
+  "sha256": "102398db60bdff061b13b7103ee842689dcc876f27b13abf4bb97efe67cfc136",
+  "en": "Maybe they were partners but had a falling-out?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084160",
+  "sha256": "4e52b3a3a7528a70e7c4b1c9e8483cd27affe6f230aa99bceeb5af9f6392d267",
+  "en": "No… I doubt it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084240",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084270",
+  "sha256": "4e1b66cb6719f2ea842ac0c18a3b8f4c420dcc1afe0fc25e0917109acba85524",
+  "en": "Athrun, are you saying the chairman wanted the PLANTs to be hit?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084480",
+  "sha256": "8e60bdb68b74900943a9cbed474cb9e341b8b9a383c73873e19f9266e051b129",
+  "en": "That's… I can't imagine even the chairman would go that far…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084640",
+  "sha256": "624d30d5ad9482ed847a08471c5e4f3ac76ad29b1d8139f019ed70d4b7de30bb",
+  "en": "I don't want to believe it either.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084710",
+  "sha256": "af987d6c31c8c6090f7233c42347f96ae4012f0692223836ab6ff8ec0155e4e2",
+  "en": "Scirocco talked about sweeping away all the ordinary people. Could that be connected?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0849e0",
+  "sha256": "e78ec7ec51edf95abf8a8286f896b3fd4b457774062eae2e8cefd578b74129d4",
+  "en": "If it is, I doubt it'll mean anything good…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084bb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084c50",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084ca0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084ce0",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084d10",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084d80",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084dc0",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084df0",
+  "sha256": "b45b76c7fb44da70ae1381172590b837958ca248cb7c5db87260f678a293692c",
+  "en": "Arthur",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084e40",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084e80",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084eb0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084f00",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084f30",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084f60",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084f90",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d084fe0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d085030",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d085080",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d0850b0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ }
+]

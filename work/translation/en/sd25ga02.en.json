@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:0508e480",
+  "sha256": "82d8d2b35a803fb600bb1b4b4b56eecd6f311b8541e10bb7ae3c73a3d37afd2b",
+  "en": "Wh-What the hell are these things?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0508e570",
+  "sha256": "95c74b04cea885687f79033985fdd56c8125722b8bf290414d6f1f99620481a4",
+  "en": "Stay calm, Hikaru! Do what you always do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0508e6a0",
+  "sha256": "5d524e15eca9ac4842146134427a182357a4f2465267fbd9f72d857b95060d26",
+  "en": "(Don't underestimate me! This Battroid was built to fight you guys in the first place!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0508e9b0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0508e9d0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,849 @@
+[
+ {
+  "id": "03:1e44ee30",
+  "sha256": "9ef3d2f7438755b86576ab3248949f868e1b97f1a6ddb53446e745d5cab941a5",
+  "en": "\"The sky god Prokacha commanded the Bird Human, who had created the people of Mayan Island, to sing the Song of Destruction.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44f0e0",
+  "sha256": "0fc30f477206835a6765d99bdeebbd5d3545b72666da429d46d7ecc6b429f1b2",
+  "en": "\"But the Bird Human cut off its own head to silence the song.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44f290",
+  "sha256": "ec6fcc3ee5a0d4d56cea0a2ddcd728f7c12cc591878e6ab01bb532466dfb86f4",
+  "en": "\"Each broken bond between people, or with the earth, draws head and body closer. One day it will sing the Song of Destruction.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44f5d0",
+  "sha256": "726a869b2cc22d704bf161e84812808f6df5b9f1310a09845fe8f0c039f76fef",
+  "en": "I've forgotten a few bits, but that's about how it goes. Does that help, Shin?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44f840",
+  "sha256": "7ae4de5a86d29a533888d409183fcd05f22ef58f2f86dcb8f3ad5cda0742f851",
+  "en": "Yeah. Thanks, Mao.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44f910",
+  "sha256": "ea89c21be90fd50b271993a1ef91c11dcc39db9f99046ac4240ae81859f0cfdd",
+  "en": "That's a legend from Mayan Island?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44fa20",
+  "sha256": "f178411254fc7e5e1393d192237646a11b953d48890c95dcf2d1e21c461097fd",
+  "en": "Bonds between people, and between people and the earth… Is it a fable about caring for each other and the natural world?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44fcf0",
+  "sha256": "1047811834bf9151293a2c83af64034afd79ad5d6c31063e9c00f7d3d0d5fd7b",
+  "en": "It might be.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e44fda0",
+  "sha256": "fce37b819209a7a971df1b4c18b17a20ac04e16878ba7c5e1970bc408b65d2af",
+  "en": "But we know the Bird Human exists. We should assume the story preserves some account of actual events.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e450060",
+  "sha256": "0dcc1b85555beb962caae1310f7236048d54d0c75a64c9ccb56e755feaa4ab3b",
+  "en": "People used to think ancient Mu was just a legend, and that civilization really existed too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4502f0",
+  "sha256": "c278ef78e237ecefbda8c9f01c461dc1cab9714b865911a4ef477f0f7f97ad4a",
+  "en": "Who's this sky god Prokacha who ordered the Bird Human to sing the Song of Destruction?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e450540",
+  "sha256": "bd7a250eac493886346102bf11c0eab46c493f627bb6064b4b1abb09ed13910f",
+  "en": "I don't know. All we've got is a name.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e450680",
+  "sha256": "0995c03141a6221f2c9ade8d2f1763805621ec1682cf9a04d7bc23c96be1f97a",
+  "en": "Just a name?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e450710",
+  "sha256": "fe2c5fca2482310f8a3119cebef92bd87892f83a790b5871c1ce101c0ddf93de",
+  "en": "Yeah. Nothing about what the god looks like or sounds like. And the name only comes up at the very end…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4509f0",
+  "sha256": "6c4fca5246798eea8e442f549322a91fe05d7e269ba5e0f193bc120f96dce582",
+  "en": "The whole rest of the story is about the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e450b50",
+  "sha256": "d5e5d2da8d15591c44614f1deaa13cfeada61e204e28ce6a43d44722e7b3cc0f",
+  "en": "The Bird Human came across the stars and made the first man, Roi Kanu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e450d40",
+  "sha256": "6ebce0d1284807eae26fb3e8736c688e4291441267c640104f113ba1d052dfdb",
+  "en": "The Bird Human made the islands from a turtle's shell so Roi Kanu would have a home.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e450f70",
+  "sha256": "d3d2a7b31665197e3425c66d52f9d0baa1d9761803b0c617e5cc0b5ed3b084a0",
+  "en": "And the Bird Human made the first woman, Roi Waka, to share Roi Kanu's joys and sorrows.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e451240",
+  "sha256": "64445a76c2932c8143f45a1daca3760f7422ebd52fd26d8a84d009f26486c847",
+  "en": "See? There's no god anywhere in it. Then right at the end, Prokacha suddenly shows up…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4514b0",
+  "sha256": "5203ef1ee98dbfd48955cdc7d3e35b52c8135b35fb96e688142d5fc59d8bd5ec",
+  "en": "And commands it to sing the Song of Destruction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e451570",
+  "sha256": "4f2a6650016ad831684e08a979ee540286d21ebc7792ad36600fbe6d446d997e",
+  "en": "Yeah. There's another part of the legend that mentions the Song of Destruction, but it's a little different…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e451820",
+  "sha256": "31f209cdc2fc02d35c656b1bf2906a516cbb80d27b7e96deaa4cc4cd762426df",
+  "en": "Different? Could you tell us that part too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4519b0",
+  "sha256": "a0ed664122d61babc1cc7d88333808ce5bcad48a974a661b46e5fcc0a96d6131",
+  "en": "But… it's long, you know?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e451a30",
+  "sha256": "a76d54d982d9feeecf576aae0788496e78fb63044bfa45dc6982cb533434b247",
+  "en": "Please, Mao. We need to know. To beat Axis… and to save your sister.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e451d30",
+  "sha256": "c6e47f8ce3a571d211cae6753786c8fb877dfe17649d11f2e3b0c2c06d46b4e2",
+  "en": "Okay… Let's see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e451db0",
+  "sha256": "07c5c9074915d0d92985c83238fd18c1cfcbfcaeb0dbdff472c136f3538fa1bc",
+  "en": "It's after the Bird Human makes the first man and the islands for him to live on. The part about making the first woman, Roi Waka…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e452110",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e452160",
+  "sha256": "16ada744db1339033888291cd21e6d2fb95198fc0da556c8af4382bcfa3fa64e",
+  "en": "\"Roi Kanu set foot on the island and wept bitterly. What a wretched man I am!\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4523d0",
+  "sha256": "a9f851826e50d99b8d7da85ba82c8a7abef93dfb992081b2dccb0fd01460ad12",
+  "en": "\"I must live here all alone. I have no wife to share my joys and sorrows.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4526c0",
+  "sha256": "c47dcd9378039126393b5b70e333da301f8b037565db812d5fafca59f8d106ef",
+  "en": "\"Then the Bird Human descended and cut off its own head. The blood from its neck took human form, a woman named Roi Waka.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e452a00",
+  "sha256": "38350a957b4ac5e9d2a3be7b5691a10e225ee6f598fa486c6a79b1a79bcd3a0b",
+  "en": "\"Roi Kanu and Roi Waka became one and had many children.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e452bd0",
+  "sha256": "1476dc5f627d2c73e1a45a8641ef41854e432da80c602650303b7668b63ac15d",
+  "en": "\"After bearing her children, Roi Waka returned beyond the sea, beyond the stars.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e452e20",
+  "sha256": "d4c744016900502d4e28727b07ed3bdeaaeca4bce98ef0d39c49add460bc970a",
+  "en": "\"Come back to me, my wife, he cried. And the Bird Human answered.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e452fe0",
+  "sha256": "69743fbcad6313110b85c8789d01fb2451432ba1fab042c0df2d0a98db6bd6fa",
+  "en": "\"O Roi Kanu, my husband… The day I return will be the day the laws of heaven crumble.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e453280",
+  "sha256": "7e4a1e04e67191bc0441b0ee661b0ead0148da2f0b2a619b2347eb27c784790a",
+  "en": "\"The day the Song of Destruction rings out across the world…\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e453380",
+  "sha256": "db68fa60aae633c22ac7d241575c4ee0da42a344052ce96026966516c0484276",
+  "en": "I see… That is different.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e453490",
+  "sha256": "4eab4831af151eebb348769390698ee8dd58a2f58ca26c19e3542f34b6e70ad3",
+  "en": "In that part, the Bird Human cuts off its head to create a woman named Roi Waka.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4536c0",
+  "sha256": "8159872e5f116dea837152ea31f753bf0b7a7448eccfd41328fecb3265c840f2",
+  "en": "But at the end, it cuts off its head to stop itself from singing the Song of Destruction as Prokacha ordered.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4539e0",
+  "sha256": "80d83bd0ce3dfd2b1345f429b691b9d5016e8104073edd1adb898bf63f605e06",
+  "en": "The ending feels a little forced, doesn't it? Almost like the bit about the god Prokacha was added later.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e453d10",
+  "sha256": "70035ad3a2dbd5689c690b7a9b742bc640f4231a58fc9f0d3a959a0534e250ea",
+  "en": "Added later…? Wait a minute.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e453e60",
+  "sha256": "e0f728c7c4d3d76237d1812357af5615d0d6066abec01673db7d396bd952c1d1",
+  "en": "The earlier part says the Song of Destruction will ring out someday when the Bird Human returns.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4540d0",
+  "sha256": "a26c4e10e75ed011cc8338806782b919c8f2c2481d5002ec1225a3dfdded3c54",
+  "en": "But at the end, the Bird Human's already about to sing it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e454300",
+  "sha256": "5206e6b398e7eef159fa55da0bd6afc8a7e09c260582a8308d18c839f3cf45c7",
+  "en": "One legend, but the two parts were first told in different eras?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4544d0",
+  "sha256": "041aeaf0190f2696ada7e77f2e851bba57233d46ba1ef3d34c12b5db2ba6370a",
+  "en": "That's possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e454550",
+  "sha256": "4ed86ed7764d7541271a0d39e70124bb3a68667c31700b8be77dba288a93562e",
+  "en": "Girl, do you know when that last part of the legend is set?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e454750",
+  "sha256": "1e9ba7db5b08c01b17268c721f4e5f83e592487be536d544d3c3d2705de6b09f",
+  "en": "It's an oral tradition! I bet it starts \"Once upon a time.\" Might as well ask her when Momotaro's birthday is!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e454a80",
+  "sha256": "e38d0e178643b8d0ee860c0388d258dc434190b2c9dea7b8ffc35cb349694cc1",
+  "en": "Oh, I might know that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e454b40",
+  "sha256": "3f591d339d8aa781b74f4dfdb4b15955b85c1aaf90e8e94ad6e4b73c29c8e37e",
+  "en": "Y-You do?! What month? What day?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e454c30",
+  "sha256": "6a82fdcca3782c59640ee914a8da4aa4f428c8be8581011d4e8a7d86323a820a",
+  "en": "I meant when the legend happened! The date's been passed down in an old number system nobody remembers anymore.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e454e90",
+  "sha256": "285545abe3ce366ba6bff63c5f2d013884753f9a9ac43d3ab727b943437f812e",
+  "en": "Once, a tourist gave me a radio with a calculator. Nutuk worked it out for me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455120",
+  "sha256": "18915ead8e8651a534f0184706dc049019f1877393ee3f931e2cd2f9f96fa017",
+  "en": "Nutuk… That old man on the island?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455250",
+  "sha256": "6dfa3641efc6e077e05ae6a4dafa2058fe0781de750f4110cfc7c489459fc872",
+  "en": "Yeah. He said the number couldn't be right, but if I remember, it came to about a hundred thousand years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455470",
+  "sha256": "18085ba83b569d62e2eb7e4d09da096d5fb7add755948a338bebd347018bdac3",
+  "en": "A hundred thousand years? Now that's going back a ways…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4555a0",
+  "sha256": "a83071947a24e35392c438ee74dceb9c14f931c1f4590a78a0e953e8b2808468",
+  "en": "I see… So that's it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455670",
+  "sha256": "c9d29b55c8b02a9db5ee3013bed6e16d263acc950238ffefe19b6f3765d90d42",
+  "en": "Huh? What's what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455710",
+  "sha256": "2bcd71be4d2eae9f82d8b5b049cd9457935969acdfa3a1a326484bb7bef3ac92",
+  "en": "Forgotten already? Director Higashiyama told us at Mutropolis. What Lemuria said.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4559d0",
+  "sha256": "e6d7c4393ff4d484442b5bdf2663f28df05d186bfcfa5114b113b330c3ba165e",
+  "en": "Lemuria… Akira's mom… Oh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455af0",
+  "sha256": "17f812a7758875e9605f6c0877ce9e90c4f8bcb7a05ecfddaf6c0a6cf9890475",
+  "en": "You mean the city of our ancestors?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455bb0",
+  "sha256": "0ec89e2cecea852a6952efa9b4277af45b9b5b388f9157f2b6141578c15dc045",
+  "en": "Wait! You're saying the Bird Human sank that city a hundred thousand years ago?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e455e20",
+  "sha256": "d0358c030cf2c9a1e132c106ca3d1fe7aad0631314f89a0af2776f51b76e640b",
+  "en": "There's more. Koji, didn't Jacoba Aon say something about this too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e456090",
+  "sha256": "da2136fe7ee3398ff7f05d30e9439c172aaaf1b0cd31ccce822809cad205ecab",
+  "en": "Come to think of it… Show, do you remember?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4561c0",
+  "sha256": "f30106dc135e4e2e4da0e0c5ee4c58b31fefbba5940aea0282990341f2ee6c96",
+  "en": "Yeah. Something about how long ago, something once destroyed the very structure of the world…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e456430",
+  "sha256": "a03d79c7afe3c15ebfa8a3dc7ed6958d6605fbd91db765a54f8895d16945d0ff",
+  "en": "A voice. The voice of a machine. Those were Jacoba Aon's exact words.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e456630",
+  "sha256": "969fb76146f185d4e828cc8b414c9c1da3082a303b974f7ea2ae33bce32f4af8",
+  "en": "A voice and a song… They could well be the same thing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4567d0",
+  "sha256": "f9fee877f12fcbd308b796af2db7ededa9052adcde21a2d5b59f5bc6a0cfd0a6",
+  "en": "Then… Does that mean the Song of Destruction really was sung once before?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e456a10",
+  "sha256": "65f46195835211eef9ef69a98621bbdabcc0af6889950a737d84d85f15afe875",
+  "en": "And if the legend's true, it did all that damage even though the Bird Human cut off its own head to stop it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e456d70",
+  "sha256": "11e32679ae89261f8e16df01c5f5d2a9569c8abc36e176219f14ea1d9da548e1",
+  "en": "All the way across the barrier between worlds, into Byston Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e456ef0",
+  "sha256": "bdb6c4dea0b224f54041486847f2a0766842a90b3d7577ef8e6dc58ed8b9ff44",
+  "en": "The Song of Destruction… Is that how the Bird Human wiped out A3's fleet two years ago?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e457140",
+  "sha256": "cf65dc801e97ba5335065d23bf6536310a2c5eb70bbaf9dd1902a2bb94fa06ac",
+  "en": "Hard to say. It sure packed a punch back then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e457300",
+  "sha256": "f7969318e9555bce23ecfb663d1520045fedde1621922311ef65e1b6c92ce5d9",
+  "en": "But I'd put it about on par with the Macross's main gun or the PLANTs' GENESIS.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4575d0",
+  "sha256": "f287153e375c772d0464db59ee6d0635f067b1997d99dffcfeacb3655fd4df48",
+  "en": "That's more than enough of a threat for us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e457770",
+  "sha256": "73889b4e418bdb7b049cb920c1d50705a6e2266db747d41a3b44da77a5d41c6d",
+  "en": "But Jacoba never said a word about two years ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e457930",
+  "sha256": "5751b9787ffeeba8218cbba3ae6d1e995d2be412818e3c1c7880bf6c38e66c77",
+  "en": "If that had been the Song of Destruction, it should have affected Byston Well somehow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e457c00",
+  "sha256": "c4628a0a07329cee69e77473799662c45916fa5eb506a44ff7f27489fe8ef42d",
+  "en": "Nothing Show's told us suggests anything like that happened.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e457dc0",
+  "sha256": "411e9cd70026621fc21ca1d61189b81fabbe2ea3319d1f86255f49c230c7e458",
+  "en": "So the Song of Destruction might be even more powerful than what Major Focker, Lt. Kudo and the Cyber Beast Force saw.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458130",
+  "sha256": "14452c058c2c011e043c277a3784b9010611002786c6ac9f816a989f4fc48053",
+  "en": "Then we're in trouble… That means the Bird Human could still have some terrible power we don't know about, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458420",
+  "sha256": "106a3d44dc4ced442c31153f73cde3bb747e5ecc750cc66f4e4413c3014685da",
+  "en": "We don't know. But we can't rule it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458560",
+  "sha256": "533a9cee62676ea8736d01db8d1a6c99b83ddcf33ac73692464471fbc5a713aa",
+  "en": "One thing's certain. We can't leave it in the hands of Axis.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458780",
+  "sha256": "824183634a84c6b35f869a1df5fb3e73c0e0dcbc54d5dd2bdb4b3e7854938f7b",
+  "en": "Whatever Axis plans to do with the Bird Human, we must prevent them from activating it at all costs.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458a80",
+  "sha256": "a21ea9479bd2aee52589a12c54642b4b976edebd76f13648f35da32c79a0031a",
+  "en": "So the order to destroy AFOS… Operation Iconoclasm was never really over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458d20",
+  "sha256": "e6ff0610d57b381e9a262926040d6f22a6ac8f0daefa80d626a9e81d2c031b46",
+  "en": "Perhaps the time has finally come to destroy it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458e90",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e458ed0",
+  "sha256": "286d4bdcaf35c09eb4a7563f03a1508678b113fb57755df97da1d1a1d2616106",
+  "en": "Once we've rescued Mao's sister Sara, of course.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459060",
+  "sha256": "d0d7e54c1ff9def0dd8e530492894e5b0092fc6d0dc2ccfcc831937d0cb50dda",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4590b0",
+  "sha256": "0b0399d729df3cfc18381591913a41a0c5762f136faff2c6af5c22686cbf96e9",
+  "en": "Shin, I'm counting on you. Please bring my sister home…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4591d0",
+  "sha256": "1d311bededdaf3053230ddbae66e42b177299bdb615fdc8d582284a40229c5ea",
+  "en": "Yeah. I'll make you that promise again. I'll save Sara. I swear it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459380",
+  "sha256": "21d3493a6b0d87353d8ea3de700b1b24badeb7661228d2bb101352e5dabafb81",
+  "en": "Next time I come back, Sara will be with me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459490",
+  "sha256": "0900694bd2fb42eaecbe7df2b11408dc70f91909cf1f54f97a283d175e6bd045",
+  "en": "Okay… You promise…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4595c0",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4595f0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459640",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459660",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4596a0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4596f0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459740",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459780",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4597b0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4597e0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459810",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459830",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459880",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4598c0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4598f0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459920",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459950",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459980",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4599b0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e4599e0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459a20",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459a70",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459ab0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459ae0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459b10",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459b70",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459bc0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459be0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459c00",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459c50",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459c80",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459cf0",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1e459d60",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ }
+]

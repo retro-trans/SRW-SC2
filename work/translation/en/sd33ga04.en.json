@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:066f8d70",
+  "sha256": "3abfa36485f15f78980b4ac04783aedee768dd0de8d7f6a595f14f6d6b1ae924",
+  "en": "Ayato… Ayato… Ayato… Ayato… Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f8e80",
+  "sha256": "8997c3d5267ad89848eb0a03dac33ac750061407901ec655503c31edf49ed32a",
+  "en": "Ah! Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f8f60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f8fb0",
+  "sha256": "228b85d6bdff57dfb67ba0274bad234829eb53efdd69a7baff9b20e72f979b5b",
+  "en": "I have to tell him… I have to tell him… I have to tell… Aya…to…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9160",
+  "sha256": "5fa9dbb141cb7859f6de6437be1f2a814dbf1b31144649cfa79b34f007c6844e",
+  "en": "Ayato… Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9200",
+  "sha256": "164851d3674f5a4b04c3c40a81142eed9efa8940b1d6bc3ab9a5c8f06f51da82",
+  "en": "What is this? What's happening?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9330",
+  "sha256": "59c4665b5d7c51ca8ca0be99cf0965d67c55f490bd49ee97ad2b7695be02c0af",
+  "en": "I've made up my mind. I've made up my mind!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9440",
+  "sha256": "eaed81fc0ddcc7bacab79e24f92458dad732357f7a8f9dc2a6b303be096698e2",
+  "en": "I'll protect her… I… I…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9510",
+  "sha256": "99a8687428f87ebd075c2451b753075d256c2b3101ba98d0c125e28237f4bd97",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f95d0",
+  "sha256": "c2dca69c30c821a7db21eb5f7d68918227fa6836830263d9701a9a70dd40581d",
+  "en": "I'll protect her… I promised I'd protect her! I'll protect Asahina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9770",
+  "sha256": "4f2ab7f0d9be2be226f964f442f4c361d3b11469c22a3f7a7c0468dbfb83c65a",
+  "en": "I'll protect her!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9830",
+  "sha256": "2c7c2797f14b2df9337241f41373f57e287b91273a3a20207f3238d67d7a58dd",
+  "en": "I have to tell him! I have to say it… to… Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f99c0",
+  "sha256": "053352fc0a1909ba5bc73e04d079f3d2313aab7ed431e87d909acde45c7965f0",
+  "en": "Raaaaagh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9aa0",
+  "sha256": "9cadf34bfc044a1eabd4b8beaf29ef1f02072538867bd65c9c4f43ab8701057a",
+  "en": "Asahina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9ae0",
+  "sha256": "089e704d2356e85dbaec79516fe1db98001d126128c6bf88536e8dc3369a2557",
+  "en": "Mulian Vibrato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9bb0",
+  "sha256": "8095b4535ccf5d52abe74e7ebe68424e765c0b632d5efc4da98aa275846a4cc0",
+  "en": "Futagami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:066f9be0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

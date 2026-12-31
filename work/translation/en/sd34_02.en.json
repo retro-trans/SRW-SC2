@@ -1,0 +1,212 @@
+[
+ {
+  "id": "03:21501f60",
+  "sha256": "cb4c626e7caaa300758e130959441a32d0328e5f3f1e7ee2deb181c358da6c1e",
+  "en": "Well, I'll be… A virus that mimics nerve cells.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502100",
+  "sha256": "2b6fd64fff8648688b0f4675fae0fa7c84b0e0a77419db6e60befe16444e8a32",
+  "en": "But why would Professor Soga have data like this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502240",
+  "sha256": "6c4bcd0b2a186bfc2cc9f565dd2ecd02a74f12e3b4fa5b05dd3af46fad1a6e4d",
+  "en": "Soga worked strictly in robotics. I bet his partner put this together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215024e0",
+  "sha256": "5b9273f2bf12df6255810deb16f13c4238652bf9fabb59fd91b3c75e6736cf59",
+  "en": "Yukimura…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502560",
+  "sha256": "bcc4e4f3c3db4efa2303d7c82f7baa16d828a157037fcb7b1075d989200c9e7c",
+  "en": "Come to think of it, he did say he was a former military doctor with a doctorate in brain physiology.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502770",
+  "sha256": "f7b2926361b0038d2fb334d4f187ee50b9900b2b21c49558e7f560c2b6d68ee8",
+  "en": "He even went to the trouble of naming the virus. What a sick joke…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502950",
+  "sha256": "11b66a603eb18e09c8d733260609e4b407d62320dfd4d3b7da030f0425216a98",
+  "en": "In any case, if these data are correct, we may see changes in the brain too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502b70",
+  "sha256": "9805bf7167781171c3e438e4046466d6331ebc0a38c5f9185415ca4a04ee1ea8",
+  "en": "The brain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502bb0",
+  "sha256": "c39eef095121a1713a44d08f9e793d9c5fd706bc59f221bfc5b5fb359f6787e5",
+  "en": "Yes. I'd expect increased activity in the amygdala and a drop in activity in the frontal lobe or frontal gyrus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21502e80",
+  "sha256": "9bc71df52811f6a223d03d2c6e7d53a594ed3beeb5fd6b95adcea32a8033fefd",
+  "en": "You mean… reason breaks down and raw instinct takes over?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21503000",
+  "sha256": "a1e547e48aef2d586c7e47a7e89b9f6909b087840db40d3136324e2cc2602468",
+  "en": "Yes. Trust me, this happens to be my field.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215031c0",
+  "sha256": "ee10e5fcfa24b140540f8d71e6a753fcff361c395e72913b90cf1dc20a400abb",
+  "en": "The Cyber Beast system I developed awakens the pilot's animal instincts…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21503370",
+  "sha256": "15806e9be83e63e0fb195e4716f63cc00d6bb63aa26d527a4e62ddfd3d5e4cce",
+  "en": "The symptoms of this virus resemble that process running out of control. They may be even worse…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21503670",
+  "sha256": "e7c0d4c3b5be14cd3d95895ef64c47c5058f827f57a34e3bd212e5f60ce0ac90",
+  "en": "Once they go berserk, they act on every impulse, starting with the urge to fight…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215038a0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215038d0",
+  "sha256": "9e50a028a8b5c3c755fa1cc18a9c43cdfcfbf1ea63dd7c50179fce8dc3244fd7",
+  "en": "Doctor, we've finished analyzing the medical records the Federation sent us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21503ad0",
+  "sha256": "9b895f37096790d8bf285ec26acb67fa445873829635a5e55a27ec1b22838e4c",
+  "en": "We found matching symptoms in 95 cases in North America, 72 in Europe and… 107 around the Pacific Rim.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21503db0",
+  "sha256": "3e53920c8108f3a6db40f20dc4eabcc717d172ac3bb37055469d1efa488ba792",
+  "en": "Of course, even though we're no longer at odds with the Federation…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21503f60",
+  "sha256": "9570add5962c513f4d9c2da261261d8bf68f3d88852fd230a293633bc9ff7a2c",
+  "en": "Some departments still won't cooperate, so we don't know the full count.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215041c0",
+  "sha256": "18cf54fdf9a1a013499e52dbeb737072a11fcb245eb56375276e3a3121816155",
+  "en": "That's quite a number already… I'm amazed it hasn't come to light before now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21504440",
+  "sha256": "83165bc4c6494e40b93844da9b24f9460f1b49f8117d746b4a023095c7b47ffc",
+  "en": "How does the Federation explain these soldiers suddenly going berserk?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215045d0",
+  "sha256": "8d3bc497c4a01e4939f5904f36ffe644066a922ddc76c529683c38ff57769c31",
+  "en": "In the records we received, they're simply listed as psychiatric cases due to combat stress.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21504870",
+  "sha256": "db029efcb70f992fabe5c3cc64d6a0df3d2e761af3d2f4965e4a391537b04e1f",
+  "en": "Figures. We'd probably have classified them the same way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215049f0",
+  "sha256": "3687ed8bee9f27a59af4e62211c9c4b46cf199563f79d1fda1867daf4182590f",
+  "en": "We need to get this information out to research institutes worldwide. Fast.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21504ba0",
+  "sha256": "72292cd1aa0e0976d5740af815600d445ba02b2f1d4230359d3baa459aa34b4d",
+  "en": "Agreed. Let's get that underway. One more thing, Lt. Leanica.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21504d10",
+  "sha256": "5ac27fd56400d1b39f52f82aa1ea3734c46630ae0b996ad12ce8522f3c78f931",
+  "en": "Take this data to Medical. Have them recheck every tissue and blood sample from every member of A-Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21505030",
+  "sha256": "1649ca74ea627e175e3f9843278be7e5a4b2ebb4324ece29ff782879a5e75336",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215050a0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215050d0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21505120",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

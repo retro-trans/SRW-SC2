@@ -1,0 +1,219 @@
+[
+ {
+  "id": "03:1c3d9b30",
+  "sha256": "ca18378132fe244c96d88b6e28e9febb204332cf5fd2886de5d26ed88e12605f",
+  "en": "How did the pursuit go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3d9be0",
+  "sha256": "151074a0f2d99671ee8e69d3bd110de359a2abf93e0c2d2369c3b92126205414",
+  "en": "No luck… We lost them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3d9d00",
+  "sha256": "ebd0538fb1a9d86ead99c99fc6b95a384b9b4f4cf557e4baaa9658c5e4198f48",
+  "en": "Boulders, wrecked ships… Too much in the way to build up enough speed to catch them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3d9ee0",
+  "sha256": "fadcd734d0e62f7d60a70c13c430cda0e47325f38387db18298ba73523fd7bbe",
+  "en": "I see… Well, they did spend years living in the asteroid belt.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3da1b0",
+  "sha256": "bf39af31251e064e6300431f82531260955c040f71a905221c91fa8cd79b63cb",
+  "en": "They've got the edge when it comes to maneuvering in a place like this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3da360",
+  "sha256": "e2f31299b4650b3c0a690996b4a2418c60c896bee73bfa3f91a3732e3c850138",
+  "en": "If even the commander and Max lost them, there's no hope for the rest of us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3da510",
+  "sha256": "ae61a7908a7eeff5f1961e017a1ec81426b0cf0c63a780c3d4efd25a64d1c649",
+  "en": "I thought following them would lead us to where they're hiding the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3da7a0",
+  "sha256": "e83fec6861fe49ca7c73648e6496dce3d6e4061d75ce4f66408b50505d931c17",
+  "en": "Could it be on Axis itself? The asteroid they use as their base?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3da9b0",
+  "sha256": "6ac5808989879e4bcf97055374fae5c672f43f128b1a489ea90f0b5df1c67667",
+  "en": "Hard to say…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3daa40",
+  "sha256": "cbbda99cbcec8b34b06da4c6f30c815d6856059b8f3fa6860284c8961fb078f8",
+  "en": "They know how dangerous the Bird Human is. If they really mean to activate it, they'll pick a spot well away from home.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dad80",
+  "sha256": "28793f50412bdd3a5e8d74ba0c471ece28cd717e0b2f0642bfed4e4ae7be650b",
+  "en": "Nobody wants to foul their own backyard. Just like the race to test nuclear weapons in the late twentieth century.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dafd0",
+  "sha256": "da9c100bae7e3e6ad358143e758d4425bbd828e6b046608508a608b8b2d0c2d1",
+  "en": "So we're out of leads.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db0a0",
+  "sha256": "af623977dc4778500b05bb3595a031b091bdd64c9376a41c4a3354d6b47a2bfd",
+  "en": "But a thing like that has to give off a PCS signal. We'll have to send out scouts and search every inch of this sector.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db380",
+  "sha256": "796e1451b4a7fb7036ffec9258f0f5e91487dcad3906c7b34f4394ba6629787c",
+  "en": "Yes. If we can adjust the instruments to tell it apart from the alien ship's signal, we might…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db5c0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db5f0",
+  "sha256": "246344d45e2ade98b1083975aa185fe6b4825e29487f80d64134c967c2259065",
+  "en": "Captain! Slight movement from the abandoned colony!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db730",
+  "sha256": "ef5c2df3a2c47f56f0858b8932e79e099d0d27c75d995767fa85b3b262cf363b",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db770",
+  "sha256": "2505b0135c23b47ca8f1ab77fc8b96ffd3b5fda5cd085b1a6f1d9f9c94e8d4f7",
+  "en": "What's this? It's changing its angle…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db870",
+  "sha256": "c3201747b5265411a2cdae3a627d26b7c3085a7aa736fcbabdda0c53c5701c59",
+  "en": "C-Captain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3db900",
+  "sha256": "e429bf6c730b228c92f1ee24979276718ed4d6b8cbc28dce13a3f507c8b25680",
+  "en": "High energy reading on the far side of the moon! Wh-What's this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dba90",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbad0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbb20",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbb80",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbbd0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbc00",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbc50",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbc80",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbcc0",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbd20",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c3dbd50",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

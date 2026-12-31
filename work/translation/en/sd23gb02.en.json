@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:04c81f00",
+  "sha256": "9d361c077ff149477924e04fe1276a227f3c30855a47a69d09debe421c13bceb",
+  "en": "Hah… Hah… Well? Is that… all of 'em?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82080",
+  "sha256": "e337f1606807cd187f39632f4f97326596f1762cffc28c61359286a67ccbda96",
+  "en": "Yeah, looks like it. Though at this rate they'll probably send more sooner or later…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82330",
+  "sha256": "6ccc20819b438d30a03f9c6b02743e2ba47e1c625f58fe7cd73d3e1f04e262ed",
+  "en": "Hey, Hayato, Benkei! Look at that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82450",
+  "sha256": "6c84aa1e6850232e0d245036434c0e41098b33468f48f2ea58e4e25c36e6aafd",
+  "en": "It's sinking…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c824d0",
+  "sha256": "8f1e2f06ca08761914e9fffe4041a2bf22bfd293850b53412ab794106470887c",
+  "en": "Benkei, how deep is it around here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82610",
+  "sha256": "84acebe7bc4765e9ce87b9b83dfd9ae43437883a2c03ee360f5eebb183356f8e",
+  "en": "Pretty deep, from what the sensors tell me. At least 6,000 meters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82820",
+  "sha256": "e64fa7262348cb57bda69069446c805345f3c8b75f557f82e9870faa6dbaaac0",
+  "en": "No mobile suit's going to make it down that far…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82a20",
+  "sha256": "c32d27b8dd6438f11e23280477081d0db0f08e083aee9123c2b0289186b278a3",
+  "en": "The city of our ancestors, huh? Almost looks like it chose to slip out of our reach…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82ca0",
+  "sha256": "182d954c3e6ea5cd9c9de7d94d98da07bcaf0a8976bea70244bbddb35dd76b9e",
+  "en": "Poseidon can handle that depth. What do you say, Ryo, Hayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c82eb0",
+  "sha256": "cdfdc8a1f84caeda71f5a629f3e76fd349b3ce27c87b3046fd064c47ff9d6c67",
+  "en": "Let's leave it be. Maybe it really is something we humans shouldn't touch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c83130",
+  "sha256": "8a0e36b7f926a1cddf03062fb9ae6b49c04ab2468281919c6e9e6fdd72520905",
+  "en": "Not much the three of us could do anyway. And I'm worried about the scientists.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c83300",
+  "sha256": "8d0b3cc0133b28b3489061607dbbf6179695c5b452a2f174bdba8369a8bcb24b",
+  "en": "Yeah, you're right. Okay, taking us up! Mind taking us home, Ryo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c83560",
+  "sha256": "f8c2e610765104257a3ac77db536e008cccb0a37aceb0ef24300b2effc25abb6",
+  "en": "Sure! We'll be back in a flash with Dragon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c83670",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c836a0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c836d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

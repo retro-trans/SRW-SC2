@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:0ace9610",
+  "sha256": "ec98a78622e592be41f8f838f3d56ced606c4aabd306a499ef74e68edb1d1ba8",
+  "en": "What?! Junius Seven is moving?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ace9770",
+  "sha256": "374d87f363e23808562de2513491f32a6488eba5f44da130ae48d937508022bd",
+  "en": "How is that possible?! Chairman, what's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ace9870",
+  "sha256": "7ad991ddba67ef6f1fe1c2620cacabdbe0853e08506481f4e21b7829b773b4f6",
+  "en": "I don't know. But it is moving, at considerable speed and on the most dangerous course imaginable.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ace9ae0",
+  "sha256": "b2dd4ee8c5204c81a896d6fd274581d5c0179a2a8eed4b57e16e3ed25e24fe46",
+  "en": "We've confirmed that aboard this ship as well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ace9c00",
+  "sha256": "8c13d545cc089327e1911d8adb17751b0b87a373cc338fa647f2506dbe150796",
+  "en": "But how could it happen? They said its orbit would be stable for centuries!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ace9ec0",
+  "sha256": "6a7afd7da560711bb221445528a158fbc11dd0995eff7f1c2be47aa24a8fe55a",
+  "en": "A meteor strike, perhaps, or something else entirely. Whatever the cause, it's heading for Earth as we speak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea1b0",
+  "sha256": "600c8cee0ef483cf1b3effab2c67e84bf9f888082764dbe4a85a2cf390bc7d8e",
+  "en": "If it hits… what'll happen to Orb? No, to the whole Earth?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea380",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea3d0",
+  "sha256": "92598d442f806e38a0d3fd20ef21867c46d923872321f7cf96635ae2862ac732",
+  "en": "Given the sheer mass of the object, Princess, I think you know the answer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea620",
+  "sha256": "2c6649c4f28e47e7954cc7e016c7e03d5f8ac501d421ff3a37dc11b42f3fd069",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea680",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea6c0",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea730",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0acea770",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ }
+]

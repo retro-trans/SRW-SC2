@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:2279a500",
+  "sha256": "2aaffd8684ab0f42dcc9188b734c37e2d897f8584e46a191b9e574f813ad9fa2",
+  "en": "Therefore, our nation categorically rejects the implementation of Chairman Durandal's plan!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279a760",
+  "sha256": "910f8a8ad196bb357e2bbd38913038d44634301e5c5a1f01004509954f301cb6",
+  "en": "Just as expected from the princess. What of the other nations?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279a900",
+  "sha256": "c6db103a14e531d497fcba61c0fceac65e61f1d465bc4d13b3d74067d5ad5236",
+  "en": "No movement. Only Orb, A3 and the Kingdom of Scandinavia have taken a clear position. All three rejected it immediately.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279ac40",
+  "sha256": "2423aa2c0f809adb9d70a08ac2c42a11ba74630c7637d31bc315734e42af2ed4",
+  "en": "However…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279ac90",
+  "sha256": "9fac28cff686a7534cc389228194addc431b40b27af721147aca1496d4c535fd",
+  "en": "However?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279acd0",
+  "sha256": "a34417f303c621faf96107308836be8fda3aed6aa299a68ca8ffb5350c03f6ac",
+  "en": "In response to the statements by Orb and A3, some Federation Space Force units at Arzachel Base appear ready to break ranks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279af90",
+  "sha256": "5e021bb3e1f859be01301dd39bd6ed41f042b71519c66bf7eec592d86e89299d",
+  "en": "Good grief… How troublesome.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279b070",
+  "sha256": "d129a88bc4592ea24de8e54d0e4d2d261e22b4bd47b6b1143d87df447cd6a18d",
+  "en": "They sided with us because the tide turned, but they have no wish to become Coordinators. Is that it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279b320",
+  "sha256": "b6813db9c8b76daaa204aad6a9ff211a56e84fa5425e40e5087fe594dba95a94",
+  "en": "Several warships and mobile suit transports are gathering at Arzachel. Their likely target is… Megaroad Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279b620",
+  "sha256": "6e6804c53f4a2b2a87dc9b1f829a747930760b08f05e69944961fbc4c3d75cce",
+  "en": "Very well. We'll strike Arzachel first.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279b770",
+  "sha256": "5504db014697e2a511f610b86b5a5e45c14cc24abf568f30ed40070be2d1c25d",
+  "en": "Begin preparations. Orb can wait.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279b8c0",
+  "sha256": "d881068fad14bf465fc8901404b80aa55d0adeda676157e016aa80038593162c",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279b900",
+  "sha256": "043fff8eb188b3e446793ef4bc62110f88c6f4da8b1b820280595fc237e49ff2",
+  "en": "I thought I made myself clear. This is our last line of defense, with humanity's very survival at stake.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279bb60",
+  "sha256": "f35ddbefe3a556c31ba4dd18cba52f0decb18dab2927108e1f8bf093c39dcc3e",
+  "en": "If they still choose to oppose us… that makes them enemies of humanity.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279bd40",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279bd80",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2279bdf0",
+  "sha256": "8cb6fb48bc979ee59fada63cc1d36050ad514052d0fe983f8c66f5d3817c4048",
+  "en": "ZAFT Control",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:17049ae0",
+  "sha256": "331d18a4cf8574f4cbfbd127399fed5061646215959714d113bbd83af856bc9a",
+  "en": "Well, the important thing is that Stella's safe. We'll let it slide this time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17049d40",
+  "sha256": "6a3a0dbc469c54d7c1a829847d83f005ffe91cfded4ecdf50186e496db1ec688",
+  "en": "No more wandering off on your own, all right, Stella?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17049e70",
+  "sha256": "fde9a371600e7ac7ab8a47b9422544c3d946479be7a0952c6cf26916fb57434d",
+  "en": "Okay… I won't, Neo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17049f20",
+  "sha256": "cb50d39ef1bb1f2c8371a829e28ec3ade795c831feba1a8a18d7eaa06eadad97",
+  "en": "Did Auel… leave?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17049fc0",
+  "sha256": "60565b55890216166b229c2f7f34beee6e78b312719ae2a5532edb988f21bdde",
+  "en": "Yeah.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704a000",
+  "sha256": "20da4fbdf891306ea0493a49c94d88b3803d4a5f6d21807077a4420e8fb0b429",
+  "en": "But why just Auel? Nobody in Phantom Pain's ever gotten separate orders before.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704a2f0",
+  "sha256": "85ef609051b125d0f02cce452779f2b23aca63fed3539cd74b68f21b184d204d",
+  "en": "Beats me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704a350",
+  "sha256": "0c6fae0b1914d16d8161fa8aacfcfeec60925a168afbac21e573c981edca6463",
+  "en": "The Abyss is a specialized suit, just like your Chaos and Gaia. Probably a deep-sea mission or something…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704a640",
+  "sha256": "805e8582d5a36ab799d812afcff592cd79f4718dc9f39e0f6d2504941c17747d",
+  "en": "What bothers me is that the orders didn't go through you, Neo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704a840",
+  "sha256": "96fc2d31ef8b27f889a4f6d9c1e790bcb57d6333b9a7e83e3a472582a556db98",
+  "en": "You're the one in charge of Phantom Pain, right, Colonel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704aa50",
+  "sha256": "53525244729a74c5904f41dd8d5f0910b57731e6e7f82ae750154528cf1576d4",
+  "en": "Rank's just for show. Especially mine. Anyway, this came from the top.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704ac80",
+  "sha256": "6f1a5795ba8a32870e82fa5a13a4acd625c51294ccb2742988559734aec05b3c",
+  "en": "Phantom Pain only gets orders over a direct line. And as long as they come down that line…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704af60",
+  "sha256": "8b48161a1a3efdc7aef45c75481241f1ff3b100e91d0516cdc5c0de0a8fa7339",
+  "en": "We follow them, whatever they are. Right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704b0e0",
+  "sha256": "1ffb5bbe7c21a0bc0110476ccb82ab5e7ed90c88b8e00009b623ff7bfcab004c",
+  "en": "Tch. Guess we don't have a choice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704b1c0",
+  "sha256": "704a0ba63fff50029a4811a3066f1f37609a2b378e9857ed11b84b5d000fdcdf",
+  "en": "Is that true, Neo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704b250",
+  "sha256": "e49d937d050d4a870ee3c95181c02773226161ef84536fb68e86d93a0f2af826",
+  "en": "Come on, Stella. You knew that, didn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704b400",
+  "sha256": "718bb1416eff52216d9b9e2efa174ec3637c3ac5c1a7a1a8a006984f4af8101f",
+  "en": "We're Phantom Pain. Carrying out our missions is the only reason we exist.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704b620",
+  "sha256": "3a5aaef3b7502fd5afeda9342a4c9143093f5649537fa57a328e2f75d7778ef1",
+  "en": "(That's right. That's what Phantom Pain's for. Serving the financiers who pull the Federation's strings…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704b8b0",
+  "sha256": "190f09f1b3013cc874e47b2ab375ed1c4e80d3b6eb6e006b4fad921545670d75",
+  "en": "(But who was that man? He said he was Lord Djibril's representative…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704bb30",
+  "sha256": "2bdb56d601ec32bdea05224686bed24a0d4f00beaf09e3a41d79bb3c5d974c9e",
+  "en": "(Yukimura… I think that was his name…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704bc30",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704bc60",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1704bca0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ }
+]

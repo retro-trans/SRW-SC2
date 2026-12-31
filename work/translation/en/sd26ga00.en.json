@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:052e97f0",
+  "sha256": "99047e115a1acb38f972f90a45c20119d6cbde3403fdaf75560f951c90032c61",
+  "en": "All right! I've got the Macross in sight!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052e98f0",
+  "sha256": "49c19803d34175a23e6837b553edc3d364a779304da346cd1d37173bad14d656",
+  "en": "The aura barrier's working! We can do it, Show!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052e9a50",
+  "sha256": "73d49e67dff5257e92d36e91c10116d062d28ea609df97db58c5144d5ae2b66c",
+  "en": "Good… We should be able to fight in space too, then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052e9b70",
+  "sha256": "ea4a0ee9bb83fa55d61d495ffa2fee8e9f0e9c5d728463b32abeddf109515757",
+  "en": "Hmm? Something up there…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052e9c10",
+  "sha256": "a5cb20ac14185d218e4f05e526626a4a81f70fc4bc21601d056a2f7b097901c3",
+  "en": "Heat sources overhead! Ballutes? Don't tell me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052e9d60",
+  "sha256": "e6176d0197656fae541591863d02467fbaa20dfc441b46afb96d261ff4c97201",
+  "en": "The Titans?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052e9df0",
+  "sha256": "db80ef35e1ad6637b4717ca359fcddc04e3e278e1bb5140433fbbdd0beb64ee2",
+  "en": "There are ZAFT mobile suits too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052e9f00",
+  "sha256": "2b211e7fbbc01f6b1ac3f243add94e4071a725fb1bdcc80a283e3595056ae770",
+  "en": "Tch! Seems everybody wants the Macross!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052ea070",
+  "sha256": "14cd6d88b790bfd2adc0b7dfee849ced3c4b3a9eb389d701c0c42892c5675d31",
+  "en": "Good grief. A free-for-all after all. And I was so looking forward to playing with them alone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052ea2d0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052ea310",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052ea350",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052ea3c0",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

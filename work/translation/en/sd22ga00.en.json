@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:04859b50",
+  "sha256": "be17e52b4770970a39fcfd6d597c2c5c673a448fc91c8587d885ac1561b1740e",
+  "en": "Destroy it! Destroy everything here! Leave nothing standing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04859cd0",
+  "sha256": "79103dcfc6341b303065851a5428f87810923ec775a47540306e5772dfd4bea0",
+  "en": "Fossil Beasts! Kyoretsu Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04859de0",
+  "sha256": "3b8052e91de1a97a6d53a699b6379ec00625c43d76b0db27efb3c75f619dfc66",
+  "en": "Lord Barao! Look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04859ea0",
+  "sha256": "75ce75cb667962209367dc736fcded072b6c4ac1c7a0422c55004a0c0a3b9086",
+  "en": "So you've come after all, Raideen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04859fd0",
+  "sha256": "d16e7f9cd9a4b8bbf5da11208401932590dbcef74b47a60e6f043888da1647e9",
+  "en": "Barao! This is Barao's true form?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0485a0f0",
+  "sha256": "ee911826596c45800522a850499d300973ebd2696610849321b70379dbc1ad70",
+  "en": "What are you doing?! Don't let the likes of A-Force get the better of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0485a310",
+  "sha256": "c0f8587962a255ffaae48c4788e178331607d2401ea064cf14df68a0d1b7d56a",
+  "en": "Crush them underfoot! Them and this accursed tower!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0485a490",
+  "sha256": "660897dbb27efb529474268238c70ff89479483af7ee92ea7db0ed7b26e8e885",
+  "en": "You dare challenge me directly?! Fools!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0485a5e0",
+  "sha256": "a5a6e8bf84928ff67f10e02aa5eba74ef3464b6d8c1493ec9f1e5e7929a2df7e",
+  "en": "Barao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0485a620",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0485a670",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

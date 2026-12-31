@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:0e8fd4c0",
+  "sha256": "8d0a9442767b364bcb41ebbe34ae5047817d1d7927cae4f645e62e1e5e8dede2",
+  "en": "The enemy fleet has deployed offshore and launched its mobile suits! Island defense team, intercept them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fd780",
+  "sha256": "551442d1d7c6874f8d21dc608cef7d8f993789ae7e05cbd1ce0d002835388a08",
+  "en": "Strike team, destroy the fleet's gun emplacements to prevent a naval bombardment of South Ataria Island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fda20",
+  "sha256": "b7684f335dbb207132c96cffc3f6521123c87ec1830d3726330971c3e69c5ecd",
+  "en": "Skull Squadron, you'll be our strike team!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fdb70",
+  "sha256": "53a223244b99b73d55d8f9a9a9965982e7ab997cb16cb069bce4703b52f7211a",
+  "en": "Roger that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fdbf0",
+  "sha256": "bd1ddcdc0a0720c6cd3b0a520c5288cf2742e2ac90e6264b8483abb7b5a3928e",
+  "en": "Island defense team, form up around Shizuru and Koji in G-Gunner!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fde30",
+  "sha256": "01bbcc1bb8204ef829e836e9eb947df22df5e72d2e84c9e0e910eead814b775a",
+  "en": "Got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fdea0",
+  "sha256": "52104c1ede263b34d4a20e0705d4261071f41e06900cbd73754152ad81598121",
+  "en": "It's not like we can fly anyway! Perfect job for G-Gunner!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe090",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe0e0",
+  "sha256": "b43b59aeef7ce3a8294bb5ce83fbe2eb66693f465b857a2e647c8c9bb83254ef",
+  "en": "What's up, Hikaru? You've been awfully quiet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe230",
+  "sha256": "62f16df7dfc9d1efa37ba377c390fd323f245ddd9285ea69bd8cef3e754581c0",
+  "en": "Sir… I'd like to join the island defense team!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe370",
+  "sha256": "47523d776e5b759cf26b65f4cc61b16ef36b15443bff6eeb409835e9c428149d",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe3b0",
+  "sha256": "68efb646f0a452f4d2acab7b6ba35d61e7d37f72589179ceb905593b53f158fb",
+  "en": "Ha ha ha! So that's it. That worried about Minmay, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe560",
+  "sha256": "ce359710b99d5e7e4fd75e5a66f786ae3c6cc184b58fba4564c2ef15b513f0dd",
+  "en": "No, it's nothing like that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe620",
+  "sha256": "31546585f920d1db3308e77a7e061051d994630f2fb639c87482776586b8b751",
+  "en": "All right, go ahead. You guard the Macross.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe7a0",
+  "sha256": "7cc75e012a55bb701a5b515630f25ca95e89a68e20812048c6d248112a2b36d9",
+  "en": "Major Focker! You can't just…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fe8a0",
+  "sha256": "4af0652d7cde9ecab5890bb7f4696744d0230c74fe1560ad5a1896f6a6f7b4c8",
+  "en": "Give him a break. We'll manage. You need the extra manpower more than we do, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8feb40",
+  "sha256": "8d979d6a2a7b0b697635879db8cdba46d46e0c977bf5a6a4d063849b0827c70d",
+  "en": "I'd love to trade places with you… You owe me dinner, Hikaru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fed00",
+  "sha256": "5a93459103393191d4b8a36627ef892ac5841770aa4bf639f16f9c34f3db0361",
+  "en": "That's right. I'll find somewhere expensive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fee60",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8feed0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fef30",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fef60",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fef90",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fefb0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0e8fefe0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ }
+]

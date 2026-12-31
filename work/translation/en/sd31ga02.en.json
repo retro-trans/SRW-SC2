@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:05f2f1a0",
+  "sha256": "6fea679613db5612ed47c2c992d0df8617741333186dc93d08e78f6f963c65ff",
+  "en": "Hey, you! You can't just walk onto the bridge!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f2e0",
+  "sha256": "a7ca11f38ed97ed046322da6f1123834443d8f489dfd580093eb2623b90a9a62",
+  "en": "The wind… A wind is rising…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f380",
+  "sha256": "58d9d699df3164d7e15048b309e6e9af7018c8b6a1ea710f3c9d29645b69a6c2",
+  "en": "Sara?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f3f0",
+  "sha256": "317e15099ef95a6a2ed5a2504fc6e5861eadeefceb7aead5c431263966d57608",
+  "en": "A terrible wind, bearing an evil Kadun… a curse on all living things…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f610",
+  "sha256": "9c47364eda5a76bebeb2616ed4cd79ffa6ec7e8b51f9c294722f9fb996fae249",
+  "en": "It's here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f660",
+  "sha256": "ac168ce26db2112f4290a277ccf0417a46e8e84a527d8bbfee6d86f4577b4219",
+  "en": "What?! That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f6e0",
+  "sha256": "72e07dd5d38189bb4ff6f77be84395767801fc8d7a185dbca56890e76aa3e990",
+  "en": "The Ascalon?! How did it get down here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f7d0",
+  "sha256": "877dba9e6d65b23c686a33c3b201b9b9bc973fa948c21247cc3667f4607b13aa",
+  "en": "Damn! Can that machine survive reentry on its own?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2f9d0",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2fa20",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05f2fa50",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

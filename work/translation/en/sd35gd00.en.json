@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:06fe2f80",
+  "sha256": "4e4e21396dd47ff704d71d320a530574d95c29ac5a75f15bc554fb3dad8d5ff7",
+  "en": "Milia, most mobile suits have the cockpit in the middle of the chest or abdomen. Try to aim around it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe32c0",
+  "sha256": "9bbd09a2136dd6b9053c5ecc51735a24720b88577fd3793bd19d44b66e1a608a",
+  "en": "You'll never wipe out the Debran that way. And above all, it's inefficient.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe3490",
+  "sha256": "205a277b130b07050a13f46dffb61d14ab46fe847f77ccb14682c54dfdea1cf1",
+  "en": "Hmm… How do I put this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe35b0",
+  "sha256": "07d528049919e9f06d9efd8235814f200b2cc1acf5cc625ea086a3e8acdf24d6",
+  "en": "Oh, I know! It's harder to take them down without hitting the cockpit, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe37d0",
+  "sha256": "3c625c774a5ca9ad014c1c9d49287b38a2c884b85514dff6f561c6d30d99eb45",
+  "en": "It does raise the difficulty, but it's hardly a challenge.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe3950",
+  "sha256": "9b3ffe12b545a1c433ce1b4643d5024a6b81e2767cb10454463600ae8cb4ddc6",
+  "en": "Then how about a little contest? Hit a cockpit and you lose. Deal?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe3b70",
+  "sha256": "a5433ad8d8776fe0a04a86e3a4150ff08e8ba8310decff9fa5e8e14a1e271663",
+  "en": "I see… Understood. I accept!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe3ca0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06fe3cf0",
+  "sha256": "92a43e9d24a5ea2580637c7d9cbffda32de87cf00e404340bb1e686801087371",
+  "en": "Milia 639",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": "03:01b68b80",
+  "sha256": "130c541ed2c98f691007cc3dfdf5199d3669e76f35805e53e833d7fd18479873",
+  "en": "A3's variable fighters! Crush them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b68ca0",
+  "sha256": "67e4f27389a6921267a4cbe7996301593210a790ec66c70f8c8c6f66f5ee07eb",
+  "en": "Super Robots?! I thought A3's Super Robots were gone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b68e10",
+  "sha256": "d68644097641e8a87eef886817d9433fad27ef089144f43ecc48e7375c0e1e7b",
+  "en": "Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

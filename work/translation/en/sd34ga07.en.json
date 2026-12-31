@@ -1,0 +1,926 @@
+[
+ {
+  "id": "03:06acfdf0",
+  "sha256": "6f9f5796b10a842e735da33cae5d5cd85274c42a13e9a9d3eb7d8a0e734cb07b",
+  "en": "Heart rate and adrenaline levels rising!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06acff30",
+  "sha256": "06ee0ab75d4632bf591873072cf151971f38439bdd64e7a66a62196020621794",
+  "en": "Kabuto! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad00f0",
+  "sha256": "bd000627c32e862bdb4c1ebd114f831aee16390532d916ec179b8530d0c8b39c",
+  "en": "Tetsuya! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad02c0",
+  "sha256": "3d292e5b1434b90e7c5691760b91fef2dd92ba338930c85fae227e7668738ed5",
+  "en": "Ryoma! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad0490",
+  "sha256": "49fa517f03595db7dd2e7b26a1825581d24c858b067d1d47e9f1ef7f9b14f136",
+  "en": "Hayato! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad0660",
+  "sha256": "386be7ddec4e6367af5b0e22582b92ca1dd6182a25ee659efc9c49c38061aa74",
+  "en": "Benkei! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad0830",
+  "sha256": "ec5344a0ad56f5b3da2504c396bd97a64ec383be95d8897f994bd1dec3edbd3e",
+  "en": "Akira! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad09e0",
+  "sha256": "972e0b57f78cd616bebdda60af36ca8938e8e5a240d1b818d549234f7bea21bb",
+  "en": "Jinguji! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad0bc0",
+  "sha256": "cc643f75d97ce7db0f301b28e9c1c7bbf0ecd448679ea0e9998d774e4e73a748",
+  "en": "Hyoma! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad0d80",
+  "sha256": "cdf9732a8cf89a6d7f818eccccf9e9d733e188af2f743d0f181b8c5d69c9d292",
+  "en": "Lt. Fujiwara! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad0f50",
+  "sha256": "e048809cb0a07b3b7363a9fbab4128778424388d17fe209772f4eacafe59a3aa",
+  "en": "Show! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad1130",
+  "sha256": "68923929e6593ee2c09b9ab0e2d51ad62141b25dbcc48976f9c0e808420bd193",
+  "en": "Kamille! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad1310",
+  "sha256": "d1381791deb64beb246b992b53ce1d3d822986df56e8a44c8f63d6889d3811fc",
+  "en": "Captain Quattro! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad1500",
+  "sha256": "50642ace4efc713046f4bfd4ab221f15ee951496468110689bfe35692b3c617c",
+  "en": "Captain Amuro! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad16e0",
+  "sha256": "7da1591b1ebc266f9c5fa1892a82e5ee4ad7ce29e36e6c559fac00486b955d13",
+  "en": "Heero! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad18b0",
+  "sha256": "c03c7f6f9f8db091f6bdb4ad9246c249cc4da5e85d86574d88c4b2e644bf8af1",
+  "en": "Duo! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad1a80",
+  "sha256": "484276dc9e4e3d49f387599b438371dfa1f3f22f76b44972dd5a7b13a6245287",
+  "en": "Trowa! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad1c50",
+  "sha256": "16a656342961fb309c448bac5de3610e6f89e2b1dde25d76f4e1eef294fad5ff",
+  "en": "Quatre! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad1e20",
+  "sha256": "12366473799110fbf13fd1c91f0323f4631822a606a73ba5961ebbc046d56641",
+  "en": "Wufei! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad1fe0",
+  "sha256": "c272031102a94156b0b5d9af7d831dbb5e65ec2e4b605d5c1eb4293183ebef1d",
+  "en": "Zechs! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad21c0",
+  "sha256": "ddcaeb8477a50e26ddaddb352e5106bdd1d6d95b0a3e55fb5262939518feea7c",
+  "en": "Kira! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad2380",
+  "sha256": "ed2c6a93b58f32ce78dd8a830ff0a6f5f7e83023597e95362eb8dd14852d1cb4",
+  "en": "Athrun! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad2570",
+  "sha256": "01f26c4e82a8d0b58928f52e81840ae874ba3a9e8decbbb7b942998ed2649095",
+  "en": "Lt. Ichijo! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad2740",
+  "sha256": "fa4fbf868cd551d9331f6cc33b627a2d0272f381506229f9b568ce64bdf39f5a",
+  "en": "Maj. Focker! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad2940",
+  "sha256": "2618ea88a6b2c1910e2c63c299379c586bcf2c7bac415f48afdf0cc5420a0d25",
+  "en": "Lt. Jenius! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad2b30",
+  "sha256": "068ca8ebc078731429efd2bf6e17d77b08f5545af55ccfe08dc0f098c408dedd",
+  "en": "Lt. Kakizaki! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad2d00",
+  "sha256": "629b9689dbf39b6bab330e7d82c17fbc4fa535db7c8bd59262ca9bd386c4ed1a",
+  "en": "Lt. Kudo! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad2ed0",
+  "sha256": "56a49974da99614c46dd598d6df2aba52713db540439d233649275fbc16b4661",
+  "en": "Saruwatari! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad30a0",
+  "sha256": "c111690a9c1b1b4cbbcf149c4720d3f0399987d4aca172bd00f42d20e0e498c1",
+  "en": "Koji! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad3270",
+  "sha256": "1483227b69b7b1f89a4303c84c767dd0292fa4f3813fceb92087e2ef882bbbbc",
+  "en": "Ayato! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad3430",
+  "sha256": "6fd699895984c5ca2de100661a8988825002f24f66ee76f7a01b2540f48221ce",
+  "en": "Lt. Tachibana! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad3620",
+  "sha256": "ca7f94db7908a4d04883e085f6832ebe0ab38a73dfa18b0d1a61474fd1cb47f1",
+  "en": "Captain Roanoke! Your readings are nearing dangerous levels! Withdraw before symptoms appear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad3820",
+  "sha256": "2341873f4a9c56bba5f1a6fc5933de729645526616ecbdc0eadb09c0750f87a7",
+  "en": "Kabuto! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad39b0",
+  "sha256": "b124cc73cd5a3d230813dcc0fbe32a098f5d013eacd5c1ca8f31bb0b91ddca4d",
+  "en": "Tetsuya! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad3b50",
+  "sha256": "1b533a47310f942daf249ad18592433c23cc1d28e471a9c5c9e682bea8c0d7a6",
+  "en": "Ryoma! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad3cf0",
+  "sha256": "a54c4c3e83fb54dc68f443e6fed084dbab00ba4a3a48a271ac96ebbe05373752",
+  "en": "Hayato! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad3e90",
+  "sha256": "e0c1111b755bdd3871d3d5c6e664819d0d8788b0e95cc9b948e31657563b2ec0",
+  "en": "Benkei! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad4030",
+  "sha256": "50061c59b14aebcd0ace6f16fb18ddfb532ebeabb6a12267fdf2abad19a8f73b",
+  "en": "Akira! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad41b0",
+  "sha256": "6b3228e825a1af792711942ce53a13c227de5ba31ccc2d57fcbfd67906832cfc",
+  "en": "Jinguji! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad4360",
+  "sha256": "f5bc140849cfd671d93cfab67188f10653e31a5e23e64b68d2d2b900c40a3dfe",
+  "en": "Hyoma! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad44f0",
+  "sha256": "c035e0b4d58acc1544117202f452ad20567aaafeae2cbbe25c39a82ead7184ac",
+  "en": "Lt. Fujiwara! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad4690",
+  "sha256": "450aac67c87d8a1b684dec63aee93deb82e65b2ad061777aef6f9f42cb04a576",
+  "en": "Show! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad4840",
+  "sha256": "45eb46c7f80b4e105c43facd9bff72aa96105f702c336873a84a074477f58930",
+  "en": "Kamille! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad49f0",
+  "sha256": "2a47d6af64f4a149929582f3285909430910ca8c8a25db179811540482461c44",
+  "en": "Captain Quattro! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad4bb0",
+  "sha256": "cdb6f8eaff86dd17698fa3940222191681c2c3f1be42fb053e3267e23687bdde",
+  "en": "Captain Amuro! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad4d60",
+  "sha256": "d87aec3feca1b4cc387771114e155765ad0b0d246140c159be5a5a281391ce49",
+  "en": "Heero! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad4f00",
+  "sha256": "e87771749ca5e2eaa64f92cc513f3c0e5cb47b82ddfa4321d535a53535c1e5b7",
+  "en": "Duo! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad50a0",
+  "sha256": "1d4e7f19e228849b8c81bf3d8ac43b90a923e478cfd8c39b429bbc1736042841",
+  "en": "Trowa! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad5240",
+  "sha256": "e645caddb58372b5e7fd3d7ea56b8e327a12ee41055811926c71d7330faa248f",
+  "en": "Quatre! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad53e0",
+  "sha256": "dce90d4cbf53a928d8a283838f011d3a8c2241ba3286e990cb6b44e9e2273485",
+  "en": "Wufei! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad5570",
+  "sha256": "6cf1ef2a02dbf4cfbce4a99ac076a7cffd5bedbd86c51875440cc450edc5cad7",
+  "en": "Zechs! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad5720",
+  "sha256": "1b1e768c9feebf8f5b21a6b09512d583d138a92084adda3837cc6b5346889f08",
+  "en": "Kira! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad58b0",
+  "sha256": "368b0e9af7b511d295b3f04d1af440fba877154ed372d1fa2d054569fea43ee7",
+  "en": "Athrun! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad5a70",
+  "sha256": "cfcccf1dc8505644e0785121844dc907951a997daa6978c769281e9b65e7955c",
+  "en": "Lt. Ichijo! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad5c10",
+  "sha256": "5ac56e59f5247494794378144fbc0072ae01dfd6070f7375d88250e33c9815c7",
+  "en": "Maj. Focker! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad5de0",
+  "sha256": "927cbf839adf812d079c2b96a2ecc93e761f91bb596a854f4973c8e5588cc3c6",
+  "en": "Lt. Jenius! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad5fa0",
+  "sha256": "dbd86e76af319e00769f1b6bbe9e8d878e3c41f1811c1eebbcd592d40b1c1543",
+  "en": "Lt. Kakizaki! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6140",
+  "sha256": "aa7178afab5c79ae4d8c23365388b7c9b3cb2d31d337bf932a09c5c44659f9c9",
+  "en": "Lt. Kudo! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad62e0",
+  "sha256": "9d6f23a955110c1338f3f99caa0d231cd68b66aed2431df08d825b1fdf4987a2",
+  "en": "Saruwatari! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6480",
+  "sha256": "ee65dc01ee65b468dd4a23dca1a87b07813ccaa9a015f9bab02299440a62b5a5",
+  "en": "Koji! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6620",
+  "sha256": "da28286925fe50c46438eebb869e55cf9501fdba23ef1396f04db9894db0b318",
+  "en": "Ayato! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad67b0",
+  "sha256": "6cbc3b0ddd621d5e3bf62bb423136501c8e713e224844f3613b90b681b491871",
+  "en": "Lt. Tachibana! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6970",
+  "sha256": "bdd9020bed2fb61c9bbcf3a265b2060193a9794190dfeb365a1fe796675fe75c",
+  "en": "Captain Roanoke! Your readings are nearing dangerous levels! Withdraw immediately!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6b40",
+  "sha256": "f26791568cfa263a77e3aac374649ad9edaf68b2adaf78ec9fbee0c13937d1b0",
+  "en": "Ghh! Guess I have to!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6c00",
+  "sha256": "018e00593d3b20cc3b4138f779e54ba8b9ca8a5c3b460f4e9f43a5ebe0b12552",
+  "en": "Damn… I should've known better than to get so worked up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6d30",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6d80",
+  "sha256": "ce6c650f243fed755f2a13ce5b2f93f397c6c2067f77979a452790179e2470eb",
+  "en": "The three of us are one! If you're in trouble, so are we. Time to call it, Ryo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad6fe0",
+  "sha256": "269d48df69f74afe3a1e5bd443178e1648a4468199485b9efedab64c114c1327",
+  "en": "Tch! That was fast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad70a0",
+  "sha256": "f18e1c373a1f5970f82261ef25039ef61857c15bc53a6d68f547bbff7cd72731",
+  "en": "The three of us are one. If you're at risk, we are too. We should fall back, Hayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad7360",
+  "sha256": "c9eb09a50ed8627015d71a60e34009f6fe29cf289cbf2d7894b617f35b781195",
+  "en": "What, already?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad7430",
+  "sha256": "69e170504cfaa0fb2d97eb1ed6487abcfc3b80f46821073a72f1419ec17312e2",
+  "en": "The three of us are one! If you're in trouble, so are we. Time to call it, Benkei!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad76a0",
+  "sha256": "dd72b03d72aea17312cc5cac003eb525725f21663ce25df6886e5b88f356c817",
+  "en": "Huh? I'm that bad already?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad77b0",
+  "sha256": "d8f62ad100015435eab265fddd40be23434480adcc0ad6518949e1fb5c8401cd",
+  "en": "Tch! Just when I was getting started!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad78a0",
+  "sha256": "0d3aaf88b73e330a8ae238a151e68db4b4c876540cc6fbc09817291c9a312dee",
+  "en": "That's it, Mister! I'll take the controls! I can at least get us home!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad7ac0",
+  "sha256": "b50accc7eeeaf0f298300709a70a7b89a81c44469a640770e8c5febfa931ea18",
+  "en": "What?! I'm that far gone already?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad7c10",
+  "sha256": "c4d00f9f25c80ed140985d602794ea695e7ecc3797918eb0ff2cb68c8d390053",
+  "en": "Let's fall back, Hyoma! If you go berserk, it's all over!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad7de0",
+  "sha256": "0809c6f64ebc302f243a1d48d91e4b8e0239e7c9795a8f7d6c45a92e4f59e386",
+  "en": "Tch! How am I supposed to put up a decent fight if that's all I get?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad7fa0",
+  "sha256": "abf0a5250f56251fcbf17d72da103a380810ba8cccf4400a7083e5753a4a2c15",
+  "en": "Beats going berserk! Better pull back, Shinobu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8170",
+  "sha256": "ab9ce6abcfbc930576e3c7bf0d51d0186ed856752665ecdfaa093d506303c4aa",
+  "en": "Yeah, understood. There's the risk of going Hyper too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad82e0",
+  "sha256": "20116eff9964a671c4eac50ae4a3e1be33b39bfe4aded6d1a7cd197283223ac1",
+  "en": "What? Already? No way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad83e0",
+  "sha256": "04b8f204cc6eefd05ea2e18c5081822d81e06c65bd80fc27287e84de3bcaa1da",
+  "en": "And here I thought I was keeping a cool head!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8500",
+  "sha256": "02fbde1f6ab79807dc952cae39e76ddd2c7f9b22e54998e9153d9ab1a31077da",
+  "en": "Tch! No choice, then!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad85c0",
+  "sha256": "e7e7f87738adda77ab5224b31a9cb8c0418689d9f0cdd056ce6bab5c68926984",
+  "en": "Return to base? Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8650",
+  "sha256": "1f1fcee5f0a00f70168de682e2ff2471499906c4358d7ffa2efe2d2e3d2112db",
+  "en": "Aw, man! I'm at my limit already?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8730",
+  "sha256": "0e8e1c354aef99a900748ec99d2c4e525387e2bc46810602aebf6deed9fa6f9f",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad87a0",
+  "sha256": "7de351ce1b7e129a67d8fbe154ac9fbc3198f4742c2bd8dfb97827d4dc33f1ed",
+  "en": "All right… I can't risk dragging the others into this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8960",
+  "sha256": "745f210896799f1bfcbd2828543403ea9335ef0766000d3d0a772381debd1648",
+  "en": "Hmph! I could still fight, but I won't stand for losing myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8b50",
+  "sha256": "2f2785aa3f2ec9489d70acff72e0a8c65d16d1943a0f3036316472380c44e4fb",
+  "en": "Ghh… Hard to tell for yourself, isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8c70",
+  "sha256": "7fc2ed0c77f2fd0e4b0869525ec5c8784fc1807f19704076c65de95e312bf76e",
+  "en": "Understood. So even I have a limit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8da0",
+  "sha256": "d82339ca1556b5d3c64765fbef3203c1c348fed741cb0b35ccd863cf388100dc",
+  "en": "A shame, but that's it for me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8e70",
+  "sha256": "0cc793e4f6b63107338bab835e6907fd05b8680bdb577e8ba3b6e00d54d7d960",
+  "en": "Huh? You're kidding, right? That bad already?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad8f90",
+  "sha256": "36d1d9a1bc39fdb3ddc64a2c93d0157bf8354047f704354cac9ef5d4bd1dbb72",
+  "en": "Damn it! Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9030",
+  "sha256": "330c540aa6b508405fb368a3c5fee7c80686112cefd52cbe76a1c706adda75c0",
+  "en": "That's my limit?! Doesn't feel like it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad91a0",
+  "sha256": "061c20d2201e6d64be1fa25edaa597b6aff027f8033bfdbcb48d8205cc91588d",
+  "en": "Tch! Can't be helped!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9260",
+  "sha256": "8dfd4800a40cce0c159d9254b230f246eb3f0e0fbdcb2409d95a3e142615b7f6",
+  "en": "What?! I'm done already?! Just when it was getting good!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9410",
+  "sha256": "3cb2391364fd3b90b1cdfffeeebbdc50df29a552daa158ef4a33e3d9df285601",
+  "en": "Ghh! Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad94d0",
+  "sha256": "7f7a86e013b21cd1bfe20a53e933c1877c0bd2a8935012c98e0f08a08f90eaeb",
+  "en": "Huh?! This soon? I'm… I'm still fine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9650",
+  "sha256": "b0a4f4fa1d223a10a87ce450b44c89a7e81a3c9c4c659b00322839daeb1a2aab",
+  "en": "No! We can't ignore the risk! Turn back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9860",
+  "sha256": "98911b479241768c1058253e6c3273b5c70edfee8642d2b2a0774d22a7b58361",
+  "en": "Well, I'll be damned! That's my limit already?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad99e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9a50",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9a80",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9ab0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9ae0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9b10",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9b40",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9b60",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9ba0",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9bd0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9c00",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9c40",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9c60",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9c90",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9cd0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9d20",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9d70",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9db0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9df0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9e30",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9e70",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9eb0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9ee0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9f20",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9f50",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9fa0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ad9fc0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ada020",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ada050",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ada0a0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ada0d0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ada100",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06ada140",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

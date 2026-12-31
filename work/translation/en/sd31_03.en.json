@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:1fcb2a80",
+  "sha256": "a2de5b2fcc5c68d4c70e3bf833dec83e8e0d47d61ac15e6ecc7761b029b11a30",
+  "en": "Too slow! Far too slow! More speed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb2bc0",
+  "sha256": "2f6fafcf957027410d67c4944398cc996a168b767e4122fac975233a294b8801",
+  "en": "My lady, we're already at maximum atmospheric speed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb2dd0",
+  "sha256": "5950a2952e7e006953f0780e4c39ea04085d0e06fc00624024bd725d6d3c859b",
+  "en": "Pathetic! You saw that battle in space too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb2f70",
+  "sha256": "c582f2f89d34b9200ded2c83032fbc8d34bbad8f899141fff6e3912db68445ef",
+  "en": "That thing must be a relic of the Protoculture!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3140",
+  "sha256": "880cbd1ac1450d1ef6a2813b7dd5e5230c5b55909ee1fb625c8abfb8be437500",
+  "en": "I was right to focus on it instead of that sunken city you recommended!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3390",
+  "sha256": "5c1b8edd5bb195ae963a18c84b516f5b21f9c6c85e989c968b5112fc967a6bb8",
+  "en": "I must have it… I must have it at any cost!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3510",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3560",
+  "sha256": "f0175d7a4259583d187854a512cf547543b8f6c1ad5650aef2e44578b63dfffc",
+  "en": "Hmm? What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb35f0",
+  "sha256": "a4ae1ef8b4c62c5ab6ee6c17a1b9df2bb3146273495a3375cb838c2670a26f88",
+  "en": "I-It seems A-Force is on the move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3790",
+  "sha256": "04f528d8888c1c04db27fde438fcffe9108e520e4ff27d1a14b51a21e444a0b5",
+  "en": "They're descending from orbit toward the relic's impact site…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3920",
+  "sha256": "ac879603a1a73a601018aceb2f45aaf7846c8364a67e3281290f3f2c6f09a343",
+  "en": "Damn it! This is what comes of your dawdling!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3a70",
+  "sha256": "eba7f0372929c1e489f7bf005b9c0b7277cd343202c09ef438f47761d1f1527f",
+  "en": "If they interfere again, your two heads won't be enough to satisfy me this time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3ce0",
+  "sha256": "41773197526d9c1987cade420b96115043acd2c2fd1f132bde7b3d69738eb5b3",
+  "en": "Lady Janera! Please give me one last chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb3e70",
+  "sha256": "a760043dde528e03cfe00c9ea39bb9abbc30f3995be1660d724ce33d2ead5e8a",
+  "en": "I'll use the Magma Beast I've been saving, Great Magma! I'll destroy them for certain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb40a0",
+  "sha256": "8bddba747ab64fdc5858bc53e75cbc646758e5101adf5ab65015f4fbe5b0b86c",
+  "en": "Hmm… Very well!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb4140",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb4190",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fcb4200",
+  "sha256": "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730",
+  "en": "Dangel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

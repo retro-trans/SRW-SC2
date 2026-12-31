@@ -1,0 +1,492 @@
+[
+ {
+  "id": "03:1ff9b7e0",
+  "sha256": "49a8cdeb6573c2ffb6fa240978a857e72b2b639cca6c748b5a4f89a52f01faa4",
+  "en": "Ugh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9b820",
+  "sha256": "45507c78ae238a19953a2a306eac9c9be5e0669db7528be0edd5f422f246d842",
+  "en": "You okay, Sis?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9b8e0",
+  "sha256": "b469c051765f76c0694477252f090f8436823673a3d01de64cee7927aae5efe7",
+  "en": "I'm all right. I still feel so heavy, though…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ba00",
+  "sha256": "53ed2301b089369399866a69cc5c4e4fd1a4f0ac7952c181f34f2ed2cd9d4eae",
+  "en": "I'm sorry, Sara. If only we hadn't moved you to the Argama…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9bc40",
+  "sha256": "614be5eaf1c3a567563118aca7240864c78cc18685f02622bf4231318e9b5d08",
+  "en": "You were supposed to have rehab in low gravity, and here we are back on Earth. It must be hard on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9bed0",
+  "sha256": "bdcff08d5ba7b23fd3e774cdc99b27099f79f6c2e3c3ac4cfa72d0e0dec7b76d",
+  "en": "But now I get to stay with you, Shin. And I can talk to everyone like this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9c160",
+  "sha256": "e139289d80136d0dfbc876e1b1bbb7721f08d9dc9e4d8ca05187fc71d131b8e8",
+  "en": "Sara, I know you're still recovering, but under the circumstances, we can't afford to wait.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9c360",
+  "sha256": "50992dcf867c5478f5ffc313d74bfa8aa8b76da19fe80d1c9a797d4504ceb471",
+  "en": "Please tell us what you know about the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9c510",
+  "sha256": "c6b3eab81395a3de157f24214df9b32b5c81f8366e22a878061b4a8640d9d096",
+  "en": "Of course… But where do I begin?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9c650",
+  "sha256": "50c3fdc83dcc82d75f24abcaea15a54819168349412db57249a763fa7c36af30",
+  "en": "Mao told us the legends of Mayan. I think we all know the broad strokes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9c8b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9c900",
+  "sha256": "e672364c8804a6c397b356ba9c6d4bfd6e9d532c092f577e1e2f17938f855f87",
+  "en": "My late father once told me something.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ca10",
+  "sha256": "0a73cad9092596d0eaed9afac376467ee2e442c2760430246990e1a15e6fd3b8",
+  "en": "Two serpents lie entwined in our blood. If their power is unleashed, something terrible will befall us all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ccc0",
+  "sha256": "9f91819a30d05822146a476d34b1e6282e4fbee2af8dd31c0e48b23c2b3c742f",
+  "en": "When I was little, all I understood was that it was something to fear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9cea0",
+  "sha256": "21130da9440e35a30a749de17d9a6bd0ccdbb9029eedb1b2110bc83695897fe6",
+  "en": "But now that I've been one with the Bird Human, I understand what he meant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9d110",
+  "sha256": "64629af4c784ce1a20d9eed80cc4fbb6f613105878102a353e3d383d0741fbd0",
+  "en": "That is the Bird Human's secret. The key to its true power…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9d2c0",
+  "sha256": "63df6f4e8b31329da842848f41db64820676af48bf5f072324256c25a3746f00",
+  "en": "Its true power?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9d330",
+  "sha256": "2869996d4d300f7fb5a80709f75266ac7a2345fcccda80eb74f6b362eac25b99",
+  "en": "Two serpents entwined in our blood… Athrun, could she mean…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9d510",
+  "sha256": "b2e2ab5c28885a87d99326c12e36e7cb2720195cb4a71392487ed787e10e594e",
+  "en": "Yeah. I think there's a good chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9d610",
+  "sha256": "90930577688859f6621c038d336c4806e85284cf24935865c59231f7219fea7b",
+  "en": "It's something we Coordinators know all too well. Our genes… the double helix of DNA.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9d8a0",
+  "sha256": "22909b66559e22cbccc67f611e8860873b2bab5706bd367f074979038637a0b1",
+  "en": "DNA?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9d920",
+  "sha256": "26b5ce591cff66edd18d7b9af2264b9133a1533ad398e54f0b139825b795f134",
+  "en": "I'm just a girl from a little island. I don't know what name you give it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9db60",
+  "sha256": "f85f5d72284bc16d1ac6f3128aaf783421ff427ea1f85153b721e8a647a0e91c",
+  "en": "But the Bird Human shaped those two serpents to create the first human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9dd60",
+  "sha256": "de3584bb24f80ea50e950a94d4f9b05fb4a50fce84b263e6c29c0ea312286c0f",
+  "en": "You mean the one in the Mayan legend? Roi something or other?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9df60",
+  "sha256": "fac7619b6cd3eada437024b2fe18c0f7275d3c992627e3cd58ca7587558f07ea",
+  "en": "Yes. Roi Kanu, the first human to set foot on Mayan…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9e0e0",
+  "sha256": "7fb91f3c61e70903e865cbb81cb813bff5a4a7ab37b6b92c7593e1c6f503b17a",
+  "en": "But there were others. Thousands, tens of thousands, hundreds of thousands…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9e2e0",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9e320",
+  "sha256": "62beb6a79b19857c6d84a6ca35f2756607f1fe1f595ddf2171de38e980b104a6",
+  "en": "Those of us from Mayan, like Mao and me, and those of you who live in other lands…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9e520",
+  "sha256": "f301f5cf242c5c4b8b162ea71cf9b3e86497edd3be1f71a4b2b646dbc644f1b8",
+  "en": "Every person on this planet descends from those first humans the Bird Human created.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9e7b0",
+  "sha256": "9c266b20db6f633ce7a1fcab2514589e9a57e638c4fc6555fddd67749c99506b",
+  "en": "W-Wait a second! Are you saying the Bird Human created the entire human race?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ea90",
+  "sha256": "165ef8b508ba8a26697667494c79e14b748ca8b5e80ad003adae6bd430c09060",
+  "en": "Yes… I lived through the Bird Human's memories. I'm… sure of it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ecb0",
+  "sha256": "a487013f99344ae273a0b5414bc740b81a4472ac4b4e75b0328806db5f39d586",
+  "en": "My God…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ed20",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ed70",
+  "sha256": "ee713aa52c99ef6912222ff54dc52a4dc9500848f1f4bdc4ea3be2615c0fb16b",
+  "en": "So the Bird Human itself is a biological machine designed to manipulate genes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9ef20",
+  "sha256": "d771ad542efdc472878215cb056a9b0807ca98345c0787108239ec2d9de89fd1",
+  "en": "But if it created humanity, why would it turn on us like that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9f150",
+  "sha256": "108f5b5c27bc6a0e24b03c776ed64602df3b1aa7a1a13cbab1eb72e95efdcb2a",
+  "en": "Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9f1a0",
+  "sha256": "7f7bc3d9e6769c3eabdd4491ed73424686e833a0713b4ea732be74fa059725ad",
+  "en": "When the Bird Human woke, both two years ago and just the other day, it asked me two questions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9f410",
+  "sha256": "54c36c397564225d74532bf48790f199986fe6d34c41f276acae628bd683f7c0",
+  "en": "Had humans built ships to cross the sea of stars? And had they put an end to their wars?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9f6a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9f6f0",
+  "sha256": "2b52274851cec988e8801f06425689a6b77bd4eb59ebd3d8f2c08cb914226f1e",
+  "en": "A people possessed by the Kadun of strife must be cut down before they can sow the seeds of disaster across the galaxy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9f9a0",
+  "sha256": "9defc91959d2fbedaffd91aec9a828d08371f650fc36e04e06b854b48a08c548",
+  "en": "That's what the Bird Human said. And then…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9fa70",
+  "sha256": "55c5680bd508492a3c7d11fbde04b72b9be01f1f33b544100812a5ef53c2cd54",
+  "en": "I… I lent it my strength…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9fb80",
+  "sha256": "8a337c52264544208d1fa94300263da6e3ba938a339c355c09584a1c121be3fb",
+  "en": "It's all right, Sara. It's over now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9fce0",
+  "sha256": "a858766f739f024840ab6f89f831a4c323abd27ea7462ca7f22b7761347ad295",
+  "en": "Cut us down before we sow the seeds of disaster across the galaxy, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ff9fe50",
+  "sha256": "669e15bdd519b7905913fba92db0e68b1c592df2b24f1b28aa8b8926f4e49497",
+  "en": "It makes us, then the second we look dangerous it just hits reset? Who the hell gave it the right?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa0150",
+  "sha256": "b6d990894dfb45fc83783873a565fb7192b228ed7f8a2fa0e5bfe0e6fe7c3297",
+  "en": "So that's what really happened on Mayan Island two years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa0290",
+  "sha256": "06d94bd41ea14b69f1a6e02e0e1eb69806817aef6a47ef1878d851c3c22de10a",
+  "en": "The Federation special forces sent to recover it, and all of us in A3… All the Bird Human saw were seeds of disaster.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa05a0",
+  "sha256": "00110077e2024f6e8593ce5042d8406dce57405fea4648c300eeffd1552a0070",
+  "en": "Same goes for that battle with Axis the other day. History really does repeat itself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa0840",
+  "sha256": "2ba47a988f475dc400460867c19a520cb4fa60fa587bcaba0c325cd38d3f5102",
+  "en": "The theory of Protoculture intervention in human evolution… Damn, I hadn't thought of that in years.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa0a40",
+  "sha256": "5ae73d37eeac25168f9c7b7bd999d1399c0ad4d35de9dcec07b20d13cf7cd23f",
+  "en": "Protoculture? What's that, sir?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa0b70",
+  "sha256": "e11294441ca0cca036b5e932d9b5a4b0f7f54c2d023a57057f470982576afe81",
+  "en": "That's what Dr. Hasford and Aries were talking about two years ago, isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa0dc0",
+  "sha256": "584a46b8d8b165d97d2bce2e52ea2a5f8e307256db00a2a388dfd737c12483a2",
+  "en": "Yeah. Aries told me about it before she died. Pretty wild theory. Aliens interfering in human evolution…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1080",
+  "sha256": "27320769a6ac1f634a27218980414fc39abff8d76a2d5644c4fd6e283ae263a1",
+  "en": "It's starting to sound a little too real for comfort.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1220",
+  "sha256": "ee17209e4df5922560b2d7a418408da4a0ed34a5e3e51fea939b97b485562d40",
+  "en": "Protoculture, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1330",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1360",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1390",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa13e0",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1430",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1460",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa14b0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa14e0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1530",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1580",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa15d0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1610",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1630",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1650",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa1680",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ffa16e0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,205 @@
+[
+ {
+  "id": "03:12d50e70",
+  "sha256": "4a1f437bfc2d34a416dbc83c0a343c320198bf2c19e064b9160ea067c1bfd029",
+  "en": "Any leads since then?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d50f50",
+  "sha256": "f175b8b2e68895debe0e1d7b9778a024f6fddedff7e386c950e77d74d71037f5",
+  "en": "Nothing at all… We keep calling the Diver at regular intervals, but we don't even know if our messages are getting through.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d51200",
+  "sha256": "b6d846b2e0c009311e63adf8ec40b6570f785eaebb13c42e66fc881ab42f3a40",
+  "en": "I think we'd better assume she went with him… with Blade Gainer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d51420",
+  "sha256": "3c32bb8f87c150ce9228a2d4a5c216bcc33e9bc126fa01b04c2c20d7bc39deaa",
+  "en": "Blade… Gainer…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d514e0",
+  "sha256": "061f4d07c11a269450639720a26be67f3488de6cd8540a62eec40297f76d011f",
+  "en": "Yes. Just as I thought, it's one of the Plasma Drive series.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d516c0",
+  "sha256": "eda4de8558ec0d6b3a5503803da2d2f4d7263d9892213f958843bc78bb303d0b",
+  "en": "It's built on the same design principles as Dannar. No idea who's piloting it, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d51900",
+  "sha256": "f5ba0efb9468928e86304f3eb13e7b609b441553f2c188532860fea01f54a56d",
+  "en": "The same design principles? Then there's another machine that combines with it, like Okusaer?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d51b10",
+  "sha256": "e134f39b306abe90bee57b62b92c8236c13893d583cc34a88e18e41ec7dba640",
+  "en": "Yes, there is. But this time he was operating alone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d51c90",
+  "sha256": "a446a193d94e163427ec720a5dc91ef9b55bab7e1bb939581f44d3ef716bc1fb",
+  "en": "To fight like that on his own… He's a formidable pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d51e80",
+  "sha256": "b4d034a73923f3650b1b95e1631e891760abeb37fffaa53981c265f4cd1e66c5",
+  "en": "I never thought Lou would run off with someone like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d51fd0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52020",
+  "sha256": "2c6649c4f28e47e7954cc7e016c7e03d5f8ac501d421ff3a37dc11b42f3fd069",
+  "en": "…!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52060",
+  "sha256": "36f8adb291706c4f921235e7622cdf5977a9a8c5288aaf5533d23f0a4e459b41",
+  "en": "Anna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d520d0",
+  "sha256": "16c101c54b2c48ca542c480fb0f7e92e85b8948516630581c5926d858d797837",
+  "en": "Give her some space.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52170",
+  "sha256": "863cda196747c9653221d57de1d00fbd5a40b53750da5bec28e4b47415fe3b99",
+  "en": "Goh and Anna have been looking after Lou all this time. They need a little time to think.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d523e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52430",
+  "sha256": "b22fbb110291e024e11f99b7d56979021dde6bec187076b99af71a9feba50611",
+  "en": "Dr. Aoi, about that change in the distribution of Mimetic Beasts…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52570",
+  "sha256": "40ddc59f3e19af2836f3501cc5796a4d60d5c351f76078429577816e68359afd",
+  "en": "Yes, I was just thinking about that. There's only one conclusion I can draw. The Mimetic Beasts were after him and us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52880",
+  "sha256": "eaf1f6f04be698cde592505d4d8b4bb301b4699d974c342325ca5020d3d38fe6",
+  "en": "Us and… Blade Gainer?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52970",
+  "sha256": "8ed8e73f9f4c4a6e34d505dc4a6d1c4554f7106f8befca5a9d6d3cf394bd3d73",
+  "en": "He's been using that power of his to hunt Mimetic Beasts. We took out their leader five years ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52be0",
+  "sha256": "b49dae8b0a65d42ffd2dec7ae5a7d6ed297585290b897aa315fe01fd5fa5023b",
+  "en": "They've probably come to see both of us as natural predators. They may have been hunting us for longer than we realize…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52ec0",
+  "sha256": "77b334dd9a1fa0ee76ca7a94398f406620b8adc54f911008d835420b13928017",
+  "en": "Are Mimetic Beasts that intelligent?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d52fc0",
+  "sha256": "4f4d39a19efddf5240bc09c2b61afb480079f273d1f5c5b74322d092e26e79b0",
+  "en": "Highly developed instincts can rival intelligence, even surpass it at times…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d53160",
+  "sha256": "379007dac516e5068408bbe48c8166cc99ffc370c39d81329390ef021e888239",
+  "en": "From now on, we'll have to allow for the possibility of Mimetic Beasts turning up wherever he goes… or wherever we go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d53400",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d53430",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d534a0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d534d0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12d53500",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

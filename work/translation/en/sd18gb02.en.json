@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:03d49be0",
+  "sha256": "feafe7e14a328c5e9b9883b6a4af576f5ade0595d4d251b1be37f1178dc09f4e",
+  "en": "Secure the entrance to the base! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d49d50",
+  "sha256": "058e1760435f70d2ee600b12f862d527217aad3fbe2dd6507e23ed4f42ab73d9",
+  "en": "Grrr! They've taken the entrance, have they?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d49e80",
+  "sha256": "a50481b0ded89746801b82fe953436a135c61e50f26fc4051332b4424abf59e5",
+  "en": "But that alone won't…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d49f40",
+  "sha256": "11fcfb73a340f7f232ce9db98c7638a49ffd9ee043c20872596fa2420ef16962",
+  "en": "All right, we've got this one! What's next? Do we storm the base?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4a100",
+  "sha256": "d39ea432cdadd3406cecb3d8f62f122e95e0f77948805f82c99b0e7cdb8c0279",
+  "en": "No, that's too dangerous!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4a1c0",
+  "sha256": "1a512a3c2eaf2e37880aaf26f9f33327e96305f9fa3d4268c6d7334dc0e1da21",
+  "en": "There are bound to be other entrances. Rush in now and you could get caught in a pincer attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4a4b0",
+  "sha256": "a18ab4e7a619b2fafb5865eeaa8dbbc4b6973297faf476f444c7e51f3b8d1f5a",
+  "en": "First, seal all the entrances so no one can get behind you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4a690",
+  "sha256": "3229a8aa4bc905f11dfc602a1f3577dd45e761f4c656cb32be26fa75c264e183",
+  "en": "Got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4a700",
+  "sha256": "b69b6b0ab9f11347c0641dd6af4c9c044db186068b5bfcf61c7964446aaff724",
+  "en": "Well, with an exit this narrow, if we stand guard out here they'll have to come out one at a time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4a9d0",
+  "sha256": "e2b5a78db3140e0cb9fedbe4b504b276746e5638323a4427d8570ba748264e02",
+  "en": "Then one of you stay and hold this position. Everyone else, search for the remaining entrances.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4ac70",
+  "sha256": "aa34e07c29e29b2a4250c0fad12d21735ecaad97a78090b9d5e1a8ffd2cde011",
+  "en": "Right. Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4acf0",
+  "sha256": "280ee3304362e256bdbd9d1a35802829f126dc6ef07bf4b3f5539b7a0841865e",
+  "en": "The other entrances are likely to have similar defenses. Be very careful.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4af90",
+  "sha256": "686a437ec91a55e25cf02d666b1a3e2839731dd1b69bacf2e4466e8b556c482f",
+  "en": "Second entrance sealed! There must be more! Keep looking!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4b1c0",
+  "sha256": "c4c0ac9aa55dd5fe0287c3113efc5de4cb7f51d47c60f1ab48b234104fb853fc",
+  "en": "Grrr… Not bad! But we're far from finished!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4b300",
+  "sha256": "9bcd233ab2a322d2cd6ec18e50b35c24eacf754eabc44865b901c29622f70cd3",
+  "en": "That's three! There may still be more. Keep searching!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4b530",
+  "sha256": "08ed5bc54bee88082c51fdf09fd1ecbabb7ebe38e42e6c2fba11275592622798",
+  "en": "So you've finally reached the last launch gate…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4b660",
+  "sha256": "86ed953d651cf3968bde04d973adc51decc753121490397abf08799f88156abe",
+  "en": "Heh heh… But you've thinned your ranks guarding all the other gates!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4b890",
+  "sha256": "6b8fe15b55bc4ca94e2b34e466ec722c1bd2ea29b3eb58a95effa463501b11e0",
+  "en": "Let's see if what's left of your force can take on my Warrior Beasts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4ba20",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4ba90",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4bb00",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d4bb30",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

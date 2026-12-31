@@ -1,0 +1,359 @@
+[
+ {
+  "id": "03:25df1bf0",
+  "sha256": "a629831ce4b62fd63ddbd3d305a4afccef1952f46fdc9908fcce273880a838a7",
+  "en": "Sorry I'm late.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df1cc0",
+  "sha256": "d9adc1742f31ff3c0e729d6c5c4e9fddc40857e4823800aa7d1ae435e5fd21a8",
+  "en": "You came up here too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df1d90",
+  "sha256": "07683f11b171673e18e7de6da13d47caf27b92dadf8cb7c42bc0bd3a978020f0",
+  "en": "How could I sit on my hands down there at a time like this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df1ee0",
+  "sha256": "b5fbda6e5074e8e4b9137c6d58a27f3bae913ec234491acd580096f75857c239",
+  "en": "Even I know this goes beyond Orb's ideals.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df20d0",
+  "sha256": "cb29ce8a070538e60ba291db5f06211f665abf65ead9eda53372a98371c82ff9",
+  "en": "Anyway, Orb's forces are joining the battle line. What's our status?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df22d0",
+  "sha256": "5de6daadaccc20ce81d7bf3d4b2770705baa02dab04149407ebcf9afce0af88a",
+  "en": "The PLANT fleet led by the Eternal is on our left flank. Fewer than thirty ships, though…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df2560",
+  "sha256": "a1f707005c7fba20ad666f86669921f6bb47a647264616381ae4580aa2c02b4f",
+  "en": "Better than the former AEUG fleet. Even counting the Argama, we barely make double digits.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df2870",
+  "sha256": "e0ec9b853ee6d0e5624d03f4c70bf1014478d135eb066f01486bd520571ce6aa",
+  "en": "Even with the Federation ships left at the Natural colonies, we're still short of a hundred…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df2b20",
+  "sha256": "c16da4f0b524959f039acb5983c36bcf15415afceeccc5c74caa7d74895c1d0c",
+  "en": "And the numbers on their side are a bad joke. Over two million ships, by a rough count.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df2df0",
+  "sha256": "a4065b1a48ca0dcf48ba6cfe49a579c3cd39ec103b3ccb83c605c9cc15bbb184",
+  "en": "If that enormous fortress has warships inside, it could be double that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df3070",
+  "sha256": "624afac14bb4c91c8edfac85ce517bae8692c90b3e4a921d69a09bb58d85f933",
+  "en": "Normally they'd squash us like bugs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df31e0",
+  "sha256": "e6889b6618428d44fdd817fb6b3ca14265bb549c38cdbb0930e4179ca2ff7adf",
+  "en": "Never mind that. What's this about a ceasefire?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df3300",
+  "sha256": "15d184fe209ab537350bd21df472cafcc66993f9029986f03d4927bf5e2b609e",
+  "en": "Apparently they… the Zentradi, I mean… approached us about peace talks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df35b0",
+  "sha256": "21b6240f6ea4b4179074b0c9fa65774e041ade826c987718c74a775b09f8580e",
+  "en": "Peace?! With those odds in their favor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df3740",
+  "sha256": "c8e39930618c2ae09082b9e943b5ffe19228b0984847cf976676a4686ecf9ead",
+  "en": "Yeah. Apparently the key lies in that song.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df38a0",
+  "sha256": "f2b8356a586a90001651c3fca898f2e6ba01cb863a2bd8d9b50fafdc1199925c",
+  "en": "Song? You mean the humming that drove off the Meltrandi fleet?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df3a60",
+  "sha256": "f31d4915257ed3acd840f7243d2fd7f9129fd9a32ed492c6163fc91f295ddf3e",
+  "en": "That's the one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df3b00",
+  "sha256": "3a421fc21f63fd160046d370265de84a6536e819b482ef1cb2a242f18f4b0ea9",
+  "en": "Looks like they want to use Minmay's singing as a weapon against the Meltrandi.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df3de0",
+  "sha256": "a8b6d48a75eea40f5596953bdfbaa3ac316c50066837458773eb6700223f5e40",
+  "en": "Come to think of it, when we were prisoners…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df3f20",
+  "sha256": "d305a7cb636a37d38ed2f4e2a380fcb0a4a748d7c382a7e479427d1a0bf6ace4",
+  "en": "The giants reacted strongly to singing. But to use it as a weapon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4110",
+  "sha256": "ec7388d3ca35a5550c18bf84ae357dc0222a17275566afb87e5149b699bb0968",
+  "en": "H-Hey, look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df41c0",
+  "sha256": "61f8a9fb64e795e63768da093bd8ff2cb173fd36e926fc905626884740d9204c",
+  "en": "Minmay?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4250",
+  "sha256": "98570a3c96235888270a9cf5a27d280f1704bb35a1d529cbc29494a2a580516e",
+  "en": "Oh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4290",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df42e0",
+  "sha256": "06ee075aa22ff8a0e2453d0240f8748819066da3d389311859c40941aae9d2c2",
+  "en": "Hikaru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4320",
+  "sha256": "00199a4f90589b45cbe99f8ac794774e7105daba862316022ec2bc9c3fdf58c4",
+  "en": "Minmay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4390",
+  "sha256": "9401db443ffd8a0df2e69ce24869abe7d9c6930ba989b9ba02c81a4950cb3ee1",
+  "en": "Hikaru… Hikaru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df43f0",
+  "sha256": "8e50fecaf0748e520c3ef5075f403973c037c1b7a2d48a4ffa129662e45eadda",
+  "en": "Hikaru… I've missed you so much!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df44e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4530",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4580",
+  "sha256": "2a601bb3033681d26b12ba1a3f7859a00dc3ceda56c32e8f807e5a49b383ef54",
+  "en": "(What… What am I thinking?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4700",
+  "sha256": "e2c8ea088309a2239b9871826a848214d63e1e6ccc592b51bdaebc41fd97779c",
+  "en": "(What's this feeling…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df47d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4820",
+  "sha256": "8cddcd55c60aaee2d992b06042c4662869f8cbef44a96b821655f505af203408",
+  "en": "Hikaru?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df48b0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df48f0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4940",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4990",
+  "sha256": "85e3fe23bf80e2b7af62d0621b93c9edce281047a6fb4ea4650d7265d6d78ede",
+  "en": "Mu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df49c0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4a00",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4a40",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4a70",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4aa0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4ae0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4b10",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4b70",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4ba0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4bd0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4c00",
+  "sha256": "f986fb3e22f6b5c1f2ca348caaf5d56012341217e4258737f6a93fa4a0e0dee4",
+  "en": "Minmay",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4c50",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:25df4c70",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

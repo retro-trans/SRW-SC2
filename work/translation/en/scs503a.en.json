@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:00722fc0",
+  "sha256": "9206793c3e75ea051cd74c28ad73a7365531597a0a06f85a314fbf8af0fc9d51",
+  "en": "★ Attack Stats",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00723060",
+  "sha256": "a21439873014aca5d2056db2143574931b37ed775391e2f73527ad7fde1add7d",
+  "en": "When you choose a tactic in the Tactics menu, you'll see a list of attacks available under that tactic.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00723390",
+  "sha256": "9dbe4617687d9be1a9c17cbcecce0ba9329ecc8092a28e0adbc0e7946fd86d13",
+  "en": "The columns on the right of the list are marked B, C and S.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007235a0",
+  "sha256": "9824ddb0573baca8e7083249c4e49e9221b78da307ebb64ebdbfd6de29ea81db",
+  "en": "B stands for Break Rate.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007236c0",
+  "sha256": "899eaaef0d54cb68a8b2446e98d51020db369eba762d56fcf74fe02faef77c8e",
+  "en": "Normally, dealing heavy damage can make an enemy stagger. This is called a Break.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00723a70",
+  "sha256": "27d69f2813f98c49acb34140a1cd2f8932aa6ff985678c54532fdcb4d653d8b4",
+  "en": "A Break interrupts an enemy's attack or movement, giving your allies an opening to strike.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00723e50",
+  "sha256": "bf9764a8836daf794355374f98fbe5bcb21538ddc27168dedba41e286b46ec5b",
+  "en": "An attack with a Break Rate can also cause a Break regardless of how much damage it deals.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00724220",
+  "sha256": "555160eebe423d7462d657fa1a866f05aa39df5f8fa1279927722480cdb14ca2",
+  "en": "For example, a B of 20 gives a separate 20 percent chance of a Break in addition to any Break from damage.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00724640",
+  "sha256": "8f77bf8caa2b9e4381be1234a06b68957e97077fca59f41f05d6b60aae9ee0e8",
+  "en": "C stands for Critical Rate. An attack with a number here can land a critical hit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00724a00",
+  "sha256": "13d54980ce2289248e5e2315d16a297744a31011d092702f62bef68b991fc7f1",
+  "en": "A critical hit deals double damage.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00724cf0",
+  "sha256": "aa051a0d1e6728f3ff667b24fcaddbae21acb2f0ef1e4166331876d05894bbad",
+  "en": "For example, a C of 10 gives a 10 percent chance of a critical hit for double damage.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007250a0",
+  "sha256": "53d6efffa70f7c2d101ae6554c29f0f7c5d73dee47d23eadd4a438e798de7042",
+  "en": "S stands for Stun.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007251c0",
+  "sha256": "ceda1793dcda3c8dfa91bc972dd6215d32387bee70550e2c5416bab5a8a54ea8",
+  "en": "A hit with Stun stops the target completely for the number of seconds shown here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00725500",
+  "sha256": "ba8cb75407878c3fe07484b03109f70a7cdacbb7885bca9bfdfca44a37a20117",
+  "en": "For example, an S of 2 means a hit stops the target for two seconds.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00725810",
+  "sha256": "27982bfbd06c939931d866def4e45a52c75e1676359bd7580ca1767107503bb6",
+  "en": "Watch your aim in a melee! If you hit an ally, you'll stun them too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00725af0",
+  "sha256": "a333e7098cab4cc4cb6169ce6927c6adbe565c7bcdfcdd8c24cf9d3ae0db9ccb",
+  "en": "That covers attack stats. Go over them again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00725cb0",
+  "sha256": "b9d01c2e96979dfd2101cd5b914555487aac5acfd6f250f1c18357a474ffbaf0",
+  "en": "Yes, review them",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00725da0",
+  "sha256": "49a673336beebdb9a82ea9fd5fd5824202e30916d4f8ee05f181cdde84e15fde",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:03261fa0",
+  "sha256": "cba36a0a514974518a965d762b95ce6f9b99bd20bcb8c50c313056509e5e897b",
+  "en": "Contact to the south! We think it's Dunbine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032620f0",
+  "sha256": "966b6dab4d6b87eaba3e52a00ca104e8f657fc648cdce7ff8b7674d34b81ff0e",
+  "en": "That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262150",
+  "sha256": "4a7f8793269fc8c4865ee4ab7ec2f383e585fc5ba78de47d3d74197454f2161f",
+  "en": "Show! It's me, Keiji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262280",
+  "sha256": "17ebb0402265eda570826937a7d44445d5e57fd2c5ee20628cc7f35bdfe150ed",
+  "en": "Keiji…? Tachibana? It's me, Marvel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032623f0",
+  "sha256": "f47d5c35494810b6a55db1b38297e50ba6763723a3424919d8cb6abd010adc06",
+  "en": "Marvel?! Then where's Show?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262580",
+  "sha256": "02d070d9878982f5809d7436ee830fbfaa3b0c490e73c1dd377ae0fb69adf10a",
+  "en": "Show's in another machine! We got separated on our way here and I haven't seen him since!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262800",
+  "sha256": "2e5b215b760e07ec744b88ec04c592d5267007304e42a4228b7a2eadc347db86",
+  "en": "Watch out! More Aura Battlers approaching from behind!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262a00",
+  "sha256": "34613d36884905a6df60572ccd64034ef7e6cea696daa64712891e5c80cdcf96",
+  "en": "Are they after you, Marvel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262b30",
+  "sha256": "a5d0d001715d30828712dea4be34e94b48e6158670b80911d60119d3e0ed7657",
+  "en": "Yes… Bishott's forces!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262c10",
+  "sha256": "7087a6290c0495bb79ab55ef8b48ada06707c3adc529af0b07eb45b1f2647824",
+  "en": "I came this way hoping those signals might be friendly. I never imagined I'd wind up right in the middle of Drake's army…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03262f30",
+  "sha256": "9585a747de542d322eaab4c5259a0c163c3d82f0ef56c26f994df6759ff74ccf",
+  "en": "But that's how we found you, Marvel. I wouldn't call it all bad luck.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032631d0",
+  "sha256": "f420785421d9e4d6d3f2422b231641a85dc9249edcffb34349353b747322f1f4",
+  "en": "We'll cover you! Come join us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03263310",
+  "sha256": "7fd65a59f7d8580ca6f8964a3d9be5458c1a67c329e1f488187265409910abce",
+  "en": "Thanks! I owe you one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03263380",
+  "sha256": "41630a239ebe1204ce939346b9729128e23c9ec1e1b77724b2ff8b63577c32e1",
+  "en": "Oh, and be careful!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03263440",
+  "sha256": "4083d77af37db3b370411b0b60bd6128b7052d09824a40b801b55cda16eac87c",
+  "en": "I don't know why, but Aura Battlers seem to get stronger here on Upper Earth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:032636d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03263740",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03263790",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:2bac8510",
+  "sha256": "734bbbfbf0acaec12a9d4cb8889ea587d96edc4da0c22e665a3171e3b257494f",
+  "en": "81st Independent Mobile Force reporting.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac85e0",
+  "sha256": "67fbfc47607cf031f4328ee3356b5fd0fd22ebac439ce55f50526cc786d55ab3",
+  "en": "Speaking. Good news, I hope?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac8700",
+  "sha256": "e98778fc9f3690e68115a0dbadd442997c79b5a833c5335d2c70ee250fb55829",
+  "en": "Mission accomplished.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac87b0",
+  "sha256": "180b68651a83abb76128cd7dbaea27686876d8c3ef92a150b520f3e4761c2bcc",
+  "en": "The would-be defectors have been eliminated. The ZAFT unit sent to meet them has also been wiped out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac89e0",
+  "sha256": "1d5b84313b88f92ee7fbd9581f45650903ad9c4da0da52f7ed528da48e5eb5af",
+  "en": "Good work. You've done me a great service.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac8a80",
+  "sha256": "10ec28b12f3f2a11a0522db2281099250c3088a799068e82f3aaa1147f54c900",
+  "en": "They were going to buy asylum with the Coordinators by leaking Project Nemesis, of all things.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac8d90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac8de0",
+  "sha256": "70b4cf7378ce726185a5eff83a63522c7ac381c470519ca0a279f3d53b242bb0",
+  "en": "Well, then, we'll be on our way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac8ea0",
+  "sha256": "bdc9829119b94a1bf42f94ab8a6af30488843f840c5a7ce7442880611844c96e",
+  "en": "We've got the data on the Psycho Gundam, so I'll send Lt. Murasame back to the Sudori unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac9130",
+  "sha256": "2bd34179d0436e77ff7f34f671989195a0c0e9e072e747feb027f5ab747fa387",
+  "en": "Oh? You're not even going to ask what Project Nemesis is?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac9320",
+  "sha256": "f4df7fc43dccaa4e388eb8b6ed90e96bc3ef08b5b002879fc13ff0ad85330142",
+  "en": "I doubt I'd live long if I did…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac94b0",
+  "sha256": "e959c748d1cef5b967c950c89deb46f9d484e03637595e34adc980612018dbcd",
+  "en": "Hmph. I rather like that clever streak of yours.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac95f0",
+  "sha256": "d982364b3665837ce30d40abc95be38a3fedae455d9853b6d2f752a59b1e0288",
+  "en": "Keep it up and make short work of the Minerva too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac97f0",
+  "sha256": "001be7cb6ea210f2128a60037fd54b7fa43d0b5d68bc4520ea5126a9124ad0a0",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac9840",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bac9870",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:05cd6550",
+  "sha256": "799e4769106978172ccbd73f72a569de5ec58326a5d42cb2880345139655265d",
+  "en": "Come to die, Char?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd6610",
+  "sha256": "65d0f5b6ddef0a4ae1024382ba09dd2f20348fc97719a39b213abc8db9faadc6",
+  "en": "Think again, Haman!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd66c0",
+  "sha256": "cc2e64e45fa83ae764900e27fb684f79fae40befd54f82c3b1223ac555973073",
+  "en": "Put aside your obsession with restoring the Zabis, and what you're trying to do isn't wrong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd6940",
+  "sha256": "22f5eee31d456638250d58b97a5feffe2ee3aed146f854bb2cc5f4ae74e5df55",
+  "en": "Heh… How's that, Char?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd6a00",
+  "sha256": "08531ece7e61e0e66bcf2b32705dce240d00a77c76678fbf2adba9a70bd7e968",
+  "en": "Curse your fate as you rot in a place like this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd6b70",
+  "sha256": "eebc9156b498a079a5415a6ca24952ee3e7cffc6b64a1351c002240264365911",
+  "en": "We'll see about that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd6be0",
+  "sha256": "6dd042cd6196882f5c91db957690262ac769616fbd6d8d1aac84a5a3bfbb206e",
+  "en": "If you're willing to come back to me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd6d40",
+  "sha256": "76dc11dba5e62227202866cf576a0d852a7d671141528693f60547d19e8cfa17",
+  "en": "Why can't you see?! The world doesn't need the ghosts of Zeon to guide it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd6f80",
+  "sha256": "a652b56f712f5d7a925e7296e5ab826f15e741571a603462d0130c00e264901a",
+  "en": "Shall we end this here or go on, Char?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd70e0",
+  "sha256": "cdec0a714dac186fd49c8248245fad49d2f76aabc7c762a399f2fab1ef22235c",
+  "en": "Who gave you the right to decide that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd71e0",
+  "sha256": "a7d05daa8f62abbd98fabd47cf0d84ed99139d5fdadba0b6b8280f846a538ab7",
+  "en": "Watch your tongue!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd7300",
+  "sha256": "3c32137aa40b84c7319e3da3952c699c0fda5b98ab4438d73639bb972e083092",
+  "en": "Haman Karn! I see it now… You're someone who can't be allowed to live!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd7520",
+  "sha256": "a6367a87e3dbbb10350539883ca3d2c608dcebd617488ec0a242eb991738c343",
+  "en": "So it's you, Zeta! No… Kamille Bidan!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd76b0",
+  "sha256": "22b09c8f8d8837cc7183c6c15ff8e47e5d1e98ff139ce8d06181662c4264d8a6",
+  "en": "I know now that you're the most dangerous enemy of all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd7870",
+  "sha256": "f096a99b22f8b88afad8bb697721d033e23e335396510d0b55fc727df9f75663",
+  "en": "Back to the darkness with you, Haman Karn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd79a0",
+  "sha256": "60761d81f82a2a91aff23665e3b456b0ccfe3ed887970669e73df54953a3cbc8",
+  "en": "Don't take my Qubeley lightly!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd7ae0",
+  "sha256": "670d12445a2b5bb2994d3479d65034576d89b6d50b80bce5dc2bc4c724f3df1d",
+  "en": "Heh! You live up to your reputation! But it'll take more than that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd7c80",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd7cd0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05cd7d20",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

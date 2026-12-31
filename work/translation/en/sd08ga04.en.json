@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:0196dbd0",
+  "sha256": "aed7b0b330de7411962425c4a84ecfd4bd42571147a3f9cbe68603c65553f563",
+  "en": "Sorry, I'm going on ahead!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196dca0",
+  "sha256": "3555713d1b1bdb85ec60d682244abe2849546328cfdcf1b9c90247536b16546a",
+  "en": "Right! See you outside!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196dd40",
+  "sha256": "24203e1a35241aab21846a4f31c4511d6c448a283f6a5e7ef9fa35609a44e646",
+  "en": "All right, heading through the passage!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196de00",
+  "sha256": "ad124c7f78e58ae5d19a5a4f6bdef3cc35b71d3dba0bed46956e9e062de916e7",
+  "en": "You're sure you want me to go first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196df40",
+  "sha256": "713c6f953d9d59eca7bba468ad8179d1454ce6e7617c971e0c9d88f9bb9ac8cb",
+  "en": "Yeah, go on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196dfe0",
+  "sha256": "850790a574bb29fa10c258286afbe0568079868fe803d3fff7f90ce06448ec68",
+  "en": "You really gonna be okay back there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e100",
+  "sha256": "bcf5575d1fefa45753a7147b539b06c0b6e6127b5fffe72c46c759bd981e54c3",
+  "en": "I'll be fine! Go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e1d0",
+  "sha256": "d5518de233a89741f3d1fafcac9f355e6de762db5c10e8ff42bcaae85df56122",
+  "en": "Pardon me for running out on you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e2f0",
+  "sha256": "57d28b10ec95b46388ddcca045ae62cdbbc0c9cfcba2c31e5fe2c479448a7ef5",
+  "en": "Sorry. I wish I could help…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e460",
+  "sha256": "434f356f16963bd05fcc5b258cd67afa19741596a35c20cea3ba084db6f8e54c",
+  "en": "Only I can hold the passage in place! Don't worry about me, just go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e630",
+  "sha256": "80b1670afc0e6d23f81990415ee9b1d7d8c6159dcbf94ae7d9d8292d3033496b",
+  "en": "Hey, are you sure I can go ahead?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e730",
+  "sha256": "c560e39d3cc92d15be2befd8d7019678ebd0925c4bae37d0b5d54183280b3e13",
+  "en": "Don't worry! Go on through!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e820",
+  "sha256": "c70c1ce495a3caf4f268f0c57ed63a410b95ebb8f4d9b554a4f797ee55b53560",
+  "en": "I'm sorry… I'm going on ahead…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196e910",
+  "sha256": "b25eed18b66f87010736e5d353e0427b5f7250346eead903c07d086e23fd3d8f",
+  "en": "Forget it! Go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196ea20",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196ea50",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196ea90",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196eac0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196eaf0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196eb20",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196eb40",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196eb70",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0196eba0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

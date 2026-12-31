@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:05c16b40",
+  "sha256": "6c76c21555419bdbd87e50da58ded7305a1edd5434792dfce0283d081497cc30",
+  "en": "Enemy units headed this way… Straight for the Argama?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c16c60",
+  "sha256": "d9be57997e5c2f4b30c5adec3183b4a3d768bb9e2882d0a1653aa9b17526f5a2",
+  "en": "Covering fire! Hurry! Team Two, stay put! We still need you to board that ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c16e90",
+  "sha256": "a9c40e819e4d832b5409c14b9eceb2432b07bdf30656a2b1f288be8910fb76cc",
+  "en": "Team One, intercept the incoming enemy units! Quickly!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c17010",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05c17080",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ }
+]

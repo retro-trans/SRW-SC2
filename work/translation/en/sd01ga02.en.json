@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:008eca80",
+  "sha256": "77be0af7cfd025d3a9535c4171843d0cdaa9dab1965e0bf44fc6059b536d7371",
+  "en": "W-Whoa! Stay back! Stay awaaay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ecbb0",
+  "sha256": "1e209acbe8182b650df720f0835b85f65c0cd42034d576cbfa1e707cee6912c8",
+  "en": "Lieutenant, take a deep breath.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ecc40",
+  "sha256": "eba995a858d6e7c63b3ceaffce2eb83cf71d7e170908cfbf9e75f484a86cf38c",
+  "en": "Huh? Oh, y-yes, ma'am.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ecce0",
+  "sha256": "f95872ad2b39d81579fe10907599509867f6f2681734e46d9d880256911ec8f8",
+  "en": "If you panic, it's all over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ecde0",
+  "sha256": "01314b6b4ea66cd996c78e3ac34cb5fba76495a7a583fc82829866f61db7457b",
+  "en": "Steady, Lieutenant. You can… I know you can do this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ecf80",
+  "sha256": "aa97e189c498b15b573dff231909420aa089bed8df30934f1f7fd61b561d6d8f",
+  "en": "Y-Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ed000",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ed040",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

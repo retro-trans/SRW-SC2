@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:0086f010",
+  "sha256": "19dd7828b3339a50c3e8bb152d89a45b0190b52a9d89a694676bd000f208580b",
+  "en": "Valkyries due in 15 minutes!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0086f120",
+  "sha256": "4c1118f3cd073ac94fa5eb504428f8ff4ec2fca1e89db5f6af284730361b7b5b",
+  "en": "Enemy MS team dropping from the Jabbers! They've landed north of the Cyber Beast Force!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0086f2d0",
+  "sha256": "a7b97d3675284eded2b5ac87b5564a280dc1335e49fad847a7b971eedd7f96d2",
+  "en": "We're closer, huh? Suits me fine! Hey, Keiji! Fall back to the woods to the east!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0086f540",
+  "sha256": "5b65467c700c59f1d054e205d151b8704876a7ea269ba2dde18d304b6b8cccac",
+  "en": "R-Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0086f5e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0086f650",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0086f670",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

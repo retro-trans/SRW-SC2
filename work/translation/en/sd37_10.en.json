@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:26d40710",
+  "sha256": "3f66b169989e9cb7ddd386debb607592c9d16093cdba8d97ba252d37350eea6d",
+  "en": "Ah, there you are.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40820",
+  "sha256": "76dc0ece6a6b7fe42d0f286741ae2a696a40455b1845c2af56c264e3f33d7097",
+  "en": "Futagami?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40880",
+  "sha256": "5dbbb1545730dcdf0919e255f6d6abbeb17f1133342565339061272afb99a210",
+  "en": "I don't go by that name anymore.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40970",
+  "sha256": "e5b7fe59e6087e2145190af7e0d0be6a9e5c44feaee0866deac2cb892443ac28",
+  "en": "That's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d409d0",
+  "sha256": "5c238a2a79632a84cb9d861c1b41700cb2662d9e90056f285b63341e5aa79508",
+  "en": "Your son. The boy you had them create using M-type sample number one… Professor Kamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40c60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40cb0",
+  "sha256": "0b6b7d78e2e552f5d5e12814311fd83b7d237dd0687af388a663a29d544f07e1",
+  "en": "Well, it's time to evacuate.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40d80",
+  "sha256": "d73bfeb78ad3c658602d09dcaec90ab6f5e50e022ba351b60b8d041745ac6595",
+  "en": "Though I doubt it'll make much difference where we run.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40f00",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d40f50",
+  "sha256": "03a2586c444d8b637a7d6592857f4ba617556794faed281f356db451d6ffe097",
+  "en": "I've got some unfinished business.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d41030",
+  "sha256": "12ad3284cfaa547bc00529f9fba9ae2631f840c1d4d4008488a88eed6741ebb0",
+  "en": "That's not your job.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d41130",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d41160",
+  "sha256": "f2f98e4f1d48a68182907996a091d60a288587c85c823c480d3c8512907d30d2",
+  "en": "I handle the dirty work.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d41270",
+  "sha256": "757b82d91fc22faef7d2e7d3d0ec2d213a93c4c205f02dae5f4827638c75daf7",
+  "en": "Jumonji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:26d412b0",
+  "sha256": "df730fc013418771e35159f524c3452938b3b3a2b6709df56488447eabe60c39",
+  "en": "Watari",
+  "name": true,
+  "status": "reviewed"
+ }
+]

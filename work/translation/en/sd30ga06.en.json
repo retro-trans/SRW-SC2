@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:05e2d0a0",
+  "sha256": "ddccb73bc9c49a274c7c4ab52e92f7935019dde3cd1be7a5770eb26c8f33ba2e",
+  "en": "Damn it! I never wanted to lay eyes on that monster again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2d2b0",
+  "sha256": "b2b1c82691e681b45c794aff90a69072c134514f9d612dbd00b4b8c6ff849afe",
+  "en": "Oh, hell… It really is two years ago all over again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2d430",
+  "sha256": "613d5c0832ec52d8b21bd2a58cc2c9e6cfb796ce8d554ecbd0e22965acc0a39d",
+  "en": "What do we do, Shinobu?! Once that monster starts moving, we're…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2d5f0",
+  "sha256": "5b30bc68751594c2b1111872675232ef24660ed7ebebcd4a522eb85833e7a3c9",
+  "en": "Sara! Saraaaa! Am I too late?! Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2d770",
+  "sha256": "84af24474c5351cd0934925784ec4b3c9f4f83ca7c7b58a386687c0f843081e4",
+  "en": "Do I have to fire…? Is there no other way? But then Sara will…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2d930",
+  "sha256": "6ef63e7770fe9b63be9eda52af48f54c24704afdac7dea15b1569bf719ff34f5",
+  "en": "Sara! Stop!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2d9e0",
+  "sha256": "3b926cd190f28ae44840969d15be968e6f295e35f381ece6ab254f09bc6eaeeb",
+  "en": "It's me! Shin Kudo! Damn iiiit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2db50",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2dbb0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2dbd0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05e2dc00",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:0065baa0",
+  "sha256": "5b9d09f88afc10382effb2687b576836ea8839099fcbb2ae7e63e6609003ed48",
+  "en": "★ Special Attacks",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065baf0",
+  "sha256": "35411c5df4ed902b9cc73507d8f52826ee3fd8818668f5818ed5e9fd9f8e1344",
+  "en": "With very few exceptions, the units you control have powerful special attacks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065bd90",
+  "sha256": "0ab9fd6db7ccc611129b2a89cca370c89784864cbe8c83e0ce7ef3421de63244",
+  "en": "Choose Special Attacks from the main menu to see which ones you can use.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065c030",
+  "sha256": "d1a57a076e2ca87248011bdcd98c49aa80a0f32ddd5982d25070e370385f080e",
+  "en": "Select an attack to see its area of effect.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065c220",
+  "sha256": "999b07d04e60b5719e037ba508385991eac5557574fd339b7df7e7adb1516016",
+  "en": "Tilt the left stick up, down, left or right to rotate the outline. Some attacks let you move it, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065c580",
+  "sha256": "c4dd57b0e0826443c4c0b0301d5e1ebf202c21edbc3b4f07792528c987740a6a",
+  "en": "Enemies in the area of effect will flash if the attack will hit them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065c7c0",
+  "sha256": "03f1bc383403f5de7bcdc2a7836018fae217932037c50ef9a773bf99405e0deb",
+  "en": "Some special attacks hit one enemy, others hit several, and some can even hit your allies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065cb30",
+  "sha256": "b7a3c8ad926de7a0191dc520bb7777256d09180068d3a2077dd4087af2b40a0d",
+  "en": "Once you've aimed, press ○ to launch the attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065cd20",
+  "sha256": "e0b75936bcc3983fe04bdc224ef72382a923880a3fceee0c5a4fb10cfd55614f",
+  "en": "Most special attacks cost a lot of EN. You can't use them without enough EN, so keep an eye on it in battle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065d120",
+  "sha256": "dd42dead582ef2f430332a55f587a7bc9b635b46427467f1c886defd79148d70",
+  "en": "Try a special attack in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065d270",
+  "sha256": "55c85d150a0d1c6cfcb7abc01cc07df46eb44a9a802326d687e8843b93412032",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065d340",
+  "sha256": "6666d7e752d34cc3dc71b1a30cd5c3f756371189b07401022e645b13149e6ca8",
+  "en": "No, thanks",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065d400",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065d500",
+  "sha256": "7289b7e1894b420eafb5fea5e9a8c885c14c819c91bf0183546ff8838e2c57c0",
+  "en": "One enemy is waiting for you. Move in and hit it with a special attack!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0065d710",
+  "sha256": "30a89c66196e79820bc65be9ad3d040f2f6daad552de91fe51c810399d27b89f",
+  "en": "That covers special attacks.",
+  "name": false,
+  "status": "reviewed"
+ }
+]

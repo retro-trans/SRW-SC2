@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:159af530",
+  "sha256": "ca8b7e40722b0448422231cb065425db66d07524f05b72e423f7b9ce5e74cb32",
+  "en": "I know, Great Dark General.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159af650",
+  "sha256": "68087d29f40a25ca409aca33b01aadf95b9e09fc961ed285a93799428bd0fff2",
+  "en": "Hmm? What are you getting at?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159af730",
+  "sha256": "df6483e1e70057b732abdecffce771bb8c9e01779271d97abb6315a41719aabb",
+  "en": "The other day, the subspace radars here and at A3 picked up something.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159af900",
+  "sha256": "25972eddb45477a0ee285c087d958b88c3fbb663bba2d97f922b3c165fc8a2b3",
+  "en": "A spatial anomaly deep beneath your base on Bardos Island in the Mediterranean.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159afb90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159afbe0",
+  "sha256": "df688cfb029977e9cd5155ab9552b3b66bd1a9963d19d0499806f22263d31661",
+  "en": "From the notes left by my father, Juzo Kabuto, before Dr. Hell killed him, I can hazard a guess.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159afe00",
+  "sha256": "ee0790550f11d75085c0724772e4ed5fc8725e7425395eb4066a683eb8cac911",
+  "en": "The subspace rift linking our world to yours, the realm of the Emperor of Darkness, is closing. Am I right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b0120",
+  "sha256": "025272d825173f113bb909d59b766a2545892e46e536ddeaccff923347a1e2cf",
+  "en": "Just as it did when your invasion came to a halt three thousand years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b02d0",
+  "sha256": "ecc2ed9500f0a67ad67a7b1783290a9a677dd6dadaeed0e262567eea00ba1640",
+  "en": "Silence! That's no concern of yours!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b0410",
+  "sha256": "ba2df15e58a123949471f16cbcdd4db7b540c44caaeaf3a06a4ced83da31338a",
+  "en": "Great Dark General, even if you take my life here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b05a0",
+  "sha256": "17d980191aaedcdfa17c6ed4e040d2dea7e77d8551f2d9e9a3aa18da9e8e9f71",
+  "en": "Even if you defeat Great and Z, your people cannot survive at this rate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b08b0",
+  "sha256": "8fe5f61727296a9703379f22a34fefbe00c05cd3b5a534d1e8f41191106cef71",
+  "en": "Reconsider! Give up this foolish ambition!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b0a20",
+  "sha256": "819ccab27c30901d0ab70fa877f1a520c21f044f639c61b086a93127cf86fe6e",
+  "en": "Enough! I'll hear no more of your lectures!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b0ba0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159b0be0",
+  "sha256": "2c8e564953bf2a0293cd80cfcbb68dce4d29bee9d9295ed81ac5d9a2cd1d69ed",
+  "en": "Great Dark General",
+  "name": true,
+  "status": "reviewed"
+ }
+]

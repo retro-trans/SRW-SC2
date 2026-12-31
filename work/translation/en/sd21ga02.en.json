@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:04685c90",
+  "sha256": "b441f10c7cc1bf45f809c384d524b50a5b3ea465149415c1b6070a546002137e",
+  "en": "We did it! We finally took it down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04685d50",
+  "sha256": "77071b624367a9b3fc279389fb26278f0068671a46ac230b612d5e98717bed8e",
+  "en": "Roy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04685da0",
+  "sha256": "04c10c4c580a9d570fa7e6ddefc150020c4a00a016a303c7127648d446facbc7",
+  "en": "Claudia! Thank God you're all right! You got the radio working again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04685fa0",
+  "sha256": "344dff92b977b48554861b944436078b61d2bb1bd4eb24bac2c27bc61bac337a",
+  "en": "There's no time to talk! You have to get out of here now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686160",
+  "sha256": "eb0ba87fdf1ebde0a4f2253454f402109fa063cc467b752159b2242fbd8e0bbd",
+  "en": "Get out? What's going on?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686220",
+  "sha256": "12cac785dc9fd36faf95b8e46935c2ce3edda0964d6583f2bfe28bb67f139bb3",
+  "en": "We took out all the enemy units and that runaway Destroid!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046863a0",
+  "sha256": "be92ad68ec485dfa7b5467d86f9fa94b940daacaeb10a55bc2193468ddf4f02c",
+  "en": "There's another force closing in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686480",
+  "sha256": "1e2150ca715aeca4d916ec633dbeb40e6ad9385f128b744933ae992726b62613",
+  "en": "Those mobile suits and the Destroid were just there to keep the Macross grounded!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686730",
+  "sha256": "d3a3325124a435fdc2e93f0ba74bc6b46453be684194dbeb03b40084ab6de4bd",
+  "en": "Their main force is coming now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686830",
+  "sha256": "eac2ec3a6c0fe5074e65fc793d0f6d578b9b7379eae0dde95cee69a26222a134",
+  "en": "More enemies? Then we'll take them on too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686950",
+  "sha256": "ce3f0e8f4727888ef927724da4f274d6206ebe1cf62f2f7df3ff80a441d26725",
+  "en": "No! Your Valkyries don't stand a chance against them as they are!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686b20",
+  "sha256": "a8cb2b7c70500fa6501485378da2a7353f0bacdef9ea39b49d82ecc50e3bb1f9",
+  "en": "Dr. Aoi?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686b70",
+  "sha256": "765e02e317de01ade8f46f3f060ded9003c1e97987348ff435223666c11fc9fc",
+  "en": "What's that reading…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686c10",
+  "sha256": "81c4ff7d052cbcbaf02680848b6ec029a5bf73ed70486f475623c6851520cb25",
+  "en": "What the hell are those things?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686cd0",
+  "sha256": "5eac14db3522c6895db5846211cf13a2e3338a9b09099bb2bd17071d20d3c403",
+  "en": "(So that's the finished product…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686dc0",
+  "sha256": "91937dd9bbd0883fc0192f54cb8d80837f10561ed79a67af19a4514ffa9171be",
+  "en": "(Units powered by Professor Soga's Celestial Reactor!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04686f70",
+  "sha256": "c67667201b8465438b76a011fd7c8476dc97d5bfa03ba38466571fb27123329b",
+  "en": "Major Focker! I'm transmitting a compressed data file to you now! Get it to A-Force!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687250",
+  "sha256": "f22d1f80fb07221f8d8d1b0e52f478b1ead302a4b4946e5b7a2866e4c6ccbd06",
+  "en": "B-But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046872d0",
+  "sha256": "f0961788ad7067b522f4c9cc00a80bed822e44c4dfb8591d498d17d4ea503a51",
+  "en": "It's all right. Follow the doctor's orders. Our main engines are down. We're dead in the water.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687520",
+  "sha256": "dfc1803b91013ca25a053c30750f345c3b4bcd2a9cb24c472e1eac021984c3af",
+  "en": "The Macross will fall. From this moment on, you are our last hope!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687750",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046877a0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046877c0",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687830",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687890",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687900",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687930",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04687980",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:02799fa0",
+  "sha256": "52c7d08c1137089ee2693f78ea3e0a867b55768fc58b36e3150559b2f17b15d6",
+  "en": "Eek!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02799ff0",
+  "sha256": "17f75c25e6daac9f8fe2259e31e5abcd8a45a8e6d40dfd151a59e9ac5e21f024",
+  "en": "Freedom…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279a070",
+  "sha256": "fe82c346c6adf22aabae8b4c46305e606d8fd84e157e498e84bd77eb77782ab6",
+  "en": "Orb forces… Please withdraw! There's no point in any more fighting or loss of life!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279a2b0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279a2e0",
+  "sha256": "488c3e5cd56a38e50cd84215c9bb224c6b1a9cb8204ae309ccc17c9069cca3f7",
+  "en": "W-What are you doing?! You heard him! P-Pull back, quickly!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279a490",
+  "sha256": "cc73df3ddd242753a916887b0ba6c65ffb8d7c5479ad12ae8e279024181792f8",
+  "en": "…?! But you just ordered us to fight to the bitter end!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279a5f0",
+  "sha256": "2922d4ec94cb7fbb3ac08ca33cd277162cdff35f23760f50fc5091f197e0ec5c",
+  "en": "I-I'm far too important to this country to get hurt out here! What are you waiting for?! Hurry up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279a900",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279a950",
+  "sha256": "0f48479166d7caf4414df758ce671a5fef8d333b5a0a89b827e1c8a868bcbffd",
+  "en": "Thirty degrees to starboard! Turn us around!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279aa30",
+  "sha256": "36783de1d5d743fa7a557d96d8b3dfea1ff7acea4d555f9d3dc70ea7f6950b5b",
+  "en": "Yuna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279aa70",
+  "sha256": "5edb2ad087026b16390754710f9cadd71dfa12ed639afea4a3965cbaf8f5816e",
+  "en": "Todaka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0279aab0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

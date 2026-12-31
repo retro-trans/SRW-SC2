@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:0ad03e50",
+  "sha256": "b03895b685c06efc7ace6b58e269e3df8fef68bd66dc050657e161a2966eed0d",
+  "en": "Sorry I'm late! What happened?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad03f70",
+  "sha256": "d39cd3241c2d659c40288a6b525a465eb9594b6cbc9e0b0a55038c2265b54840",
+  "en": "It looks like Junius Seven is falling.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad040a0",
+  "sha256": "e66658240ee9fbf14016fc6dd9ff5860f698cfc9aba8d2fb476c9ade681953ae",
+  "en": "Junius Seven… You mean that PLANT colony that was destroyed?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad04260",
+  "sha256": "7472522b8e80fdb14015fad09853f25d4179831c5ca39060729210c36e6193dd",
+  "en": "Yes. The Bloody Valentine tragedy that plunged the Earth Federation and the PLANTs into all-out war…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad044f0",
+  "sha256": "c6ec49b79796a1f464baddb9fc250fcf7430aedeb27f2f89eed0fc60896ae139",
+  "en": "Over 240,000 people died there in a Federation nuclear strike. It's a vast gravestone floating in space.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad04860",
+  "sha256": "e7cc0bcc4440add5244ac0921a30b85016eebfe42e7fe1e54a792c39ea26a5f5",
+  "en": "A gravestone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad048b0",
+  "sha256": "751b7cc850c4a84e875591bc803a2a57cc7c5947cc260a2c755fa1de7b420c7e",
+  "en": "Doctor, should we call in the Super Robot team that left yesterday?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad04a30",
+  "sha256": "da82cdb4c838a6f23e7eeabef446a63f1ba6e194c551dde3bfa90016f929d3a5",
+  "en": "No need. They got the news before we did. They're probably getting ready already.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad04cb0",
+  "sha256": "3f2b57dba8e562a3ac70edda524a960495a0786c1d56d44dcceffdcba57d3ab3",
+  "en": "Damn! If only Jet Boy could fly into space, we could help!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad04e60",
+  "sha256": "b261a1933ed3d9b81fc03968a38a6857d89238ef5aa02dcdd7a4db61fe3b0c52",
+  "en": "Why'd you have to build a Jet Boy?! Why couldn't you have made a Rocket Boy?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad050a0",
+  "sha256": "bbd6a8d036f04076841800cbc6c13fbab31beeb59203a01c7b0ae0f171ffe621",
+  "en": "Even with a Rocket Boy, our machines can't fight in space!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad052b0",
+  "sha256": "9f814406025d2c76655e6e71c62d8ca591bd3ae841e6968ac7958b49ed420f53",
+  "en": "Whaaat?! Nobody told me that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad053f0",
+  "sha256": "64eb4c56bc254bab4cf04f0df2f7748804b3e78f7eeb6bf152e6091777e071b6",
+  "en": "I thought we could kick ass anywhere, even in space!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad055b0",
+  "sha256": "110112119a6fd38852f08fb913e948218ec51de60bcb48bd6200275865a0d044",
+  "en": "S-So did I!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad056c0",
+  "sha256": "c01755c705bc533beb79f7a3f19318966e17665e1f868722364bff1edb783874",
+  "en": "Both of you, go read your manuals. Dismissed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05830",
+  "sha256": "cbf913148b7bc2918f77dfb03fdc41a315aa29f577ab2a4d7ec9d4a0b5b2640b",
+  "en": "Yes, ma'am…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05880",
+  "sha256": "cbf913148b7bc2918f77dfb03fdc41a315aa29f577ab2a4d7ec9d4a0b5b2640b",
+  "en": "Yes, ma'am…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad058d0",
+  "sha256": "ef8e671e3fcbd0b4cf00eff3153090e046c45569912763f3a5555361ff1d619d",
+  "en": "All we can do now is pray…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05a00",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05a30",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05a60",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05a90",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05ac0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad05af0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

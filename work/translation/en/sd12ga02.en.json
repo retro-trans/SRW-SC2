@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:024b3bb0",
+  "sha256": "caf851273b84f76ce988883cff6a973ced841b03f65f8a645f7b722bb72effc1",
+  "en": "You spacers should've stayed in space!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b3ce0",
+  "sha256": "9878c8924243f0b43a1a2d6a94e1a3a8a509a252a6adacf25ffd50ac8fcb4389",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b3d40",
+  "sha256": "185b786b58f42eed214fe6885e8119469d3c9605f825203c670f0919ae1792fc",
+  "en": "Who are you to talk?! Your souls are weighed down by gravity, and you keep polluting the Earth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b3ed0",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b3f20",
+  "sha256": "cdec650633eb912ae5a0c8878da2355317ddaba71ad8578c1c36afe36775fc3c",
+  "en": "Another Gundam? Could A3 be…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b4040",
+  "sha256": "0fbab2e15aefa6c421c122c6286bb15aa2932488bc5f796175734d1a653c77b1",
+  "en": "No, wait… I know these machines! In the war three years ago…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b4220",
+  "sha256": "68e7d3bf56f7bf18d771b7b9691ce4ef5aae30473f61d2654072dafcf36d426c",
+  "en": "But what good's a mobile suit that can't fly?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b4360",
+  "sha256": "1ab5e4d94953c8fb286929106ed029a89a5b7be836f8da8a3e8d657cbfcc608b",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b43c0",
+  "sha256": "916db19fea9ce29ff8005e69adc4166c4fcba5708340a695a7ad05dac80dbf4d",
+  "en": "The Asshimar can fly better than this… Better than this…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b4580",
+  "sha256": "40d7191a028a8993a802eab07ec9f862a88366c7f3a30dbf162b8499bc15462b",
+  "en": "I'm taking you with me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b4650",
+  "sha256": "80557bf05415e11bd1281799c63932575b6be168eba960ba76f487ea719c75d8",
+  "en": "My Asshimar!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b4710",
+  "sha256": "485d9b6d040c5822bea6278e685a39440fc6ff1a25fa8a1ecfc186e0f7b32cf2",
+  "en": "Buran",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b4750",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b47a0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:024b47f0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

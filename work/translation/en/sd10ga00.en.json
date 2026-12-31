@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:01d36a20",
+  "sha256": "87eece988ce759ef1efa98d9564a46d6abaf7b69829aa71b6d211fd4646ebaa5",
+  "en": "Just as I thought. Hardly anyone on guard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d36b30",
+  "sha256": "3498948d9f3d547ac0ef147547d9c2dc05040f8a86c93c15b5fe741f92f76903",
+  "en": "But did they add on to the castle? I hope I can still find the dungeon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d36d40",
+  "sha256": "1f7c70b64da8c4d1cf241d2ad1f9ff39f7811e598bdb90d5147d02ad917c8c24",
+  "en": "Keiji, you know the plan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d36e30",
+  "sha256": "cab0358aabf4b29c8531a58a67154f9872170f424028d700a8ef946d76e917bf",
+  "en": "Yes. While you rescue the Ferario… I'll draw the enemy away. That's… right, isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d37110",
+  "sha256": "dfda8573afd6b69e8d415b662d92a890c11379780bca22ca90d716820d36d7b8",
+  "en": "Are you feeling up to this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d371a0",
+  "sha256": "b0ea512602b73e5fb6f5e95b0730ee479b6cb044bac7020e2e17c0fda0db5675",
+  "en": "I'm fine…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d37220",
+  "sha256": "1b37941649f73854b94b46f28de37f6fa84c6606dce06e289be1d27f5994b460",
+  "en": "If you say so…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d372b0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01d372f0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

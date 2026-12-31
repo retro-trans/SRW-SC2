@@ -1,0 +1,807 @@
+[
+ {
+  "id": "03:29ffb9e0",
+  "sha256": "adf0d0543cce96e1871417582616a14f10e94fb6dec34b143b1cd8ebc38194d3",
+  "en": "Two… RahXephons?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbab0",
+  "sha256": "15b81efd02b621d5b506340b8c2730d4a0c11e73989b990b3a0fac9b1048cb4f",
+  "en": "Is that… Quon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbb40",
+  "sha256": "fb3f208e9640a5d3b4a644b3a34fab77f28c8da95caf6942072ea13d310d0e1d",
+  "en": "One of them vanished… No, did they merge?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbc80",
+  "sha256": "4b6959b08beac40c2c6db9d06f823c03e68d3035f8dbea8ab66926d20dc5700b",
+  "en": "Damn! I can't see clearly from here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbd90",
+  "sha256": "b63312b3a8f96503c7213aa54a3fe119e594021ee92746417101c59a2be3918a",
+  "en": "Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbdf0",
+  "sha256": "b4eff9040ee6f9599a2aa9587538d6c256c507c2589edd456262ba3ba898793f",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbe30",
+  "sha256": "e6fdc37d895423fca324c4a0f52119f64585da3935e7ef68fdf55041f9f80a5a",
+  "en": "What's wrong, Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbed0",
+  "sha256": "55d5fe3b85c5d4b2df999018c361103192758c61937fa08a3d01ee55805963d0",
+  "en": "H-He's coming…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbf80",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffbfb0",
+  "sha256": "8e503bd922ca12d407ead611a2d33a97ba4fe3d486fa54abc1b9a10a9c227485",
+  "en": "It's huge! What the hell is that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc0b0",
+  "sha256": "d1273140c769cf2a2a0a1ce3821737ef01a51d2a63eec98313407b33831eb58f",
+  "en": "That's… the last Nemesis!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc1a0",
+  "sha256": "7e2164ded96958a0572c063e68951ae8de4985ea5805fd5574db185c520868e1",
+  "en": "Max, is that our enemy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc250",
+  "sha256": "5a98b33ad390c17ea56421e63002b38662f3f05f541802298ed6071bb72bbba0",
+  "en": "Looks like it. This'll be different from anything we've faced so far. Stay alert.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc460",
+  "sha256": "1ed7331a14e8384d58ff5e9ece42adfd11e5bd4bab08681fd1e3b965426bc8c9",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc4f0",
+  "sha256": "d2c0707454c90f81163c0e51bc2cad1758ad723cb9e98d5f2e8f8bc2ea12eca8",
+  "en": "Heh heh heh… It's been a while, everyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc600",
+  "sha256": "d76e560551a7745de63c19b220fe94397462169c51ae4dc0e24a3b4aa694a18a",
+  "en": "It seems so long ago that I was trying to destroy you… Heh heh.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc800",
+  "sha256": "e7132ecc0c06777f2c086dc3e7f65db50dfc43addfe2c32f4e50eea0f8882727",
+  "en": "You bastard!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffc860",
+  "sha256": "31d063026e0c11fc6d1febecb135676da0170e6634f69fb16942ff5f0aadbcb2",
+  "en": "Rest easy. Now that I have this much power, you no longer interest me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffcb20",
+  "sha256": "b1059484003dd80e50af462af802076ee3ee32f80cc23f4573bc3655f1a9662b",
+  "en": "Every time I gained new power, I sought a new nemesis to destroy… a new dragon to slay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffcdb0",
+  "sha256": "e5002ae3452b252a8f396d2b9db78adb6545d2f9163c80aaf8188fa87d01deeb",
+  "en": "It seems that life of mine has finally reached the end of the line. Heh heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffcfc0",
+  "sha256": "306c7b0feb8fa12d3719b9cb72b093196bac73657da491d8a325d90a55a39c17",
+  "en": "After all, I've gained a devil's power, enough to destroy even a god…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd190",
+  "sha256": "80037e684ca0958601a70ff344a338f273f1d3d933e51f9c92f9536d141f4bb7",
+  "en": "And before me stands a mechanical god about to remake the world itself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd440",
+  "sha256": "f3b9ab2d76548c37734e606615534395cf112d25c0ce9ef40192cebb3d2cbfeb",
+  "en": "Now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd480",
+  "sha256": "61ffee624f2212c51b652bb498e23f72d777dfcbd43294fbb0982d468faa07df",
+  "en": "Perish together!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd520",
+  "sha256": "37241818bf7988c3bc5c61b02ecae8210fe21201ec2a105c3f3f9cd52273ae68",
+  "en": "Hey! Is that what I think it is?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd5f0",
+  "sha256": "3ae76c94be7e3cc4b5d83494c007c4c85a16937afe5c8fbdecb2b42b30ade4d1",
+  "en": "All units, scatter!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd680",
+  "sha256": "655c5fe2ce0adfa19a5f553cf6b8bb9590c039ea13d4e9baaa09f50910820036",
+  "en": "No time! And if we dodge, the Gran Garan will take the hit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd890",
+  "sha256": "c3d82c4c696f0bc9b719dabe9d5115d3387b8bf97bc94d9f1f41c708f20da0bd",
+  "en": "Ayato?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd900",
+  "sha256": "d64226f882950a2970272afd028a847777851f53d6fe82c50d08052e2c4cb78d",
+  "en": "Did he just protect us?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffd9e0",
+  "sha256": "8e4cc846c3045486467a314651bfcff943eaeefe069769ff09a08ed9d868ec8f",
+  "en": "Heh! No matter how much he changes on the outside…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffdad0",
+  "sha256": "1f00d42b02ec7a1cdb60ce178265c195c1f2dd9a6c5445f7b2975ed234003f7a",
+  "en": "Even if he ain't human anymore, he's still our Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffdd10",
+  "sha256": "c48e7574114e927f31f7f1da1b6f69b9548a8bfec96b0bd7198e9460e4e3e250",
+  "en": "Hmph. So you stopped it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffdda0",
+  "sha256": "07e2b09214bec0a691da871467e90fb03b97d65e9172d0627f05a91a56df6406",
+  "en": "But this Nemesis… the Origin Unit has limitless energy! I'll overwhelm you yet!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffe060",
+  "sha256": "82abcffb5a3a9288230182f6fe2a99770c63486836a29aba4b2dcb20feeaf39e",
+  "en": "Ghh! His power just keeps rising!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffe1c0",
+  "sha256": "6a3f442f54b0ff2a59b881ac5f46f834ddd621e4852ab510421afd35c98951bb",
+  "en": "We can't hold that back forever!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffe350",
+  "sha256": "2ccc99e3bffbe4da4d0b9d30177322192be6a36843c2308373496907e3b765bf",
+  "en": "Then we've gotta get in there and do something about Yukimura!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffe500",
+  "sha256": "f1b8c69f194bfbb0e572da8a20cfd750d344a3f10c6782acfc38f63936014da3",
+  "en": "Don't!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffe540",
+  "sha256": "9d78447bbe18ac9728b9ecc12103e99ada3148b0064ac6267b8aee1f9f3607e7",
+  "en": "Look at the energy readings where those blasts collide! The shock wave alone would vaporize you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffe7d0",
+  "sha256": "aa65e51a78590ea4b5dc33e578239375b60584cd9337c34172c891380fb194a0",
+  "en": "Then what do we do?! We're out of options!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffe9c0",
+  "sha256": "5572c92f858ac37a3d3ec2e9eb4ba2f3244640b541b66a7553938460a8a7c2b2",
+  "en": "If the guidance of the aura has kept us alive for this moment… for this very moment…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffeca0",
+  "sha256": "8a2ae9c53d43fb66b3d5722b2489e032b82bc9b4338f7fbb9d384c43594dda1d",
+  "en": "Then now is the time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffecf0",
+  "sha256": "092d8558b3e81fee6586b42457c2dd961ab9175af4aa747e90d1a0294ceb5d51",
+  "en": "Ah! The Gran Garan… It's glowing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffee30",
+  "sha256": "265ce2d2ea6991802c8cd3406cd8cef1f0b467d01a9d492d4c10fc2485195b5e",
+  "en": "Look, Show! The light of the aura's flowing into Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffef70",
+  "sha256": "ce06300e5b338ad992d76c71ca784a4ba6cb2cb8722cd0023b324ff5772c2ce6",
+  "en": "Yeah! This might work!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff050",
+  "sha256": "750022d2e18069976fae3d410b27beeb851944fa7da80d350fa86d1a6afe6e77",
+  "en": "Ciela Lapana! Purify it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff150",
+  "sha256": "4c2c5fdd63f79602af80e2d054e8c811cd13fdf8d888b024409503d0ea57e6b2",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff1a0",
+  "sha256": "2f19dbc5a556c93a4bae24016baa347439ebacf0e5e5736803b1093be28eb223",
+  "en": "Even that isn't enough?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff280",
+  "sha256": "626063248646e44c8b08aa1aedeb64a065cbf6ccfa904260a7e10db5012f31bb",
+  "en": "Heh heh heh… It's useless.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff320",
+  "sha256": "c54b8bbace34d556b082ec13fbad632874f0ba6fb6b501fa2690072d52b7b828",
+  "en": "I told you! The energy of the Origin Unit is limitless!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff4f0",
+  "sha256": "f2fcc0b2c32dc60e414aef27378b91537232e9966b1baff7dd61e377bc616f25",
+  "en": "Gah! Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff5b0",
+  "sha256": "bc6bdea210d5aa85c5784ce91f4bec8f9c9ddf476a18949bc9bbc71c4f549fad",
+  "en": "Limitless… energy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff670",
+  "sha256": "55e80ec0cb01a39d39459668a613874888dd6642f72142693bee611cb3bbf300",
+  "en": "Akira?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff6b0",
+  "sha256": "89c56ed8c692bc8cf794d001a37f1bbd967226ef8e2ff299a25bcdb0c18cd540",
+  "en": "I'm my mother's son… If I have the psychic power to move Raideen…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff8e0",
+  "sha256": "4f53673b94027876cc2279bcbf09e80516d8450452202330cedd53a3917bd13e",
+  "en": "Akira! What are you doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fff9b0",
+  "sha256": "9022de20bc4f45b3538adf95e69773b7cea35d0e2cefe19f2e2b6c889cb58c68",
+  "en": "Mother… Lend us your strength!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fffa80",
+  "sha256": "cfafa1cf380f9b191a68c206841286fd8508768dc791069794ca0d333bb4a81e",
+  "en": "Release Mutron, the symbol of Mu's civilization, from beneath God Face Rock! Grant us the power to save our people! Raaaagh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fffd30",
+  "sha256": "02cbed46353e698f28799b886b23dd5c594dc30ba83b803537d0361fedbb823e",
+  "en": "What's that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fffd90",
+  "sha256": "b2f6f3a4f2cbf19f8bca8d5d51845545e22061fbbef876c81b86806f8aa6d614",
+  "en": "It's the Star of Ra Mu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29fffe30",
+  "sha256": "5fa050e782fd9213759c04421dd3d956714615c78900048b01e887a862a74acb",
+  "en": "Akira… He did it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:29ffff00",
+  "sha256": "c98ad7572accd8c387e0e75de3a0befed1700dfe07397544bc359649eec75a27",
+  "en": "But I thought only Lemuria's psychic power could activate it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000110",
+  "sha256": "470570d8bd91b6fc255f9958d6af7318fa45ea1c697f4fa314045e68761418d7",
+  "en": "And even if he does activate it, it'll cost Akira his life!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000290",
+  "sha256": "c812de66ef772467ab9134bb52c6739c22200e404ce65a7f484ba1143f5d631b",
+  "en": "Akira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0002d0",
+  "sha256": "f5c23e8000746d1ee8b012a7c3be15d83671f086a520b6a73e144c9075bcae1a",
+  "en": "♪-♪---♪--",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000370",
+  "sha256": "f9c78d1aed066986ed34b5207a66e896f01c75743fe57d5a7d5728fac324eeff",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0003b0",
+  "sha256": "6a41a2f8a78d93b516b7d1523141cea88058e7b31ddd8d22ad704a5d832048be",
+  "en": "What's that on the radio? A transmission from the Macross?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0004e0",
+  "sha256": "86a110ebca002a7eab06d8cfdb45677a1a5295ff3706575c33efc64c542a18e1",
+  "en": "That's… the Song of Life from Mayan!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0005e0",
+  "sha256": "f1e7f1fd03d5b32a55c55786637443712db27e613dc35706c2866635a4af0140",
+  "en": "Sara?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000630",
+  "sha256": "b5e274d3e537b463d90b2003507abedf8aa1fdba4715f4a850054eecc122f7df",
+  "en": "♪-♪♪--♪-♪--",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0006f0",
+  "sha256": "1f9897198381c46d7c1d9502bf9921dc79300cc15b4e897bdd16072eb00ee0fb",
+  "en": "♪-♪--♪♪--",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000790",
+  "sha256": "7c57d66815cb08a546d7a00b011a734e1efa58a9faede60ec4f81813dca2bdf4",
+  "en": "That voice… Minmay too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000860",
+  "sha256": "265ccf01adc4550250987b34f00774deffb124984a133fa2425e1197e703896a",
+  "en": "♪--♪-♪♪-♪--",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000920",
+  "sha256": "e46e5e06ddbdc0b3f0583fda9148d7cdac0b438a45e2932884698df31e549091",
+  "en": "Lacus!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000980",
+  "sha256": "6c52b1dc858c683dc0c9aea2ae2f6316a334c7045c3fde155d7795f7ea51c10c",
+  "en": "Look! There!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000a20",
+  "sha256": "03443b8611bf20e9fce174f2243587419889e579ebbff7584f26d1fc4b930967",
+  "en": "Power… It's pouring into me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000ae0",
+  "sha256": "5d902b67b6c287cf4d9f88a258887123ee86148530a4534c1c97d5aaa1c4895b",
+  "en": "It's coming… The power of Mutron!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000be0",
+  "sha256": "deadf60fc2c1c0624f0676d2ca54651624089a32482186d9c840dc50f63825a1",
+  "en": "Raaaaaaaaaaaaagh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000cd0",
+  "sha256": "e88891f0ba88b62d308b75d5835d7ccef885c7ba78ed8d135f37d04f1cfd4925",
+  "en": "Magnificent! Simply magnificent! Hah! Hahahahahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000ea0",
+  "sha256": "576e6b8dc2e72838cf2a8a0c78373e52899f2710a0f02e4f6c4b52284b888465",
+  "en": "Debug mode… Dialogue off…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a000fa0",
+  "sha256": "dda1b7da5d2ec9cfd78f8aa6fa93d1d65e2484bd52aa26aa9c12ed1a7b018a18",
+  "en": "We're in debug mode, so this dialogue is a placeholder!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0011b0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0011f0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001210",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001260",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0012a0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0012d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001300",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001330",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001350",
+  "sha256": "92a43e9d24a5ea2580637c7d9cbffda32de87cf00e404340bb1e686801087371",
+  "en": "Milia 639",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0013c0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001410",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001460",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0014a0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001510",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001560",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0015a0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0015d0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001600",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001650",
+  "sha256": "85e3fe23bf80e2b7af62d0621b93c9edce281047a6fb4ea4650d7265d6d78ede",
+  "en": "Mu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001680",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0016c0",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001700",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001740",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001780",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0017d0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0017f0",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001820",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001850",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001890",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0018d0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001930",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001980",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a0019b0",
+  "sha256": "f986fb3e22f6b5c1f2ca348caaf5d56012341217e4258737f6a93fa4a0e0dee4",
+  "en": "Minmay",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001a00",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001a40",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a001a70",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ }
+]

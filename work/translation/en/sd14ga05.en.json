@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:02dcdf20",
+  "sha256": "3e34b0bd352ce916b47b10e5eb9ee0b919e6d7e9b92fb25bf2e55936d9ac058f",
+  "en": "What's that VF-1 doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce020",
+  "sha256": "dabb979bb9a5354c1fb95e02a0e235354ea07fd6cfb2445655413d5479f97c06",
+  "en": "Argh! Damn it! I can't watch this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce130",
+  "sha256": "0bd87cb75e9887f17e4d20c8a4c4a8dc6737bba92af69512d52dbcb4ad98667f",
+  "en": "Tch! What's the matter with me? I'm just taking hit after hit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce280",
+  "sha256": "9a0bf491eb2f5172359aacdab72e01efbae5b92e44abda08e695740355c5ec1e",
+  "en": "That's Dancouga… Fujiwara? What the hell are they doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce450",
+  "sha256": "a705ffee752077158df6445d20b7a6fb0cfae6f0e16e7d1b05f73174e346be03",
+  "en": "You know him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce4e0",
+  "sha256": "97551a97a274e3f131855e63702fedcb23dbfd446db34b71463580626718f2b9",
+  "en": "Come to think of it, you used to be with A3, didn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce660",
+  "sha256": "7cc12894daeeafbc74154dd31f06d86604b18f5638271f1c6cc4a5529e60f05d",
+  "en": "That was a long time ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce6e0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce730",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02dce750",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

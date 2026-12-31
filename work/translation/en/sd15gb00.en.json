@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:03089610",
+  "sha256": "1592738346e0a13b5d233bc3ce908f84efa5bfab2d27ce4c39b5ec481f646ea2",
+  "en": "Skull 2 here! Target still fleeing north-northeast! Continuing pursuit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030897f0",
+  "sha256": "b3606c8f3f06b0f3825c7726c285ac7505b3ecb1b1eab6ee97379cfab88f19ac",
+  "en": "Roger! We're on our way at full speed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03089950",
+  "sha256": "f7ca9466a8591f1eaabf5d2b7634c4dce7c615b22a40e2402a429535b06f6f93",
+  "en": "Hurry…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030899a0",
+  "sha256": "233bb3584728aad067a9aedbd7ac2275c334c33b8cf8fe8f3103cbd6eacf5c91",
+  "en": "Hang on, Mao! I won't… I won't lose you too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03089b80",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03089bd0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

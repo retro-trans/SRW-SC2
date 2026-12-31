@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:02325f80",
+  "sha256": "5302b008328e0865179f595ef9cbe5e3bd4955139f5827dcadc2d0613c63e785",
+  "en": "Wh-What is that thing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02326040",
+  "sha256": "bab1f87825f1cda7fe0588d164d7f2692f7fc65323d433ce862673cbf780e1d5",
+  "en": "A m-monster?! Nobody told me about this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02326190",
+  "sha256": "67fda9e9270679807b300ad4d6be106436433546a796b9f7a48adf77caad621a",
+  "en": "Aah! Aaaaaah! Fire! Kill it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02326300",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02326330",
+  "sha256": "9a0de7af6095417f06efd043b091a31fe2176e9cc79c1d1b3e51ef0f4fe1d3d1",
+  "en": "Why…? Why is it back?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02326440",
+  "sha256": "49ddaee4b27b39b2c7a9e2078ccc43361a21cd3be025a403805298ef4eaad8bb",
+  "en": "Damn it! There was more than one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02326570",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023265f0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02326620",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

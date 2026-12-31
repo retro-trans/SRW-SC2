@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:00de0b00",
+  "sha256": "a6daf1fff4e38c7e699fd7dd55ee20c2435083bf9a6764d004ec1f3e7296fe2a",
+  "en": "We can handle this! Hold out until Goh gets here, Koji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de0c90",
+  "sha256": "49c2e62a8dab6c26c831de6afff3dae5f6cf220aec1083a13a1aaf27e023d28d",
+  "en": "You got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de0cf0",
+  "sha256": "8c68864bbd6e4e92c42fdbed6a4f6e9c0a62e0670eec4f8316b005ec0bfd71b2",
+  "en": "Hey, looks like Saruwatari's here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de0e20",
+  "sha256": "8e8255adca1d9f4766d27074e83a7a8a29e11c8d7f0dac39725c6bd26bf240d4",
+  "en": "Sorry to keep you waiting! Shizuru! Koji! You two okay?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de0fb0",
+  "sha256": "a5d611622d20095223028f36ceed19ff3e0552a7c0b973c5c1dad1388495c2d5",
+  "en": "Who do you think you're talking to?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de1070",
+  "sha256": "f4626dbf25d310f87adf1e283547336343773827f0368deb3567229d48d9549e",
+  "en": "Mimetic Beasts offshore still heading north at ten kilometers an hour!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de11d0",
+  "sha256": "e26b759957582b5e29c64899d84918fb5ef6affb3b9d3bab11917efbe53835da",
+  "en": "Allied units from outside the base have arrived!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de1270",
+  "sha256": "3142ac58a0c105489b1986befa315f1b35159ff3eba4c1df4ab8480e9d698568",
+  "en": "(That's… That's Godannar! Goh Saruwatari's machine! The one that ended the War of the Giants!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de1510",
+  "sha256": "010310ecdd0feebba54b051135d2ddd61ec4de849467e9bf6631b51f46176306",
+  "en": "All right! Begin the operation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de1600",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de1630",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de1660",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de1690",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de16c0",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00de16f0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

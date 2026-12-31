@@ -1,0 +1,212 @@
+[
+ {
+  "id": "03:1fe22470",
+  "sha256": "a7f921616781e6df801ea7b3be997e9c4c5078b5210e56227c6c047a7cc7f7a1",
+  "en": "So that's it for the search, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe22550",
+  "sha256": "7ed1a12a0fd242dec4891bf6e4aa3a694dbd36b06302fed0bd429417f951ebe9",
+  "en": "We don't have much choice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe225d0",
+  "sha256": "4c9d358b735f8c71e8f1c9a1310eb38f8f3c70f89e80801e83fbc05583e1c15f",
+  "en": "The docs even retuned the Argama's sensors for the scan. Not a trace of a PCS signal anywhere.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe228f0",
+  "sha256": "42888dd534bc6cb71bae479c994b02d4877389ba7466eccde61ce9477289e2b3",
+  "en": "You think they got away with it, sir?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe22a10",
+  "sha256": "fdfeb317a91cd4a3157cbfbf86c01f45d7c9ef1d47bdb57945832bfb5e8caa5f",
+  "en": "Yeah… Of all the parts to lose, it had to be the most important one. The head.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe22c40",
+  "sha256": "c102188e675d2724af66932c3afea03200fa80ff2515905c657fdfaf9ec7cc47",
+  "en": "Well… Maybe the container with the head was the only one that burned up on reentry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe22f20",
+  "sha256": "26780844490a64666dd48dc439d44e9413c9a0d8055a7a03e6eb213588a094c3",
+  "en": "That's wishful thinking.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe23020",
+  "sha256": "2f222fdf5e8dec8f0b631202f17f5261626ba7f3cfc4018c5a9a27aa77e1bcdc",
+  "en": "Was it the Campbells who took it, or…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe231c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe23210",
+  "sha256": "3ec8377feb3b2edfa907c1d31e75f4188bc28d7fcddc731aa97e7e4fade7d55e",
+  "en": "What's on your mind?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe232f0",
+  "sha256": "edc6207ce4237eb54bceb3652e56a8354f1d876d18d83fdab673e56a4aaf4926",
+  "en": "Zechs.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe23350",
+  "sha256": "c07bc577d6aa5a58e88c0bc21b6ddd8aece0f37366fd453a46aaaca63117e76b",
+  "en": "You'd understand. You know the Zero System.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe234e0",
+  "sha256": "2d6f7595d74823e60f00fc7a77283987084ecbec22f206a2fa7b676efb6598b7",
+  "en": "Zoning and Emotional Range Omitted. An experience I'd rather not repeat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe236e0",
+  "sha256": "ce37495d53b1e5358766e658bdda4d01c012826b0b62e0d5c87a9a49bb0e5c8f",
+  "en": "The Zero System shows you possible futures. It tells you what to do to defeat the enemy in front of you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe23950",
+  "sha256": "ad359588a8bb42c1b742f73e8b5865499574cf120a3a90baedaaaf48cf967ace",
+  "en": "Even at the cost of the pilot's life or free will.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe23ac0",
+  "sha256": "1082bdf2eab8b714481c3bbba9232fac557450268e52ddbb6ab1747f7e107b72",
+  "en": "A flood of information fed straight into your brain. How to maneuver to win. How to attack to win…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe23db0",
+  "sha256": "376007b2b5d2666866b32416cb807a618fcc291561ba66ad612a5226d5b53070",
+  "en": "One false step and the pilot becomes a puppet of the machine. As I once did.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24040",
+  "sha256": "fb3bd368fdcdc82c8b9b5de40dba6d632bf4d095f95f2b2402415b3f0ed25c76",
+  "en": "I'm still amazed you can master it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe241d0",
+  "sha256": "72ed72596bf0bf4f013c94b27ed789ac8f13bfe4fd75178a4fad72931c13d08b",
+  "en": "But when I faced him… when I faced Yukimura, Zero showed me no future.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe243c0",
+  "sha256": "a300712a2c53f323108b839088f40724b1a24b29af85c5c044096e83d885f146",
+  "en": "…What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24410",
+  "sha256": "9d87f3f3b557fadc1e38329b6381ff97e5b48bc4be84cb155091f82eabd3c443",
+  "en": "There's only one reason Zero would fall silent. It couldn't find a single way to win.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24670",
+  "sha256": "5a1a8e6f0298249f58647c1b219d1aa5631d06f67695272268b81e73f01b0262",
+  "en": "You're saying we can't defeat him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24780",
+  "sha256": "aa19b52eb711914e09d1f83b973bbae7721adbe5e3ce766494d89cbcc2c715d8",
+  "en": "As we are now, no. If that's what Zero tells me, it's a fact.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24940",
+  "sha256": "cc35307eb13a07e72a385fb4db5a306686d368e531745239d8e32ce5db90a037",
+  "en": "But… there might be one way…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe249f0",
+  "sha256": "e937ff830a425edb860c070c10775dbff3889b77a7a04fa56b386a8e753e3dac",
+  "en": "Lt. Tachibana?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24a90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24b00",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24b30",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24b90",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fe24bd0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

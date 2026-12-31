@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:01c64aa0",
+  "sha256": "1665c200a97711d9a1211c2c37c31af4be247b795eeffd49e9f250f03904b2d9",
+  "en": "Even with their defenses weakened, this operation's one hell of a stretch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c64cd0",
+  "sha256": "513f315e38ed1b4cb3bd587d58161e7a23889b3a92afd83aa51070bc6c606d43",
+  "en": "Don't do anything reckless, Stella!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c64e20",
+  "sha256": "9c5ddc39d443f3394b692cb189a78adf19ad426a03a8e71534a09d9437dc4a71",
+  "en": "Okay, Neo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c64eb0",
+  "sha256": "465834dbd9dc18302c668a915228a0915270269f546107f7493ae37d114561e8",
+  "en": "Whoa, you've got a Gundam, too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c64fc0",
+  "sha256": "23219c793d975062b1812ece9c2f8c8c1d491f12be6f552ca6b97c0304ffd3d5",
+  "en": "All right… Let's see what it can do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65130",
+  "sha256": "f6815cba909a8f754d8ed49db144a3205b8519c4995dd40cdb6425c521d724e6",
+  "en": "A Gundam type?! Could it be one of those machines they say were stolen from the PLANTs?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65340",
+  "sha256": "5d9b10a066c4125c961652be16d76e5bd17dad4a5c5861bb4444272fec988c9d",
+  "en": "Hmph. Looking the part won't help you beat Nataku!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c654d0",
+  "sha256": "e5f36bdeec7690b6926af0a211c1c9d223e040b97ae19a248f638d881c23bdbf",
+  "en": "Whoa…! You're pretty good!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c655d0",
+  "sha256": "3fc6d2422a60a78db32d2a129970f0809da60a2dfda37d1b6ca20f1327a84c08",
+  "en": "This guy…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65630",
+  "sha256": "e9ca980ddd45344e68c8049dba11be1d0a377803799017d781d61362eed74f4b",
+  "en": "(Those moves… The Hawk of Endymion? No… It can't be.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c657e0",
+  "sha256": "e7c0b4d9fb58103277a785bec9ae306df92844ee30104e47d2304ad5ceee4dbe",
+  "en": "I think we've had enough… Pull out, Stella!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65920",
+  "sha256": "c8d7e29bdf728916af936ccb74b101f19b7e2820542c5c5fa8302ce8a5beeb30",
+  "en": "Neo? But the target's still…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65a00",
+  "sha256": "9a07d1e9a0c08a9006c5f4c0bd3a3b6448a6b66f098c1f6474499d9115395b2b",
+  "en": "Forget it. We're only here because they called us in. This mission was a long shot from the start.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65c80",
+  "sha256": "2aceb157c25d8a1f64aaf57c1edb6f690af7a5527cfa565f36853c0b31ea671d",
+  "en": "We'd need twice the firepower to take this place. And with a ragtag force like this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65eb0",
+  "sha256": "f17da0cfc9083df53f6842c0adffd6cec47b61435c2bf5e6b966dbe2c4fc1060",
+  "en": "Okay. I'll follow you, Neo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c65fc0",
+  "sha256": "0388b2e7073f870253802d8419e1296d22b329e32a308ebff9a4c4d747fd6fbe",
+  "en": "All right, let's head back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c660d0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c66100",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c66140",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c66180",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c661c0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01c661f0",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ }
+]

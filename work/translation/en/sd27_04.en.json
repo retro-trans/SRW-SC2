@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:1c17e5b0",
+  "sha256": "83010a57910e991bb67afb30fbfa0f9b804778382fd0281f0178f7802193bf3f",
+  "en": "Lady Haman, they're on the move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c17e690",
+  "sha256": "fa4fe16aeecf631a3522a0ab3ab8fd661fba1cc0f561465a3a9cd3b94a3e3e40",
+  "en": "In our favor? Or…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c17e780",
+  "sha256": "77bc9068511c3bfae321480e96d18791fe49fc1c19491ed70709ef5323392c2a",
+  "en": "The latter, I'm afraid. Multiple heat sources leaving the Argama. Possible super robot signatures from the Macross too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c17ea60",
+  "sha256": "111ad7ff96c2de3655a9a7cf6fa4fd244fb9a2c792e610ddf2efad42ec903e30",
+  "en": "So you're coming out to fight, A-Force… That's your answer, then!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c17ec40",
+  "sha256": "e8b492790ea6fe833782e4ccc872542e6f930b5b6266d56c237d2b17676cbfc9",
+  "en": "Axis Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c17eca0",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ }
+]

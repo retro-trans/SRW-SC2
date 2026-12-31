@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:139ed1a0",
+  "sha256": "c8a1fcf8497a6513447f65c146213cf790388e8d3fece09642da70b871bbb1f0",
+  "en": "What a foolish king. A mere puppet, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ed290",
+  "sha256": "54f1fa1fdb349ff2d5a4a56f64aa27a57078e0131315bef3e0ecbb4fdba9d283",
+  "en": "My lord…? The man you just met was the president of the Atlantic Federation, the largest nation on Upper Earth…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ed520",
+  "sha256": "3396a11317e3b9dc4a1304617383f92e9968f81b605830aa309002b38ede6584",
+  "en": "Heh. Born and raised on Upper Earth and you can't tell?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ed6b0",
+  "sha256": "b1943ddcbb3af3bd7d161c187cc36c08eaf47c77044dfb4bd70e24c253bd005b",
+  "en": "Then again, perhaps it takes a certain nose for politics…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ed880",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ed8d0",
+  "sha256": "46f02765f2206c8f4472c5d4abcea14d18f9ea70f3e1aa2f500fda47a6f3739d",
+  "en": "Still, the more inept the king, the more useful he is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139eda20",
+  "sha256": "5775021673bfd28254daeb17ad8e4a9c9117b4bd1bc5646442a0eecd8a401405",
+  "en": "The alliance is sealed. We'll make this country our base for the time being.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139edbf0",
+  "sha256": "d039e92daaf90e0018b99df89593bf31d556755ebe2fda2aacb91e4685e99087",
+  "en": "The question is what the others will do next…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139edd30",
+  "sha256": "1bd29818c6c7e0901375417a3641dfaa7a9321901383114300ec8439b623d5ec",
+  "en": "You mean Elle Hamm of Rau aboard the Goraon, and Ciela Lapana of Na aboard the Gran Garan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139edfe0",
+  "sha256": "ad1a548a7aba81a41dd045a14a19b233624178d1a8a0ab8a3a584c66e4f9cb75",
+  "en": "And Bishott's Gea Garing. Though that old fox is no fool. I doubt he'll break off our partnership.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ee310",
+  "sha256": "d60a565045f293bf4b55c2c7cb7f26b0570af4e3e22a57bb57224d015c68d11a",
+  "en": "Heh heh… You know, Shot, I'm growing rather fond of Upper Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ee500",
+  "sha256": "f9a3d8129edea96a7bd2230676075d1c9487535d05e5c988d84fb7b4cbe65aa1",
+  "en": "There's a vigor and bustle here that Byston Well lacks, and intrigue everywhere… It may be just the place for a man like me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ee850",
+  "sha256": "9b13f3a466de2987fad2656001fa7ea8c28a3b85ca9bf7d362f0c54550472d3e",
+  "en": "My lord, we have an incoming transmission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ee940",
+  "sha256": "be5e7896ab0bdfd56cb2067761a77ccbae369a110232decf4dc4246f7fecf023",
+  "en": "A transmission? From where?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ee9f0",
+  "sha256": "2ff7a7d40b064980c3627e9a9f51c1f9616831712d062b309590e8f93ff8fbe0",
+  "en": "It's on the hotline we set up with the Federation during the summit… but the caller says it's from a country called Japan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139eece0",
+  "sha256": "11bc7f020c22b95fd1148e0cd5768be36b23acf08a14830c39cfc78f0b781684",
+  "en": "And the call is for Lord Shot, my lord.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139eeeb0",
+  "sha256": "8cda508392cfe95808a3b95dfe1b6aa6fb511ad129658ea732520ceb0aa4ccb0",
+  "en": "From Japan…? For me…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139eef60",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139eefb0",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:139ef000",
+  "sha256": "c204c83e8b2a78af0db6bc4fb4b50590bbdf39311a4feef47bb43e746d6137d9",
+  "en": "Drake Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

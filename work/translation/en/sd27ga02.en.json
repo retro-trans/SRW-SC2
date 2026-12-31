@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:056fbd20",
+  "sha256": "f7e01ccd4d62627e059c6edec727f7b8d9b4ba120ccd2ed2af44edf8d31726c4",
+  "en": "Are those… ZAFT units?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fbde0",
+  "sha256": "2d7652c30abfe8645eaaaa911bc14fd743b09d35cbfeed6c1a86d4636363fdc4",
+  "en": "Hey, the fighting's reached us too. What's the plan, Yzak?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fbfe0",
+  "sha256": "6380df955397510062c803b0b1d3c336018b7ac561afb5f7ae202dc0bce53d2b",
+  "en": "Tch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc030",
+  "sha256": "137620f2c0a2616828a1d12fb1028d2a6ca1eb0c8f9e8e72ae0fa512c3247e63",
+  "en": "Athrun?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc0a0",
+  "sha256": "1ee24fc4107ae854bb128ed3c89c3c024c9ac3949e18907275bb1d2bbae4b1e4",
+  "en": "Dearka! Is Yzak with you too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc1a0",
+  "sha256": "0f8f09ca8b284f357ed9129ee33d7cc6e34d183565e336184681eadf7081205c",
+  "en": "You! Why are you with A-Force?! What the hell are you doing here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc380",
+  "sha256": "4a2adf22e8e2094f35fa8db6d66905eb2cb9870d10cf672bb44d128814b23d01",
+  "en": "What are you waiting for, Dearka?! Pull out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc500",
+  "sha256": "aa1408cfcc1cd6deba50829a70dbfbb8fc734a0aabb21a5e608f9a825159225b",
+  "en": "Huh? Hey, wait!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc580",
+  "sha256": "574d2dbdf98667432a3c7b26b1e7ce728df338e361eeb71745cd1971c0aac8c7",
+  "en": "We're going home! We've got the data on the abandoned colony! Fighting here isn't our mission!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc830",
+  "sha256": "47f649233ef8df171f306133abafa24e6cd715170f9bfede1e331aef4738be91",
+  "en": "You're just gonna leave him like that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fc950",
+  "sha256": "2eed542176ceed7a56872671fd9830dacf65c501e8aba22e1ec20cd047cca527",
+  "en": "Don't worry about him! You couldn't kill that guy if you tried!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fcb30",
+  "sha256": "b4b9f2d8b6593ac9d1a2823c0c3db0c48634a521c3128237be4d7c5747c53e73",
+  "en": "Not till I've punched him myself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fcc40",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fccb0",
+  "sha256": "0c68657e5ccd1a660463122d445d452d05d2fccabf61d4fa24f411048a86aff3",
+  "en": "Dearka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fcd10",
+  "sha256": "beaaf8b336b6c77572de82c922e516a7a05be804237bc2075bab6dffc857c365",
+  "en": "Yzak",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:056fcd60",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:07d89f40",
+  "sha256": "fe6d7f432129771ed7375a380f0cd788ae3009d6dbc227db0e73c7d5b835c0aa",
+  "en": "Make sure you crush every egg, Lou. Leave them alone and they'll keep hatching more of those things.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a1e0",
+  "sha256": "39022141f861987f216e509963bc2f43bb0344d233efa835d8f10be1071b94ad",
+  "en": "Right! Got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a280",
+  "sha256": "95ed0cb0af2275d8aeb9ce3ebb6d48586632abe3f6d9aa86c925cca60a85d0d5",
+  "en": "We did it, Ken.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a320",
+  "sha256": "421e370f2d167f6a7c8b1c6bb4275d04eea5bfb7e1034b17ee1f04e84580fb63",
+  "en": "Ken?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a370",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a3c0",
+  "sha256": "5a09f843ad5eea81fb648d75ef08fc93112bfe5827d5e9a0fc1b21f2734f1467",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a430",
+  "sha256": "fb4a9049f24e7fcdaf40fcb4ab04f43c76c135543fb19571ea9a040ac5e0d4dc",
+  "en": "Strange… I've never sensed anything like this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a540",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a590",
+  "sha256": "220c33bfa9d51ba8c0135afc43d944b3948f980eb4d9575f19ca536acd663eba",
+  "en": "Lou, let's search the area. There might be more nesting grounds.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a7c0",
+  "sha256": "9a6021ef443ed07291b452788df002938d24598933b01433a5c5d3395daab200",
+  "en": "More?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a820",
+  "sha256": "1f348bace87352205aa2594d669fcfb033d2cd9a1c6f7e8c498fdf3d22cb8b0b",
+  "en": "Found it! There!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a8d0",
+  "sha256": "2e16996e0e03ac2afd212f26cc8e6d6de6dd78c087e9d32e4ce7b64fa64a4a13",
+  "en": "That one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a930",
+  "sha256": "b959a133cf7f7478d954ce76f21efcf513c2a40c5487f3e2597ba22fa1d2c96e",
+  "en": "Even out here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8a9e0",
+  "sha256": "7e9279b0a100d40bb1c8f567ed2c70ffa489aaf2521f6da78a7f9b24d6db143c",
+  "en": "I found one, Ken!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8aa80",
+  "sha256": "ddc642996a22545e89dcbc9a8c6d79411a09b577cde2a08c028cfdb598a3ec69",
+  "en": "Found another one here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8ab50",
+  "sha256": "dce76733316546c7e39fae028477154c0bac914333cfcd30026d96f2fbad2c50",
+  "en": "Ken! Over here too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8ac40",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d8ac60",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:0387ecc0",
+  "sha256": "5817f5605ec8278adcda28cc798869e48e8b4c389adbcf2850f42c129921f91f",
+  "en": "It's over, Show. Thanks to everyone's help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387ee90",
+  "sha256": "1f612b32acb26166d1a7e8964a9a2df2accb34ff039e6c5390bf21ca56dcc762",
+  "en": "But that power of Jeryl's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387efc0",
+  "sha256": "01625e5c27a1eb76faffdb31b3d69c908a8af7f1b0a27eff728639cf5eeb587b",
+  "en": "It wasn't solid… It wasn't an illusion… What in the world…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387f110",
+  "sha256": "d29cd083d74bd5058217021369f1d67a804385f561e3af04039013c515388dd7",
+  "en": "What was it, Show?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387f1d0",
+  "sha256": "55b2c91549d80b2f42f9b3e603f7c6d298f8668a353c4e91f6014efd0984155c",
+  "en": "I don't really know, Cham.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387f2c0",
+  "sha256": "831cd51baa68f1c9a0e974b44d9003886037d4c2b936e12dc6d89a704f9a1b07",
+  "en": "All I know is that Jeryl couldn't control her aura power and died. She did it to herself…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387f500",
+  "sha256": "ae228429582df11b5e94c7cdea61762f77d26be8508715ed0064bfff2b58becf",
+  "en": "And if we ever lose control of our own aura power…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387f670",
+  "sha256": "ab73d5d3bb241bc9f11b16e6c2351b9c5029786d7aff8f2ec6145a79df811e3b",
+  "en": "We'll destroy ourselves too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387f730",
+  "sha256": "9fdef696e81f930d3b75fb1a3e9312e72f60af1b2cac576376b097e3ab78dc9a",
+  "en": "Hatred, anger, pride… I guess that's what makes aura power grow so wildly out of control…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387f990",
+  "sha256": "6cedb7c11ac1c85b235cd98ff810e0b30d85564d5d14d50ced849bee4280711b",
+  "en": "Show… Is that going to happen to you too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387fb00",
+  "sha256": "5eae9de7f5f55975d02802e46f8da6497ebafc616bded4c4272ba6d6935e1de6",
+  "en": "It could happen to me just as easily.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387fbb0",
+  "sha256": "92d9df0d1138149f61ed9264ff1f90255b5423692c283b20c9258e29b4e07aa4",
+  "en": "No, Show! Don't let that happen to you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387fcd0",
+  "sha256": "cf91402483d86bca27bed3930ea4cf0a6ad89115859aa07475449845aa29d637",
+  "en": "It's okay, Cham… I'll keep it under control. I promise.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387fe40",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387fe90",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0387fed0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ }
+]

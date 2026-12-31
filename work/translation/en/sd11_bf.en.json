@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:10a82340",
+  "sha256": "abea9628b579ee66b859e498bc07d6f1598505030a4a39abcd20d7df86970935",
+  "en": "The shuttle and HLV are safely in orbit. Eight minutes to Cosmo Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a82580",
+  "sha256": "ac31140c3d53eafaa5212c49a6b3460de3bd2847a365e516cf9968ba3fefc724",
+  "en": "However, Cosmo Base's orbit has become highly unstable. Its control systems may be down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a82820",
+  "sha256": "779a35c35b00663839653ad53031a46be9d854433b9da64c6299891118caa58c",
+  "en": "Whoa, don't tell me it's falling!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a829c0",
+  "sha256": "d983d60bc0d70999e26221b9851ca9ebca2c2a0eeed5d461324fe59f2fafe8f8",
+  "en": "I'm afraid it is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a82a70",
+  "sha256": "f16b4a18ad19a5e65183b1f12dbf489aea687ef4f6786773d5c7ce46ac9c528f",
+  "en": "It's on course to hit the ocean, but if the reactor explodes in the atmosphere, it could contaminate a vast area.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a82d80",
+  "sha256": "8de6a0ea6c96947c719295e40418032f6604fdbdd0158d0080d29ae89beadaf0",
+  "en": "To stabilize its orbit, we must restart the reactor deep inside the base and restore the control system.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a83070",
+  "sha256": "e6647234630659af83a17abe0747c64290d0ee772df276498fe8366cfbe15904",
+  "en": "We've installed a backup boot program for the control system in Cosmo Diver.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a832d0",
+  "sha256": "5ffc2534f0e4f55b5f77de051bbe9cfaca5b5e031e188da4a037591f7613a831",
+  "en": "Get the Diver to the reactor and connect it to the control system. That should let us restore the orbit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a835a0",
+  "sha256": "96af2b938bd11bfd09eb661e4de262bb52ecddfa7cbfd3a245600b9664521854",
+  "en": "Roger. Sounds like only small units can come in with us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a83720",
+  "sha256": "8f5b43391f0edbe35f9a1905ff1cfaf6a6f203f7a4a32debc4a4c7f523352341",
+  "en": "Correct. The remaining medium and large units will correct the base's course from outside…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a838f0",
+  "sha256": "12a589aa0dfb3158865ee234d0659fb2913550530f2b27b5bf718675befe808f",
+  "en": "Huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a83930",
+  "sha256": "e2a3ac288ea86b2e65883ed9b4b41d0890302d965e95e94a67048c8af48ebf22",
+  "en": "What's wrong, Lieutenant?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a839e0",
+  "sha256": "8b79eef092d2b1e9d9095dff54532c0fcea05737c4a14ecd3de0d54ff94f3a6c",
+  "en": "These readings… Titans mobile suits?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a83b30",
+  "sha256": "925914b2ae574733d46f5662f86044850cd588cb64053ab53f43783a6442e48c",
+  "en": "We've got trouble! The Titans are headed for Cosmo Base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a83d00",
+  "sha256": "37c9ea538e3a98b6de64c69f1d15ebce841017ad4a02dc0a90101d9e972f01e4",
+  "en": "So they came after all…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a83d90",
+  "sha256": "29969ba1c2115741f8fc9b52ffeceb76fcf158ac600972bf1c05fb39a60737d1",
+  "en": "Looks like we'll need a change of plans.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a83ec0",
+  "sha256": "255aa443432bb005dd031fee0c5d11cb4f63d6c075d22994c14a6fecbd2b9a75",
+  "en": "What do you think they're after? Blowing up the base? Or taking it over?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84080",
+  "sha256": "7acca1e3d134f714f501902f0f66003bcbd55f39022413678742d8a17aec0ed5",
+  "en": "Same difference. Cosmo Base is A3's surveillance post. Lose it and we're in deep trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84310",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Damn…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84360",
+  "sha256": "443b2109ed9cf497e48b3693c4def07c18578268a9976a9ec30bd948a80d3d8c",
+  "en": "We have no choice! All units except the entry team, do everything you can to stop the Titans!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84590",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84600",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84640",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84670",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84690",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a846c0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84700",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a84730",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

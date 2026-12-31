@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:021ab0f0",
+  "sha256": "8d776262a31278a5ddfd4d32ac3f6d9af008c7f73cd330201394f114490a17a7",
+  "en": "One enemy through the defense line!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021ab1e0",
+  "sha256": "dd6ad339786fbd09df332fcb10e5af973bc88ad5813b208ad0405ee6ca1413e0",
+  "en": "Another enemy has broken through!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021ab2c0",
+  "sha256": "02789065a9fcd7bb3d668a5854cced5d9de8298e9e8271808f90a492749b252b",
+  "en": "One more enemy got past us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021ab3b0",
+  "sha256": "1cc1b93515d555d54af969ef118ea4268160c349acb256b969b3eb02a6b129e0",
+  "en": "Another one through! We can't let any more pass!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021ab500",
+  "sha256": "3aa9b2b2fe87c24485e8843b40d2a03e25da33821c5e0786e40a959011b9bc92",
+  "en": "N-No…! Signal lost from the Cosmo Base entry team!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021ab6c0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

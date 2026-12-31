@@ -1,0 +1,500 @@
+{
+ "title": "Voice Cast",
+ "cast": [
+  "Koji Kabuto",
+  "Tetsuya Tsurugi",
+  "Duke Gorgon",
+  "Great Dark General",
+  "",
+  "Ryoma Nagare",
+  "Hayato Jin",
+  "Benkei Kuruma",
+  "",
+  "Akira Hibiki",
+  "Chikara Jinguji",
+  "Gohrai Kyoretsu",
+  "Gekido Kyoretsu",
+  "Demon Emperor Barao",
+  "",
+  "Hyoma Aoi",
+  "General Dangel",
+  "Commander Warchimedes",
+  "Empress Janera",
+  "",
+  "Shinobu Fujiwara",
+  "Ryo Shiba",
+  "",
+  "Show Zama",
+  "Marvel Frozen",
+  "Bern Bunnings",
+  "Todd Guinness",
+  "Musy Poe",
+  "Jeryl Coochibie",
+  "Allen Brady",
+  "Fey Chenka",
+  "Galamity Mangun",
+  "Dar",
+  "Niette",
+  "Ciela Lapana",
+  "Drake Luft",
+  "Bishott Hatta",
+  "",
+  "Kamille Bidan",
+  "Quattro Bajeena",
+  "Amuro Ray",
+  "Emma Sheen",
+  "Four Murasame",
+  "Hayato Kobayashi",
+  "Yazan Gable",
+  "Buran Blutarch",
+  "Paptimus Scirocco",
+  "Haman Karn",
+  "Bright Noa",
+  "Ben Wooder",
+  "",
+  "Heero Yuy",
+  "Zechs Merquise",
+  "Duo Maxwell",
+  "Trowa Barton",
+  "Quatre Raberba Winner",
+  "Chang Wufei",
+  "",
+  "Kira Yamato",
+  "Athrun Zala",
+  "Cagalli Yula Athha",
+  "Shinn Asuka",
+  "Lunamaria Hawke",
+  "Rey Za Burrel",
+  "Neo Roanoke",
+  "Stella Loussier",
+  "Lacus Clyne",
+  "Auel Neider",
+  "Sting Oakley",
+  "Yzak Joule",
+  "Dearka Elsman",
+  "Murrue Ramius",
+  "Talia Gladys",
+  "",
+  "Hikaru Ichijo",
+  "Roy Focker",
+  "Maximilian Jenius",
+  "Hayao Kakizaki",
+  "Milia 639",
+  "Claudia LaSalle",
+  "Britai 7018",
+  "Bruno J. Global",
+  "",
+  "Shin Kudo",
+  "",
+  "Ayato Kamina",
+  "Elvy Hadhiyat",
+  "Hiroko Asahina",
+  "Mamoru Torigai",
+  "Masayoshi Kuki",
+  "",
+  "Goh Saruwatari",
+  "Anna Saruwatari",
+  "Shizuru Fujimura",
+  "Tetsuya Koji",
+  "Mira Ackerman",
+  "Lou Roux",
+  "Ken",
+  "",
+  "Keiji Tachibana",
+  "Valentina Leanica",
+  "Shuichiro Yukimura"
+ ],
+ "roles": [
+  "Original Game Music and Performance",
+  "Development Management",
+  "Lead Designer",
+  "Map and Background Design",
+  "2D Interface Design",
+  "Unit Modeling and Animation",
+  "Lead Programmer",
+  "2D Effects Design",
+  "Director|Producer",
+  "Staff|Programming",
+  "Game Balance|Sound Effects",
+  "Direction|Script"
+ ],
+ "staff": [
+  [
+   0,
+   6,
+   "Character Graphics"
+  ],
+  [
+   0,
+   21,
+   "Studio P-Cock"
+  ],
+  [
+   0,
+   177,
+   "Character Design"
+  ],
+  [
+   0,
+   244,
+   "Opening CG Movie Staff"
+  ],
+  [
+   1,
+   5,
+   "Kaina"
+  ],
+  [
+   1,
+   22,
+   "Phase Planet Japan"
+  ],
+  [
+   1,
+   59,
+   "CG Producers"
+  ],
+  [
+   1,
+   111,
+   "CG Director|Lead CG Artist"
+  ],
+  [
+   1,
+   158,
+   "CG Artists"
+  ],
+  [
+   2,
+   17,
+   "Compositing"
+  ],
+  [
+   2,
+   68,
+   "Modeling Support"
+  ],
+  [
+   2,
+   82,
+   "Anima-Roid"
+  ],
+  [
+   2,
+   98,
+   "(The Modeling Demons)"
+  ],
+  [
+   2,
+   128,
+   "Music"
+  ],
+  [
+   2,
+   179,
+   "Mixing Engineer|Assistant Engineer"
+  ],
+  [
+   2,
+   224,
+   "Strings"
+  ],
+  [
+   3,
+   11,
+   "Guitar|Bass"
+  ],
+  [
+   3,
+   49,
+   "Drums"
+  ],
+  [
+   3,
+   108,
+   "Synthesizer|Mastering"
+  ],
+  [
+   3,
+   149,
+   "Sound Director"
+  ],
+  [
+   3,
+   192,
+   "Sound Management"
+  ],
+  [
+   3,
+   206,
+   "BEC Sound Team"
+  ],
+  [
+   3,
+   245,
+   "Voice Director"
+  ],
+  [
+   4,
+   42,
+   "Voice Production"
+  ],
+  [
+   4,
+   74,
+   "(Arts Pro)"
+  ],
+  [
+   4,
+   110,
+   "Recording Studio"
+  ],
+  [
+   4,
+   161,
+   "Sales and Publicity"
+  ],
+  [
+   5,
+   43,
+   "Support Staff"
+  ],
+  [
+   5,
+   111,
+   "Debugging"
+  ],
+  [
+   5,
+   126,
+   "BEC Quality Assurance"
+  ],
+  [
+   5,
+   231,
+   "Special Thanks"
+  ],
+  [
+   6,
+   25,
+   "BEC CG Department"
+  ],
+  [
+   6,
+   58,
+   "(Kame Co., Ltd.)"
+  ],
+  [
+   6,
+   127,
+   "With the Cooperation of"
+  ],
+  [
+   6,
+   141,
+   "Ashi Productions"
+  ],
+  [
+   6,
+   159,
+   "Sotsu"
+  ],
+  [
+   6,
+   176,
+   "Dynamic Planning"
+  ],
+  [
+   6,
+   193,
+   "Toei"
+  ],
+  [
+   6,
+   210,
+   "Tohokushinsha Film Corporation"
+  ],
+  [
+   6,
+   227,
+   "Big West"
+  ],
+  [
+   6,
+   244,
+   "IMAGICA Imageworks"
+  ],
+  [
+   7,
+   7,
+   "Media Factory"
+  ],
+  [
+   7,
+   43,
+   "Production Partners"
+  ],
+  [
+   7,
+   58,
+   "Sunrise"
+  ],
+  [
+   7,
+   74,
+   "Arts Pro"
+  ],
+  [
+   7,
+   91,
+   "Artpresto"
+  ],
+  [
+   7,
+   108,
+   "Lay-Up"
+  ],
+  [
+   7,
+   145,
+   "Production Coordinator"
+  ],
+  [
+   7,
+   196,
+   "Development Manager"
+  ],
+  [
+   7,
+   247,
+   "Executive Producer"
+  ],
+  [
+   8,
+   85,
+   "Developed by"
+  ],
+  [
+   8,
+   99,
+   "N.K. System"
+  ],
+  [
+   8,
+   116,
+   "BEC"
+  ],
+  [
+   8,
+   132,
+   "Banpresoft"
+  ],
+  [
+   8,
+   210,
+   "Published by"
+  ],
+  [
+   8,
+   224,
+   "Banpresto"
+  ]
+ ],
+ "sources": [
+  [
+   728901504,
+   32768,
+   "63536dadbd2df99773906d6b727da7eb1d0ce95ec33f6324a439625e452f55cd"
+  ],
+  [
+   728934368,
+   32768,
+   "a2564df2e926dbb0719b0cde84b41fb514b8d8113f65cb32a70af80652998453"
+  ],
+  [
+   728737184,
+   32768,
+   "224e9088eb337a903ee226cd6598848e8e6a80afc5e91ae70497c9a035aa75aa"
+  ],
+  [
+   728770048,
+   32768,
+   "7e6015d4985df81b48475fbb47cac1d222c3881d4b901dc130fa6efdba9db281"
+  ],
+  [
+   728802912,
+   32768,
+   "fac6bc6d90154e85e1e3ccf8dcecfb0329a5eaf64c1e4d136fef3f1b83fe38ab"
+  ],
+  [
+   728835776,
+   32768,
+   "760e1169bd4aa983bac4478f84c5ee582dcc9b2e7fc6bb19945a37c714b5d945"
+  ],
+  [
+   728868640,
+   32768,
+   "b7498adf8efe02f27260660f33b322e1ce2e237ef9663ca3e11cce5e0a216f7d"
+  ],
+  [
+   729339808,
+   30720,
+   "c887b3351d835d14ff90c6c7d2849b17e09f74482e2bd320f6d59d492d1f6a43"
+  ],
+  [
+   729370624,
+   30720,
+   "ac0f614c581f082c92a5a80a83a402fc0826427aa547380ba096ecbee988d46e"
+  ],
+  [
+   729401440,
+   25600,
+   "b90c554140d7e69f01bbf0e473bb5c7acefd85a73acc4284991cdcf5bd6e4e53"
+  ],
+  [
+   729492144,
+   32768,
+   "329cf2e0895082df8b297464b40d215b4c00bd36e437851feb80d3e36d543abc"
+  ],
+  [
+   729525008,
+   32768,
+   "abbe443ada668b3204fea1e6223c23eef22acbe8330b35b9c5104e7fe44e2f49"
+  ],
+  [
+   729557872,
+   32768,
+   "8b093ca1d5541440527b9f4fc161757afb40cd8ed894e97b4fa6241fa3e8b2f7"
+  ],
+  [
+   729590736,
+   32768,
+   "1c242ecab1707d6789d4c579b84f701b322718d9169593a2ae36256988389cfb"
+  ],
+  [
+   729623600,
+   32768,
+   "8b37b601172e9f7dec92b9b1c57670cc3238593818d965cf5de31724ddb37222"
+  ],
+  [
+   729656464,
+   32768,
+   "be47abe53965648477d36463a6d541d6d6dd8a52925a93db0c0a12237385e4c8"
+  ],
+  [
+   729689328,
+   32768,
+   "615fdb7f74e4584337e8694d08345590f33f33e84e2cc81c14b7c9706772a611"
+  ],
+  [
+   729722192,
+   32768,
+   "23e2033ee33d39d4ff780337ec94779c269fa22f383c86e4895a253da19b0cef"
+  ],
+  [
+   729755056,
+   32768,
+   "ff9dceaa0258ed941c82b38562f84c42f15eb9953c5cf65b7654ca42816458cb"
+  ]
+ ]
+}

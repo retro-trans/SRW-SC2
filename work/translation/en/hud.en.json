@@ -1,0 +1,4997 @@
+{
+ "01:000c2ca0": {
+  "en": "Low EN",
+  "sha256": "eb82d732b0da15768fe862973654a0a0f24034172c47aeafc85f81d3f1b50acc",
+  "index": 4
+ },
+ "01:000c2d20": {
+  "en": "No Lock",
+  "sha256": "44ae0b3e3851ca0c6b1433db497e0c2369f012599771e2a90c1386d185a0aecc",
+  "index": 5
+ },
+ "01:000c2de0": {
+  "en": "Out of Range",
+  "sha256": "b09ae4f125dd082be6c7f500eeeee07c817f2b7713290d9e0d8d5305ebf356b8",
+  "index": 6
+ },
+ "01:000c2e40": {
+  "en": "No Attacks",
+  "sha256": "e370909441301bc79ae052e5c7910a08b7c5bd9aa93efd4b3d3a43c02580e381",
+  "index": 7
+ },
+ "01:000c2f90": {
+  "en": "Time",
+  "sha256": "c6c260a93b027214fc032a847b76117aa2fdb8a3f88bc1d19472b48e7627e599",
+  "index": 8
+ },
+ "01:000c2ff0": {
+  "en": "Kills",
+  "sha256": "aa1cea0c33b36c6e39303f5ea09639dc95eb2a28642cc9f7c975b18cb5de121f",
+  "index": 9
+ },
+ "01:000c3030": {
+  "en": "HP/Max",
+  "sha256": "b3c8a1c3e81b951fa026bd91bec97421cd20d42372099b42373e7e14bc9ae414",
+  "index": 10
+ },
+ "01:000c30a0": {
+  "en": "Power",
+  "sha256": "cf35a374cf4fd1a732c8f8e218814c19c014bfd6d506d0762f3686fd2856f07b",
+  "index": 11
+ },
+ "01:000c30e0": {
+  "en": "Tactics",
+  "sha256": "a2f59dc6326e2c355e181f1cdca649494ddd838ace28e093901c36203047847d",
+  "index": 12
+ },
+ "01:000c3140": {
+  "en": "Speed",
+  "sha256": "4b1bf38cbb3c193dd39e8d0f0a34d7fd764798143e9618735bf73f345c83a098",
+  "index": 13
+ },
+ "01:000c3190": {
+  "en": "Response",
+  "sha256": "c24ee91f3245d10431e0dd98946271ef46e6716e81753254e3346e73ea472407",
+  "index": 14
+ },
+ "01:000c31e0": {
+  "en": "Armor",
+  "sha256": "7ca5077734ef28ed91c3b96d93087a5a1bbb25161920bf3d072f19153b204012",
+  "index": 15
+ },
+ "01:000c3210": {
+  "en": "Melee",
+  "sha256": "bbba3e1d915896584d2bd55f719f03e93a711757305ac816567cae186f9f5d22",
+  "index": 16
+ },
+ "01:000c3240": {
+  "en": "Guard",
+  "sha256": "7b3372ee7fb9d99bb6cc2e5860cc4652129aee668b8bd04a9cf4f796d6113880",
+  "index": 17
+ },
+ "01:000c3280": {
+  "en": "Search/Track",
+  "sha256": "6b4529385194bd80710390a77d4b1a7144a85ee7b30eed38e450c843654baabf",
+  "index": 18
+ },
+ "01:000c32e0": {
+  "en": "Ranged",
+  "sha256": "c75e6298c725befeda66e88c874451c4933e421d1a18b2bc078e3785ab5db267",
+  "index": 19
+ },
+ "01:000c3310": {
+  "en": "Evade",
+  "sha256": "82460b855d2556754b0321edbfb4a862e05dd3691e88f1a6da4ce0bd70398a69",
+  "index": 20
+ },
+ "01:000c3340": {
+  "en": "Upkeep",
+  "sha256": "89a72185219cf8add5ff110318524bf9034a874a8d483aeefc46ae68dbee2554",
+  "index": 21
+ },
+ "01:000c3390": {
+  "en": "Effect",
+  "sha256": "441f12e740b878fe0e0fb7b0f786732a2ec35a575b19fa643e1be37c27e9d6f9",
+  "index": 22
+ },
+ "01:000c33c0": {
+  "en": "Owned",
+  "sha256": "4e53f8c5c461161325d340a6d7d524e42555cbcd4ec13e273827aeebfe95aabd",
+  "index": 23
+ },
+ "01:000c33f0": {
+  "en": "Resist",
+  "sha256": "1a68c637d0dfaf6035ef5b476e7052dcadae2ba0b5c468a7e2b2aa3e68a05b19",
+  "index": 24
+ },
+ "01:000c3420": {
+  "en": "Break",
+  "sha256": "c0e80049eaa2e209a0d52ee880a0782e808d3b0f2e3bd544cd99495c3b4104fb",
+  "index": 25
+ },
+ "01:000c3470": {
+  "en": "Crit",
+  "sha256": "66d58bb500e469afa387a82fd89d6c681703a06197a68e94898789c49045f6af",
+  "index": 26
+ },
+ "01:000c34e0": {
+  "en": "Stun",
+  "sha256": "8b8f6535b300b95a75fa7e5a09e5ebfd319f5e43783adf192b567161bc5dba83",
+  "index": 27
+ },
+ "01:000c3520": {
+  "en": "Special",
+  "sha256": "58689dcfdafc24f924ad7adda46c10db4f79099b4a314a077a1984bb34e81c4c",
+  "index": 28
+ },
+ "01:000c3720": {
+  "en": "Attack",
+  "sha256": "0a6ce52ec68232486c0bf8bcb5b47d64fe92a8dde82ec246056b0650b01354de",
+  "index": 35
+ },
+ "01:000c3750": {
+  "en": "Defend",
+  "sha256": "e173856865c2550d57ba18b50e14058b67db6c7688041dae917b5e5b2a499faa",
+  "index": 36
+ },
+ "01:000c3780": {
+  "en": "Charge",
+  "sha256": "7a2921cb8892fc95bd381d988ffceea2b300473da4b01db0bc3266dfa217e3f9",
+  "index": 37
+ },
+ "01:000c37d0": {
+  "en": "Snipe",
+  "sha256": "0774bbfe477c35e9048736630ba1d1196fa18ed1dedaf30b062cf26e8459e7dd",
+  "index": 38
+ },
+ "01:000c3820": {
+  "en": "Decoy",
+  "sha256": "804aea13e53e2e3eed55997f8be81b46ab35bfd10cfb6f531cc1c48cd379df8c",
+  "index": 39
+ },
+ "01:000c3870": {
+  "en": "Pin",
+  "sha256": "1346d868081fe09cc3c8417138a718736b0f5ff0cbfc627f417a33f7ca8acfe1",
+  "index": 40
+ },
+ "01:000c38c0": {
+  "en": "Avoid Combat",
+  "sha256": "2719a6d8d005b0bd3f0a2355805bdaf92053431160d1a700dababdfc8c384c87",
+  "index": 41
+ },
+ "01:000c3910": {
+  "en": "Custom",
+  "sha256": "aa62a2726461790ef0c1833c1c5d67b542371d5f14d9aec81dc9c0bd2624a19f",
+  "index": 42
+ },
+ "01:000c3960": {
+  "en": "(Point)",
+  "sha256": "90a685006bc98024e4a3723728dca94b2eaab26fa7e99ac9ad5554bfb44a70ce",
+  "index": 43
+ },
+ "01:000c39a0": {
+  "en": "(Near)",
+  "sha256": "08e6dde20987067c81c81cedb094e1a96776b8a011c07b1a978ece4218e0948c",
+  "index": 44
+ },
+ "01:000c39e0": {
+  "en": "(Mid)",
+  "sha256": "6db55b9d7f99dadaad82e3a4b732682b6e6959666d85d3d1e4e5abea14c3cc84",
+  "index": 45
+ },
+ "01:000c3a20": {
+  "en": "(Long)",
+  "sha256": "8b876d7db7fd98414cb36dc961c24e694fdc0158d1aa3698bbbbf3463dcd4d5c",
+  "index": 46
+ },
+ "01:000c3a60": {
+  "en": "(Far)",
+  "sha256": "0da2aa17f6afa717df5ea3edc67d296a0ee6dc6bf7b3cfc9678530977c3d0f47",
+  "index": 47
+ },
+ "01:000c3ae0": {
+  "en": "ON",
+  "sha256": "92e516f8c4273ec8088a855b83e2f222cfbbf9615c39240c499bef0683d62baf",
+  "index": 49
+ },
+ "01:000c3b10": {
+  "en": "OFF",
+  "sha256": "5816f5755ae5e35b600e1178c97cb6e5c538e1640f17985308e7982e7b07ee87",
+  "index": 50
+ },
+ "01:000c3b50": {
+  "en": "Yes",
+  "sha256": "7e11d950e5513e87f271f90a8804839289b4754e40eeb1876c74c41f7588a455",
+  "index": 51
+ },
+ "01:000c3b80": {
+  "en": "No",
+  "sha256": "b7851a53aab64a60af70e0d8ddebbb2e6659b857b4a844f373c998d9c1ae6813",
+  "index": 52
+ },
+ "01:000c3c00": {
+  "en": "Route (Engage)",
+  "sha256": "4aa42988e06cd407068b3ab42ea90a6ccb602a7c8626b992f4bb284619b9932c",
+  "index": 54
+ },
+ "01:000c3c80": {
+  "en": "Route (Move First)",
+  "sha256": "9e2aa5474fc1b305aa41091753ba274ead4c4567b1c07a064993fe6eec7bf0b9",
+  "index": 55
+ },
+ "01:000c3d20": {
+  "en": "Follow",
+  "sha256": "94f7df9b03c273d4f1b257a41a1e61966e8e1e8962351a2297524c21407c70fe",
+  "index": 56
+ },
+ "01:000c3d50": {
+  "en": "Follow Me",
+  "sha256": "991769591ecd6dcaa5948082bcef09a11bd2c8b603c6cbc3cb5cf170c15572d1",
+  "index": 57
+ },
+ "01:000c3da0": {
+  "en": "All",
+  "sha256": "b5e06c556d75058aab997f502b82bf38f57bb6b2a83c32aa5f6ce29577d14161",
+  "index": 58
+ },
+ "01:000c3e70": {
+  "en": "Attack",
+  "sha256": "0a6ce52ec68232486c0bf8bcb5b47d64fe92a8dde82ec246056b0650b01354de",
+  "index": 59
+ },
+ "01:000c3ea0": {
+  "en": "Defend",
+  "sha256": "e173856865c2550d57ba18b50e14058b67db6c7688041dae917b5e5b2a499faa",
+  "index": 60
+ },
+ "01:000c3ed0": {
+  "en": "Charge",
+  "sha256": "68bf63136576900ef235a7fac2585b7bb57d313597532f6baca94ca5453fcde7",
+  "index": 61
+ },
+ "01:000c3f00": {
+  "en": "Snipe",
+  "sha256": "60b6c8ae8083f8803db231d6215daa9a9b328ced5ebc171e6fcedfdd70a69d27",
+  "index": 62
+ },
+ "01:000c3f30": {
+  "en": "Decoy",
+  "sha256": "a834c7336da0438c3ec20571d62cafadd1b2accb0ba0131f6d7ba9bf87d46ea9",
+  "index": 63
+ },
+ "01:000c3f50": {
+  "en": "Pin",
+  "sha256": "475cb1dde96d1e28d77d09e8070643eaba79a8a0d6bad90e9a4a2fffcf509368",
+  "index": 64
+ },
+ "01:000c3f90": {
+  "en": "Avoid Combat",
+  "sha256": "2719a6d8d005b0bd3f0a2355805bdaf92053431160d1a700dababdfc8c384c87",
+  "index": 65
+ },
+ "01:000c3fe0": {
+  "en": "Custom",
+  "sha256": "aa62a2726461790ef0c1833c1c5d67b542371d5f14d9aec81dc9c0bd2624a19f",
+  "index": 66
+ },
+ "01:000c4030": {
+  "en": "Use",
+  "sha256": "c48e9c8e184a979e95c69ebbba9f6bd045493b1389b47f9d5687f8c2213b803a",
+  "index": 67
+ },
+ "01:000c4060": {
+  "en": "Attack",
+  "sha256": "bc404bf8cda5cee71ae0278c5b3002337a9767f141680bf074c08b752b239364",
+  "index": 68
+ },
+ "01:000c40a0": {
+  "en": "Power",
+  "sha256": "cf35a374cf4fd1a732c8f8e218814c19c014bfd6d506d0762f3686fd2856f07b",
+  "index": 69
+ },
+ "01:000c40e0": {
+  "en": "Typ",
+  "sha256": "94be55a40e6f3cbdc27c1f1aa93afabb5e7ac848e6326dc97a0f2d8212b6fffc",
+  "index": 70
+ },
+ "01:000c4120": {
+  "en": "EN",
+  "sha256": "125731b40cc1dce62fc686786cdacbd28758fc9815c16b63b75c645829ce4544",
+  "index": 71
+ },
+ "01:000c4150": {
+  "en": "B",
+  "sha256": "5d27b65e09370a15db550a49d8ff2e2ee11782da428280b5d16c9c41d5e47ced",
+  "index": 72
+ },
+ "01:000c4170": {
+  "en": "C",
+  "sha256": "ba360506bdc429010a208408f11d2988d7bc83424a1f3e5c300839da2e039dee",
+  "index": 73
+ },
+ "01:000c4190": {
+  "en": "S",
+  "sha256": "49c2f77b6070a4a6201e15c4fe213edecc42f2f6da2f766e3b09fdaff59914e0",
+  "index": 74
+ },
+ "01:000c41b0": {
+  "en": "Defense",
+  "sha256": "a0656cb2629462b638657a5a7aa3d928428df72036f9f88f7ef8d7c3ea4095ff",
+  "index": 75
+ },
+ "01:000c4200": {
+  "en": "Break",
+  "sha256": "bfb8fc97d7c30c1a488867cec33aa34cf4939f4b6265fdf8d64cfb07dda2f44b",
+  "index": 76
+ },
+ "01:000c4270": {
+  "en": "Crit",
+  "sha256": "682c952f78f6c25d1c39cc477c2056ee18cc416d70b9d7a5f26b8c7bdd508d82",
+  "index": 77
+ },
+ "01:000c4300": {
+  "en": "Stun",
+  "sha256": "55f46bf75a22867897534b8f896d036a58aaebfcab2b14fe93379424ccf8ba95",
+  "index": 78
+ },
+ "01:000c4360": {
+  "en": "Special",
+  "sha256": "87272a1aa146c807c71739ca45ac3711639ec00ba146478ea5b16889122b8fc7",
+  "index": 79
+ },
+ "01:000c43c0": {
+  "en": "Ground",
+  "sha256": "e1cecb605406f3adc7b84f323137dfb4dc5973c264c60681deb3a07fc8c31605",
+  "index": 80
+ },
+ "01:000c4410": {
+  "en": "Air",
+  "sha256": "e5257bd069412602b6861e37deddd821e5c9523cbf1e87d4a9b1cf012af1574c",
+  "index": 81
+ },
+ "01:000c4460": {
+  "en": "Air Hover",
+  "sha256": "9835512b332d27e35327b9d6531d0fcf9587bfd1549c65dd9429bb96928b0fcd",
+  "index": 82
+ },
+ "01:000c4500": {
+  "en": "Ground Hover",
+  "sha256": "d76ce733ed69c5988c82ddf75aee759de11696cb84b7ff97cfc4420a75bb837b",
+  "index": 83
+ },
+ "01:000c45a0": {
+  "en": "Flight",
+  "sha256": "dd1192bd2017e06bcbf6b33ff4b2efc1944048431e21b37dbf61fd4057e3763d",
+  "index": 84
+ },
+ "01:000c45f0": {
+  "en": "Spare",
+  "sha256": "ff619296f93f0585b5ae515ec80b24c6872e63d5a4dddfe849c055dcb660e544",
+  "index": 85
+ },
+ "01:000c4620": {
+  "en": "Spare",
+  "sha256": "ff619296f93f0585b5ae515ec80b24c6872e63d5a4dddfe849c055dcb660e544",
+  "index": 86
+ },
+ "01:000c4650": {
+  "en": "Spare",
+  "sha256": "ff619296f93f0585b5ae515ec80b24c6872e63d5a4dddfe849c055dcb660e544",
+  "index": 87
+ },
+ "01:000c4700": {
+  "en": "Power:",
+  "sha256": "f6ede828672a8eca94d8085d3b6932680d1fec521dac1dcce2eed0ed3072196a",
+  "index": 88
+ },
+ "01:000c4760": {
+  "en": "EN Cost:",
+  "sha256": "78e98077263f46a17d1e8018913eb50c8ba0ca68b9616ea8cd0b7a60ceca2d88",
+  "index": 89
+ },
+ "01:000c47c0": {
+  "en": "Range:",
+  "sha256": "2541dce1a007b80eb8ed42621db309b5290ff1f083362a3ff58d391b2fc7db1f",
+  "index": 90
+ },
+ "01:000c4820": {
+  "en": "Pierce %",
+  "sha256": "d743d983860d9e333ed777d96a4193f50d9d95f76129da54fa66fec2f60d86b5",
+  "index": 91
+ },
+ "01:000c48c0": {
+  "en": "Will:",
+  "sha256": "0d8b0a12ed6d34b4c8d3649a87d35f8b8f20b6bedb2cc7ce077630a94ea8c83b",
+  "index": 92
+ },
+ "01:000c4930": {
+  "en": "Shape:",
+  "sha256": "4facbf3101980568020a778dac547606e2fbb78b6abf99834c41f65c12930aca",
+  "index": 93
+ },
+ "01:000c49a0": {
+  "en": "Target:",
+  "sha256": "a9f72fcbcd49e3811b875b87ab6a898c17a7c9be76da8190d5117be7e70ba99d",
+  "index": 94
+ },
+ "01:000c49e0": {
+  "en": "Effect:",
+  "sha256": "0785d4af8b4c58ae27a18d0c61e66f93145d1f547c7cfc6ab93a68f9a55142ea",
+  "index": 95
+ },
+ "01:000c4a20": {
+  "en": "Line",
+  "sha256": "8fafd0f6e6db6b8772e2560d92a985966ef90e3c88fc051f6ff3b324d4d2db15",
+  "index": 96
+ },
+ "01:000c4a50": {
+  "en": "Sphere",
+  "sha256": "568af13a6036fa5354529b3de3daca03fc76b8b8fd55ce09141193a34cd2d592",
+  "index": 97
+ },
+ "01:000c4a70": {
+  "en": "Cone",
+  "sha256": "0d5d02682fbf812d8940415ab2d2f2ac9181092e1f8fe0f6b00753b9ebbc59cd",
+  "index": 98
+ },
+ "01:000c4aa0": {
+  "en": "Column",
+  "sha256": "e251b40000d0c74ffafb28d330335d33a3a20be7baa92eba3d0dc6b21ce1d695",
+  "index": 99
+ },
+ "01:000c4ad0": {
+  "en": "Free",
+  "sha256": "aacfb54b3a8892c6314d8ce5d72d7c33abc6a1121d24c1309b253e793b42b271",
+  "index": 100
+ },
+ "01:000c4b00": {
+  "en": "None",
+  "sha256": "2b3ef16daeebd02f37fa0dd3cd864c7495245129b0fc00f1565a4df978394429",
+  "index": 101
+ },
+ "01:000c4b30": {
+  "en": "One enemy",
+  "sha256": "91ca3914306b499bd1d286f0bd9a15c6ee01231be5c2dd07b68f063fff6c2ad8",
+  "index": 102
+ },
+ "01:000c4bb0": {
+  "en": "Enemies",
+  "sha256": "a1b6bf9d02853e5a119d31ab0dc77f1104957993e9d9cf68621ac329d090f18e",
+  "index": 103
+ },
+ "01:000c4c50": {
+  "en": "All units",
+  "sha256": "2bbc7402a9bba5eb56818bd5f0b7f88bc8e3c7ee9e8a8edd92c75ea3ddd4f45e",
+  "index": 104
+ },
+ "01:000c4cf0": {
+  "en": "Self",
+  "sha256": "90c6ae4889eb8adfb3237ecd1d40dfa2b4141583f207c5e844f4b2799fecad94",
+  "index": 105
+ },
+ "01:000c4d20": {
+  "en": "None",
+  "sha256": "2b3ef16daeebd02f37fa0dd3cd864c7495245129b0fc00f1565a4df978394429",
+  "index": 106
+ },
+ "01:000c4d50": {
+  "en": "Stun 5 sec",
+  "sha256": "b782fe36329f396435dabd12e30679cb050a760744dac40e3b47d6bccd962468",
+  "index": 107
+ },
+ "01:000c4dc0": {
+  "en": "Armor -5%",
+  "sha256": "aef2cd4f7a8c06d3976477d3b56f39478fd598fca587d2e4f6b1d817bc49abe5",
+  "index": 108
+ },
+ "01:000c4ea0": {
+  "en": "Valor",
+  "sha256": "7715feb8038a9f1f6b115f0792edef31c9d5df62384f7a05f4882fa4dfb94801",
+  "index": 109
+ },
+ "01:000c4ed0": {
+  "en": "Full Force",
+  "sha256": "cb434f18a82560a52e88b4f70ba6c8ae2f77ee7b54628740b79849bdac407eaa",
+  "index": 110
+ },
+ "01:000c4f00": {
+  "en": "Direct Hit",
+  "sha256": "1bad52805e0225f0a1577308d2972f4e240ca549b3a516cbf72ddb32ef39cd04",
+  "index": 111
+ },
+ "01:000c4f30": {
+  "en": "Focus",
+  "sha256": "c69823799f06a4933842b36166d9512f94f02120bda3a56419918fbf65edcae1",
+  "index": 112
+ },
+ "01:000c4f60": {
+  "en": "Wall",
+  "sha256": "7ee5826262c4de693a497f4bede864e84ddaf0357142041660fc481cbef392e0",
+  "index": 113
+ },
+ "01:000c4f90": {
+  "en": "Persist",
+  "sha256": "7d90fffd00122b295b63546c9fb399bacf646f562a89349c5b9f392186e9e502",
+  "index": 114
+ },
+ "01:000c4fc0": {
+  "en": "Laugh Off",
+  "sha256": "9753b2a179b1a4adbd06ac0b0e898bae3fde1621823de0023a6ee96e75d8bf02",
+  "index": 115
+ },
+ "01:000c4ff0": {
+  "en": "Flash",
+  "sha256": "a9bde11db4cc03f7ed012c1f7c3330db42c4fdd6bb664a84e673b903cde9dadf",
+  "index": 116
+ },
+ "01:000c5040": {
+  "en": "Accel",
+  "sha256": "8d1db0f2039e77d0fdd30e92475e4ec8772b16a7b20e39f2e81202a6d2903891",
+  "index": 117
+ },
+ "01:000c5070": {
+  "en": "Guts",
+  "sha256": "1fb41593fe9c4fbe918ce159cfd06e6991a7e4a3e0f358ebcfa1fa88ed1c29e6",
+  "index": 118
+ },
+ "01:000c50a0": {
+  "en": "Spirit",
+  "sha256": "ae61cef86d99bd6577c8b9f7ca4214ba68128b57fff06b0a8fd87ffd2df15472",
+  "index": 119
+ },
+ "01:000c50d0": {
+  "en": "Rouse",
+  "sha256": "defabfc5b129da4662f7efcc40b1cbade6ca5ecdf786db712c9c9ff76d6a9932",
+  "index": 120
+ },
+ "01:000c5100": {
+  "en": "Bond",
+  "sha256": "3749da7b3c6d72c8e2b01dcf085ca97d607916930c211866e960bb4e2e409039",
+  "index": 121
+ },
+ "01:000c5150": {
+  "en": "Daunt",
+  "sha256": "784bd7401b2dd95720ecf5d648de7f88c242176d50f8a3cb88b903cde0ba63ce",
+  "index": 122
+ },
+ "01:000c5180": {
+  "en": "Pressure",
+  "sha256": "0c19a93fc67f69326b662e7f904f09b432ee3bf07e2635c4e2f532ad6e68758f",
+  "index": 123
+ },
+ "01:000c51b0": {
+  "en": "Disrupt",
+  "sha256": "013b262a5506b43753fd72a0c76ce387ccb244366f9932741f83de1323d318da",
+  "index": 124
+ },
+ "01:000c51f0": {
+  "en": "Gain",
+  "sha256": "eb883284c66b0bb6b567933adde5982874a9613e31939be498993ff7ff4a2877",
+  "index": 125
+ },
+ "01:000c5220": {
+  "en": "Cheer",
+  "sha256": "bb3db4797bdeb736363e319412d2097375d480136b25438ac1863453fe0fac80",
+  "index": 126
+ },
+ "01:000c5250": {
+  "en": "Awaken",
+  "sha256": "2c25881554a0d926ed3556f72acf4d51a8ce44bd75427a366734820a06c0c7e2",
+  "index": 127
+ },
+ "01:000c5280": {
+  "en": "Love",
+  "sha256": "a17a07b039e2ee84141ae8f36876ab7842444641d507c671585937a765223e6d",
+  "index": 128
+ },
+ "01:000c52c0": {
+  "en": "Repair Kit",
+  "sha256": "c09b28da416eab2fb45d5b06f0b75178409da85f96e11ffccefa1bd2364f0aaa",
+  "index": 129
+ },
+ "01:000c5330": {
+  "en": "Repair Kit P",
+  "sha256": "81e857820e08a9a3484a87803366621b97c7e1b76242bb230876375ec6c7fd4b",
+  "index": 130
+ },
+ "01:000c53b0": {
+  "en": "Fuel Tank",
+  "sha256": "d038fbf56c3c8004d2f418ddfe313d3e71a76c85370cd9273eb08d384bb57f7a",
+  "index": 131
+ },
+ "01:000c5450": {
+  "en": "Fuel Tank P",
+  "sha256": "1b431936f04209de2f700f2953688d34098e55527d26c1f3811137dfc28874cf",
+  "index": 132
+ },
+ "01:000c5500": {
+  "en": "Ampoule",
+  "sha256": "4a94c9fa4112212c9f3f855b64cd5db9fbce0eac3289eedfebc1bcd70580d2a2",
+  "index": 133
+ },
+ "01:000c5580": {
+  "en": "Chaff Pod",
+  "sha256": "b612425f66ee27601ebad55fa5613483074746474effcd14899825b77bb45765",
+  "index": 134
+ },
+ "01:000c5610": {
+  "en": "Barrier Generator",
+  "sha256": "428351f94fed2bec6b7183d1f4c27a810cec3a23ef2961b5cf7c2c58bb454ac5",
+  "index": 135
+ },
+ "01:000c5730": {
+  "en": "Auto Transform",
+  "sha256": "d87a88e9e0fecccb7c6c02d222a4fe48d91d6d65307551f1c04c0dd49d105dd7",
+  "index": 136
+ },
+ "01:000c5780": {
+  "en": "Ground",
+  "sha256": "e1cecb605406f3adc7b84f323137dfb4dc5973c264c60681deb3a07fc8c31605",
+  "index": 137
+ },
+ "01:000c57d0": {
+  "en": "Space",
+  "sha256": "86fbf761b5bb174c514dd32a608c1fb6597fba384f794882f0192c88bff5786d",
+  "index": 138
+ },
+ "01:000c5820": {
+  "en": "Air",
+  "sha256": "e5257bd069412602b6861e37deddd821e5c9523cbf1e87d4a9b1cf012af1574c",
+  "index": 139
+ },
+ "01:000c5870": {
+  "en": "Flight",
+  "sha256": "dd1192bd2017e06bcbf6b33ff4b2efc1944048431e21b37dbf61fd4057e3763d",
+  "index": 140
+ },
+ "01:000c58c0": {
+  "en": "Mobile Suit",
+  "sha256": "bb5d88ad40f0e26510b268340aee19b93d703e79118ec69edadc6fb46678797f",
+  "index": 141
+ },
+ "01:000c5950": {
+  "en": "Wave Rider",
+  "sha256": "f9af1c8dfe6f4b9f4f00be0e886387bad5a429710023215e2ca0aeb9d41306a6",
+  "index": 142
+ },
+ "01:000c5a00": {
+  "en": "Battroid",
+  "sha256": "af8488717d3f25263aef99a4c9ac18546f0bc49a89da8d48d3567848bbded9a9",
+  "index": 143
+ },
+ "01:000c5a80": {
+  "en": "GERWALK",
+  "sha256": "25f65709388591b4bb186a26ff2ea9f894b131781f443052ac609e8b06dffa98",
+  "index": 144
+ },
+ "01:000c5b00": {
+  "en": "Battroid Ground",
+  "sha256": "e0e7b3fd3ee5fef488b5672808e1f8732430d2ccacad329fb29d3bfb19eb62cb",
+  "index": 145
+ },
+ "01:000c5bc0": {
+  "en": "Battroid Air",
+  "sha256": "3de6fe6d06770d61ac0c52eb042777b1ff8432f0b360ad402874d99cdfdd6db6",
+  "index": 146
+ },
+ "01:000c5c80": {
+  "en": "GERWALK Ground",
+  "sha256": "0cc1d6a7f88c50aef782d9912456048404ac9d807653d51eafda9ff5c1e29da4",
+  "index": 147
+ },
+ "01:000c5d40": {
+  "en": "GERWALK Air",
+  "sha256": "dab70aca3ac18580c27c982716c4a567b23354d08b74d8a5c7eb8457c2b252e6",
+  "index": 148
+ },
+ "01:000c5e00": {
+  "en": "Fighter",
+  "sha256": "e0f015634bd913e8b3399869175dc78ea5ce1b8e51bca435afb5c9bcaedeb666",
+  "index": 149
+ },
+ "01:000c5e80": {
+  "en": "Aura Battler",
+  "sha256": "0be6856401d65e3fc87df69905ae62affe47421dc97c56c6086c96c8e77f5721",
+  "index": 150
+ },
+ "01:000c5f20": {
+  "en": "Aura Battler Ground",
+  "sha256": "b688cd6a177d592c3c33f57d81a5a421cd14899cb2c221d94109eb07c43c2ead",
+  "index": 151
+ },
+ "01:000c6000": {
+  "en": "Aura Battler Air",
+  "sha256": "7da68a2b0c3ee80593624d833816053032fed247040c8cbc8c705e495c8b3668",
+  "index": 152
+ },
+ "01:000c60e0": {
+  "en": "Wing Calibur",
+  "sha256": "831ed8ee086bb9be40d3806b2dacc628517305e3bce4ba8a0da652ce1f2aa4b7",
+  "index": 153
+ },
+ "01:000c61a0": {
+  "en": "Getter Dragon",
+  "sha256": "a8ca555fbb99fe99d1d97e25fd1c6bf38fe52774c844dc4f0396070c90390112",
+  "index": 154
+ },
+ "01:000c6260": {
+  "en": "Getter Liger",
+  "sha256": "3ea2aa6558fb1e11782e637f72ee4414522d5edda454cde1728af0d5e8c920eb",
+  "index": 155
+ },
+ "01:000c6320": {
+  "en": "Getter Poseidon",
+  "sha256": "f0c1b161e1bfc116883634efb228d55002ce1c601f4c198fe5f0f12401f123ca",
+  "index": 156
+ },
+ "01:000c63f0": {
+  "en": "Underwater",
+  "sha256": "5f8bc9b0fd7bf9ff781bff2fe647212729fb6bb96a3b85b7b8a3ebbedc26dd7b",
+  "index": 157
+ },
+ "01:000c6440": {
+  "en": "Mobile Suit Ground",
+  "sha256": "04f0399018d0e2cbe2ffecc794725531d02a331b23d4726294676d81a68cc866",
+  "index": 158
+ },
+ "01:000c6510": {
+  "en": "Mobile Suit Air",
+  "sha256": "57c139fe3fd40f476c6f8cd31ddc59ea0129faeb3394dd8163f11ed4af9becbb",
+  "index": 159
+ },
+ "01:000c65e0": {
+  "en": "Mobile Armor",
+  "sha256": "a9dcaa5f362e44894083d3205faf90d0f3b8addfecae8eb59d298c69a15b2c70",
+  "index": 160
+ },
+ "01:000c6680": {
+  "en": "Mobile Fortress",
+  "sha256": "d06077acfd10f039402a0325a266b732198d074638c12108d40031f70bf1a0f6",
+  "index": 161
+ },
+ "01:000c6740": {
+  "en": "Quadruped",
+  "sha256": "4a118b1951bfc8435e3160d651778c6f18f9bf044b151dc6867cb71c3e7a9fc2",
+  "index": 162
+ },
+ "01:000c6790": {
+  "en": "Biped Ground",
+  "sha256": "e799dcde6ec193c4e2f47cd76530345cc8dd9802d944b0c4b3833c78559cf38e",
+  "index": 163
+ },
+ "01:000c6820": {
+  "en": "Biped Air",
+  "sha256": "eed881bfa75b63967042195501a3b9d94f2f3de81a0c4a7ed6985f1aa5c85fe3",
+  "index": 164
+ },
+ "01:000c68b0": {
+  "en": "Separate",
+  "sha256": "0194b00cde9dd77eccf08e9ed22bce77412fd2d058178295e1c68db1a5747b75",
+  "index": 165
+ },
+ "01:000c68e0": {
+  "en": "Go Okusaer",
+  "sha256": "c3e7628bfab78fc9369a10ffb962b3270aaea050f15308ffddaf511206641ee3",
+  "index": 166
+ },
+ "01:000c6980": {
+  "en": "Neo Okusaer",
+  "sha256": "ddb5391caa96d7eba25ae67bd79eb8e528c5b65a1ef1a9f49f831de58847b2cd",
+  "index": 167
+ },
+ "01:000c6a20": {
+  "en": "Godannar",
+  "sha256": "f6586ab602d35233dbb7e551fc37c9ee5f9fa6cddfff85adea265bdf4982299d",
+  "index": 168
+ },
+ "01:000c6ac0": {
+  "en": "Blade Gainer",
+  "sha256": "6cb865b1ea4d6d16e6f9ddf22e6968d015a75a088d960e0bc78d0d71abf8d759",
+  "index": 169
+ },
+ "01:000c6b80": {
+  "en": "Celeblader",
+  "sha256": "4a8d3e49c6b7332dfa2b67e7f5bc171bd2879b72ee4ea895081391f9a93619b7",
+  "index": 170
+ },
+ "01:000c6c30": {
+  "en": "Positron Reflector",
+  "sha256": "79abb3bb17710b72f6c70a7e8860e5a7ea1dd5453f034fe858b4803f02ca6f9d",
+  "index": 171
+ },
+ "01:000c6cf0": {
+  "en": "Split to Core Gunner",
+  "sha256": "faaee1c7dbbf68084f0bd90505765d050eb757d05848cdebd61c6085c32e48c7",
+  "index": 172
+ },
+ "01:000c6d90": {
+  "en": "Mobile Armor Ground",
+  "sha256": "53ef030b438ded903206188959661874d31169fbb1ed97731a287e96961a6d5a",
+  "index": 173
+ },
+ "01:000c6e70": {
+  "en": "Mobile Armor Air",
+  "sha256": "bbab364746f362bab755b98b9f3348f54eadb6962cfed4db93ff1c7c49464eaf",
+  "index": 174
+ },
+ "01:000c6fc0": {
+  "en": "Withdraw",
+  "sha256": "0719f7bd0d655b8c47c609144bbb7eec0c358835b95b38ea26987d687fae5572",
+  "index": 175
+ },
+ "01:000c6ff0": {
+  "en": "Reinforce",
+  "sha256": "0198591c426a44e65321fcbd2ae93e045eb48d8ab72759a5897de7fb1fe117ad",
+  "index": 176
+ },
+ "01:000c7020": {
+  "en": "Rearm",
+  "sha256": "6a29027a43ba229e9e4847f07abbac1b0f6aa420b3287c8d93433f4a627b9765",
+  "index": 177
+ },
+ "01:000c7070": {
+  "en": "Support",
+  "sha256": "001f4bfd123dbd98c4a7a62a7d93ec4630c71e25007c8fd90d095116a2547412",
+  "index": 178
+ },
+ "01:000c70c0": {
+  "en": "Options",
+  "sha256": "cb7b79538c976a209298aef384a45c6fbdee15e62ae65a1d497bd11a3b7d0327",
+  "index": 179
+ },
+ "01:000c7120": {
+  "en": "Reserves",
+  "sha256": "b94a400fc8d74484d2f0702da16963ce50a1687ae715739c73aa9df45e169304",
+  "index": 180
+ },
+ "01:000c71a0": {
+  "en": "Wait",
+  "sha256": "1ba5e10c4c1052a7a548de47471f9c7c09c580ca8f3c4c50955134b36df3ed6f",
+  "index": 181
+ },
+ "01:000c71d0": {
+  "en": "A Clear",
+  "sha256": "bfea0ef2a8ad9e00cb82d3d9ebb95a459c3812a247e8104108c5fa56e55af591",
+  "index": 182
+ },
+ "01:000c7220": {
+  "en": "B Clear",
+  "sha256": "e0a14af0a512755a722474ddd7f821c198326f67422f6e8c1ab21c48aa99ffd8",
+  "index": 183
+ },
+ "01:000c7270": {
+  "en": "C Clear",
+  "sha256": "9b511dc32154794b3f3438f5dc29e82773a82983f43fdedd35a0d9175004afbd",
+  "index": 184
+ },
+ "01:000c72c0": {
+  "en": "---",
+  "sha256": "f8eacf5782d1051a9f42518b78b118a1c43c655fed6154df02914c4d286c8df5",
+  "index": 185
+ },
+ "01:000c7300": {
+  "en": "Yes",
+  "sha256": "e38398a526c0829a9a76b55d9f7fac9335061f4056cf365ef92606025ad1108f",
+  "index": 186
+ },
+ "01:000c7320": {
+  "en": "No",
+  "sha256": "d23ffd2ea68560a950023a112c419083d47fbbd6a1c544f66b9bea24e142c010",
+  "index": 187
+ },
+ "01:000c7340": {
+  "en": "Lohengrin",
+  "sha256": "aaefefc74deb41e07dfacc43f952d758dea35ba212b911c87fe51d3f1faf6a1b",
+  "index": 188
+ },
+ "01:000c73c0": {
+  "en": "Tannhauser",
+  "sha256": "ca8e3f406b778489d0f000fc291e53619f36bcf3e28b3b14e3dfd39856c6ee8c",
+  "index": 189
+ },
+ "01:000c7430": {
+  "en": "Shelling (Temp)",
+  "sha256": "09bd95aa7280487c8620db531cd42c51f9688a7a9e0b986b89a2d8b371faf918",
+  "index": 190
+ },
+ "01:000c7490": {
+  "en": "Energy Blast (Temp)",
+  "sha256": "4d6ea76fb04fe35b8aa23711499510160fec16e6013d871d09dfcceb4f9af544",
+  "index": 191
+ },
+ "01:000c75a0": {
+  "en": "Vibration",
+  "sha256": "99f9000b2557bb3b49901b1062932d7d1f8ba0bfee0c996d852d38e35225a737",
+  "index": 192
+ },
+ "01:000c7650": {
+  "en": "Camera",
+  "sha256": "36b194edde346cdc40594cea8d8ed1ac17d713bca5fe0f6d0e8a336cfd332b85",
+  "index": 193
+ },
+ "01:000c76c0": {
+  "en": "Vertical",
+  "sha256": "7216b0e08ff1c39aab7210a0fa3fad912c688e7d93648128ac4c768bdf7fa4bf",
+  "index": 194
+ },
+ "01:000c7740": {
+  "en": "Compass",
+  "sha256": "17cea063b1833d4a32c19c19cfafaaa0b461cc6215dd03866ac5304e92648287",
+  "index": 195
+ },
+ "01:000c77c0": {
+  "en": "Show HP",
+  "sha256": "69ce6674dd8174d063049a7a234c2a9ad49a50d29b0ef804fa1afec512b6f45c",
+  "index": 196
+ },
+ "01:000c7860": {
+  "en": "Comms",
+  "sha256": "3e9a3c62d195508f06ae276613e448a8fac7415e6354c59c6763cf40f9478697",
+  "index": 197
+ },
+ "01:000c7900": {
+  "en": "Sound",
+  "sha256": "7a0ea6cf5cc2f1f4c9d0cc5baee6314ad705fc439da348f2fa4a19ec4ece4049",
+  "index": 198
+ },
+ "01:000c7950": {
+  "en": "Unit",
+  "sha256": "cfa6199f9cd681687b7ac86bf4f1536ef224210e4351952ca12de14abc72b44a",
+  "index": 199
+ },
+ "01:000c7980": {
+  "en": "Auto",
+  "sha256": "7ce104998b86190d1f6aa5f494a92c0510b7e724783d53f83fe2dc6547f243af",
+  "index": 200
+ },
+ "01:000c79c0": {
+  "en": "Stereo",
+  "sha256": "b9cb614bfacac2c83b8739119d16e14894dffb229bec731f29ec50b8bbfdb78f",
+  "index": 201
+ },
+ "01:000c7a10": {
+  "en": "Mono",
+  "sha256": "3af2b0bed8d565b33b473003321fd2ddfe5f2351a1f76b736801e342638ac8aa",
+  "index": 202
+ },
+ "01:000c7a60": {
+  "en": "Normal",
+  "sha256": "c21622e489ca2bff8622588b553ad76e4c417002b0435f444c3d1ac92f935132",
+  "index": 203
+ },
+ "01:000c7a80": {
+  "en": "Invert",
+  "sha256": "1f9a2011a5458c066b67d4b33a0ac7fe114e4a8402756cfa2242c85ad5ec36ed",
+  "index": 204
+ },
+ "01:000c7aa0": {
+  "en": "Radar",
+  "sha256": "82c226dd695b5338a4d123b92d7d2199e1db459d52f6d54ac3f7c731736cb69d",
+  "index": 205
+ },
+ "01:000c7af0": {
+  "en": "Slide",
+  "sha256": "8df2f79b272040b1ffbb3bacc9318f951f9020d33740dfe3952471720cb8e453",
+  "index": 206
+ },
+ "01:000c7b70": {
+  "en": "Lost foe: ",
+  "sha256": "db7904e9e864ac34a88813531f306050dd4af7302a5dcbf02cbb3d51324351c7",
+  "index": 207
+ },
+ "01:000c7c30": {
+  "en": "K.O: ＥXP.",
+  "sha256": "fbc7d521f0b28a67ab9445e1954d3fa13a612a580476b8cfef3212338dfe9d76",
+  "index": 208
+ },
+ "01:000c7ce0": {
+  "en": "Gone:",
+  "sha256": "88558c971fd0b8a9f5d36477bad5479aba9e1601baf778f7cf7de95b25ac0410",
+  "index": 209
+ },
+ "01:000c7d50": {
+  "en": "Hostile:",
+  "sha256": "9df92da5d122ee8e2882ecdb6b9f31569648424caeaf38e5dd6bba2e8d63430b",
+  "index": 210
+ },
+ "01:000c7df0": {
+  "en": "Retreat:",
+  "sha256": "ad4b3bd5e4504f85537d9dc6da69e81e5da9943058cb5f67c0c350c2b9ff3373",
+  "index": 211
+ },
+ "01:000c7e90": {
+  "en": "Ally +",
+  "sha256": "3b97b380e03c6b2022222274efa31ccd9138a8e9ad5ed67d2f20944a8a7de917",
+  "index": 212
+ },
+ "01:000c7f10": {
+  "en": "RT:",
+  "sha256": "0ae1a9dab3f3c3ed18dd7224b10f3987c6e819ca6f6664440d4cc1b983b9fd5a",
+  "index": 213
+ },
+ "01:000c7f60": {
+  "en": "LowHP:",
+  "sha256": "87cc675c90390a5dca539a7a7ea607196089cf516750acc74332ce13224c84e7",
+  "index": 214
+ },
+ "01:000c7fe0": {
+  "en": "Lv. up:",
+  "sha256": "d275a0509b933b003bff8c45acc7576b7c13cd566d3596b6eb11afcc7d6e9fa2",
+  "index": 215
+ },
+ "01:000c80c0": {
+  "en": "Confirm",
+  "sha256": "f1b22d1aaa9971cca4be4e1bd8aa9c26f2f6ce8166fa696febf27c12e0c85b0f",
+  "index": 216
+ },
+ "01:000c80f0": {
+  "en": "Withdraw? This unit cannot|return to this map.",
+  "sha256": "7731e927eb7e67d704c7375eda857c93cfdaba5a0f7bfa535c1e871c389a226a",
+  "index": 217
+ },
+ "01:000c83e0": {
+  "en": "No Target",
+  "sha256": "4b103f43328e3765c1c411d3f783896da34ed66afd37829e0e2a313df388a8bd",
+  "index": 218
+ },
+ "01:000c8450": {
+  "en": "Unavailable",
+  "sha256": "3339eea21cbe17e958e4d7d87649b764b8a5ed516d29e189ee2734f0c5f85720",
+  "index": 219
+ },
+ "01:000c84b0": {
+  "en": "Low SP",
+  "sha256": "2d3ed9507215fcb9c31f8c374243c11caa2e2dba187b5ec326d51237fffe85e1",
+  "index": 220
+ },
+ "01:000c8500": {
+  "en": "Cannot Withdraw",
+  "sha256": "d705d7ede20a324d80754f3bb6ed950f7d3389dab453ef4b5f8ecc57e8c9ec1d",
+  "index": 221
+ },
+ "01:000c8560": {
+  "en": "No Reserves",
+  "sha256": "30ccdbdeeff781872f3a42efe211999a9a8dc4d9bbcd105ab9902a1c0b8dbbc5",
+  "index": 222
+ },
+ "01:000c85c0": {
+  "en": "Cannot Combine",
+  "sha256": "d4795acb0cbde7b52ada9e6b78c5e27d622369b6a395e7981c9c34587fe769dd",
+  "index": 223
+ },
+ "01:000c8620": {
+  "en": "Not Needed",
+  "sha256": "a75881903b646b45a2f92f5b3510040cf7b55772cb3a982df7ff9c2643db4f82",
+  "index": 224
+ },
+ "01:000c8670": {
+  "en": "No units to follow!",
+  "sha256": "09772921bf30b1d76a468e46f295d2cd1a67ff3ccfe6750a2c288aee2d49954f",
+  "index": 225
+ },
+ "01:000c8770": {
+  "en": "Requirements not met!",
+  "sha256": "26fea970c258e3b7797151ac0931050230fb3caa55ce4e2ac23b87d5dbbd4339",
+  "index": 226
+ },
+ "01:000c8890": {
+  "en": "Not enough SP!",
+  "sha256": "75a6eaa37e9034e7647c613c293e0eef9c2f8f83a9742be57c7ae83110e8780d",
+  "index": 227
+ },
+ "01:000c8990": {
+  "en": "No items left!",
+  "sha256": "14088fb9c6a3c59c9ae0e07530d4fdba3fb332ff11d1319c0f6fcb3a81cf7192",
+  "index": 228
+ },
+ "01:000c8a50": {
+  "en": "Required units and the last unit|cannot withdraw!",
+  "sha256": "35008aca256fb0e82bdc4e08013b0899eb57338d01933895becca51ca6f3f3eb",
+  "index": 229
+ },
+ "01:000c8ca0": {
+  "en": "No reinforcements left!",
+  "sha256": "35571a3cb5f20b5df2e198a582d6af610786a156eadc73bfa60320af99e9e61b",
+  "index": 230
+ },
+ "01:000c8de0": {
+  "en": "This unit cannot rearm!",
+  "sha256": "79af9451a3c17c6762ef22f805b785404f83a8a14d3de2fa6d11b8236ba069ab",
+  "index": 231
+ },
+ "01:000c8f00": {
+  "en": "No partner within 10 units!",
+  "sha256": "cef3df2092880e99b449be6e53e0df151f392d3e5f36fdf0c71c8c4244da2a7b",
+  "index": 232
+ },
+ "01:000c9100": {
+  "en": "No ship can provide support!",
+  "sha256": "ded8eee4a3fcc41458457226fb606d33b62a05f688bedd18855b5407c09de70b",
+  "index": 233
+ },
+ "01:000c9200": {
+  "en": "No special attacks!",
+  "sha256": "a019b35ec071605b0716b5d08c0bc6ac0dc2dd20c24d7f944e73f3d9d041dac6",
+  "index": 234
+ },
+ "01:000c92b0": {
+  "en": "No Spirit Commands!",
+  "sha256": "adcf40f3e221bdc17b4fe657209b91f63e9627703b5b5706a89308e002d505da",
+  "index": 235
+ },
+ "01:000c9390": {
+  "en": "No form changes available!",
+  "sha256": "3e6ae8142105f18be591a103424e2cfc20bdaa6592f4470686998ff64dbe28ce",
+  "index": 236
+ },
+ "01:000c94e0": {
+  "en": "Item not needed!",
+  "sha256": "95ca7a7b55f6c59f048391545524cf619cf93c81334d0ae63749eee979ca0336",
+  "index": 237
+ },
+ "01:000c9610": {
+  "en": "Not enough EN!",
+  "sha256": "45d06a20762143a25df552316e7e968688ddd619154bea265fe6abb6f93ef0a3",
+  "index": 238
+ },
+ "01:000c96e0": {
+  "en": "Not enough Will!",
+  "sha256": "185ea41dce48dd089d40a12a567513823a2973abd591456abb1d344590625184",
+  "index": 239
+ },
+ "01:000c9780": {
+  "en": "No target in special attack range!",
+  "sha256": "5b55c1c419893e2aff91db45216eae0b33ce3f045690ef19f49b19bb3505b15d",
+  "index": 240
+ },
+ "01:000c9880": {
+  "en": "Need Godannar TDM|with Go Okusaer!",
+  "sha256": "e2924b45160a7da71cd52c84448e974b387e476d6bebb4d7affdbb1719e01c10",
+  "index": 241
+ },
+ "01:000c9a70": {
+  "en": "Blade Gainer is absent!",
+  "sha256": "8d61ed242ea3ba506a9a2deb7aa33f18e05bd6a757d2091e981d97b1249f62ac",
+  "index": 242
+ },
+ "01:000c9b60": {
+  "en": "Rearm aboard an allied ship!",
+  "sha256": "d2ffeb1382536407bd908cc6b3083fa0d0688038fcca8356de151561435658fb",
+  "index": 243
+ },
+ "01:000c9d40": {
+  "en": "Deployment limit reached.|Withdraw a unit to swap it.",
+  "sha256": "32f13b36a9081546ab0ec8761e113e5127fd21a16839b38a828b8d93d9d206f4",
+  "index": 244
+ },
+ "01:000c9fc0": {
+  "en": "No units can deploy here!",
+  "sha256": "6fe23a64099a13b5852f41eafed1794c04296a3766e9937a308ac71b72d84fc7",
+  "index": 245
+ },
+ "01:000ca100": {
+  "en": "No support attacks left!",
+  "sha256": "1b853a58af19afa866398da64a5b5a90b1f0c3ffc8249599c6047083da98786a",
+  "index": 246
+ },
+ "01:000ca1f0": {
+  "en": "Cannot transform here!",
+  "sha256": "1688dcbaff359970c04964a59281423fb80919a37f92c920ea10df2fee5c54b4",
+  "index": 247
+ },
+ "01:000ca2f0": {
+  "en": "Unavailable here!",
+  "sha256": "a6ca9c759bda91c68834fd3266107f99376ed909d6282f0e83bbf8a7153c1649",
+  "index": 248
+ },
+ "01:000ca3f0": {
+  "en": "Spirit not needed!",
+  "sha256": "444cd40c199dfca6574a6e322d6e96109238c882c382db9dabc31edd7c5c9cf2",
+  "index": 249
+ },
+ "01:000ca640": {
+  "en": "Set a route or follow a unit.|○/□ Choose movement",
+  "sha256": "d968cedbda8703d1855895f25a27ac245bb5fb51a46d2e27a3f36015a24c0d0e",
+  "index": 250
+ },
+ "01:000ca960": {
+  "en": "Set tactics.|○/□ Choose tactic",
+  "sha256": "7260aa2f5078a24cc5c0eb126e74b42626acf6c5fe4afb262716ce42a4ca95c3",
+  "index": 251
+ },
+ "01:000cab90": {
+  "en": "Use a special attack.",
+  "sha256": "782fc02bef0278374f443cbd43a0b4bc7deb10c9630ead082b235b6ddfcf2112",
+  "index": 252
+ },
+ "01:000cac40": {
+  "en": "Use a Spirit Command.|○/□ Choose spirit",
+  "sha256": "817aab9c9dfb04c408823384773f40604300546034d95ad9bc6fada8c0fb68c9",
+  "index": 253
+ },
+ "01:000cae70": {
+  "en": "Use an item.|○/□ Choose item",
+  "sha256": "c46110e4381c162a7febd4cd16dd68bd786c05e1176c41c05b1b52a370a57619",
+  "index": 254
+ },
+ "01:000cb060": {
+  "en": "Change form.|○/□ Choose form",
+  "sha256": "271596418f03a42e748fb21e4466a3e82a2fbec523a8a4b96ebbe5c9ef840285",
+  "index": 255
+ },
+ "01:000cb260": {
+  "en": "Withdraw, deploy or set options.|○/□ Choose",
+  "sha256": "2f7113ce9477e084c4666c6d723c11b1f17b0058c378ffab0f88cd65689391d8",
+  "index": 256
+ },
+ "01:000cb4c0": {
+  "en": "Fight enemies along the route.|○/□ Set route",
+  "sha256": "30016625ff34583f2aa0a1651e17f479db58ea0af7d6a0219174fa804e079075",
+  "index": 257
+ },
+ "01:000cb890": {
+  "en": "Ignore enemies along the route.|○/□ Set route",
+  "sha256": "f302eba70cd0463381cb1ae32ef7f305f0d92c18800c1c943586fa0bbb7d639c",
+  "index": 258
+ },
+ "01:000cbc60": {
+  "en": "Guard an ally or pursue a foe|on allied radar.|○/□ Pick target",
+  "sha256": "daed57f480deeb74fd6e626b2c3c404dbc17c8f74d379674d606af91c29e717d",
+  "index": 259
+ },
+ "01:000cc4d0": {
+  "en": "Call several allies to escort you.|○/□ Pick escorts",
+  "sha256": "1a5ccc746284ef0acfcb0c27e2f261211f5fa58ea1c7779f201e5819d2ed3e92",
+  "index": 260
+ },
+ "01:000cc880": {
+  "en": "Full power, less defense.|○/□ Set range (5 levels)",
+  "sha256": "30c593483536b3cb58485596b93abb6fe96a6a349da433dbf3a5684e9a98c902",
+  "index": 261
+ },
+ "01:000ccd30": {
+  "en": "Trade power for defense.|○/□ Set range (5 levels)",
+  "sha256": "2d4bfcaa1b495b872256eeb8fe2d3605146efa36ad8def3f28c18142cbcf625d",
+  "index": 262
+ },
+ "01:000cd1d0": {
+  "en": "Rush into melee. Boost power and|some resistances. Defense drops.|○ Set  □ Set and stay",
+  "sha256": "4669f51648a9b28fea820db02dd1519f34cee20525e63f226b817b624cbbddc8",
+  "index": 263
+ },
+ "01:000cd7d0": {
+  "en": "Fire in place until ordered to move.|Low defense. No dodging or guarding.|○ Set  □ Set and stay",
+  "sha256": "7927a863fe1215b51239187351b55940ef8865d6493c9e0c4128589f6ebf365c",
+  "index": 264
+ },
+ "01:000cdf40": {
+  "en": "Hit enemies to draw their fire.|Less attack power.|○ Set  □ Set and stay",
+  "sha256": "0e472a87ffea8db56bb311843481eff18cd16125d348a494965446a77157c7b0",
+  "index": 265
+ },
+ "01:000ce4b0": {
+  "en": "Pin foes by grappling or firing,|depending on the unit.|○ Set  □ Set and stay",
+  "sha256": "ebaffe2298eb76a5b9fdaeed857b53f3ac662b9bdc299b1fd42e5142850dfe74",
+  "index": 266
+ },
+ "01:000ceb00": {
+  "en": "Move without fighting.|○ Set  □ Set and stay",
+  "sha256": "dc09653308df2e637c3bd71fafb6d061e94d3c2284eb608a90e99bd967fea335",
+  "index": 267
+ },
+ "01:000cee40": {
+  "en": "Set attack use on a 5-step scale.|○ Set  □ Set and stay",
+  "sha256": "c227206d82357c204473c9965a88f7121f6e285e627eac7949313cfdb02b0ea2",
+  "index": 268
+ },
+ "01:000cf2f0": {
+  "en": "Power +30% for 20s.",
+  "sha256": "393b855e36a540af17d4b85b2e8e806a4af083554a744083650e945170f11712",
+  "index": 269
+ },
+ "01:000cf420": {
+  "en": "Break +30 for attacks with|1000 power or more for 20s.",
+  "sha256": "58635d8b02c7ff4c3db2ca7dd6417356e7f3369e552fc3a03481557e3a04000f",
+  "index": 270
+ },
+ "01:000cf680": {
+  "en": "Crit +50 for 20s.",
+  "sha256": "b0d7d62c9ddbb10d0e8a258074546b2aea721d34432c2f2303de8db9ccad2bd8",
+  "index": 271
+ },
+ "01:000cf840": {
+  "en": "Hit and evade +30% for 20s.",
+  "sha256": "b4f80d5ad9f1b57900842e919093f59aceff0cb4bdeb2611e68e863c3bf78742",
+  "index": 272
+ },
+ "01:000cf9e0": {
+  "en": "Take 1/3 damage for 20s.|Break Res. +20, Special Res. +30.",
+  "sha256": "4ca2453025af12c15fd4e4f5e4146bf052d737f022b61e61ddc46eb6f4bbe5de",
+  "index": 273
+ },
+ "01:000cfcc0": {
+  "en": "Take 10 damage per hit for 15s.|Break and Special Res. +50.",
+  "sha256": "b3edf784e27d75136b43eaf4237759e1fdae3827f79a2c681eaf5d4e9886f164",
+  "index": 274
+ },
+ "01:000cffe0": {
+  "en": "Ignore hits under 5% max HP for 30s.",
+  "sha256": "333029ffe444147cc3e66692ed0780613454bec4ccf9a7e0a793f1eab4aef7ea",
+  "index": 275
+ },
+ "01:000d01a0": {
+  "en": "Dodge all attacks for 15s.",
+  "sha256": "e3c44f986f779692b254e9fe4dc0a5765bf7d0b32e612598f9cb37a7011594cd",
+  "index": 276
+ },
+ "01:000d02f0": {
+  "en": "Speed +200 for 30s.",
+  "sha256": "c9cfdc3039a3afc65a8254362af452384f55af2bc792d5dfd08a51c0aa5dddd2",
+  "index": 277
+ },
+ "01:000d0430": {
+  "en": "Recover 50% HP.",
+  "sha256": "4b58135d4331ef060032101e452d86c6d1ed6e152f5497ffec51999b49a51521",
+  "index": 278
+ },
+ "01:000d0530": {
+  "en": "Will +10.",
+  "sha256": "aa2ca28fd96d432d5a2d2c2f9e25edff57baad353f7a2aebbbc73a6baf2a011d",
+  "index": 279
+ },
+ "01:000d05f0": {
+  "en": "Allies in radar range gain 5 Will.",
+  "sha256": "c4c599a82129e419fa95bc5a5135c9596ac0eb8a03e70474938c213697873790",
+  "index": 280
+ },
+ "01:000d0770": {
+  "en": "Allies in radar range regain 10 SP.",
+  "sha256": "c3db997a8ab7cf57ed4c6778e5e9319b57396c6ba0790a654d3680ef0e2c629c",
+  "index": 281
+ },
+ "01:000d08e0": {
+  "en": "Cancel enemy specials in radar range.",
+  "sha256": "b3335dcb43f9bb0400c7ef98c4be338f221f7ab688dee61fd893d21c1a696d80",
+  "index": 282
+ },
+ "01:000d0ab0": {
+  "en": "Halve enemy defense in radar range for 15s.",
+  "sha256": "ee93ef7d09661b983886f4bf5e36927d4277ea9bd95a02c833507d58c50a5c30",
+  "index": 283
+ },
+ "01:000d0c80": {
+  "en": "Halve melee and ranged stats and|lower evasion of visible foes for 20s.",
+  "sha256": "06a95ccfa7c76f10b228898e1d021688f1b533d1078d8cc55f18e22ada927609",
+  "index": 284
+ },
+ "01:000d0f10": {
+  "en": "Double EXP for 30s.",
+  "sha256": "8564d74324d36a24944d54fa1a10372214f5cc754a93270aa925eea7ab90a30f",
+  "index": 285
+ },
+ "01:000d1050": {
+  "en": "Give nearby allies Gain.",
+  "sha256": "c463a5227c90971cec3bca9333aef43fef317a55a5d05ddc0a88a258c63e0933",
+  "index": 286
+ },
+ "01:000d1200": {
+  "en": "No EN cost for 20s.",
+  "sha256": "95807e7df1215000622e3e889e206216a388989eea5f90674a092ec852d18ace",
+  "index": 287
+ },
+ "01:000d1330": {
+  "en": "Valor, Full Force, Direct Hit, Focus,|Accel and Gain for 30s.",
+  "sha256": "9dda6a3b3cc7392b8039fee8996a53c130beeec8b2980493d3f3df2050279bb9",
+  "index": 288
+ },
+ "01:000d1520": {
+  "en": "Fully heal the selected unit.",
+  "sha256": "38258ff290d5cf663680bca479d440a901dcda8ddf3ebbe17ddfd0e9b170f991",
+  "index": 289
+ },
+ "01:000d16b0": {
+  "en": "All allies in radar range regain 50% HP.",
+  "sha256": "3ef2aa161a532f6ce744cb1ba7da0ecf9d19c31cef10969bed4df3b2dab9aa0b",
+  "index": 290
+ },
+ "01:000d18f0": {
+  "en": "Refill EN and waive EN costs for 15s.",
+  "sha256": "97f267de039c455b84652e8963f77389854010203427f80db6a9c4d08e03701b",
+  "index": 291
+ },
+ "01:000d1ba0": {
+  "en": "All allies in radar range regain 50% EN.",
+  "sha256": "f3d2cf1f198e48b4348d9ab887ee5bf6b1970afa0dfa14cf45a5ab031c3023ec",
+  "index": 292
+ },
+ "01:000d1de0": {
+  "en": "Restore 50 SP to the selected pilot.",
+  "sha256": "daffa111efe1efd897810135f83ea24a4da7721136dd651027ef43c63b882401",
+  "index": 293
+ },
+ "01:000d1fd0": {
+  "en": "Enemy ranged stat -50 in radar range for 30s.",
+  "sha256": "a15fb40f685249fa47eef3809ec894286326cb10607651034b03149022c27c68",
+  "index": 294
+ },
+ "01:000d21d0": {
+  "en": "For 15s, resist Break, Crit and Stun|at 99 and specials at 30.",
+  "sha256": "82c189d5ea68e4b5b4a3b0b912259af708731e91edeba08cd373b90c8cc21d1c",
+  "index": 295
+ },
+ "01:000d24a0": {
+  "en": "Withdraw the selected unit.",
+  "sha256": "fca25cc43c263c121b1ea9a9f94b606c0b3907bfeea295e11979130de1dd911f",
+  "index": 296
+ },
+ "01:000d2640": {
+  "en": "Deploy a new ally.",
+  "sha256": "216bdba0c5de25574a2b5a60dc44310df6cf8a32cd26261d5254d004e5046309",
+  "index": 297
+ },
+ "01:000d2790": {
+  "en": "Change gear.",
+  "sha256": "b0ae6ac22bbdf8c51e8b28ef7f3940c811f1d4984e9570d4f8086ef95d79bffd",
+  "index": 298
+ },
+ "01:000d2830": {
+  "en": "Request support fire straight|ahead of the ship.",
+  "sha256": "2726c34a3d9efb9bb9eb58c3a013e69382c012cd4afce747fdb94605b7f3232e",
+  "index": 299
+ },
+ "01:000d2a80": {
+  "en": "Set game options.",
+  "sha256": "f2f04c96026465a8fe474bd570c144d3f729cf89ef96c1af87b696ab180552f8",
+  "index": 300
+ },
+ "01:000d2b80": {
+  "en": "D-pad Slow  Left stick Fast|○ Set route  □ Set waypoint",
+  "sha256": "837b6b65df586e099ca35949f42b78463dcecff49e3c88ddb952854c44d93e50",
+  "index": 301
+ },
+ "01:000d2f30": {
+  "en": "D-pad Slow  Left stick Fast|○ Set route  □ Set waypoint",
+  "sha256": "837b6b65df586e099ca35949f42b78463dcecff49e3c88ddb952854c44d93e50",
+  "index": 302
+ },
+ "01:000d32e0": {
+  "en": "D-pad Slow  Left stick Fast|○ Set route  □ Set and stay",
+  "sha256": "ba637e5ffb6b30f13a6074c1aa1b73a5c00c3b6f22a8e59414ed6dd93836bb86",
+  "index": 303
+ },
+ "01:000d3750": {
+  "en": "D-pad/Left stick Move cursor|○ Set target  □ Set and stay",
+  "sha256": "f9b47c66f8c0fb392cd781d21f492f7b408ebb8e6a22a16a0e2f2e5b46b33eff",
+  "index": 304
+ },
+ "01:000d3b30": {
+  "en": "D-pad/Left stick Pick escorts|○ Confirm  □ Set and stay",
+  "sha256": "d458689176cf457e94cdacd4a1c48bcb22cecd867a9e9a1184101e97d4ee5993",
+  "index": 305
+ },
+ "01:000d3f70": {
+  "en": "Left/Right Set range (5 levels)|○ Confirm  □ Set and stay",
+  "sha256": "220fc05ff607cf96fdfab43ba19a535d787aa3925cbf125602e117683b61bec2",
+  "index": 306
+ },
+ "01:000d4420": {
+  "en": "Left/Right Adjust frequency|○ Confirm  □ Set and stay|L1/R1 Switch form display",
+  "sha256": "23c720dfd9d9a0be4df1b663726f1a1d8782852c5aeafd7848dc79c627d341d5",
+  "index": 307
+ },
+ "01:000d49b0": {
+  "en": "Choose a form or unit.",
+  "sha256": "bb006749e4de82e1450f9e8d5ad922fd495dfdf20f87054ea568e33ca6231fcf",
+  "index": 308
+ },
+ "01:000d4b10": {
+  "en": "Combine with a partner|within 10 units.",
+  "sha256": "9c38a5006af65047fb1748a88929309176ef8a65584c279f44e10a434bd6a5fc",
+  "index": 309
+ },
+ "01:000d4e60": {
+  "en": "Split into two units.",
+  "sha256": "44009e84ef2f5044df3f6fdd395cc13a7f09d0f1c46274cb7d329d831b285cc1",
+  "index": 310
+ },
+ "01:000d50d0": {
+  "en": " ---",
+  "sha256": "a707e3d437fdb188f400488a926a9610e95c9fda44403e39b4854ef899d02025",
+  "index": 311
+ },
+ "01:000d5120": {
+  "en": " Newtype",
+  "sha256": "a2f27c550600e3f60478477ce49ac3725bb6b132395c00ba51231deaa050deaa",
+  "index": 312
+ },
+ "01:000d51a0": {
+  "en": " Cyber-Newtype",
+  "sha256": "59c1af1bb12d30aba3600af17a38569d780dbb7fac8e09a6b1bc397cfaaec367",
+  "index": 313
+ },
+ "01:000d5200": {
+  "en": " Extended",
+  "sha256": "2333e76bcaee70cfc421e538afb0cacb932c794054a56f928c4ec7ff074b121b",
+  "index": 314
+ },
+ "01:000d52a0": {
+  "en": " Coordinator",
+  "sha256": "aae6c4036a6666e76c7ef5ec2924611ce0086cd98440335be2f9e0c85dc1f81a",
+  "index": 315
+ },
+ "01:000d5340": {
+  "en": " Holy Warrior",
+  "sha256": "81ddbab4fe5d8786b7f3311775c4c63ed4e97518f8de9602109639b956d7c0a4",
+  "index": 316
+ },
+ "01:000d5390": {
+  "en": " SEED",
+  "sha256": "b7eadebc36c0aac13a56e1ff703819e22fd5c9584feaf163d38c1f86fb093858",
+  "index": 317
+ },
+ "01:000d53f0": {
+  "en": " Wild Instinct",
+  "sha256": "07b80d74910eefde18e3cdda337662c88862b4d060e7fbdaefc3e15a7247930b",
+  "index": 318
+ },
+ "01:000d5440": {
+  "en": " Hero",
+  "sha256": "32ce741fec41c5c8bcd134c0f3cf989c58dcf80b09235b01ba6a382a3f017896",
+  "index": 319
+ },
+ "01:000d5480": {
+  "en": " Defense",
+  "sha256": "791b9905c38bb9503592fc87c3bb12e37603711983a6bd6c0116083cd50322b8",
+  "index": 320
+ },
+ "01:000d54c0": {
+  "en": " Potential",
+  "sha256": "16448f2141da28d21e848ee71575064270d26a48862b5c75c8b42989732d18eb",
+  "index": 321
+ },
+ "01:000d5500": {
+  "en": " Unit Control",
+  "sha256": "ae89290a334ec4c65f37d22a9670feb425238ec324744e9fdb94a110bc37b33c",
+  "index": 322
+ },
+ "01:000d5560": {
+  "en": " Concentration",
+  "sha256": "81c8745646823c9524a49ef7032b0e9d09071a6b91def0f9b7839d4d2b7705e4",
+  "index": 323
+ },
+ "01:000d55b0": {
+  "en": " SP Up",
+  "sha256": "082902cb46a2d45b4b7e085ef61ac157fb40c68a7b3bb44cf21a4f1960719545",
+  "index": 324
+ },
+ "01:000d5620": {
+  "en": " Fighting Spirit",
+  "sha256": "bf550589e6a22ca5ead6d66c0a3e49ca441959423afa4e13e6f51f129470f260",
+  "index": 325
+ },
+ "01:000d5670": {
+  "en": " Break Up",
+  "sha256": "e444fe4363da8656cf9249d0e233486b02f3a526de96694ec62bc44bdffdc0b6",
+  "index": 326
+ },
+ "01:000d56f0": {
+  "en": " Crit Up",
+  "sha256": "3f6e02b7e59a8d5661f815821a91caff7e721a6f27aa280a00aae4f95e9aab92",
+  "index": 327
+ },
+ "01:000d5790": {
+  "en": " Stun Up",
+  "sha256": "099cda29baaab8fc9536b20b57d38c638cb3bab2d0ef7b4af54867dba5452610",
+  "index": 328
+ },
+ "01:000d5800": {
+  "en": " Special Range +20%",
+  "sha256": "0ac4f4a5843337009f017ce72076e75a1d41f25f195ea7aea26df57f60b1385e",
+  "index": 329
+ },
+ "01:000d58b0": {
+  "en": " Special Power +10%",
+  "sha256": "6ba781e27a9b0e5d74383b83e2c757771abea464c5e696096e75905a7d1db016",
+  "index": 330
+ },
+ "01:000d5970": {
+  "en": " Will+ (Damage)",
+  "sha256": "20b76219b0e6b69be4bf2773ea95d2bcb9247368c7d07f59d1043ce1e208fcde",
+  "index": 331
+ },
+ "01:000d5a20": {
+  "en": " Aura Barrier",
+  "sha256": "34c0a2db9dffe8164e420db616c27be1f867fb83f624716198850d41e277398e",
+  "index": 332
+ },
+ "01:000d5aa0": {
+  "en": "※---",
+  "sha256": "ee61299deb2a3157c1a99246b06a39215c12a22d6f7e1f1a8a9213285e0f3651",
+  "index": 333
+ },
+ "01:000d5af0": {
+  "en": "※Newtype",
+  "sha256": "2d8a06e254423d4132fe12e2aba5a1b3cdf8e32f2113bb0f7d14ca6b4c3af829",
+  "index": 334
+ },
+ "01:000d5b70": {
+  "en": "※Cyber-Newtype",
+  "sha256": "c656edd762dfc4cbbdcc7eaddcc6370534e0e50ca9359cdea1e8f7ecd6ccbfcd",
+  "index": 335
+ },
+ "01:000d5bd0": {
+  "en": "※Extended",
+  "sha256": "74ccb237ecedfe739c75305af61c69a9d5d0ff2e403654ac9832e229227704c8",
+  "index": 336
+ },
+ "01:000d5c70": {
+  "en": "※Coordinator",
+  "sha256": "16e0256224c915abc92dc204cc1663a9de5e88805fbba5964bc5dc1782efdf41",
+  "index": 337
+ },
+ "01:000d5d10": {
+  "en": "※Holy Warrior",
+  "sha256": "0f26b1281dd1e863f3c7fb82036539c8de54212b66f9463d624f5b36d2cce2aa",
+  "index": 338
+ },
+ "01:000d5d60": {
+  "en": "※SEED",
+  "sha256": "ad88c57d3dd3e98b2c471fd4a9f56643d6598c93cbcef9ef95f903690548f284",
+  "index": 339
+ },
+ "01:000d5dc0": {
+  "en": "※Wild Instinct",
+  "sha256": "a2c1709135c6df20d42cb5dc89285baaf354086614e7614dc05fec21a630f69c",
+  "index": 340
+ },
+ "01:000d5e10": {
+  "en": "※Hero",
+  "sha256": "8bf021b6bdc91f0e5684fda7a0e1c8078776b8414678bf12d5803f2c533904fe",
+  "index": 341
+ },
+ "01:000d5e50": {
+  "en": "※Defense",
+  "sha256": "1aa9d1f2ac4c4f20dc6f9089d8a22034de22611b98c6f6b2b2d685f44e320fee",
+  "index": 342
+ },
+ "01:000d5e90": {
+  "en": "※Potential",
+  "sha256": "0d1486d74d18c498201b867aa796ba9a5fe1333eeffa1dd37454b5ae784d1ef9",
+  "index": 343
+ },
+ "01:000d5ed0": {
+  "en": "※Unit Control",
+  "sha256": "be3a874ff43c88aaf2c007346f4a2a2cdd86a8acf7cfe96a6b154b4e949a1d27",
+  "index": 344
+ },
+ "01:000d5f30": {
+  "en": "※Concentration",
+  "sha256": "f67871de63b18c24d5674b4c03d51d81e9cfe6ac172940f0d4d6e2d2aca3c2ca",
+  "index": 345
+ },
+ "01:000d5f80": {
+  "en": "※SP Up",
+  "sha256": "1478658967465c4f0d02d7061c77acdbb5160ac14628c6190b6c62cc86ffeab6",
+  "index": 346
+ },
+ "01:000d5ff0": {
+  "en": "※Fighting Spirit",
+  "sha256": "2481de2b3ac1bf41567b626c1775a648fb5cf702b335255a8697f66fdbf7719b",
+  "index": 347
+ },
+ "01:000d6040": {
+  "en": "※Break Up",
+  "sha256": "676f68d6b35312c5de264d3aa59185cd8eb93ac505fd6e758642e1c6147221b5",
+  "index": 348
+ },
+ "01:000d60c0": {
+  "en": "※Crit Up",
+  "sha256": "7279a9a5d134a48185f8e259aee1cba0503d810661336da3de7a0e60b767399b",
+  "index": 349
+ },
+ "01:000d6160": {
+  "en": "※Stun Up",
+  "sha256": "1fb8b6fd0ef4b2dac839d3a9989e8f24415987b3783dccad703b0d03cb092f55",
+  "index": 350
+ },
+ "01:000d61d0": {
+  "en": "※Special Range +20%",
+  "sha256": "6c8e4dd5c0d30beb53234f8c986e61ef2d76236fdb034ff4ec9f91f23fa661be",
+  "index": 351
+ },
+ "01:000d6280": {
+  "en": "※Special Power +10%",
+  "sha256": "b9891ab02d957e58599b4926aad324fcb1ae598003281c8c0ee6cd4692c22e91",
+  "index": 352
+ },
+ "01:000d6340": {
+  "en": "※Will+ (Damage)",
+  "sha256": "19a354f8e7d480050612ebc21e8cb35023fb85a5ff7f003fc64ff20d4deb7db3",
+  "index": 353
+ },
+ "01:000d63f0": {
+  "en": "※Aura Barrier",
+  "sha256": "119f2a79e4b685ce7ee85e386c85d833bab1f3e3db6aa117934493d6264ac2b9",
+  "index": 354
+ },
+ "01:000d6850": {
+  "en": "Zeta Gundam",
+  "sha256": "e6d6572a261f290d8290cbc54a605cccec58c809577268d37439fcd73bc43666",
+  "index": 355
+ },
+ "01:000d68b0": {
+  "en": "Wing Zero Custom",
+  "sha256": "7a41eb1b5f43049f7d23cd45ab32221fda56e4cd30f39eacf902305ebe99ca4f",
+  "index": 356
+ },
+ "01:000d69a0": {
+  "en": "Deathscythe Hell",
+  "sha256": "a83b2ecd84f4186055c9bbfb3af61dd7f68b1ee850f8c025b9877f6829ff9ca9",
+  "index": 357
+ },
+ "01:000d6aa0": {
+  "en": "Altron Custom",
+  "sha256": "1e59e27bd7dcbf4e9613ba4a06198c5a5f4616775a07b49751293e96099769e8",
+  "index": 358
+ },
+ "01:000d6b80": {
+  "en": "Sandrock Custom",
+  "sha256": "0def675bc0eb74eaea0d9c9ad53d92d6f2bd3bbce01fd6d09527b83c7fecfbbd",
+  "index": 359
+ },
+ "01:000d6c70": {
+  "en": "Heavyarms Custom",
+  "sha256": "30691264ca4d0c35ca01162e7b4e74dce9c9ec078fb59360262f1e3dbfb1bb46",
+  "index": 360
+ },
+ "01:000d6d70": {
+  "en": "Freedom Gundam",
+  "sha256": "1956737d8af3c64e698381beae0743ae357f754c321d168e501d0135dc755234",
+  "index": 361
+ },
+ "01:000d6e10": {
+  "en": "VF-1S Focker",
+  "sha256": "b6ef883a82b05cdb2b068f4cedceebbb88ced4db86761d1d5c47ba66105cea96",
+  "index": 362
+ },
+ "01:000d6ee0": {
+  "en": "VF-1S (S) Focker",
+  "sha256": "ebe73d92c7e56a5c25a101841d1653668ae6bc47e297c0d14d4f2a202c02b784",
+  "index": 363
+ },
+ "01:000d6fe0": {
+  "en": "Dunbine",
+  "sha256": "41aa9fc85c77a9a7f6f502385f04720510e1272fc7c1b103386f3fcf30b13522",
+  "index": 364
+ },
+ "01:000d7040": {
+  "en": "Billbine",
+  "sha256": "fbe744cbf8f603f47220da4ebc62f576b23e74be03cbd4ef2759ff7c19880a42",
+  "index": 365
+ },
+ "01:000d70a0": {
+  "en": "Mazinger Z",
+  "sha256": "049da54be1bec481961f0cb1b421c9c8729214c8241a38e586f5e0c735678dd3",
+  "index": 366
+ },
+ "01:000d7110": {
+  "en": "Great Mazinger",
+  "sha256": "2f9a5f632805bd953fb2465dce47cd2a33cd30f4090a1b2fd19225dafa988ef9",
+  "index": 367
+ },
+ "01:000d71b0": {
+  "en": "Getter Dragon",
+  "sha256": "f267abb55ea46131669e20203cfc8d6f209a6eec62ca61e2a2c92fc7fd9e6864",
+  "index": 368
+ },
+ "01:000d7240": {
+  "en": "Getter Liger",
+  "sha256": "7fe0f96fea00237ce199c7f3d2d039e9b52ee105ce8f86a336ad1e85939fc89e",
+  "index": 369
+ },
+ "01:000d72d0": {
+  "en": "Getter Poseidon",
+  "sha256": "0aabde1fa4ad9b3ec84f94269f495c431a2499fde91aa77e40a6928df6031d72",
+  "index": 370
+ },
+ "01:000d7370": {
+  "en": "Combattler V",
+  "sha256": "7bb0e2208956c0d9d55d716bfe26b41a4855430d4fc4d829a80d8e68bbe1f66f",
+  "index": 371
+ },
+ "01:000d7400": {
+  "en": "Raideen",
+  "sha256": "c53a3c111a1d9442147ecd4fd5afe161af9784d0af3c9ddfd6e4164bcbe40592",
+  "index": 372
+ },
+ "01:000d7470": {
+  "en": "Dancouga",
+  "sha256": "bca46cbdfe89186b542125d2edcd3523cf01e9ba69b7fccf3e8e9414825c7a3d",
+  "index": 373
+ },
+ "01:000d74d0": {
+  "en": "Nousjadeul-Ger",
+  "sha256": "8f6a8794b9908ee7b72d45ca4857b41765cb87604879548d0eca5256e2d7b56e",
+  "index": 374
+ },
+ "01:000d7570": {
+  "en": "Queadluun Milia",
+  "sha256": "f89a61ace8a2f15ae32c28c1860a5ed0730248417c33030c79c75030ded326a1",
+  "index": 375
+ },
+ "01:000d7650": {
+  "en": "Serpent Gatling",
+  "sha256": "43be3d9924976be3e253d90940ce1a13b854ecea53dfd00855d4ff9947d24102",
+  "index": 376
+ },
+ "01:000d7720": {
+  "en": "Marasai",
+  "sha256": "65ef5fb67f7999d6a6d9195b7efc1cf540a884d6096dc9a2a36cebc941ae38ac",
+  "index": 377
+ },
+ "01:000d7770": {
+  "en": "Leo",
+  "sha256": "d0ff02330c1f36608f934f2e00a6b4ce0b0d854c28a64e39a538fa9829740b95",
+  "index": 378
+ },
+ "01:000d77c0": {
+  "en": "Stronger T4",
+  "sha256": "e2c9d27e8bc013572e928394aa138f753ae9e0e307595056f3b0765104ba7384",
+  "index": 379
+ },
+ "01:000d7850": {
+  "en": "Genocider F9",
+  "sha256": "e8a9e5b18670a799c78cedd5b40904c79aeed10e6e70b653d4f77091a5eabc99",
+  "index": 380
+ },
+ "01:000d78f0": {
+  "en": "Tallgeese III",
+  "sha256": "86d7687fe329e3b9f2b2df62d7901914ee70ec38e476311c861300a6e67db7cc",
+  "index": 381
+ },
+ "01:000d7960": {
+  "en": "Guzard",
+  "sha256": "22aea5a647aaae826350f2dc4a51361ab815f266926612df05daacb933f5cd64",
+  "index": 382
+ },
+ "01:000d79b0": {
+  "en": "Gunner ZAKU Luna",
+  "sha256": "541699a655e36fb53790d0acfa2e8f72c79986d2e8c6e6339c8b94b0783c20ee",
+  "index": 383
+ },
+ "01:000d7ad0": {
+  "en": "Blaze Phantom Rey",
+  "sha256": "cb6ad2dad9f239ff80c53a813363c8d96f259f55365daedf3a2da71981c3901d",
+  "index": 384
+ },
+ "01:000d7bd0": {
+  "en": "Slash Ph. Yzak",
+  "sha256": "44068c75c7590e1874ddd00a0e8bcd3ea675ccfe9c47efe5b47c4b95c540ec2b",
+  "index": 385
+ },
+ "01:000d7d00": {
+  "en": "Force Impulse",
+  "sha256": "edc42436b1357f1a6dad3fce4fac26b2fa87c85743f5f683d5d486c153ef82e9",
+  "index": 386
+ },
+ "01:000d7de0": {
+  "en": "Sword Impulse",
+  "sha256": "b9f0e718be9400ff3ed76a102f030beedf4137d9bbb71a61cc9c1febc70bdc5e",
+  "index": 387
+ },
+ "01:000d7eb0": {
+  "en": "Blast Impulse",
+  "sha256": "11c670ede692fc109e9c193b9b943fe41b6035abd86a4a2689c46d02096384ea",
+  "index": 388
+ },
+ "01:000d7f90": {
+  "en": "Saviour Gundam",
+  "sha256": "aac6baf70ed336fbf6c0ef8d7ec4151a99f3ed627418a3edb7036fa59609095a",
+  "index": 389
+ },
+ "01:000d8020": {
+  "en": "Destiny Gundam",
+  "sha256": "55e05ae5f03d07db879c5ca0ebc821ceac3bcf1f7a30f46518e32a7183b9eba6",
+  "index": 390
+ },
+ "01:000d80d0": {
+  "en": "Destroy MS",
+  "sha256": "aa7838cd414a87f6843e8f8a190c699dd4483999b5cd65f4a54580c2f891ae34",
+  "index": 391
+ },
+ "01:000d8190": {
+  "en": "Legend Gundam",
+  "sha256": "00c25a88615e2ff1e912e7d2708f6593e394b0d3dd7da5543684aa2943715abe",
+  "index": 392
+ },
+ "01:000d8230": {
+  "en": "Garada K7",
+  "sha256": "6e4cc2dcb9e339286e40a6fb41076aac3f88fd13c2ec0b015a68346811fcddbc",
+  "index": 393
+ },
+ "01:000d8290": {
+  "en": "Doublas M2",
+  "sha256": "248c3b018406c238a8cc3ed1a693020463a1d9ec509bd63a1436552cf8d6beb6",
+  "index": 394
+ },
+ "01:000d8300": {
+  "en": "Haribyun V6",
+  "sha256": "b5db65bf9b2ecdba643f7e5ed17bfe3f094d2ac3185b11bd2d79cb3c1a7cb2a4",
+  "index": 395
+ },
+ "01:000d8390": {
+  "en": "Gratonios",
+  "sha256": "6ebbeeb78c7e3b205da7a818e09230626c6de1fb301a2c5a8af4add18766b19d",
+  "index": 396
+ },
+ "01:000d8400": {
+  "en": "Hercules",
+  "sha256": "21967401f64d44f2bda4e9809d0e0b1b6ace6ce42add2e0d725c9ee3212dd131",
+  "index": 397
+ },
+ "01:000d8480": {
+  "en": "Buttleras",
+  "sha256": "8d9e95e36e2534db6f3b194c385187e33b005f813c229ffa0f5b56d54080d104",
+  "index": 398
+ },
+ "01:000d84e0": {
+  "en": "Great Dark Gen.",
+  "sha256": "ca24cfc4c8a29a07adb9446c37912c5406804095e33990342e1331490a021404",
+  "index": 399
+ },
+ "01:000d8540": {
+  "en": "Mazinger Z",
+  "sha256": "049da54be1bec481961f0cb1b421c9c8729214c8241a38e586f5e0c735678dd3",
+  "index": 400
+ },
+ "01:000d85b0": {
+  "en": "Zeta Gundam HMR",
+  "sha256": "b269661aa5afacc41fa92a29bbb72278429c9295d6bebe2c58bcc103f4fc4b94",
+  "index": 401
+ },
+ "01:000d8680": {
+  "en": "Hyaku Shiki",
+  "sha256": "9f1b5c96afeeba2bc6c122a744622d4d398fca95ba7eaf27372fa08515a1acc0",
+  "index": 402
+ },
+ "01:000d86b0": {
+  "en": "Gundam Mk-II",
+  "sha256": "9085ca9065c384a008c65b8a93c508a4af1c14603981b1beed4fa9e2fd92c835",
+  "index": 403
+ },
+ "01:000d8740": {
+  "en": "Hizack",
+  "sha256": "93cc5458a1d68f5b014b655ab75ef4aa5633b2eff3b48a09ea6830a4dd4ba265",
+  "index": 404
+ },
+ "01:000d87a0": {
+  "en": "Asshimar",
+  "sha256": "6d94a2ef022ee5645f026f8e5d755c0f2760d560b9623aa9afcef0dc7e11a30d",
+  "index": 405
+ },
+ "01:000d8800": {
+  "en": "Qubeley",
+  "sha256": "4c80160bdf44ada11e7177d5c021887b840247a70cca93dc15ffe5c23d710a50",
+  "index": 406
+ },
+ "01:000d8860": {
+  "en": "Gaza C",
+  "sha256": "1323f36573243d336335e1787c79445d129c8bb1cc0461bb77fba21c6f473a89",
+  "index": 407
+ },
+ "01:000d88a0": {
+  "en": "Hambrabi",
+  "sha256": "797f4358fdaffa7b1e89d96b3a275ef75b07c5f359d1705bc138a13b55f2c967",
+  "index": 408
+ },
+ "01:000d8900": {
+  "en": "Psycho Gundam",
+  "sha256": "d9b0acf42905cc01d79383967f30a6aaf51fea30ab8e5ff4b5e74cd1d1d82a57",
+  "index": 409
+ },
+ "01:000d8980": {
+  "en": "The O",
+  "sha256": "8858393a41ac740d4147acd3ef16e1cf9cf65a6fce1f4bc5ae018bd75a8faca3",
+  "index": 410
+ },
+ "01:000d89c0": {
+  "en": "Rick Dias",
+  "sha256": "df3de77e82ed26447d7e233edf620251c0465dc74ebe4d1538406b5255e06d17",
+  "index": 411
+ },
+ "01:000d8a40": {
+  "en": "Nu Gundam",
+  "sha256": "8adda89cf5643e84acfa5b0b2637ab2492da725b95f4662de57de706c7566236",
+  "index": 412
+ },
+ "01:000d8aa0": {
+  "en": "Abyss Gundam",
+  "sha256": "56947ff89ffdfc4c567151930120c55a4e214482b0092473e5c852a7ff21f971",
+  "index": 413
+ },
+ "01:000d8b20": {
+  "en": "Gaia Gundam",
+  "sha256": "38e887b0ee3a87b8fa6eccf700d0535dd259a16a5c635f2052803d8b380af387",
+  "index": 414
+ },
+ "01:000d8ba0": {
+  "en": "Chaos Gundam",
+  "sha256": "70fcec0824f77540c75a5c67aea41ae52acf60a7f21ec6ed8e74e5384486aefb",
+  "index": 415
+ },
+ "01:000d8c20": {
+  "en": "GINN HM II",
+  "sha256": "85ea63fd4ffa01cfff6da511727fa92627cc5b19b3059b96066e6aedaf994e98",
+  "index": 416
+ },
+ "01:000d8ce0": {
+  "en": "ASH",
+  "sha256": "3b60ce3267d0e49019f6c171a4b1fd6608d5d62597a935f8a08901e6d078a689",
+  "index": 417
+ },
+ "01:000d8d30": {
+  "en": "Godannar TDM",
+  "sha256": "5565e9f20b0e20b9ee247f8b8caf3917d93df8e76be6814ce382e075d8743772",
+  "index": 418
+ },
+ "01:000d8e40": {
+  "en": "Godannar TDM",
+  "sha256": "5565e9f20b0e20b9ee247f8b8caf3917d93df8e76be6814ce382e075d8743772",
+  "index": 419
+ },
+ "01:000d8f50": {
+  "en": "Godannar",
+  "sha256": "a093e1213847956507147b88b4f9d1dd3815e422987c51f98ec40ba1eec2ed73",
+  "index": 420
+ },
+ "01:000d8fc0": {
+  "en": "Go Okusaer",
+  "sha256": "3f3bb81ce189b3a5be4cc5d511e95f3c0ad935abb86cb6cc445ded646743203f",
+  "index": 421
+ },
+ "01:000d9030": {
+  "en": "Neo Okusaer",
+  "sha256": "06b765930116a784a44c27322312fa0cf46339ff3a8e703a4f9a3b3874720de9",
+  "index": 422
+ },
+ "01:000d90a0": {
+  "en": "Blade Gainer",
+  "sha256": "e32801875285c2dc5baa71743a3cdec7ee22b5ce9ab1346023726292f7d90077",
+  "index": 423
+ },
+ "01:000d9130": {
+  "en": "Celeblader",
+  "sha256": "f349814a0bc9618b6c4e598c582640bde5f8983f19e30599f7fd439e8cee6b38",
+  "index": 424
+ },
+ "01:000d91b0": {
+  "en": "Cosmo Diver",
+  "sha256": "c68d07fd93bbd43d28f3cb9ba3beafd89d397bdf9c32c6c1e394a5f2c128c362",
+  "index": 425
+ },
+ "01:000d9230": {
+  "en": "G Gunner",
+  "sha256": "568d3342cf1535efe47568bb3abd8315809ee242450855f09208247cd56783fd",
+  "index": 426
+ },
+ "01:000d9290": {
+  "en": "Core Gunner",
+  "sha256": "7ba20ca89b26649481b7c66c23818ef968ce46693c9a46cba653839346f07e4f",
+  "index": 427
+ },
+ "01:000d9300": {
+  "en": "Mimetic 16",
+  "sha256": "f27346818687dccf2e80d432e23920dc66dc2dd6a46d1fa7b742aed10e8c0894",
+  "index": 428
+ },
+ "01:000d9370": {
+  "en": "Mutant Beast",
+  "sha256": "cd5e41b35347882c4395c1bc9e0e8160a15a532e5a1b50c9d5a4da6ba7ba38b4",
+  "index": 429
+ },
+ "01:000d9400": {
+  "en": "Burrow Beast",
+  "sha256": "251251b883b49bfa2960ce9009cad7e7e0269fb097eebfbf6c7d5dd796b27299",
+  "index": 430
+ },
+ "01:000d9440": {
+  "en": "Small Mimetic",
+  "sha256": "80a9e18454633576ee363b5859d019fe512a302cd3effc5b6d943a49951ef309",
+  "index": 431
+ },
+ "01:000d94a0": {
+  "en": "G-Zero Gunner",
+  "sha256": "bce718cb79aa3743a5259fb65577d69b71c3bfcbf3c5117dbbfea0c062ff3448",
+  "index": 432
+ },
+ "01:000d9520": {
+  "en": "Core Gunner Snp.",
+  "sha256": "bcece80fbf89f0ae7da21e074e4d0d0eaa1a43acce86f437fa1d6ec8ff4ea197",
+  "index": 433
+ },
+ "01:000d9630": {
+  "en": "Drumlo",
+  "sha256": "adf3c2c3d978246dac3a32891eb03c31a0324b152c0eeb5964e72cf7aba0a806",
+  "index": 434
+ },
+ "01:000d9680": {
+  "en": "Vierres",
+  "sha256": "a5c58e3064bfa4b082946108a81b05278e2a1d2c42ba397476a67c42a941ebad",
+  "index": 435
+ },
+ "01:000d96d0": {
+  "en": "Leprechaun",
+  "sha256": "59e1c6ecf704cc227c7b6d67d87ce2d2dde60e2f0e0d7a38894bf78933a1e8b0",
+  "index": 436
+ },
+ "01:000d9740": {
+  "en": "Zwarth (Knight)",
+  "sha256": "a0fed8f4d1bb7ec230dc811f764f8d8e3cf4ae505653a1e507f80b97ec796170",
+  "index": 437
+ },
+ "01:000d97f0": {
+  "en": "Wryneck",
+  "sha256": "081fb90b33d9dae72f36a63afd51a6fcf01b736aba98176b3b77bf1798635f4d",
+  "index": 438
+ },
+ "01:000d9850": {
+  "en": "Hyper Leprechaun",
+  "sha256": "21d87794bb0ff9414480961c52eaafc24fa81eec6f32002fc280eee6b5f220e8",
+  "index": 439
+ },
+ "01:000d9900": {
+  "en": "Hyper Wryneck",
+  "sha256": "669478bf4cb5e3d4e6e9f779a97ccb436c5cc31b15d3f79c24bf91cc871974a9",
+  "index": 440
+ },
+ "01:000d99a0": {
+  "en": "Regult",
+  "sha256": "a792483a4b73c1c03e5c960772ecaf4d5e0f352a579863238b672e7c51462304",
+  "index": 441
+ },
+ "01:000d99f0": {
+  "en": "Regult Light Msl.",
+  "sha256": "d3ccb23c6f32f11140f90c1644655ffcea3cb3ae9969ca67546736893cccb9e3",
+  "index": 442
+ },
+ "01:000d9af0": {
+  "en": "Regult Heavy Msl.",
+  "sha256": "bc847269a4e4a00203a40fcec4b48b824999e968b6545b7f10767bf5cfe754bb",
+  "index": 443
+ },
+ "01:000d9bf0": {
+  "en": "Fighter Pod",
+  "sha256": "98aba698cabb1740e599564ea82c5456770609814983ee70b859669daf1b07a7",
+  "index": 444
+ },
+ "01:000d9c50": {
+  "en": "Queadluun-Rau",
+  "sha256": "56343e9b7fbdc437d09bda41e0cce0f3a06da3c84f7692f4f458a6de01f00c5c",
+  "index": 445
+ },
+ "01:000d9ce0": {
+  "en": "VF-0A",
+  "sha256": "b7c1fc1ec223044f044ce3f01fb11918822703a7a759ac3a2bebc0807dd70e62",
+  "index": 446
+ },
+ "01:000d9d40": {
+  "en": "VF-0A Assault",
+  "sha256": "483f97836a3e596036cb8ae9bd65f61c97bfbf37dfca7b271660e0bea1f599e8",
+  "index": 447
+ },
+ "01:000d9e00": {
+  "en": "Destroid Monster",
+  "sha256": "ecf05011773ccdf0ce0a227b56d39938174433a2e2c94dd55ea09cf614701efe",
+  "index": 448
+ },
+ "01:000d9ed0": {
+  "en": "RahXephon",
+  "sha256": "21dfad05227641e7760161eb98df1266a45c8e2d46bf97f66b09981603ded497",
+  "index": 449
+ },
+ "01:000d9f40": {
+  "en": "Vermillion",
+  "sha256": "5b173e5668732d7d368acca6b33c3d2d74ecb8caf5d8299d69488622adadfab9",
+  "index": 450
+ },
+ "01:000d9fc0": {
+  "en": "Dotem",
+  "sha256": "4118893df6b36731c0c143966154cc761fbeeba6e53a7884fbfe083aaaff629c",
+  "index": 451
+ },
+ "01:000da010": {
+  "en": "Allegretto",
+  "sha256": "cbfb077feab3397e6d4fecd8ae8a637a2565880be98fa532e373b013e0fcd5b6",
+  "index": 452
+ },
+ "01:000da080": {
+  "en": "Fortissimo",
+  "sha256": "474ad28665fc5cdd682d66cb38b55200853b0dcc438b65d7d64b613dcd914b3e",
+  "index": 453
+ },
+ "01:000da0f0": {
+  "en": "Obbligato",
+  "sha256": "dece611d01dd0d5ba47da1cc6c0721fd1d540079b0bc246be2ccb9bcc9ab336c",
+  "index": 454
+ },
+ "01:000da160": {
+  "en": "Vibrato",
+  "sha256": "c76b0e54d52d4e2a600bee7188c9222762db24445cdc2c7625b50d523f4a7698",
+  "index": 455
+ },
+ "01:000da1d0": {
+  "en": "True RahXephon",
+  "sha256": "24a7756398c277f2a9e44bcc9c2fe216d42917ead9ff1d1267de2db0a1384d99",
+  "index": 456
+ },
+ "01:000da260": {
+  "en": "Bluegar",
+  "sha256": "74e4677e3a56336bbfbef715193d1bb12c15c4250f6ba25f67ebdf8ed4d2181b",
+  "index": 457
+ },
+ "01:000da2c0": {
+  "en": "Drome",
+  "sha256": "cdc7150d7ff1f0c7c170e55d96531b7ba5536edead7ca4441b88d8b2d1f65300",
+  "index": 458
+ },
+ "01:000da310": {
+  "en": "Kamagira",
+  "sha256": "f4e37affb1ff5422698546c2a7b623616d6d3e6c0f116a4eea34138706bbdf10",
+  "index": 459
+ },
+ "01:000da3a0": {
+  "en": "Garda",
+  "sha256": "300cae9a233c150d25b6ac7a8f170d5f72aed3809085120c3806fc8cf48a23f0",
+  "index": 460
+ },
+ "01:000da410": {
+  "en": "Kokatsu",
+  "sha256": "41d10c8c8e7c62a7d584adef1019c82bc21b416b46ff861ea6b680a4eebdde1e",
+  "index": 461
+ },
+ "01:000da490": {
+  "en": "Leizal",
+  "sha256": "1498b379cad2f4b3d00dc171550de31b8d8f38009c296aa4867c937bb824eeb4",
+  "index": 462
+ },
+ "01:000da510": {
+  "en": "Gilmora",
+  "sha256": "b5efe4628d200c6d5042d1deb820cf54db01322c206bb000f79b1813e780b59d",
+  "index": 463
+ },
+ "01:000da5c0": {
+  "en": "Mecha Gante",
+  "sha256": "8909d06a8ed331c9464e62fbac5c6cfc554fa753c7d1c0c93729300dcd07b961",
+  "index": 464
+ },
+ "01:000da620": {
+  "en": "Demon Emp. Barao",
+  "sha256": "81c775a51183afa54a687810f500b57a156dc758a4666d077dbdf644a8d93ae1",
+  "index": 465
+ },
+ "01:000da6a0": {
+  "en": "Banger",
+  "sha256": "4b2bfd68db0d1fde260b78b31aba52bd1277396dd03adf449215cff179ab71ab",
+  "index": 466
+ },
+ "01:000da720": {
+  "en": "Magnum",
+  "sha256": "cd4d3fbb8340576d284153c4153feee2f49951da1fded3eb102050f87c51f4d4",
+  "index": 467
+ },
+ "01:000da7b0": {
+  "en": "Gil",
+  "sha256": "df5d4aa54af8c9b80123087dd5dfa2a35eb69065671b8331581443d97b92e58c",
+  "index": 468
+ },
+ "01:000da820": {
+  "en": "Gadon",
+  "sha256": "d9c7e5d31b115113e31ece135439d198452c31f8d60f707a4e24cf8d8177c9b4",
+  "index": 469
+ },
+ "01:000da8a0": {
+  "en": "Great I",
+  "sha256": "66bd67f28b033bd5de852b7956f9859c51d1e597893f255b61cfef5ee92ec23f",
+  "index": 470
+ },
+ "01:000da940": {
+  "en": "Great II",
+  "sha256": "2c439f779caea3595c97887367789b96bf30e3bb9f170eadd3cb6697c5e047b8",
+  "index": 471
+ },
+ "01:000da9e0": {
+  "en": "Darkron",
+  "sha256": "28acbe13100c7af0b0d6c176f04aec27e7f0bdf0cdffc769bceb497baad3a4f8",
+  "index": 472
+ },
+ "01:000daa80": {
+  "en": "Windam",
+  "sha256": "191059d2e20cd9acb0f7fa501e8fea2794a39e5df166ff68bbb02d992c6eb1d9",
+  "index": 473
+ },
+ "01:000daae0": {
+  "en": "Windam Neo",
+  "sha256": "4756a849d1878f8ff60362655301c0a47a392a6b8d8cab439836e973ed664526",
+  "index": 474
+ },
+ "01:000dab80": {
+  "en": "Murasame",
+  "sha256": "e6834bd441f44becc7f278e5d9718f382fd7d943dad6b40f079b910072f6ed94",
+  "index": 475
+ },
+ "01:000dabd0": {
+  "en": "Strike Freedom",
+  "sha256": "d12e984e0faa279b4b2aea437533ff76b8a055ff1786654e762069c3b52ceb19",
+  "index": 476
+ },
+ "01:000dacc0": {
+  "en": "Infinite Justice",
+  "sha256": "2387375ae42d406da4500926d62d14a4add81976131b1adc01e941319fc271e2",
+  "index": 477
+ },
+ "01:000dade0": {
+  "en": "Akatsuki Oowashi",
+  "sha256": "f36ef18202b7c7ac2e051ac3235acf633a40b2056e186a4a6158673a83d48bbd",
+  "index": 478
+ },
+ "01:000daec0": {
+  "en": "Akatsuki Shiranui",
+  "sha256": "df01b0a69c9ef776c3761d0356b124626f9bc0ba61817afad64d1046bec1e71b",
+  "index": 479
+ },
+ "01:000dafa0": {
+  "en": "Strike Rouge",
+  "sha256": "aa79b6313e4bdf1601c85943730a7569c7103e43bcce8657bb48e8add544452d",
+  "index": 480
+ },
+ "01:000db040": {
+  "en": "GOUF Ignited",
+  "sha256": "25f16f5a4399d077078c3389a1c3fc24962ef9b4eac5776a0a694a51e14fbd60",
+  "index": 481
+ },
+ "01:000db0e0": {
+  "en": "GOUF Ign. Heine",
+  "sha256": "1c47e74bc098df4a759a00523b4f5fd067932673ab9d72c074f2681c42a6cff8",
+  "index": 482
+ },
+ "01:000db1d0": {
+  "en": "Zamza-Zah",
+  "sha256": "b5fa7cc3976b1ff50ea2929bfeeb7a583fa05cc424ddcc891696517a7cbe6eee",
+  "index": 483
+ },
+ "01:000db230": {
+  "en": "VF-1A Ichijo",
+  "sha256": "e4e9e93782014daec83a89d5351c9feea0b691ed6dda3b08365961f0c83ff5f9",
+  "index": 484
+ },
+ "01:000db2d0": {
+  "en": "VF-1A (S) Ichijo",
+  "sha256": "900f90acdac52bf759eadbbcb2c76da6c68d20723cb4b129ad88342b3bcef016",
+  "index": 485
+ },
+ "01:000db3a0": {
+  "en": "VF-1A Max",
+  "sha256": "be123fd81dfc7deda407beff08a4fa9c5524cc1a2092b5a7602c6777d2ad7147",
+  "index": 486
+ },
+ "01:000db460": {
+  "en": "VF-1A (S) Max",
+  "sha256": "f595ea8fcd3692948cceefe503695438b9ee992c6ddbafa1a577f6b9e065da32",
+  "index": 487
+ },
+ "01:000db550": {
+  "en": "VF-1A Kakizaki",
+  "sha256": "62af91ae921e85220c9d071fe1efdd740fae4442b2a1fbc854ceb176c4140e53",
+  "index": 488
+ },
+ "01:000db5f0": {
+  "en": "VF-1A(S) Kakizaki",
+  "sha256": "fcf8fc1d9a334e32a1fa054c03e51592f134239d494fdfe42be2351b766de68d",
+  "index": 489
+ },
+ "01:000db6c0": {
+  "en": "VF-1A Standard",
+  "sha256": "5d7c00e534ac40544c80c47a9b6956fd10e666c3b9ab409623b1508b7db826a3",
+  "index": 490
+ },
+ "01:000db760": {
+  "en": "VF-1A (S) Std.",
+  "sha256": "bf8a969dedcca61a8f544a394e01f25c9619e1bed5cd2682b6698f5527c5d21c",
+  "index": 491
+ },
+ "01:000db830": {
+  "en": "VF-1S Ichijo",
+  "sha256": "b6ae2f6ca0a5e20fdb29115ea8863e316db0133b8805182fdfe81ff343f08e49",
+  "index": 492
+ },
+ "01:000db8d0": {
+  "en": "VF-1S (S) Ichijo",
+  "sha256": "cd77bdb54b44bab03442134fb7d32da1da55231d66abe1ad6448858774dd7621",
+  "index": 493
+ },
+ "01:000db9a0": {
+  "en": "Gunner ZAKU W.",
+  "sha256": "7b66283f3e8fd361a125dca12f80212aeab4ab2f421239b2cc87f23fdb7c335e",
+  "index": 494
+ },
+ "01:000dba50": {
+  "en": "Blaze ZAKU W.",
+  "sha256": "f01f92efa90d110e8fb19a46b7dc3529e43d08c2c5a8e07bd63fa75c5c09f045",
+  "index": 495
+ },
+ "01:000dbb10": {
+  "en": "Slash ZAKU W.",
+  "sha256": "10fbb3ad10a48e1c112502f25e31c4fd42cada76d2a38fdcd8b89b9252258003",
+  "index": 496
+ },
+ "01:000dbbe0": {
+  "en": "Dancouga",
+  "sha256": "bca46cbdfe89186b542125d2edcd3523cf01e9ba69b7fccf3e8e9414825c7a3d",
+  "index": 497
+ },
+ "01:000dbc40": {
+  "en": "Metronome",
+  "sha256": "1515f67408447d1a3c87a208f4927b47b1bf9280968bf2907761f8b6ae47ee35",
+  "index": 498
+ },
+ "01:000dbcb0": {
+  "en": "Serpent Beam Gun",
+  "sha256": "47ff01e976720921eb2a86c0b1c2392e4b30258636672fc10dc4dbf24b875a3a",
+  "index": 499
+ },
+ "01:000dbdb0": {
+  "en": "VT-1 Ostrich",
+  "sha256": "83175e9faee438c182e842b056284eb7ff37e0a2e0bb90b447f429abda3d2941",
+  "index": 500
+ },
+ "01:000dbe60": {
+  "en": "Blade Gainer TDM",
+  "sha256": "171d886655380879be25bbb1b182e02650e9355383d783ccd720bb5946fdd07d",
+  "index": 501
+ },
+ "01:000dbf90": {
+  "en": "Queadluun-Rau Max",
+  "sha256": "6dd8c398673a2829527fa5df5ada3ce076e6fe60f9f89d79c93d9a9c9be985c0",
+  "index": 502
+ },
+ "01:000dc080": {
+  "en": "Habakiri",
+  "sha256": "0bdcf11d4facb5dd27d0ba1b47906696b0cd2eed839df2a9698ce8d75fc3aab8",
+  "index": 503
+ },
+ "01:000dc0c0": {
+  "en": "Ame no Habakiri",
+  "sha256": "09f29016f16dbe5dc082b410eb0549e43fdd0a8eef7bfc19f3fe6938f02d4727",
+  "index": 504
+ },
+ "01:000dc110": {
+  "en": "Ascalon",
+  "sha256": "824b38b9bfd5b7fff91f9eb5aa98f672d05f81c72cc30f864a17a4e52bf277d6",
+  "index": 505
+ },
+ "01:000dc170": {
+  "en": "Azoeb",
+  "sha256": "e3eb055d9700722e6155317233960aa6a0239facba64dd3c3fa3e64792a80008",
+  "index": 506
+ },
+ "01:000dc1d0": {
+  "en": "Habakiri",
+  "sha256": "0bdcf11d4facb5dd27d0ba1b47906696b0cd2eed839df2a9698ce8d75fc3aab8",
+  "index": 507
+ },
+ "01:000dc210": {
+  "en": "Hover Pilder",
+  "sha256": "a4fd497d2d7275fe6a53aec1e6c2b97279c0fe453d2b86f4bc942573bc511dd7",
+  "index": 508
+ },
+ "01:000dc2a0": {
+  "en": "Destroy MA",
+  "sha256": "cb63ea125c6b415a1ff5df547a9e40a8454309b8414fd46099fc6204a10d1ef5",
+  "index": 509
+ },
+ "01:000dc360": {
+  "en": "Rock (S)",
+  "sha256": "eca7bb44db9756d472d5e917fbb225639362c6a5b2f07c03486b5d0a94adcce6",
+  "index": 510
+ },
+ "01:000dc3c0": {
+  "en": "Rock (M)",
+  "sha256": "3f21ac8daa68657af68f8d12d0eb3fb0ba2d26b4f8ad17119a50daab9720da38",
+  "index": 511
+ },
+ "01:000dc420": {
+  "en": "Rock (L)",
+  "sha256": "0fef4d3e17685973a0eaff73285d95039a70d9301098027f9aa0553469b25550",
+  "index": 512
+ },
+ "01:000dc480": {
+  "en": "Cutter",
+  "sha256": "86075b490dc5b3bda7afbece261a9909d5e0c2ab5b6caad8159c977c3ce09258",
+  "index": 513
+ },
+ "01:000dc500": {
+  "en": "Godannar TDM",
+  "sha256": "5565e9f20b0e20b9ee247f8b8caf3917d93df8e76be6814ce382e075d8743772",
+  "index": 514
+ },
+ "01:000dc610": {
+  "en": "Godannar TDM",
+  "sha256": "5565e9f20b0e20b9ee247f8b8caf3917d93df8e76be6814ce382e075d8743772",
+  "index": 515
+ },
+ "01:000dc720": {
+  "en": "Godannar",
+  "sha256": "a093e1213847956507147b88b4f9d1dd3815e422987c51f98ec40ba1eec2ed73",
+  "index": 516
+ },
+ "01:000dc790": {
+  "en": "Go Okusaer",
+  "sha256": "3f3bb81ce189b3a5be4cc5d511e95f3c0ad935abb86cb6cc445ded646743203f",
+  "index": 517
+ },
+ "01:000dc800": {
+  "en": "Neo Okusaer",
+  "sha256": "06b765930116a784a44c27322312fa0cf46339ff3a8e703a4f9a3b3874720de9",
+  "index": 518
+ },
+ "01:000dc870": {
+  "en": "Blade Gainer",
+  "sha256": "e32801875285c2dc5baa71743a3cdec7ee22b5ce9ab1346023726292f7d90077",
+  "index": 519
+ },
+ "01:000dc900": {
+  "en": "Celeblader",
+  "sha256": "f349814a0bc9618b6c4e598c582640bde5f8983f19e30599f7fd439e8cee6b38",
+  "index": 520
+ },
+ "01:000dc980": {
+  "en": "G Gunner",
+  "sha256": "568d3342cf1535efe47568bb3abd8315809ee242450855f09208247cd56783fd",
+  "index": 521
+ },
+ "01:000dc9e0": {
+  "en": "Core Gunner",
+  "sha256": "7ba20ca89b26649481b7c66c23818ef968ce46693c9a46cba653839346f07e4f",
+  "index": 522
+ },
+ "01:000dca50": {
+  "en": "G-Zero Gunner",
+  "sha256": "bce718cb79aa3743a5259fb65577d69b71c3bfcbf3c5117dbbfea0c062ff3448",
+  "index": 523
+ },
+ "01:000dcad0": {
+  "en": "Core Gunner Snp.",
+  "sha256": "bcece80fbf89f0ae7da21e074e4d0d0eaa1a43acce86f437fa1d6ec8ff4ea197",
+  "index": 524
+ },
+ "01:000dcbe0": {
+  "en": "Blade Gainer TDM",
+  "sha256": "171d886655380879be25bbb1b182e02650e9355383d783ccd720bb5946fdd07d",
+  "index": 525
+ },
+ "01:000dcd10": {
+  "en": "Boss Tentacle",
+  "sha256": "8200fcc2fae9a9c8ee60dd8beb07dac86bd218f935ceffdc206590d731ab9c96",
+  "index": 526
+ },
+ "01:000dcd90": {
+  "en": "Vierres Galamity",
+  "sha256": "47838db139c28e479f9231737e76786c5d43f9dcce79f713c36e9e1e419d665b",
+  "index": 527
+ },
+ "01:000dce50": {
+  "en": "Zwarth Musy",
+  "sha256": "39e897ae8af506af2967bb0cbfdf3fb1a33bf2c5e7fb79860727bcc094b1424a",
+  "index": 528
+ },
+ "01:000dcf20": {
+  "en": "Spriggan",
+  "sha256": "899d0f9aca55b991022b5b1570d0ec780613569eca63f8d1704368992da71225",
+  "index": 529
+ },
+ "01:000dcf80": {
+  "en": "Lg. Mutant Beast",
+  "sha256": "a94d3e2a7365c385fb118d610da65df5e47f3310304ea99a37d9d42155677060",
+  "index": 530
+ },
+ "01:000dd040": {
+  "en": "Ancient Mu Ship",
+  "sha256": "425b8c81b530c8ee999233c207a4d6667c8a8e63465bdf9f0cb2914aaabd06df",
+  "index": 531
+ },
+ "01:000dd0b0": {
+  "en": "Fake Dancouga",
+  "sha256": "ef296239dfc740896d1e2c16ea311b5f78c7b2dfda5af1cadc094d9c1da37a55",
+  "index": 532
+ },
+ "01:000dd120": {
+  "en": "Gunner Z. Dearka",
+  "sha256": "860e6bbcbc17ea808c66b7022faa8d5a1c17aa65a9698ebb09c6af637e87e340",
+  "index": 533
+ },
+ "01:000dd240": {
+  "en": "GOUF Ign. Athrun",
+  "sha256": "389c6165986de0a578d191c53e64756429fbb645f6f36351953bf830cdac23fb",
+  "index": 534
+ },
+ "01:000dd340": {
+  "en": "Destroy MS Stella",
+  "sha256": "588d9745f6476e5bf6fa5584ab56af6c499230004f8de395288f7dcf387b7620",
+  "index": 535
+ },
+ "01:000dd450": {
+  "en": "Destroy MA Stella",
+  "sha256": "77fbf8e844d18ea94e1517226f1d768fe08214305a2e21539f1a7f2ff3d991f1",
+  "index": 536
+ },
+ "01:000dd560": {
+  "en": "Destroy MS Sting",
+  "sha256": "4e83a8e563476cf69690175433965d2a04f60d920cda9ebaf3554ed7ba261faf",
+  "index": 537
+ },
+ "01:000dd680": {
+  "en": "Destroy MA Sting",
+  "sha256": "c263ccf4c730e7e1a5d3f44a03a5fa48cf5ed034c26eb624ed295a91b4d496b0",
+  "index": 538
+ },
+ "01:000dd7a0": {
+  "en": "GINN HM2 Sato",
+  "sha256": "4333955459c44251f9e79e614c6eb93bc0beec91c4204196f055b7db3ea9bdc7",
+  "index": 539
+ },
+ "01:000dd8b0": {
+  "en": "Asshimar Buran",
+  "sha256": "6a38f4d222b2bf2a4e8fafa7028955132a9d3095bb522c256ab8f68b059cb523",
+  "index": 540
+ },
+ "01:000dd960": {
+  "en": "Hambrabi Yazan",
+  "sha256": "60595057ec9d877e47c0f693114118396f5785b87ba72bff21e2e1b14e137ca0",
+  "index": 541
+ },
+ "01:000dda10": {
+  "en": "Haribyun V6 (G)",
+  "sha256": "067c2913159a785428ab108abc5b3126eb3465a3b80604127d866becc4faa501",
+  "index": 542
+ },
+ "01:000ddb00": {
+  "en": "Leizal Gekido",
+  "sha256": "80e24d5523fe56bf8347a87bfbb43fa0c4874b9274ee58a4cef10a064c41ed22",
+  "index": 543
+ },
+ "01:000ddbc0": {
+  "en": "Gilmora Gekido",
+  "sha256": "574df7fa25b6302806d408bb22e23412dcdb71892fdf34e249db4e22940599d7",
+  "index": 544
+ },
+ "01:000ddcb0": {
+  "en": "Gil Dangel",
+  "sha256": "8ff8f828b996cd5b89a9ab08f26602c04ba15c84327eee2886ee35a725e09283",
+  "index": 545
+ },
+ "01:000ddd80": {
+  "en": "Great I Dangel",
+  "sha256": "8f3a55a83f5776daa528f7786cab2d16d806738e22e7fd41bded986224fbbed4",
+  "index": 546
+ },
+ "01:000dde80": {
+  "en": "Guzard Muge",
+  "sha256": "13f10df4b3f27ffaca47c0ac7a916c84537d590a2d96ba6f3a35b0f49f51902d",
+  "index": 547
+ },
+ "01:000ddf10": {
+  "en": "Vierres Todd",
+  "sha256": "34ed1815973e5aff524147afd3fe7e243325cb9f283e24f7cc80109287a55144",
+  "index": 548
+ },
+ "01:000ddfb0": {
+  "en": "Leprechaun Fey",
+  "sha256": "c09ae172069024d573f604be811259c61373e538e1c9b0fd3e6c57c6587b7d13",
+  "index": 549
+ },
+ "01:000de070": {
+  "en": "Leprechaun Allen",
+  "sha256": "d9c2d88a45788c0dd5b171070bc51f7f7ddbbf6f5fa9466efb65ab6b0034d022",
+  "index": 550
+ },
+ "01:000de130": {
+  "en": "Leprechaun Jeryl",
+  "sha256": "a3c213b2339a9ad63eff138131ec0f1fde33dd7d4072532897e57224279fc780",
+  "index": 551
+ },
+ "01:000de200": {
+  "en": "Wryneck Todd",
+  "sha256": "8d921b5c6084d9d3a57ff7ed9e7478252592538b7b853882bd542cfc5d11e15b",
+  "index": 552
+ },
+ "01:000de2b0": {
+  "en": "Vierres Dar",
+  "sha256": "17ef98730643e1c3031dc3b9a461193308354055c098a62b777825ee5e10817e",
+  "index": 553
+ },
+ "01:000de340": {
+  "en": "Vierres Niette",
+  "sha256": "da392e854825b988880fc246271a77cc4a6782018cc4e4d602b4a78f03fe4881",
+  "index": 554
+ },
+ "01:000de3f0": {
+  "en": "Ascalon 07A",
+  "sha256": "1073eb70181ab35462058c2e0d8e7908968db7faeb2d2c72f95b9b8f1d5f027e",
+  "index": 555
+ },
+ "01:000de480": {
+  "en": "Ascalon",
+  "sha256": "824b38b9bfd5b7fff91f9eb5aa98f672d05f81c72cc30f864a17a4e52bf277d6",
+  "index": 556
+ },
+ "01:000de4e0": {
+  "en": "Inf. Ascalon 07A",
+  "sha256": "3c0b1784aef64824eda7354a971f71ffbc63ccdc0e37529131bd952c61a1f279",
+  "index": 557
+ },
+ "01:000de5b0": {
+  "en": "Blaze ZAKU Athrun",
+  "sha256": "010585716b5f1062056ab219d0dc3cf13dea83429f7f4c5e31b92eb647ba1fcc",
+  "index": 558
+ },
+ "01:000dea70": {
+  "en": "Koji Kabuto",
+  "sha256": "f954ffcb28978184f8527ff237e944325d79904ca73bf11d0d73ca418b32f863",
+  "index": 559
+ },
+ "01:000deab0": {
+  "en": "Tetsuya Tsurugi",
+  "sha256": "77a475a2a6a2dd53809ab7c82a09684d16992515e00b947d2303d9382aee8c9c",
+  "index": 560
+ },
+ "01:000deaf0": {
+  "en": "Ryoma Nagare",
+  "sha256": "49d66f75b1d580f6ed62780a717f957ad279e7455fc33bd037b7bdd216ff81b3",
+  "index": 561
+ },
+ "01:000deb30": {
+  "en": "Hayato Jin",
+  "sha256": "5080a5d127b14accb3d501a9a6cae4d3bacceae41e0e51f8475a7eaf12b60def",
+  "index": 562
+ },
+ "01:000deb70": {
+  "en": "Benkei Kuruma",
+  "sha256": "0a200b85da2a375ec231d87319d579665a7af249476e580b4a3dabbde2016a32",
+  "index": 563
+ },
+ "01:000debb0": {
+  "en": "Akira Hibiki",
+  "sha256": "92b35c784457563d3716c8968e93c28e60d0a55db5e8032c44ec63b2cf884b68",
+  "index": 564
+ },
+ "01:000dec00": {
+  "en": "Chikara Jinguji",
+  "sha256": "b54a07f9bc8d9b3f4bcbd50cfeb2d922a7ddc5e0791dbc4ac21d97f0e0033523",
+  "index": 565
+ },
+ "01:000dec50": {
+  "en": "Battle Team",
+  "sha256": "4071cf964f7754c047211c54c82c97819046a8da82f0b3e6be190119ec650039",
+  "index": 566
+ },
+ "01:000decc0": {
+  "en": "Cyber Beast Force",
+  "sha256": "357174cfe5d59679f9f6aa3263afb6d6a454d8ef8ea679ff3e962322c90d9137",
+  "index": 567
+ },
+ "01:000ded10": {
+  "en": "Show Zama",
+  "sha256": "f6008bb02c9c6cb66ebffb268facac55ae5667fd388d143e85774836d1641910",
+  "index": 568
+ },
+ "01:000ded80": {
+  "en": "Marvel Frozen",
+  "sha256": "46947ae64deeab5535f237336da66cf099d989b3392309773b3a14eb10372192",
+  "index": 569
+ },
+ "01:000dee30": {
+  "en": "Kamille Bidan",
+  "sha256": "8df4e6c1924efcf8c29ca84848e640329d4d355bfc8b6b68564165f5fef7be91",
+  "index": 570
+ },
+ "01:000deec0": {
+  "en": "Quattro Bajeena",
+  "sha256": "f557fce0d234bc2497dbe5f035c41a085bb293b99aafe6603a0d098d8dd15deb",
+  "index": 571
+ },
+ "01:000def60": {
+  "en": "Amuro Ray",
+  "sha256": "ab35ffb40e21773b2068fa7949bcb285fba1d2bf9d3db050e26b1ab4e6757ba7",
+  "index": 572
+ },
+ "01:000defd0": {
+  "en": "Emma Sheen",
+  "sha256": "c7de385a8335f81404d5589a3272f5744252c4b92145a4abd7aa1fc86905943b",
+  "index": 573
+ },
+ "01:000df040": {
+  "en": "Four Murasame",
+  "sha256": "d3723af248de8668dee32ec563cfe673a7481ae0627e705af413065cfb10693b",
+  "index": 574
+ },
+ "01:000df0d0": {
+  "en": "Heero Yuy",
+  "sha256": "f7f69bbf200aa2d1794e130d3b0c6b1a46e936ed78a01a3eba0c6bee0f801673",
+  "index": 575
+ },
+ "01:000df140": {
+  "en": "Duo Maxwell",
+  "sha256": "2a97d59e9e4cd72f34f57ca12f4a93f84e93859cfc309cbda09592a139d2c831",
+  "index": 576
+ },
+ "01:000df200": {
+  "en": "Trowa Barton",
+  "sha256": "258cd91bab4dfa126d83abb65f58cfc15a38b9bd26d663125fbf88e13d8338d3",
+  "index": 577
+ },
+ "01:000df290": {
+  "en": "Quatre Raberba Winner",
+  "sha256": "076f4334b4269cb1be611dafd5f098cd524ef69f30175c7c21001aae1b4929ca",
+  "index": 578
+ },
+ "01:000df370": {
+  "en": "Chang Wufei",
+  "sha256": "bbf20b987531ca6a7d9d7d61cbaa387bbb23d6acd268f8aa7a348268c650d10f",
+  "index": 579
+ },
+ "01:000df3b0": {
+  "en": "Zechs Merquise",
+  "sha256": "358626ba0f661eb266278024be31b50dd12b0ce838b6105f5e5de7e1be2d8e22",
+  "index": 580
+ },
+ "01:000df440": {
+  "en": "Kira Yamato",
+  "sha256": "a3f46e0b8f3176295fd4bb60ecb4ddad6f35dbd88a53589b6b121adaaa68f027",
+  "index": 581
+ },
+ "01:000df4b0": {
+  "en": "Athrun Zala",
+  "sha256": "a25b53e7332684525ff446f0e1acb3db51c3ddb6c9c9e851db36db454c0c2708",
+  "index": 582
+ },
+ "01:000df530": {
+  "en": "Shinn Asuka",
+  "sha256": "bc2f91f5a3995f7622aa246f10d38567b75a6acc13e9c7e38d223d321db7f166",
+  "index": 583
+ },
+ "01:000df5a0": {
+  "en": "Lunamaria Hawke",
+  "sha256": "2a832c61f900c6bcde4929d68203ce19555acd1249bfebcbb81d40ea20a7c15d",
+  "index": 584
+ },
+ "01:000df640": {
+  "en": "Cagalli Yula Athha",
+  "sha256": "044dc877bbb7bbcde65d9e74118021d658e9d7ffdb66f791632c2be560cc9127",
+  "index": 585
+ },
+ "01:000df6f0": {
+  "en": "Mu La Flaga",
+  "sha256": "0353e023c732b2844d765ae95f055533ae8b5ca25045b326b1e6624c84da369d",
+  "index": 586
+ },
+ "01:000df780": {
+  "en": "Rey Za Burrel",
+  "sha256": "b73a6b997cb4457498aedf78dc49413dbfab626f0ed3b4956d7c468f53df7889",
+  "index": 587
+ },
+ "01:000df810": {
+  "en": "Hikaru Ichijo",
+  "sha256": "90efa4330bd75b015896c2d7e802bbad84f76a6f87350cf37ec33a6cee835d6e",
+  "index": 588
+ },
+ "01:000df850": {
+  "en": "Roy Focker",
+  "sha256": "408b49cf8c42b5c926aec6e8600199676807b3655651ae48a625c634e2238191",
+  "index": 589
+ },
+ "01:000df8e0": {
+  "en": "Maximilian Jenius",
+  "sha256": "4b97218580c0802eb1fade26fc9e7993d8ad28b027bf65aa1d702dbd4eb0298a",
+  "index": 590
+ },
+ "01:000df9b0": {
+  "en": "Hayao Kakizaki",
+  "sha256": "fbbef762e08b3ed8c94696ef37742362732a391223847bd4733fcbb156c19e69",
+  "index": 591
+ },
+ "01:000dfa00": {
+  "en": "Milia 639",
+  "sha256": "dae64509bb8b22d4a3917dde804678b2df91f294ef1167abce1c986356b6d0b1",
+  "index": 592
+ },
+ "01:000dfa70": {
+  "en": "Shin Kudo",
+  "sha256": "ad6b93a117aee6201aef046adb964b0299efb18f856b7ed815db5dbe52ecf420",
+  "index": 593
+ },
+ "01:000dfac0": {
+  "en": "Goh Saruwatari",
+  "sha256": "76e47623093b49c307bb3ab8891914991538d9843ef289ac747d06314190b770",
+  "index": 594
+ },
+ "01:000dfb10": {
+  "en": "Anna Aoi",
+  "sha256": "4578db02c437e0361d7663029419ef24f9a27197f79ba91bf0cb7321b2ac1865",
+  "index": 595
+ },
+ "01:000dfb50": {
+  "en": "Mira Ackerman",
+  "sha256": "6a2a0958a1b74a40717feb5dc688b2475a2c898e11c6b90d91079df942005af3",
+  "index": 596
+ },
+ "01:000dfbf0": {
+  "en": "Shizuru Fujimura",
+  "sha256": "56f1cd2053c42648c71841ea0bc2208606a858542e27a91ac2256acd1226849d",
+  "index": 597
+ },
+ "01:000dfc40": {
+  "en": "Tetsuya Koji",
+  "sha256": "aa348091a5ec045b6a9c3e2e8faef61c3f4332cbc0b402bd1b539cc4267f521d",
+  "index": 598
+ },
+ "01:000dfc90": {
+  "en": "Lou Roux",
+  "sha256": "7c844eef6ddce3f6d88fcf023a21e950822b5558aae4c5c67d2e24aec2e344be",
+  "index": 599
+ },
+ "01:000dfcf0": {
+  "en": "Ken",
+  "sha256": "4b2e01bacda34b64f07e1fd984fec27e18f9e4b6f53c3f30f9500ffb0b337f9c",
+  "index": 600
+ },
+ "01:000dfd10": {
+  "en": "Ayato Kamina",
+  "sha256": "aa1aa56347eca95f7b42ee1d60e195871f5d66446055c53649c7f5b9699cb3de",
+  "index": 601
+ },
+ "01:000dfd60": {
+  "en": "Elvy Hadhiyat",
+  "sha256": "3e8eb00599f8c44f482bd7284d2bd05862d0d4df1d8754ba800933bf6e69afc0",
+  "index": 602
+ },
+ "01:000dfe20": {
+  "en": "Keiji Tachibana",
+  "sha256": "87edf40bff2245c737cbb8d4d63ed9e3f8d8d982beaafbc34f63859b55436074",
+  "index": 603
+ },
+ "01:000dfeb0": {
+  "en": "True Ayato",
+  "sha256": "897fbdcc9e7177f5cea144421480c8447c8f456d69ac8e490c9ff9e3b010881d",
+  "index": 604
+ },
+ "01:000dff00": {
+  "en": "Neo Roanoke",
+  "sha256": "e90f7dfe036b8f09ab32a1f2cf702a81f44bfee251d37f1ce0b3f73ce0f567ee",
+  "index": 605
+ },
+ "01:000dff90": {
+  "en": "Keiji at Limit",
+  "sha256": "830399879c15fbf51b35b6be86da74148e95b9328f0822f0adcd497ce60bea37",
+  "index": 606
+ },
+ "01:000e0060": {
+  "en": "Keiji Rookie",
+  "sha256": "8014b5cb0fe07f8e166ab1555cafbb934dc0cefba69fe0f3de7c8591dae07b93",
+  "index": 607
+ },
+ "01:000e0140": {
+  "en": "Ayato Awakened",
+  "sha256": "8189b53149d31f7f1372ab52e1615c80ffc9ab2a149c6eabd297e3ef85d6bf3a",
+  "index": 608
+ },
+ "01:000e01d0": {
+  "en": "Goh and Anna",
+  "sha256": "6153500f87c0e1edf1dc1ff31e955c3780bdf3e6eb2802409b80cc42515ea32b",
+  "index": 609
+ },
+ "01:000e0270": {
+  "en": "Goh and Mira",
+  "sha256": "272242ad71c3750c9433b448b8bb88d6d87555651c0765568b76dd2d8cf1c3a0",
+  "index": 610
+ },
+ "01:000e0310": {
+  "en": "Tetsuya Koji",
+  "sha256": "aa348091a5ec045b6a9c3e2e8faef61c3f4332cbc0b402bd1b539cc4267f521d",
+  "index": 611
+ },
+ "01:000e0360": {
+  "en": "Ken and Lou",
+  "sha256": "cf3386fd6e5c9e0def4e5e9e9a3a0b00440140d4871f77dd54ac1f1a5909cd29",
+  "index": 612
+ },
+ "01:000e03f0": {
+  "en": "Lou Roux",
+  "sha256": "7c844eef6ddce3f6d88fcf023a21e950822b5558aae4c5c67d2e24aec2e344be",
+  "index": 613
+ },
+ "01:000e0450": {
+  "en": "Maximilian Jenius",
+  "sha256": "4b97218580c0802eb1fade26fc9e7993d8ad28b027bf65aa1d702dbd4eb0298a",
+  "index": 614
+ },
+ "01:000e0520": {
+  "en": "???",
+  "sha256": "8844e68687d0160acd5d6e4095bbac72d110af92f9bd038d3608e0da78b32824",
+  "index": 615
+ },
+ "01:000e0560": {
+  "en": "Duke Gorgon",
+  "sha256": "617621ca236c125cd48c112929d96ea49e5823a0e07f8dd429bbfa1e50677613",
+  "index": 616
+ },
+ "01:000e05d0": {
+  "en": "Great Dark General",
+  "sha256": "ca24cfc4c8a29a07adb9446c37912c5406804095e33990342e1331490a021404",
+  "index": 617
+ },
+ "01:000e0630": {
+  "en": "Dangel",
+  "sha256": "751ac2636db1c4159032cac03dd4382e7a235ab3c793fd0a3bac4a46ab007bb3",
+  "index": 618
+ },
+ "01:000e0680": {
+  "en": "Warchimedes",
+  "sha256": "9e5c6442dd7f8c3cbb5473241cf27684433b19fa1a875b5f5108a07ea41bd149",
+  "index": 619
+ },
+ "01:000e06f0": {
+  "en": "Sting Oakley",
+  "sha256": "5cc5ed7e322af2f7eea0f68fb2de12c5b045558911958960c326c571950f7cd4",
+  "index": 620
+ },
+ "01:000e07b0": {
+  "en": "Stella Loussier",
+  "sha256": "93302cbeefd15de37ec1c83b1291b0ba7c9a17cb5b4b53ea9391943a4a14e216",
+  "index": 621
+ },
+ "01:000e0840": {
+  "en": "Auel Neider",
+  "sha256": "4e1918f3afea9ed2312a8dace9b8298322678fbfed1ef0b7fb77ae75871b51b2",
+  "index": 622
+ },
+ "01:000e08c0": {
+  "en": "Neo Roanoke",
+  "sha256": "e90f7dfe036b8f09ab32a1f2cf702a81f44bfee251d37f1ce0b3f73ce0f567ee",
+  "index": 623
+ },
+ "01:000e0950": {
+  "en": "Yzak Joule",
+  "sha256": "f19b6e417cc1197b08a3e3c269ff259a498a5a5ccfe649f23990fae8ab122d06",
+  "index": 624
+ },
+ "01:000e09f0": {
+  "en": "Dearka Elsman",
+  "sha256": "e78649a4438339d573af18a19e685212b09684fca98548cf6489a6ea3664ca42",
+  "index": 625
+ },
+ "01:000e0ab0": {
+  "en": "Sato",
+  "sha256": "461c356e7f88eece49e87aa625827e37800411245077b1c9c6614ba52d5e4900",
+  "index": 626
+ },
+ "01:000e0af0": {
+  "en": "Demon Emperor Barao",
+  "sha256": "81c775a51183afa54a687810f500b57a156dc758a4666d077dbdf644a8d93ae1",
+  "index": 627
+ },
+ "01:000e0b70": {
+  "en": "Gohrai Kyoretsu",
+  "sha256": "e81b09b206a537776139489a3d583f56f9f7fca5247c4782aade87e972992b4e",
+  "index": 628
+ },
+ "01:000e0bc0": {
+  "en": "Gekido Kyoretsu",
+  "sha256": "faa35c58b56eea30684e7c2fe21059e6c0f0e5fd205c010cdc36823c836ba932",
+  "index": 629
+ },
+ "01:000e0c10": {
+  "en": "Black Knight",
+  "sha256": "4495920776542cff83eda950717780ae96cf208032258eae6b0d7615753020c3",
+  "index": 630
+ },
+ "01:000e0c50": {
+  "en": "Bern Bunnings",
+  "sha256": "3dcc52b4a01be3d00a7306509c49cc9158d7f9656af93317e5ddc8f6da2609ea",
+  "index": 631
+ },
+ "01:000e0cf0": {
+  "en": "Todd Guinness",
+  "sha256": "fe7b88af217c08f2066d3eae2df3168fe1da88660d3cddcec884b2f5fa190479",
+  "index": 632
+ },
+ "01:000e0d70": {
+  "en": "Musy Poe",
+  "sha256": "70f1f02dbcf8fdc360b4940b28fe4b5991950a3d0f16a8d35f4d99753f76df1b",
+  "index": 633
+ },
+ "01:000e0e00": {
+  "en": "Jeryl Coochibie",
+  "sha256": "664a05c215fe3b36e770310d1e15f9bf7443214009b1da71df48bc56dfb1583f",
+  "index": 634
+ },
+ "01:000e0e90": {
+  "en": "Allen Brady",
+  "sha256": "5c172810903c90becffe9fbd51ebdc2c46c4169b29cecf199b147a10b56ac791",
+  "index": 635
+ },
+ "01:000e0f20": {
+  "en": "Fey Chenka",
+  "sha256": "2f915b5e1ab6aa9bce6d63f83fc70066cf33020266077ef5af11c1e4e0715ba5",
+  "index": 636
+ },
+ "01:000e0fb0": {
+  "en": "Galamity Mangun",
+  "sha256": "bbf61870e860c30c0b1ab4ac816f4b0415be24d249506c153800c0cb2dcbc165",
+  "index": 637
+ },
+ "01:000e1060": {
+  "en": "Dar",
+  "sha256": "706c3e4a82d72a313626b9c2d7c0d405adf1e8c2fc141769d4a7a3abab7804f1",
+  "index": 638
+ },
+ "01:000e1090": {
+  "en": "Niette",
+  "sha256": "76a7af4e4be3227776f5e49067224f0395465cdffe2642447955cc715437cb8c",
+  "index": 639
+ },
+ "01:000e10e0": {
+  "en": "Yazan Gable",
+  "sha256": "c37ecd637df3bd667307fb6a1a1c53e8d4719f4adcdb5e3910bfa7907abb7157",
+  "index": 640
+ },
+ "01:000e1170": {
+  "en": "Buran Blutarch",
+  "sha256": "62a68b678e66e673c983206f12499419f907f04fb6ad45867c4fbfb86e824f56",
+  "index": 641
+ },
+ "01:000e1210": {
+  "en": "Paptimus Scirocco",
+  "sha256": "619d16c2ebd9f37bf058a036c583a54de79ee205d56f13b71bee4cfa26babb28",
+  "index": 642
+ },
+ "01:000e12c0": {
+  "en": "Haman Karn",
+  "sha256": "2271137a499bb157cfa6211b50780fa14d0f3b4a12fb8a6a65d349504eaf32aa",
+  "index": 643
+ },
+ "01:000e1350": {
+  "en": "Four Murasame",
+  "sha256": "d3723af248de8668dee32ec563cfe673a7481ae0627e705af413065cfb10693b",
+  "index": 644
+ },
+ "01:000e13e0": {
+  "en": "Milia 639",
+  "sha256": "dae64509bb8b22d4a3917dde804678b2df91f294ef1167abce1c986356b6d0b1",
+  "index": 645
+ },
+ "01:000e1450": {
+  "en": "Shinon Mel Balam",
+  "sha256": "e3642c96cb267174339dad6468fd336ec02374a67ef36a832a7682edb3a4ef16",
+  "index": 646
+ },
+ "01:000e1500": {
+  "en": "Mulian Vibrato",
+  "sha256": "7cdc35ea5a51ab2cd6d5091cf4a9a70751fa60b7303ce4abb9c49275737df480",
+  "index": 647
+ },
+ "01:000e15d0": {
+  "en": "Sting Oakley",
+  "sha256": "5cc5ed7e322af2f7eea0f68fb2de12c5b045558911958960c326c571950f7cd4",
+  "index": 648
+ },
+ "01:000e1690": {
+  "en": "Shot Weapon",
+  "sha256": "7f80972315eba3d692a127501a05a79b134336a09d51ad047877b37435fa9103",
+  "index": 649
+ },
+ "01:000e1730": {
+  "en": "Heine Westenfluss",
+  "sha256": "6db71f6262e4ef0ee61ab719b435e491b2a66ed1369a8252a8e1ce782b528b00",
+  "index": 650
+ },
+ "01:000e1800": {
+  "en": "Special Forces",
+  "sha256": "7c7c742dae04f895d9b2f6ef3ff264dc01c592e19df47338b880a015a8cad0b6",
+  "index": 651
+ },
+ "01:000e1860": {
+  "en": "Lemuria",
+  "sha256": "f27e0f9f7b59033ad1a6f8bfb88e29c0ac746cfedff2f7322a91e2657f26940c",
+  "index": 652
+ },
+ "01:000e18b0": {
+  "en": "Mulian Allegretto",
+  "sha256": "12716adba976882ac3c24da01c31e494a85ba3df8ec874863afbb701a99b30fe",
+  "index": 653
+ },
+ "01:000e1980": {
+  "en": "Mulian Fortissimo",
+  "sha256": "994d680312b698c939b16f7d96cae5b4de95c28367cbf83e41f0684d590b26a5",
+  "index": 654
+ },
+ "01:000e1a50": {
+  "en": "Shuichiro Yukimura",
+  "sha256": "4213fd2b8874115e62749afd0d42df558477e39cf6f7cc80a3e3db69e3c03077",
+  "index": 655
+ },
+ "01:000e1b20": {
+  "en": "Shuichiro Yukimura",
+  "sha256": "4213fd2b8874115e62749afd0d42df558477e39cf6f7cc80a3e3db69e3c03077",
+  "index": 656
+ },
+ "01:000e1bf0": {
+  "en": "ZAFT Green",
+  "sha256": "9339643f2057acb32e31472b4deb0d5059580d8cd1024dbcb94321cbe93bf9fe",
+  "index": 657
+ },
+ "01:000e1c60": {
+  "en": "ZAFT Red",
+  "sha256": "2737c6ab5ca1a985648b279ad922676cf448c7d9806bfd43e04110685d4c4aef",
+  "index": 658
+ },
+ "01:000e1cd0": {
+  "en": "ZAFT Special Forces",
+  "sha256": "826a32a0b65945f655fe3432bbc4e7d98419bf9dd24cd73b4ce221a6d609d154",
+  "index": 659
+ },
+ "01:000e1d70": {
+  "en": "Federation Pilot",
+  "sha256": "23cab54d6919b672ddbf83c4f92f4ee2ce0d16b6a78f2ae988e03e9084c66e81",
+  "index": 660
+ },
+ "01:000e1db0": {
+  "en": "Federation Veteran",
+  "sha256": "94eb12bbe6fb4e1422c1899b9dff923b4d912d8ca3d0a7a0279e0064369538b4",
+  "index": 661
+ },
+ "01:000e1e10": {
+  "en": "Orb Pilot",
+  "sha256": "00bc8cd7d4572cd824a0371e61053079b1a9728d76a48abf5942247fc5791beb",
+  "index": 662
+ },
+ "01:000e1e60": {
+  "en": "Orb Veteran",
+  "sha256": "a8c8c6fab312a7c239469d6e7dbd270755d0e721e0dbf8edebcde6686e75aae9",
+  "index": 663
+ },
+ "01:000e1ed0": {
+  "en": "Drake Pilot",
+  "sha256": "3f40ef317a839db57662ccb88768193b1559015e3463140293800999ad5013c9",
+  "index": 664
+ },
+ "01:000e1f30": {
+  "en": "Drake Veteran",
+  "sha256": "e050770c371c183114ffa6421159cbead3b29978783860f1e71c65cf97da5505",
+  "index": 665
+ },
+ "01:000e1fb0": {
+  "en": "Bishott Pilot",
+  "sha256": "0cb94257802f270b622698f920ec6576b57b9bd0b323a144bef613eebc9c6b83",
+  "index": 666
+ },
+ "01:000e2020": {
+  "en": "Bishott Veteran",
+  "sha256": "3e1d17ae805337ec41bdd46da8e0e71ee65943a4a5249cd9800d97e3f5459cec",
+  "index": 667
+ },
+ "01:000e20b0": {
+  "en": "Titans Pilot",
+  "sha256": "ce47445afd4d41c57ea6016e92f90aa8f9351a881b98eee4477744bfa9dc5940",
+  "index": 668
+ },
+ "01:000e2130": {
+  "en": "Titans Veteran",
+  "sha256": "a2ff5f8807bb99548dbb7885def660b42db414426996b45e2dad8593d56b925b",
+  "index": 669
+ },
+ "01:000e21d0": {
+  "en": "Axis Pilot",
+  "sha256": "36b3f4d093ebc6ede23c0346fafed608f12c1d4ffdd7f20035ff1215148019d9",
+  "index": 670
+ },
+ "01:000e2230": {
+  "en": "Axis Veteran",
+  "sha256": "684adbb791549df276b609e659ab7ec42d303bda8d7c5fc2597cb4930fafde17",
+  "index": 671
+ },
+ "01:000e22b0": {
+  "en": "Zentradi",
+  "sha256": "ead01bf77419359df69f80aee33219e8be6b5a57957d9fa2447c6246cc771343",
+  "index": 672
+ },
+ "01:000e2340": {
+  "en": "Meltrandi",
+  "sha256": "d9eb0bb29c0f39f4908bec6e131208f33bf2978bb2d25ae85dfa492425ccdf9b",
+  "index": 673
+ },
+ "01:000e23d0": {
+  "en": "Nemesis Pilot",
+  "sha256": "1c76293bd75b025fda70ea0bf9b5b147e680d14c50ac253a52ac24a639d74dc5",
+  "index": 674
+ },
+ "01:000e2430": {
+  "en": "Federation (SEED)",
+  "sha256": "c0015f18608f75cf17f8937106d7c708f10770752116ec3f860498b64abb4959",
+  "index": 675
+ },
+ "01:000e24d0": {
+  "en": "Fed. Veteran (SEED)",
+  "sha256": "4e986bd2d8c059c8c6b122c4c165bc4bdc4ee74f291f0424bcf7caa1d86817a3",
+  "index": 676
+ },
+ "01:000e2590": {
+  "en": "Mycenae AI",
+  "sha256": "9422b22bf5bdc75e62512be5c9ec2a1c4ac1cff20916120503a3f43d4805984b",
+  "index": 677
+ },
+ "01:000e2640": {
+  "en": "Magma Beast AI",
+  "sha256": "c2b85dc5cb1659edf44c90167b6716bc5ae1afd325d462aa30f64012b8caa3ca",
+  "index": 678
+ },
+ "01:000e26f0": {
+  "en": "Mulian AI",
+  "sha256": "b83b2acab95b9bb58e2fe3f066ff0ed7e9f0603d4a489e6cfb467b418510c17a",
+  "index": 679
+ },
+ "01:000e27b0": {
+  "en": "Demon AI",
+  "sha256": "48a4aa7dcc3397e71308a968b834a9d92a80ba3a4f3a8f10828e8c71efc80104",
+  "index": 680
+ },
+ "01:000e2840": {
+  "en": "Mimetic Beast A",
+  "sha256": "c1cc78e133cbe199b9321c5c590825c4292f3a89034a0976a415cf85ad00e4c3",
+  "index": 681
+ },
+ "01:000e2890": {
+  "en": "Mimetic Beast B",
+  "sha256": "ea441e57196e95788018818cb84045472b75b847a6645bd0805e5dfd6ee44c22",
+  "index": 682
+ },
+ "01:000e28e0": {
+  "en": "Muge's Ghost",
+  "sha256": "c1c360f827f16f9e9b3dd7ab191286a5c8f2468c04f5508e3dc4039d0029dc62",
+  "index": 683
+ },
+ "01:000e2940": {
+  "en": "Unknown AI",
+  "sha256": "1b90cf885a828396dce3620d83e45a3e699c2dde876e0d5a30ae0cb92dbf6afe",
+  "index": 684
+ },
+ "01:000e29e0": {
+  "en": "Mulian AI",
+  "sha256": "b83b2acab95b9bb58e2fe3f066ff0ed7e9f0603d4a489e6cfb467b418510c17a",
+  "index": 685
+ },
+ "01:000e2c40": {
+  "en": "Long Beam Saber",
+  "sha256": "e9cd75558201f5a6e31d311888ac678021d7771d874b8beea7235975a7620ec2",
+  "index": 686
+ },
+ "01:000e2d00": {
+  "en": "Twin Buster Rifle",
+  "sha256": "f00e7ab1837950e3a33c422ac8726a1dd79d9b5b00f1ed2c76230f2296c0f555",
+  "index": 687
+ },
+ "01:000e2de0": {
+  "en": "Twin Buster Rifle R",
+  "sha256": "a4f7a7fd84de1551c594321503b529e23b40d7562ff025576a15d71589b11c41",
+  "index": 688
+ },
+ "01:000e2ed0": {
+  "en": "Beam Scythe",
+  "sha256": "6e56961d778756af8e762ff609d5fe9cfccd4f2a428f077f6160bab665ef4c71",
+  "index": 689
+ },
+ "01:000e2f60": {
+  "en": "Dragon Fang",
+  "sha256": "0802a9a79496b9bd1faad4ace2febb21ef59bb030d42c00ca6fbb45e8db2be76",
+  "index": 690
+ },
+ "01:000e2fe0": {
+  "en": "Heat Shotel",
+  "sha256": "38f63b0cd401d21733b8873a8f62215b849b618d3bd5a0267d4f5f823dbac23f",
+  "index": 691
+ },
+ "01:000e3080": {
+  "en": "Full Open Attack",
+  "sha256": "9fed6898e17591982bb3590bd1cb9fdd8a4fd064ac93753d594b40ea53d9d821",
+  "index": 692
+ },
+ "01:000e3130": {
+  "en": "HiMAT Full Burst",
+  "sha256": "16f0c5de16c7853a1272eb5356123431084c494d37aea8a4d4750dc2568a03b7",
+  "index": 693
+ },
+ "01:000e3200": {
+  "en": "Gatling Attack",
+  "sha256": "434e47d34c7d0c3a5abc406a1a2eb7d32abd081f62581a8eb7b67e45255bba3f",
+  "index": 694
+ },
+ "01:000e32a0": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 695
+ },
+ "01:000e3330": {
+  "en": "Aura Slash",
+  "sha256": "1f36d7e3c0ddaecb02641b50c7e1f395e97617bb28fd140395a8ddca88020e0e",
+  "index": 696
+ },
+ "01:000e3390": {
+  "en": "Aura Cannon",
+  "sha256": "23a32369921ea72eb96eaee0928fa88625139da4b20e61a106a526afc6bd295f",
+  "index": 697
+ },
+ "01:000e3410": {
+  "en": "Double Aura Slash",
+  "sha256": "57eae66283ad5f983c2da37120057c58cfb151fd56593378951017c3c3dfa1f7",
+  "index": 698
+ },
+ "01:000e34a0": {
+  "en": "Breast Fire",
+  "sha256": "24c947246e88608e324d6a9773e693dd268366356814c3d306ba9c715f6276ec",
+  "index": 699
+ },
+ "01:000e3540": {
+  "en": "Rust Hurricane",
+  "sha256": "c85a6cad93d5c765a025518ca2349214a9b84053143894ff94f3ba45ada4a60b",
+  "index": 700
+ },
+ "01:000e35d0": {
+  "en": "Breast Burn",
+  "sha256": "bab57f9d0c5e7df226b2ed2964aff154514b64d21fd293a143e7d24598e57731",
+  "index": 701
+ },
+ "01:000e3650": {
+  "en": "Thunder Break",
+  "sha256": "b766f8549b418ccce0fe40d16378d6b1dc1dd45261c817c68a152c3fdbe3ce00",
+  "index": 702
+ },
+ "01:000e36e0": {
+  "en": "Shine Spark",
+  "sha256": "b20e553a446dbceb7af417e8a35c18f9fe71104f99e53bac6cb2978fd2f42554",
+  "index": 703
+ },
+ "01:000e3770": {
+  "en": "Getter Beam",
+  "sha256": "2013f00c498471fce235dfc2e64e369a68d8b7585ee39570792151629ee4bb39",
+  "index": 704
+ },
+ "01:000e37f0": {
+  "en": "Drill Arm",
+  "sha256": "f128c695b936baeee8cddf891a9aa2030ff695fdc23b7cc4b379e2c0a0d1610d",
+  "index": 705
+ },
+ "01:000e3860": {
+  "en": "Daisetsuzan Oroshi",
+  "sha256": "a6c59ed0e57d605fb22307335014f031635e8acfde7f66a1190570e2815a0bd7",
+  "index": 706
+ },
+ "01:000e38d0": {
+  "en": "Grand Dasher",
+  "sha256": "7ebe2840c8f208028dbd344f800a05c19bfdcf6c905d8e3dfd855808b8ab10c0",
+  "index": 707
+ },
+ "01:000e3960": {
+  "en": "EM Spin",
+  "sha256": "6a9bf9e38afdd07564fd93b79c67a00daa3b0367e1ef4a903dac0025789cb0c5",
+  "index": 708
+ },
+ "01:000e39d0": {
+  "en": "God Bird",
+  "sha256": "d15421eeff674c03eee0fef8e9c5525f2f21aa3acdf549d8209617e8ac3c88fb",
+  "index": 709
+ },
+ "01:000e3a40": {
+  "en": "God Voice",
+  "sha256": "2157f57dd4d7ca01e78559c57e64b0cc6186f252e65521e4832b2ed5faeddf13",
+  "index": 710
+ },
+ "01:000e3ab0": {
+  "en": "Dancouhou Formation",
+  "sha256": "864f8663009889a756237d93b37a0df6d51a5430c49cfbb662a040fa4fbf1237",
+  "index": 711
+ },
+ "01:000e3b70": {
+  "en": "Dancouken",
+  "sha256": "de1666337893c4d156f3f07524e62d8abe6c83f76e4480f0f08674c1dbe4ef3c",
+  "index": 712
+ },
+ "01:000e3bb0": {
+  "en": "Melee Flurry",
+  "sha256": "260e1c6d7dbe796b503532a8be58acc493e83fe0699ad4ac561efb96bdd49d91",
+  "index": 713
+ },
+ "01:000e3c00": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 714
+ },
+ "01:000e3c90": {
+  "en": "Mega Cannon",
+  "sha256": "54c375cad2badad3d8ee1d80ce6d297bf931d9e8ff4e90400df31a0b17317264",
+  "index": 715
+ },
+ "01:000e3d10": {
+  "en": "Orthros Beam Gun",
+  "sha256": "4d1a78d081ed554fa164599eefda3b0b612a0d09b8e1651d5399f1b0fd8dc3fb",
+  "index": 716
+ },
+ "01:000e3e40": {
+  "en": "Firebee Missile",
+  "sha256": "1e0e4db6b2d5508f3e8013df34664ea97afeb30f23adca97607b91a73373ba4e",
+  "index": 717
+ },
+ "01:000e3f20": {
+  "en": "Falx G7 Beam Axe",
+  "sha256": "4781dc44f541fa77574fe71f520c68ba24400afb5386870a81454f34017d579c",
+  "index": 718
+ },
+ "01:000e4030": {
+  "en": "High-Energy Rifle",
+  "sha256": "b144596fe8d241db9bb0256b6d745bafafa7047a0b69d9a4c75462f9c7955039",
+  "index": 719
+ },
+ "01:000e4130": {
+  "en": "Excalibur Sword",
+  "sha256": "0fd4c69aa14d2be6fc3e58a9b8eee4661d80604140632d1fbe11ffc347a53d7d",
+  "index": 720
+ },
+ "01:000e4230": {
+  "en": "Kerberos Beam Gun",
+  "sha256": "bca5659fa85ba3b004f9c8925265af2360e176d9705da2f3c80a25f36498bd95",
+  "index": 721
+ },
+ "01:000e4360": {
+  "en": "Amfortas Plasma Gun",
+  "sha256": "cb9fe4e4a3577fd2f2a6826e5743e64fa0eadb93b304a0acd3546893fc16cba3",
+  "index": 722
+ },
+ "01:000e4490": {
+  "en": "Arondight",
+  "sha256": "f27c3ca2db595e6e762d3fcabc7ffee47181ed4af2bbbce7082c73852f9d658e",
+  "index": 723
+ },
+ "01:000e4500": {
+  "en": "DRAGOON System",
+  "sha256": "8d92038ddccc955cf3e3265bc45913fb6a82290d42d6fca82a6a7adb6f6a6719",
+  "index": 724
+ },
+ "01:000e45b0": {
+  "en": "Dark Vortex",
+  "sha256": "4d013d0b936369879d6dc7c6a30bbe35df4173b2916f207ec0463107d16191f7",
+  "index": 725
+ },
+ "01:000e4600": {
+  "en": "Hyper Mega Launcher",
+  "sha256": "4773d9d4ac8cf2f7a4a08c63515e1cafde0ea8b7ef2f354e0bf94b6fecf0527a",
+  "index": 726
+ },
+ "01:000e46e0": {
+  "en": "Mega Bazooka Launcher",
+  "sha256": "ecea1df44c3f3259f1c3027ea6fddbc5933d2fcedece3b36c02bfd1661bd5bf4",
+  "index": 727
+ },
+ "01:000e47c0": {
+  "en": "Beam Rifle Charge",
+  "sha256": "d75d54c534ae49ef64652133f608d3b94912b354d09f03f896524b78e3105124",
+  "index": 728
+ },
+ "01:000e4890": {
+  "en": "Funnels",
+  "sha256": "370848b68ebfe86f93e7ee215b7c887c18e06324f4a402aa9a1781681e0ed533",
+  "index": 729
+ },
+ "01:000e48f0": {
+  "en": "Triple Scatter Gun",
+  "sha256": "d88fcc55ca78530b3055342359fa188692d8404de29afb5c76169cf64cfbbdb2",
+  "index": 730
+ },
+ "01:000e49a0": {
+  "en": "Beam Pistol",
+  "sha256": "0e56f42eadc15c8b717924df1b29ea46bdf0741049edf03f2b9841693f43b124",
+  "index": 731
+ },
+ "01:000e4a30": {
+  "en": "Fin Funnels",
+  "sha256": "a8d88ca610ec0612e2519fe760617087dabbb85907dde37eac1ccaa8a410733f",
+  "index": 732
+ },
+ "01:000e4ad0": {
+  "en": "Fire Soul Breaker",
+  "sha256": "e467f42b99a29154fe9781f0301a800f050f2612152a69038f5066b9232f3cf3",
+  "index": 733
+ },
+ "01:000e4bb0": {
+  "en": "Fire Soul Breaker",
+  "sha256": "e467f42b99a29154fe9781f0301a800f050f2612152a69038f5066b9232f3cf3",
+  "index": 734
+ },
+ "01:000e4c90": {
+  "en": "Soul Breaker",
+  "sha256": "9576786e5fa98b47b29133c44c6695e3856b109afb1f15c3463632dac050258b",
+  "index": 735
+ },
+ "01:000e4d20": {
+  "en": "Soul Breaker",
+  "sha256": "9576786e5fa98b47b29133c44c6695e3856b109afb1f15c3463632dac050258b",
+  "index": 736
+ },
+ "01:000e4db0": {
+  "en": "Death Strash",
+  "sha256": "bef9b2701ced8069e6aaed79fe8632492efd4aadbbf23bc93d43078f096527e3",
+  "index": 737
+ },
+ "01:000e4e40": {
+  "en": "Death Strash",
+  "sha256": "bef9b2701ced8069e6aaed79fe8632492efd4aadbbf23bc93d43078f096527e3",
+  "index": 738
+ },
+ "01:000e4ed0": {
+  "en": "Sword Mode (TDM)",
+  "sha256": "7860918935b04264f45e0ef677d992e606b0c93aa3bfd665594074dc8d23cf90",
+  "index": 739
+ },
+ "01:000e4fc0": {
+  "en": "Sword Mode (Gainer)",
+  "sha256": "c084931e8ae4b1248f38319e06470ddef6728da816d8d888911c50d4d1299184",
+  "index": 740
+ },
+ "01:000e50a0": {
+  "en": "Sword Mode (TDM)",
+  "sha256": "7860918935b04264f45e0ef677d992e606b0c93aa3bfd665594074dc8d23cf90",
+  "index": 741
+ },
+ "01:000e5190": {
+  "en": "Sword Mode (Gainer)",
+  "sha256": "c084931e8ae4b1248f38319e06470ddef6728da816d8d888911c50d4d1299184",
+  "index": 742
+ },
+ "01:000e5270": {
+  "en": "Double Tornado",
+  "sha256": "a674b905ef1d3bf5656dd18024cde9bdf7c0ce6be10d780bab1272bc43da76ce",
+  "index": 743
+ },
+ "01:000e5310": {
+  "en": "Strong Buster",
+  "sha256": "fc35de602ccf5599e2a2bf2dfe73b4206b2b82096903b77d8940ec1530958973",
+  "index": 744
+ },
+ "01:000e53b0": {
+  "en": "Strong Buster",
+  "sha256": "fc35de602ccf5599e2a2bf2dfe73b4206b2b82096903b77d8940ec1530958973",
+  "index": 745
+ },
+ "01:000e5450": {
+  "en": "G-Zero Buster",
+  "sha256": "d607989f9ce85144803fa67bec26f60abe948bbd354928ab483df76a8336d956",
+  "index": 746
+ },
+ "01:000e54d0": {
+  "en": "G-Zero Buster",
+  "sha256": "d607989f9ce85144803fa67bec26f60abe948bbd354928ab483df76a8336d956",
+  "index": 747
+ },
+ "01:000e5550": {
+  "en": "Sniper Shot",
+  "sha256": "3654052d3716a4651e3e293a4e32da382f832c84229012d31037ac93bcbbace8",
+  "index": 748
+ },
+ "01:000e55f0": {
+  "en": "Sniper Shot",
+  "sha256": "3654052d3716a4651e3e293a4e32da382f832c84229012d31037ac93bcbbace8",
+  "index": 749
+ },
+ "01:000e5690": {
+  "en": "Gatling Attack",
+  "sha256": "434e47d34c7d0c3a5abc406a1a2eb7d32abd081f62581a8eb7b67e45255bba3f",
+  "index": 750
+ },
+ "01:000e5730": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 751
+ },
+ "01:000e57c0": {
+  "en": "Reaction Cannon",
+  "sha256": "770b3a0b057baff901e877818a5a04002851f9e9de1d8d1ed052702cf1817104",
+  "index": 752
+ },
+ "01:000e5820": {
+  "en": "Voice",
+  "sha256": "4ef89be92e2adda54a021ded57b839e5cc00660ebdd3a0b1209b1389ebb7da05",
+  "index": 753
+ },
+ "01:000e5860": {
+  "en": "Bow of Light",
+  "sha256": "bd98dba1bc030053c515ccb259d4d67be311d077b6a65b04f5dc9367c33e286d",
+  "index": 754
+ },
+ "01:000e58a0": {
+  "en": "Baus Gazar",
+  "sha256": "b6fcffe29543982f74055641eb16d73f130655bd004b8712d13a02eefb354696",
+  "index": 755
+ },
+ "01:000e5910": {
+  "en": "Song of Tuning",
+  "sha256": "ca0431ec60dd722d9860db6e296cd25ee7a9d2840554900e7d9eaf6dad085153",
+  "index": 756
+ },
+ "01:000e5960": {
+  "en": "Missile Attack",
+  "sha256": "e4cd78b725efacb5f74044ff9d972bb6e7e3a6de3260fac0382d35abc770d8c7",
+  "index": 757
+ },
+ "01:000e59d0": {
+  "en": "Devil Pincers",
+  "sha256": "4d2a967557c0be01b6b5a8c32e8f422bdadd2af90ba1999f9bc740380eaba4ff",
+  "index": 758
+ },
+ "01:000e5a30": {
+  "en": "Demon Ray",
+  "sha256": "225634a34e3a00a011a2f0513d2073f8ccd19960408ebf69fb2d9aeb1b5c1363",
+  "index": 759
+ },
+ "01:000e5a80": {
+  "en": "Banger Drill",
+  "sha256": "4f8c21ed0b1fb2a9ceb635d27aa6ec5c20ca8ba03f99ad602cabf3836327949f",
+  "index": 760
+ },
+ "01:000e5b00": {
+  "en": "Magma Dissolve",
+  "sha256": "6260dbde03da675f77be62f325bc5992e2b55ac77eac95fda5f3710e71790772",
+  "index": 761
+ },
+ "01:000e5b90": {
+  "en": "Darkron Drill",
+  "sha256": "8480db5108de070b5ec7eca07804da127614834f062454971f2708cdf89f97c9",
+  "index": 762
+ },
+ "01:000e5c20": {
+  "en": "HiMAT Full Burst",
+  "sha256": "16f0c5de16c7853a1272eb5356123431084c494d37aea8a4d4750dc2568a03b7",
+  "index": 763
+ },
+ "01:000e5cf0": {
+  "en": "Super DRAGOON",
+  "sha256": "46ad3d2b32db0d41149a38ec817900c527954692637549c93fd5dfb81172962d",
+  "index": 764
+ },
+ "01:000e5da0": {
+  "en": "Fatum-01 Strike",
+  "sha256": "75a3ac4dec90a6f2b0b78b333c1a2b1c6801bb982e2ce7b07e586433c4d74717",
+  "index": 765
+ },
+ "01:000e5e60": {
+  "en": "Type 73F Kai Gun",
+  "sha256": "706427e6ae5c6beb91b16c414aa65834a9cc63c12f3b8c3fe8eed203c33defe6",
+  "index": 766
+ },
+ "01:000e5f80": {
+  "en": "Guided Beam Turrets",
+  "sha256": "7684b241eb8535ab89c626933b25695d9f2c9ebc294d14bc4807a8fa52401c6b",
+  "index": 767
+ },
+ "01:000e6060": {
+  "en": "High-Energy Rifle",
+  "sha256": "b144596fe8d241db9bb0256b6d745bafafa7047a0b69d9a4c75462f9c7955039",
+  "index": 768
+ },
+ "01:000e6160": {
+  "en": "Gatling Attack",
+  "sha256": "434e47d34c7d0c3a5abc406a1a2eb7d32abd081f62581a8eb7b67e45255bba3f",
+  "index": 769
+ },
+ "01:000e6200": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 770
+ },
+ "01:000e6290": {
+  "en": "Gatling Attack",
+  "sha256": "434e47d34c7d0c3a5abc406a1a2eb7d32abd081f62581a8eb7b67e45255bba3f",
+  "index": 771
+ },
+ "01:000e6330": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 772
+ },
+ "01:000e63c0": {
+  "en": "Gatling Attack",
+  "sha256": "434e47d34c7d0c3a5abc406a1a2eb7d32abd081f62581a8eb7b67e45255bba3f",
+  "index": 773
+ },
+ "01:000e6460": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 774
+ },
+ "01:000e64f0": {
+  "en": "Gatling Attack",
+  "sha256": "434e47d34c7d0c3a5abc406a1a2eb7d32abd081f62581a8eb7b67e45255bba3f",
+  "index": 775
+ },
+ "01:000e6590": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 776
+ },
+ "01:000e6620": {
+  "en": "Orthros Beam Gun",
+  "sha256": "4d1a78d081ed554fa164599eefda3b0b612a0d09b8e1651d5399f1b0fd8dc3fb",
+  "index": 777
+ },
+ "01:000e6750": {
+  "en": "Death Strash",
+  "sha256": "bef9b2701ced8069e6aaed79fe8632492efd4aadbbf23bc93d43078f096527e3",
+  "index": 778
+ },
+ "01:000e67e0": {
+  "en": "Death Strash",
+  "sha256": "bef9b2701ced8069e6aaed79fe8632492efd4aadbbf23bc93d43078f096527e3",
+  "index": 779
+ },
+ "01:000e6870": {
+  "en": "Missile Barrage",
+  "sha256": "ca9a7647829a48db1be29d481372a7b80ae56f018682342d5d129b3394ab3580",
+  "index": 780
+ },
+ "01:000e6900": {
+  "en": "Sonic Slasher",
+  "sha256": "39542921a1ee1ea91af6a7e7a28de7a5d6a648b19b26a5ef5e1c8e4d61c2a3ea",
+  "index": 781
+ },
+ "01:000e69c0": {
+  "en": "Soryu Cross Slash",
+  "sha256": "da7be4f19b462371e7895cf706e26bf6aa90babf9c753b8b8d943164a4242a47",
+  "index": 782
+ },
+ "01:000e6a40": {
+  "en": "Celestial Radiant",
+  "sha256": "eb3937ba091e34e4225bd51bb8cdd60d6b196933b954035da3c9e07156187eb7",
+  "index": 783
+ },
+ "01:000e6b20": {
+  "en": "Celestial Buster",
+  "sha256": "7a852060889d5db88e7abc375192f344539ef7b3a211217a8e47c7c98dfc8bee",
+  "index": 784
+ },
+ "01:000e6be0": {
+  "en": "Wave of Ruin",
+  "sha256": "e188ae7ca828029d844f5f9eb06b40fa50809f2cc7001014e1f1720007b31c83",
+  "index": 785
+ },
+ "01:000e6c40": {
+  "en": "Aufprall Dreizehn",
+  "sha256": "c2c7d1d7b565f51fcf3311f72ba7440448db82795ae93867b20c1953e14820f5",
+  "index": 786
+ },
+ "01:000e6db0": {
+  "en": "-",
+  "sha256": "a61070bccc517f9e37d464016d868ab8735939108cda0b7ef28eb454b2ba14cd",
+  "index": 787
+ },
+ "01:000e6dd0": {
+  "en": "M: Armor",
+  "sha256": "53e5f73073cb843d3cf66cd45f599c4013b739460145e16abe233bef979e1be8",
+  "index": 788
+ },
+ "01:000e6e30": {
+  "en": "M: Speed",
+  "sha256": "85cd546b48c044ad1bb784e292dfcdaec7463881cea09bda09b5100d046dd749",
+  "index": 789
+ },
+ "01:000e6ea0": {
+  "en": "M: EN Regen",
+  "sha256": "210bf46ccee8499b6581c08b615a08a5611091b1ad15031b2661f51db5167385",
+  "index": 790
+ },
+ "01:000e6f10": {
+  "en": "M: Break Res.",
+  "sha256": "d6c85e7232c9e7da9cd922c445b10b337b2fb8fdcd19cea09be14a8de0092cd3",
+  "index": 791
+ },
+ "01:000e6fa0": {
+  "en": "M: Crit Res.",
+  "sha256": "5b3285828181a878980068f595d4622ccd9e703fdb31e402b5467e80cee534c6",
+  "index": 792
+ },
+ "01:000e7050": {
+  "en": "M: Stun Res.",
+  "sha256": "a7e2d4ee604342a0927573b5d95a1dc360371c9b16151c2a28bfe0c82f226ca8",
+  "index": 793
+ },
+ "01:000e70d0": {
+  "en": "M: Special Res.",
+  "sha256": "24602a761cdf874d6ddebb69c384ae8d2ca5c4c2955706bfe71678939fcf8035",
+  "index": 794
+ },
+ "01:000e7150": {
+  "en": "M: Add Break",
+  "sha256": "e4cb63bbb14d696938eefb2a1a80f65306aaf5b7035f6f9a20ee56d80e873e0f",
+  "index": 795
+ },
+ "01:000e71e0": {
+  "en": "M: Add Crit",
+  "sha256": "10b15acb97f430c22f4fe1aedd3a468d0e21259b69f1a24f9af3102ebec33ac7",
+  "index": 796
+ },
+ "01:000e7290": {
+  "en": "M: Power %",
+  "sha256": "34979892cd8a5a04bfde55bab438eaf3ad4d40a5ae3f20528f7cd06e8a183d53",
+  "index": 797
+ },
+ "01:000e7330": {
+  "en": "M: Special ATK",
+  "sha256": "4002ca8784d12fcd75778d639f6539eded9158df1cb9733c441d4e67ef39e326",
+  "index": 798
+ },
+ "01:000e73c0": {
+  "en": "M: Special Range",
+  "sha256": "ef474f31388ef42bf1c69c7224ae8f5a8daf82878d5fa76c100049e751cfa86b",
+  "index": 799
+ },
+ "01:000e7440": {
+  "en": "M: Cost Down",
+  "sha256": "dd465a27f2f195811e32827ea72d4787b26071170970b77c093cbb09fa5772b6",
+  "index": 800
+ },
+ "01:000e74f0": {
+  "en": "M: Sight",
+  "sha256": "35ab4f30d923e3df6e999aca7fa42db4561e9efe4b62ae3a268554fcac6f3971",
+  "index": 801
+ },
+ "01:000e7560": {
+  "en": "P: Melee",
+  "sha256": "a3a53dd4182eca18753f06f3367957d75ba2f299ef1146977cef63dac363af7e",
+  "index": 802
+ },
+ "01:000e75d0": {
+  "en": "P: Ranged",
+  "sha256": "5ff605e3e182e814f537c91081364e7fd50c0ad78503088a9dadb65b8e80cae3",
+  "index": 803
+ },
+ "01:000e7640": {
+  "en": "P: Guard",
+  "sha256": "9c6addd0a052ff21fdf80bbdbc7fe0ee2894624c3033838fb5c1be9082921270",
+  "index": 804
+ },
+ "01:000e76c0": {
+  "en": "P: Evade",
+  "sha256": "cfccdad675b0007ab148d391a0e93eac6cfed29e5c4fdd930aa9852a7f5bea17",
+  "index": 805
+ },
+ "01:000e7730": {
+  "en": "P: EXP %",
+  "sha256": "8d713e3ca8d356aa2d4608c199b4226cb812db550f91575b4c9448d6402d38c8",
+  "index": 806
+ },
+ "01:000e7bc0": {
+  "en": "Zeta Gundam",
+  "sha256": "5527813796c8ef047a8403d02086a837f3824146671fc48411febf0934856a4d",
+  "index": 807
+ },
+ "01:000e7c20": {
+  "en": "Wing Zero Custom",
+  "sha256": "5f5b6fac9cb33705bb403fc1b85aaf6ccf813599222b8e3ff67b4aafa43a95cf",
+  "index": 808
+ },
+ "01:000e7d10": {
+  "en": "Deathscythe Hell",
+  "sha256": "05788f98179ab0c2ceeef57a13ab2345380d80c59f0f6c4719c03a27057ae20b",
+  "index": 809
+ },
+ "01:000e7e10": {
+  "en": "Altron Custom",
+  "sha256": "9c8139543142c79a2c14955b5e784124d11b564c91c0b53ca5399a0493e35183",
+  "index": 810
+ },
+ "01:000e7ef0": {
+  "en": "Sandrock Custom",
+  "sha256": "9a6fd6ba3b3fafe7b990e82918a4752def1ac3bf53f9230106eb3db267ea7ab7",
+  "index": 811
+ },
+ "01:000e7fe0": {
+  "en": "Heavyarms Custom",
+  "sha256": "9abdf6d45caafc82d9caa8075be933a5f52676e58041dfb3a65dff08a5da2b81",
+  "index": 812
+ },
+ "01:000e80e0": {
+  "en": "Freedom Gundam",
+  "sha256": "9aaebbceadc40e3c0b521b7b586c534dd1fd550b62b3d698562e291a877d00f3",
+  "index": 813
+ },
+ "01:000e8180": {
+  "en": "VF-1S Focker",
+  "sha256": "2476aa3ec4106e1fea08ff06397e67b25bebe8a313a213353ca544cc25ce6a2b",
+  "index": 814
+ },
+ "01:000e8250": {
+  "en": "VF-1S (S) Focker",
+  "sha256": "f7f8af187d56efa07ee2601e4a6d9aafd7b0ca0df056a60771712a16dc77e62e",
+  "index": 815
+ },
+ "01:000e8350": {
+  "en": "Dunbine",
+  "sha256": "a1c2b331dfdd58f00674d916ccd3b23db2a32f0e9fabb1922e51da4c31b4104f",
+  "index": 816
+ },
+ "01:000e83b0": {
+  "en": "Billbine",
+  "sha256": "f62d382c182ff32d8eebfc92773f95bea4b1a8d49e4d79909e093d7b10aabcca",
+  "index": 817
+ },
+ "01:000e8410": {
+  "en": "Mazinger Z",
+  "sha256": "acbfdf438d1a3d5152e77b86f54f644ba5277c224fed39b19e5da31cb3a9dd4f",
+  "index": 818
+ },
+ "01:000e8480": {
+  "en": "Great Mazinger",
+  "sha256": "bcb268cb8223ef5ecdcd80f26a54097cd93ece16f11628eb1f69c1fbee59d961",
+  "index": 819
+ },
+ "01:000e8520": {
+  "en": "Getter Dragon",
+  "sha256": "5fcae960017865175b2336439c2c8257687a7ae0e5eda0d15d41edc52dc8059b",
+  "index": 820
+ },
+ "01:000e85b0": {
+  "en": "Getter Liger",
+  "sha256": "718892d7bcf9b8bc9a700df3d5df63682a92fc5da67edf246164ce681c430061",
+  "index": 821
+ },
+ "01:000e8640": {
+  "en": "Getter Poseidon",
+  "sha256": "f1b43467e24663b72220520010beb4e33585ec4e6bf0dc11441be42631982443",
+  "index": 822
+ },
+ "01:000e86e0": {
+  "en": "Combattler V",
+  "sha256": "70242598c2597b7d0b2259c5cfda3e21a824f446446a30443d01bd0c6493c70b",
+  "index": 823
+ },
+ "01:000e8770": {
+  "en": "Raideen",
+  "sha256": "f8d9b9c7bb3aa0f9a300660ac110dcf1ff2c8582df355062d28bbaa016e837a2",
+  "index": 824
+ },
+ "01:000e87e0": {
+  "en": "Dancouga",
+  "sha256": "361c7f5324df3e904933e8671860cdef7bc58a7b5ed4ab94e25b1d5a3ba27cbb",
+  "index": 825
+ },
+ "01:000e8840": {
+  "en": "Nousjadeul-Ger",
+  "sha256": "20db235262100eb591645809afc0542bb234f671d61b87a2d19085cc0b725144",
+  "index": 826
+ },
+ "01:000e88e0": {
+  "en": "Queadluun Milia",
+  "sha256": "22f8751ee2feabff5e2e8d5eb0a577b2fc85b9266c5178e4fd12669eb385baf7",
+  "index": 827
+ },
+ "01:000e89c0": {
+  "en": "Serpent Gatling",
+  "sha256": "e1ece740d510bc4c18fbaeeeed47592a135a1746bdb74b45e97d4b6bfce49bba",
+  "index": 828
+ },
+ "01:000e8a90": {
+  "en": "Marasai",
+  "sha256": "56fd4d0e2b9e0f92e3c3ca370c1cf4b00dd0b58e16a1bc693264d4d5d2b79fa6",
+  "index": 829
+ },
+ "01:000e8ae0": {
+  "en": "Leo",
+  "sha256": "54ce61244f4b8534d0acd0c1ee80e0709de60c732ac39a374a3a00961e17c39b",
+  "index": 830
+ },
+ "01:000e8b30": {
+  "en": "Stronger T4",
+  "sha256": "d0b8a593b3e6a27db3007affc59dab449fb514f83da5aaac27e97173eda7813c",
+  "index": 831
+ },
+ "01:000e8bc0": {
+  "en": "Genocider F9",
+  "sha256": "f31d54317b54813e6ba22e6b81eab03ce6b91bdbcb4691c8a205b470dd550a1b",
+  "index": 832
+ },
+ "01:000e8c60": {
+  "en": "Tallgeese III",
+  "sha256": "2533c831e9f7edf1ac8a25036b652430cf0b3fcbcf92f60d193bfb00e682ce34",
+  "index": 833
+ },
+ "01:000e8cd0": {
+  "en": "Guzard",
+  "sha256": "ac869a98599998c790bfc62337eda9ea69498d836179dc210bcbc54df28df631",
+  "index": 834
+ },
+ "01:000e8d20": {
+  "en": "Gunner ZAKU Luna",
+  "sha256": "ddc4581f1a0a4dfcdee23a3b1ff4ed67e5d74934bb64c7dce57b95f8cc9057f5",
+  "index": 835
+ },
+ "01:000e8e40": {
+  "en": "Blaze Phantom Rey",
+  "sha256": "1c53210ddc49d9fc204fa6953d81cadd4c44645789f85a10eb18114e3fc6fd1c",
+  "index": 836
+ },
+ "01:000e8f40": {
+  "en": "Slash Ph. Yzak",
+  "sha256": "66cf575c9d05c8ba3a1c20baf1d02bd2a02b85cfba014173cea907df762b365c",
+  "index": 837
+ },
+ "01:000e9070": {
+  "en": "Force Impulse",
+  "sha256": "c51e7069cf3ff68ab9269b53a721a666fcb5b714f4f41c8fe25cbe4ae33e8d21",
+  "index": 838
+ },
+ "01:000e9150": {
+  "en": "Sword Impulse",
+  "sha256": "0315bec26dca5c4cd4652cd86922a8bff14600845ebfd341ba310731b5f02067",
+  "index": 839
+ },
+ "01:000e9220": {
+  "en": "Blast Impulse",
+  "sha256": "c818e4c2e4c75c922b0191a85bb14f688d20a43b69e0bfbff6b68af16872f308",
+  "index": 840
+ },
+ "01:000e9300": {
+  "en": "Saviour Gundam",
+  "sha256": "0a0b386532ba27c54e3d40070df63f8d6d245e8de4fe3410175d97ad37cc229e",
+  "index": 841
+ },
+ "01:000e9390": {
+  "en": "Destiny Gundam",
+  "sha256": "18db9a5c422386f4f67cdc502e6f6c955bb4246a8c5f540112c53ae48ae1acd8",
+  "index": 842
+ },
+ "01:000e9440": {
+  "en": "Destroy MS",
+  "sha256": "137b5265b340d9e0d1faa753d70d06c5a3d01ebfbe5b8052556ad409a10d537a",
+  "index": 843
+ },
+ "01:000e9500": {
+  "en": "Legend Gundam",
+  "sha256": "b0f7606545755aafa570696cadf8ddf8e67039f6bf0da77393560fe2d4342063",
+  "index": 844
+ },
+ "01:000e95a0": {
+  "en": "Garada K7",
+  "sha256": "1ba6472ff720064e84c5097fb3396ac18e0bc965c26051b0d5d00b27ed2ead77",
+  "index": 845
+ },
+ "01:000e9600": {
+  "en": "Doublas M2",
+  "sha256": "6675fc3cb1e7f234386ac3046de036fec856a661e20d7b5fc40dfe95bfe8a916",
+  "index": 846
+ },
+ "01:000e9670": {
+  "en": "Haribyun V6",
+  "sha256": "9defdcd05b434defc8b6a79892d6457d5a88bba50050b9789c801994770bd346",
+  "index": 847
+ },
+ "01:000e9700": {
+  "en": "Gratonios",
+  "sha256": "592d115719aed2048dc99f62b6f5d4f4c523517a5678e19f5f65748d038dd0af",
+  "index": 848
+ },
+ "01:000e9770": {
+  "en": "Hercules",
+  "sha256": "c5245a0f6598d1558bdf42d90f5fc6a3bff1923a238e996d8781a8cdc52f364e",
+  "index": 849
+ },
+ "01:000e97f0": {
+  "en": "Buttleras",
+  "sha256": "59230025e5636212f7b6666841f0b2efa83fba6ab88e6e4951f5b05cb59b831a",
+  "index": 850
+ },
+ "01:000e9850": {
+  "en": "Great Dark Gen.",
+  "sha256": "ca24cfc4c8a29a07adb9446c37912c5406804095e33990342e1331490a021404",
+  "index": 851
+ },
+ "01:000e98b0": {
+  "en": "Mazinger Z",
+  "sha256": "acbfdf438d1a3d5152e77b86f54f644ba5277c224fed39b19e5da31cb3a9dd4f",
+  "index": 852
+ },
+ "01:000e9920": {
+  "en": "Zeta Gundam HMR",
+  "sha256": "1513cd6a1201975586174c68527548c69d5a4a68ba4b4f706579a4c253e503ae",
+  "index": 853
+ },
+ "01:000e99f0": {
+  "en": "Hyaku Shiki",
+  "sha256": "9f1b5c96afeeba2bc6c122a744622d4d398fca95ba7eaf27372fa08515a1acc0",
+  "index": 854
+ },
+ "01:000e9a20": {
+  "en": "Gundam Mk-II",
+  "sha256": "3d9e7755ae7a56bbb7ef65098da99ff77177f5a11469e8d994478a695d73b0d9",
+  "index": 855
+ },
+ "01:000e9ab0": {
+  "en": "Hizack",
+  "sha256": "f7b67a76296a094a311639bf6173c0450429f7a9a1776c661ad1fad1d32a0141",
+  "index": 856
+ },
+ "01:000e9b10": {
+  "en": "Asshimar",
+  "sha256": "9de93735492000adb3b2b13c0c20ef726b63135840dc6ba6cc78f4f8e622be73",
+  "index": 857
+ },
+ "01:000e9b70": {
+  "en": "Qubeley",
+  "sha256": "fdd620ac729f116cc9f91173ea4ca0ba81dd39a96f8b9e8e5aac5232f94e25f3",
+  "index": 858
+ },
+ "01:000e9bd0": {
+  "en": "Gaza C",
+  "sha256": "c655cf1196c100628d977434cffd6fd9c370ca2644d808c9618051b244325d7c",
+  "index": 859
+ },
+ "01:000e9c10": {
+  "en": "Hambrabi",
+  "sha256": "5aece2da01b64536370e554e98e8f7c0bb545bc9eb309c775590423f1def9332",
+  "index": 860
+ },
+ "01:000e9c70": {
+  "en": "Psycho Gundam",
+  "sha256": "825f1a8548e7b71ba0ab71865c80eea324c38e424fbc56a014b35a6b92f7556d",
+  "index": 861
+ },
+ "01:000e9cf0": {
+  "en": "The O",
+  "sha256": "ac4458f63807c087facd61dd08d2a0d579dd1455f22ffc940d9a8d6c8b98e7b5",
+  "index": 862
+ },
+ "01:000e9d30": {
+  "en": "Rick Dias",
+  "sha256": "a4fb209934e25e0dcd36ca90f5521099957562ebb77c6b0e508faaa4bbb4b500",
+  "index": 863
+ },
+ "01:000e9db0": {
+  "en": "Nu Gundam",
+  "sha256": "f28ac7bd79409c4a779e5a4905aba9de55bd5c5edf28633a53073eba904151b1",
+  "index": 864
+ },
+ "01:000e9e10": {
+  "en": "Abyss Gundam",
+  "sha256": "c33a20357704ab38fe388f9f740337960b826f050887105f7e05e6f51c3e2fa8",
+  "index": 865
+ },
+ "01:000e9e90": {
+  "en": "Gaia Gundam",
+  "sha256": "6cad53fbc058e28dbdc026669c7c7f1ffe84955d10e098f12be4eccf0b341757",
+  "index": 866
+ },
+ "01:000e9f10": {
+  "en": "Chaos Gundam",
+  "sha256": "c8bdd8ff744a630083707f5118513338d30ab9448667895dd4ad533b37036aa9",
+  "index": 867
+ },
+ "01:000e9f90": {
+  "en": "GINN HM II",
+  "sha256": "ddd92340e4f377ff9d556219fa49cfb4555a23aea7d6da161c938d102ca46370",
+  "index": 868
+ },
+ "01:000ea050": {
+  "en": "ASH",
+  "sha256": "e13e3d24ab1a8b69b16d2b98e680f5e723dd85f146666b87a100a5b2d84a6cd2",
+  "index": 869
+ },
+ "01:000ea0a0": {
+  "en": "Godannar TDM",
+  "sha256": "2934f55e33ff9cf80f183f890247e924b9431ac50bf0cb723861a2cd0cc0154c",
+  "index": 870
+ },
+ "01:000ea1b0": {
+  "en": "Godannar TDM",
+  "sha256": "2934f55e33ff9cf80f183f890247e924b9431ac50bf0cb723861a2cd0cc0154c",
+  "index": 871
+ },
+ "01:000ea2c0": {
+  "en": "Godannar",
+  "sha256": "00ee76e0e0d6c4adda7205594398719de380627c314e77342a56bdfa09d7e5c3",
+  "index": 872
+ },
+ "01:000ea330": {
+  "en": "Go Okusaer",
+  "sha256": "18a472de5a931feda16a6965a613241c7f7c93a30f107345f9dc4718e15342f7",
+  "index": 873
+ },
+ "01:000ea3a0": {
+  "en": "Neo Okusaer",
+  "sha256": "0a253ee8c2c0d66e39ae33d55a8221404e05ff1dd740d8db08a4b5be34b06710",
+  "index": 874
+ },
+ "01:000ea410": {
+  "en": "Blade Gainer",
+  "sha256": "8e9708af92bac9fe7182277170e25cf25c0a2f49d7da628247c17282ceadf858",
+  "index": 875
+ },
+ "01:000ea4a0": {
+  "en": "Celeblader",
+  "sha256": "be63a778a5efe9be9f7e6b1acbaf94d6fbd7ff133f3d63a6dcaefaebdec23ef3",
+  "index": 876
+ },
+ "01:000ea520": {
+  "en": "Cosmo Diver",
+  "sha256": "eb7615d80acd8e908a6284c798c281340cbf89ef81f678b64641aba70e8343d8",
+  "index": 877
+ },
+ "01:000ea5a0": {
+  "en": "G Gunner",
+  "sha256": "d3388bb81fc5718014d93f4fcaa4d8f6677c788be96fbf09202b4b780eee203a",
+  "index": 878
+ },
+ "01:000ea600": {
+  "en": "Core Gunner",
+  "sha256": "5aacf42644eb8b3db84a7fdd4dbef47648b58759e6b539308f138ad52823d610",
+  "index": 879
+ },
+ "01:000ea670": {
+  "en": "Mimetic 16",
+  "sha256": "529839af88f1621689766f84aa9104dfe1f7b3257d340d622c9e964771c2edf5",
+  "index": 880
+ },
+ "01:000ea6e0": {
+  "en": "Mutant Beast",
+  "sha256": "cd5e41b35347882c4395c1bc9e0e8160a15a532e5a1b50c9d5a4da6ba7ba38b4",
+  "index": 881
+ },
+ "01:000ea770": {
+  "en": "Burrow Beast",
+  "sha256": "251251b883b49bfa2960ce9009cad7e7e0269fb097eebfbf6c7d5dd796b27299",
+  "index": 882
+ },
+ "01:000ea7b0": {
+  "en": "Small Mimetic",
+  "sha256": "80a9e18454633576ee363b5859d019fe512a302cd3effc5b6d943a49951ef309",
+  "index": 883
+ },
+ "01:000ea810": {
+  "en": "G-Zero Gunner",
+  "sha256": "1189742dfe6a6b3ddd02a6fcb5ded246df8f7678c9eaf5bb8d15be59f8d2f49d",
+  "index": 884
+ },
+ "01:000ea890": {
+  "en": "Core Gunner Snp.",
+  "sha256": "4689d93934616d77de857e24c757ade79f8a0cc51dc2734ead0023cb3e3c82ba",
+  "index": 885
+ },
+ "01:000ea9a0": {
+  "en": "Drumlo",
+  "sha256": "24d99b69e089944993da89b8a34b85c37a059bc4b47fe5ac39ee5d04b9dab7fa",
+  "index": 886
+ },
+ "01:000ea9f0": {
+  "en": "Vierres",
+  "sha256": "fa0e6f9bedd09e32dc51b417787bead8c090bc10c63f215142e37f7e1a5d5772",
+  "index": 887
+ },
+ "01:000eaa40": {
+  "en": "Leprechaun",
+  "sha256": "258353b96dd58559653a05a9f7809d3fec5f750eca6d0b1b91cade4d2030fd23",
+  "index": 888
+ },
+ "01:000eaab0": {
+  "en": "Zwarth (Knight)",
+  "sha256": "a0fbfdc169376125db3e842ccefcb7a7be3c762a5f08e602fece283425398462",
+  "index": 889
+ },
+ "01:000eab60": {
+  "en": "Wryneck",
+  "sha256": "93ff9fc3d552a83a5253d479933730754816b1f32e550a399798769f0bfbf0c0",
+  "index": 890
+ },
+ "01:000eabc0": {
+  "en": "Hyper Leprechaun",
+  "sha256": "ec25ddc4837db18cc706f5395602b402054dbdbb1ff44a09c275f005e5f6fe89",
+  "index": 891
+ },
+ "01:000eac70": {
+  "en": "Hyper Wryneck",
+  "sha256": "baa5d92d12624d16de72310737052b4fb59cb5ba3bce8ed5bb49888ac0f86ac6",
+  "index": 892
+ },
+ "01:000ead10": {
+  "en": "Regult",
+  "sha256": "43dcbab28721aa89d14d3f5e36a96a9cb2d0710fa868d3cc1cb128fd1daa0fa8",
+  "index": 893
+ },
+ "01:000ead60": {
+  "en": "Regult Light Msl.",
+  "sha256": "86417f0c1ba85cee31773cefa1cc9d8403c2bd04a392e8fd89e4dd47a7b457fd",
+  "index": 894
+ },
+ "01:000eae60": {
+  "en": "Regult Heavy Msl.",
+  "sha256": "9306c078195ca365103dbdfd213ebb7158d5ad63f47b53e1e9c5798a2df00702",
+  "index": 895
+ },
+ "01:000eaf60": {
+  "en": "Fighter Pod",
+  "sha256": "21920ffc47ffe07fe6cb61faaec75a624a2105e24fbc62ab12f5ada7c9deb3ba",
+  "index": 896
+ },
+ "01:000eafc0": {
+  "en": "Queadluun-Rau",
+  "sha256": "2004229120a73bc920e8dc6032eae66f90cc4166ef96bac204e2b4d0430d6fd3",
+  "index": 897
+ },
+ "01:000eb050": {
+  "en": "VF-0A",
+  "sha256": "aa78221279d3eea08cab4d3481bd82219b4f3a3e4e74bab5441c90ef2c04edde",
+  "index": 898
+ },
+ "01:000eb0b0": {
+  "en": "VF-0A Assault",
+  "sha256": "28b570625e82ab5155e52dc2d96c9668a5549b1b9d33cdd732968a3075f39b5a",
+  "index": 899
+ },
+ "01:000eb170": {
+  "en": "Destroid Monster",
+  "sha256": "4b128142694bec2838c21242f9670b154f294a7dddac978e4cb1166503df81bd",
+  "index": 900
+ },
+ "01:000eb240": {
+  "en": "RahXephon",
+  "sha256": "b2f3c267510a1deeebf2e67823844856eb908c4132709165c3f7024e4f794453",
+  "index": 901
+ },
+ "01:000eb2b0": {
+  "en": "Vermillion",
+  "sha256": "0fbf533d8f953aaaa1d5083aca1ae3c952395c9ee60f85af66241c3fd580aa6f",
+  "index": 902
+ },
+ "01:000eb330": {
+  "en": "Dotem",
+  "sha256": "5a491c6f095526c6ce2ada55d399c0be85cbfbb51677cbf45eca35d22c76df4c",
+  "index": 903
+ },
+ "01:000eb380": {
+  "en": "Allegretto",
+  "sha256": "c7b819dcd53e70907f583dbdeebf822fb44675302bbfc770caf7c5c28dd6bb94",
+  "index": 904
+ },
+ "01:000eb3f0": {
+  "en": "Fortissimo",
+  "sha256": "943118e963c54a06763dc8b586287aeffac1c51dfb6e2de2282f37c7b958e3d9",
+  "index": 905
+ },
+ "01:000eb460": {
+  "en": "Obbligato",
+  "sha256": "c235d14a063135df2c858cd39f676edca990ce04510dead078275fd709bf76ed",
+  "index": 906
+ },
+ "01:000eb4d0": {
+  "en": "Vibrato",
+  "sha256": "e45e7a870debfc2a26e77ba4b3fb3e58643f57de829d71cbfb47379e6584a741",
+  "index": 907
+ },
+ "01:000eb540": {
+  "en": "True RahXephon",
+  "sha256": "3410d8168957296330f5c2181638cdabc720cfda32bc3cfd02da0a9fd81229fd",
+  "index": 908
+ },
+ "01:000eb5d0": {
+  "en": "Bluegar",
+  "sha256": "fcf94450757b42e0fd0472eb396e11d705f6593484254aefa1b9cd67a29267fe",
+  "index": 909
+ },
+ "01:000eb630": {
+  "en": "Drome",
+  "sha256": "a4e7d70473d3987f1d05ca354306fc20bd864675e05972ba424f7d77fd3b451a",
+  "index": 910
+ },
+ "01:000eb680": {
+  "en": "Kamagira",
+  "sha256": "b7f90e7543733f91528d3d12b59869d71208c0464e2fa6f57d9768460473fc75",
+  "index": 911
+ },
+ "01:000eb710": {
+  "en": "Garda",
+  "sha256": "5e013020e595a5c522f58c945b094b787b9aa57dc7c9d387275dade24137d5e9",
+  "index": 912
+ },
+ "01:000eb780": {
+  "en": "Kokatsu",
+  "sha256": "b785be10b726ba414c299245b0961cbc97239059f693660b333a51e622c13b47",
+  "index": 913
+ },
+ "01:000eb800": {
+  "en": "Leizal",
+  "sha256": "5eb7522e1b290958b59ef5102ef74d630fc09fdda0c691630f256bbf340b68fb",
+  "index": 914
+ },
+ "01:000eb880": {
+  "en": "Gilmora",
+  "sha256": "6e9dae2dade8b7436075c9b3271c1a54a3299c5246550700a17476ad8620b640",
+  "index": 915
+ },
+ "01:000eb930": {
+  "en": "Mecha Gante",
+  "sha256": "515f968f2dbbf4488f3c7a4b2c29ae1c7014c3abb077972bc3cf666c783b4558",
+  "index": 916
+ },
+ "01:000eb990": {
+  "en": "Demon Emp. Barao",
+  "sha256": "713253a4def9a22a2c431c51e1a53dd115b0ad94d644a2196749c78b5f6cd319",
+  "index": 917
+ },
+ "01:000eba10": {
+  "en": "Banger",
+  "sha256": "96d349ceaaa6fd8c56c784514216aacd2d42e69aaa0bac80891285a7b48b40ff",
+  "index": 918
+ },
+ "01:000eba90": {
+  "en": "Magnum",
+  "sha256": "8e69830ad7a88d8f6a3f1c51d1211a892c75836173550758ac28cefcbcaabb7d",
+  "index": 919
+ },
+ "01:000ebb20": {
+  "en": "Gil",
+  "sha256": "342c48e8a842995782899694bf138c7342f29ee11403e5b0a43714ee5d958b9c",
+  "index": 920
+ },
+ "01:000ebb90": {
+  "en": "Gadon",
+  "sha256": "dddb0fe566533b3f01f37213eaa851e97c3ddc3f0437dd712a98fcb56e78e845",
+  "index": 921
+ },
+ "01:000ebc10": {
+  "en": "Great I",
+  "sha256": "b0374a18173fcc60af9f41d02cc166b51c9d3fc234ab4e052bf92bf48e579cd6",
+  "index": 922
+ },
+ "01:000ebcb0": {
+  "en": "Great II",
+  "sha256": "325509ce67a4dd570c2ff3200115b0d4999188f7d5459696611c1ddc5215aed8",
+  "index": 923
+ },
+ "01:000ebd50": {
+  "en": "Darkron",
+  "sha256": "b13109d8f248853883c7596c8285ea60716588e13004fa0e0c76a0a9b8bdde39",
+  "index": 924
+ },
+ "01:000ebdf0": {
+  "en": "Windam",
+  "sha256": "dd5680a6d523eb7f64630098e38bb1df9ee5edf540f0026f028c0a52694f137b",
+  "index": 925
+ },
+ "01:000ebe50": {
+  "en": "Windam Neo",
+  "sha256": "ed589029b0ebf161783b756ad0671a333eaa5391e2d018fb303f41d89b4f772c",
+  "index": 926
+ },
+ "01:000ebef0": {
+  "en": "Murasame",
+  "sha256": "885577b1148924810eb9e1fd4cf9633377a7cc377664a05e564307469765eee9",
+  "index": 927
+ },
+ "01:000ebf40": {
+  "en": "Strike Freedom",
+  "sha256": "6492d89167c0a0c7ee399b4ae97958f14313caed67ef25894e985f1478191e55",
+  "index": 928
+ },
+ "01:000ec030": {
+  "en": "Infinite Justice",
+  "sha256": "8114da87e09dfaaa4553c6bbd589e615bf25cfb7f238e6db14a3db6da0e3b8e0",
+  "index": 929
+ },
+ "01:000ec150": {
+  "en": "Akatsuki Oowashi",
+  "sha256": "96298b7900824ccea00a7857b0adac36c3ac614df4c98993895e5da901ff8e2a",
+  "index": 930
+ },
+ "01:000ec230": {
+  "en": "Akatsuki Shiranui",
+  "sha256": "6099013f45bcff55733861dcf84fde9eb26c59f45c2a2d07c8186f795b2a1d65",
+  "index": 931
+ },
+ "01:000ec310": {
+  "en": "Strike Rouge",
+  "sha256": "226939822a7c449472b92a44e5f9698c35037af148fa07c08be0708d65e6e882",
+  "index": 932
+ },
+ "01:000ec3b0": {
+  "en": "GOUF Ignited",
+  "sha256": "b851289875d3de3b2e8e7289e98f86bb1034205a460f8ea75171f24c90dfdb7f",
+  "index": 933
+ },
+ "01:000ec450": {
+  "en": "GOUF Ign. Heine",
+  "sha256": "7b0ab51166c771fbb25fa729d4ed633341b8c6da1f2f2d09c8a30b400d43187d",
+  "index": 934
+ },
+ "01:000ec540": {
+  "en": "Zamza-Zah",
+  "sha256": "3935c843012ba6e6764f19a9db52533e6499c3930052e37faaa5af0d702eb88f",
+  "index": 935
+ },
+ "01:000ec5a0": {
+  "en": "VF-1A Ichijo",
+  "sha256": "8e5c73a37f1efc15fbd91bf44aebffb8c4724282e4d6b0f7805af6bab6839938",
+  "index": 936
+ },
+ "01:000ec640": {
+  "en": "VF-1A (S) Ichijo",
+  "sha256": "7369fbae827ab13000a86ee86518204f0b77a786edbcd1dfac42a22f88a0b46c",
+  "index": 937
+ },
+ "01:000ec710": {
+  "en": "VF-1A Max",
+  "sha256": "49f7c73f5d511997544c7f7fe9f4c69d684d85fd6f6d1c53147c8a52b59c7308",
+  "index": 938
+ },
+ "01:000ec7d0": {
+  "en": "VF-1A (S) Max",
+  "sha256": "020eb80082364002ded5d997736ccfda0e89140c6f51789c3bf8595cff2b369e",
+  "index": 939
+ },
+ "01:000ec8c0": {
+  "en": "VF-1A Kakizaki",
+  "sha256": "9e1d1d4e8a09a4e02d7425107e5501ba78e68a7a15d50fe319c3267852ff9cda",
+  "index": 940
+ },
+ "01:000ec960": {
+  "en": "VF-1A(S) Kakizaki",
+  "sha256": "8858d237619f9ba4e58083b42576ebb08c13031b62eca61310af0e08583d4fb5",
+  "index": 941
+ },
+ "01:000eca30": {
+  "en": "VF-1A Standard",
+  "sha256": "e63958928d9f484a4e774eb2a6cec7235c167824caaea9ae146464024f2075a0",
+  "index": 942
+ },
+ "01:000ecad0": {
+  "en": "VF-1A (S) Std.",
+  "sha256": "9f497a8a8d9df528c66307ebbd4f954a629fad3f793121e0a8c9098d4c3e83e1",
+  "index": 943
+ },
+ "01:000ecba0": {
+  "en": "VF-1S Ichijo",
+  "sha256": "f1b7cb436632666389adce70139b05a5099b78a7c5943315430b7514cddc4c31",
+  "index": 944
+ },
+ "01:000ecc40": {
+  "en": "VF-1S (S) Ichijo",
+  "sha256": "a530c8416a98151335e43060496138d4de27ebaead96c568e4562ed2d14bd56e",
+  "index": 945
+ },
+ "01:000ecd10": {
+  "en": "Gunner ZAKU W.",
+  "sha256": "e260b0de16cc1a239bd736516474b6f686347e3ebdc37d97d4b0283c74806bac",
+  "index": 946
+ },
+ "01:000ecdc0": {
+  "en": "Blaze ZAKU W.",
+  "sha256": "a33fae911547db55bd11c188ca5edd50b8fd5c8bee86edb35ec560caa57cd7bc",
+  "index": 947
+ },
+ "01:000ece80": {
+  "en": "Slash ZAKU W.",
+  "sha256": "a33b93095073e4ea2eefad7f9a0466fe18ada5e924c7f9f92eff2ee5c7669284",
+  "index": 948
+ },
+ "01:000ecf50": {
+  "en": "Dancouga",
+  "sha256": "361c7f5324df3e904933e8671860cdef7bc58a7b5ed4ab94e25b1d5a3ba27cbb",
+  "index": 949
+ },
+ "01:000ecfb0": {
+  "en": "Metronome",
+  "sha256": "a3a7cd843f77ec83db2a57d2fc3f20610761ba0b0e56ecef5ba54ba5d7c4299c",
+  "index": 950
+ },
+ "01:000ed020": {
+  "en": "Serpent Beam Gun",
+  "sha256": "2bfd9eb9b074976ba4e2947e4dc4a06b0ef11b733a54d12fa964c4aff0579d03",
+  "index": 951
+ },
+ "01:000ed120": {
+  "en": "VT-1 Ostrich",
+  "sha256": "17d2d912f2636f154d14746d592b800e2b4d1f9868fbb386092d5fbd5f6d9ba1",
+  "index": 952
+ },
+ "01:000ed1d0": {
+  "en": "Blade Gainer TDM",
+  "sha256": "19069cc60ca8eefb6403698c2f99c52b38a6eec881ccedafe8b4b4f5fe80822e",
+  "index": 953
+ },
+ "01:000ed300": {
+  "en": "Queadluun-Rau Max",
+  "sha256": "d0c42b511c1a203239d096a7fdd0a4581808ea87765f0f818b3be46776f0a29f",
+  "index": 954
+ },
+ "01:000ed3f0": {
+  "en": "Habakiri",
+  "sha256": "0bdcf11d4facb5dd27d0ba1b47906696b0cd2eed839df2a9698ce8d75fc3aab8",
+  "index": 955
+ },
+ "01:000ed430": {
+  "en": "Ame no Habakiri",
+  "sha256": "09f29016f16dbe5dc082b410eb0549e43fdd0a8eef7bfc19f3fe6938f02d4727",
+  "index": 956
+ },
+ "01:000ed480": {
+  "en": "Ascalon",
+  "sha256": "0b46186bd89188c1a5c1bcbfeaf516761d8619160d6807c5345c9b12942d81d8",
+  "index": 957
+ },
+ "01:000ed4e0": {
+  "en": "Azoeb",
+  "sha256": "9c396f45c398efbf838d865c1e1ae8acd60268ced59138c3835567a35a05963b",
+  "index": 958
+ },
+ "01:000ed540": {
+  "en": "Habakiri",
+  "sha256": "0bdcf11d4facb5dd27d0ba1b47906696b0cd2eed839df2a9698ce8d75fc3aab8",
+  "index": 959
+ },
+ "01:000ed580": {
+  "en": "Hover Pilder",
+  "sha256": "556e9811501be09a80fa20a50b9bcb779386c4e02285a70df0b5e5e3becb1fed",
+  "index": 960
+ },
+ "01:000ed610": {
+  "en": "Destroy MA",
+  "sha256": "5a6ead233092671987098fc4ff5c343f5a821454c1f5237aeb618930fd3aaf89",
+  "index": 961
+ },
+ "01:000ed6d0": {
+  "en": "Rock (S)",
+  "sha256": "166e58a6a1e5cfc1e556c2ae9a78581a2e73fde04ac0014366a45b045b258d99",
+  "index": 962
+ },
+ "01:000ed730": {
+  "en": "Rock (M)",
+  "sha256": "a8134b742ae3734705193db1714d9cbc9e893b14fd7217a7fa87b8003e9b807e",
+  "index": 963
+ },
+ "01:000ed790": {
+  "en": "Rock (L)",
+  "sha256": "ccd5a35006db6d0ee60fbd0010cdca01296bf3ff355945f90fd8c3e04fb9dd93",
+  "index": 964
+ },
+ "01:000ed7f0": {
+  "en": "Cutter",
+  "sha256": "9269da4f836b8a623b3137082c55ef01d2b607b91d64f531192676e986a760e4",
+  "index": 965
+ },
+ "01:000ed870": {
+  "en": "Godannar TDM",
+  "sha256": "2934f55e33ff9cf80f183f890247e924b9431ac50bf0cb723861a2cd0cc0154c",
+  "index": 966
+ },
+ "01:000ed980": {
+  "en": "Godannar TDM",
+  "sha256": "2934f55e33ff9cf80f183f890247e924b9431ac50bf0cb723861a2cd0cc0154c",
+  "index": 967
+ },
+ "01:000eda90": {
+  "en": "Godannar",
+  "sha256": "00ee76e0e0d6c4adda7205594398719de380627c314e77342a56bdfa09d7e5c3",
+  "index": 968
+ },
+ "01:000edb00": {
+  "en": "Go Okusaer",
+  "sha256": "18a472de5a931feda16a6965a613241c7f7c93a30f107345f9dc4718e15342f7",
+  "index": 969
+ },
+ "01:000edb70": {
+  "en": "Neo Okusaer",
+  "sha256": "0a253ee8c2c0d66e39ae33d55a8221404e05ff1dd740d8db08a4b5be34b06710",
+  "index": 970
+ },
+ "01:000edbe0": {
+  "en": "Blade Gainer",
+  "sha256": "8e9708af92bac9fe7182277170e25cf25c0a2f49d7da628247c17282ceadf858",
+  "index": 971
+ },
+ "01:000edc70": {
+  "en": "Celeblader",
+  "sha256": "be63a778a5efe9be9f7e6b1acbaf94d6fbd7ff133f3d63a6dcaefaebdec23ef3",
+  "index": 972
+ },
+ "01:000edcf0": {
+  "en": "G Gunner",
+  "sha256": "d3388bb81fc5718014d93f4fcaa4d8f6677c788be96fbf09202b4b780eee203a",
+  "index": 973
+ },
+ "01:000edd50": {
+  "en": "Core Gunner",
+  "sha256": "5aacf42644eb8b3db84a7fdd4dbef47648b58759e6b539308f138ad52823d610",
+  "index": 974
+ },
+ "01:000eddc0": {
+  "en": "G-Zero Gunner",
+  "sha256": "1189742dfe6a6b3ddd02a6fcb5ded246df8f7678c9eaf5bb8d15be59f8d2f49d",
+  "index": 975
+ },
+ "01:000ede40": {
+  "en": "Core Gunner Snp.",
+  "sha256": "4689d93934616d77de857e24c757ade79f8a0cc51dc2734ead0023cb3e3c82ba",
+  "index": 976
+ },
+ "01:000edf50": {
+  "en": "Blade Gainer TDM",
+  "sha256": "19069cc60ca8eefb6403698c2f99c52b38a6eec881ccedafe8b4b4f5fe80822e",
+  "index": 977
+ },
+ "01:000ee080": {
+  "en": "Boss Tentacle",
+  "sha256": "753a493d19124bd3307ab0d17d95d9e0c445f9ef3625c23609aca52a0e52cca0",
+  "index": 978
+ },
+ "01:000ee100": {
+  "en": "Vierres Galamity",
+  "sha256": "8d8a7b69dcd0fa3a7dc92b168702a7ccff27f77e11f6b685b93fe810915dfccc",
+  "index": 979
+ },
+ "01:000ee1c0": {
+  "en": "Zwarth Musy",
+  "sha256": "c58574e1bc24247287f9175634d4ecb808daddb47b57c4cb9a939ed9786d49ab",
+  "index": 980
+ },
+ "01:000ee290": {
+  "en": "Spriggan",
+  "sha256": "d7c1de0b3592b122d35c52b2835c69ee60d128f08e8849ea7d700a6d04bb7deb",
+  "index": 981
+ },
+ "01:000ee2f0": {
+  "en": "Lg. Mutant Beast",
+  "sha256": "38b21f30b700ba58a135dc53bab3704e8ad76f4d254a1bd324a9ebc140a56141",
+  "index": 982
+ },
+ "01:000ee3b0": {
+  "en": "Ancient Mu Ship",
+  "sha256": "1c63f001d6ac3af6fa2bc2ada7c74eda4c55b82150f840fd46065b829c909759",
+  "index": 983
+ },
+ "01:000ee420": {
+  "en": "Fake Dancouga",
+  "sha256": "2a80fc3babab697ee43513fb0ed1aa26d6d5607001641d33d07026b928353303",
+  "index": 984
+ },
+ "01:000ee490": {
+  "en": "Gunner Z. Dearka",
+  "sha256": "b1d92afa78255250debd7dfea88e324e3e8f253ec45a5bc44268120da3dd8b8e",
+  "index": 985
+ },
+ "01:000ee5b0": {
+  "en": "GOUF Ign. Athrun",
+  "sha256": "cb3882286e9ab4818fea6a88cd6fdd5df463d1e88e5748ec8949f184323be5ed",
+  "index": 986
+ },
+ "01:000ee6b0": {
+  "en": "Destroy MS Stella",
+  "sha256": "260e9fa1a8697683d859d2ffcc7c15abde462a73f7ff2c7cf40f8ad43332d1dd",
+  "index": 987
+ },
+ "01:000ee7c0": {
+  "en": "Destroy MA Stella",
+  "sha256": "f408a7cb58b1ad3953bc9464c1ba1bf9f96f38227d214107fb8ad4eab42fb100",
+  "index": 988
+ },
+ "01:000ee8d0": {
+  "en": "Destroy MS Sting",
+  "sha256": "8145dfc6a1f10a3e94466df717b2061963080673be192fde9567ad73742ddc61",
+  "index": 989
+ },
+ "01:000ee9f0": {
+  "en": "Destroy MA Sting",
+  "sha256": "f06961f7f0fc87e93c70cc85781d858d09fbb7b15ee16a69a3e142f2e2c1314d",
+  "index": 990
+ },
+ "01:000eeb10": {
+  "en": "GINN HM2 Sato",
+  "sha256": "ae0d4bc09e2a5e6718d27fa56c17fb569ae34e859cbf27944c3db91a07c82497",
+  "index": 991
+ },
+ "01:000eec20": {
+  "en": "Asshimar Buran",
+  "sha256": "e37b22b0d38a0e0a66f68449120874b6a833c4e0bc01b39cf6d7ee3cdf323fd1",
+  "index": 992
+ },
+ "01:000eecd0": {
+  "en": "Hambrabi Yazan",
+  "sha256": "406783da07681c44b353a46eb1b5df8ca1419f9d856b3a5b173b4bf6daea9c22",
+  "index": 993
+ },
+ "01:000eed80": {
+  "en": "Haribyun V6 (G)",
+  "sha256": "f5ecd0b4ad883634ea75591952c005e409f243d3f99c8c8d83d53150664d7d14",
+  "index": 994
+ },
+ "01:000eee70": {
+  "en": "Leizal Gekido",
+  "sha256": "b4677b28f95b1bcf888f8b618db7bfa75c56f657f79836dec8425bfb135c22d0",
+  "index": 995
+ },
+ "01:000eef30": {
+  "en": "Gilmora Gekido",
+  "sha256": "3889f2d5f594287e5b79be7f00924ea0630898ad6db57855e00b2659ae0e3730",
+  "index": 996
+ },
+ "01:000ef020": {
+  "en": "Gil Dangel",
+  "sha256": "4233ff148b1832e72eed82d6a6507d6860c6beba388932bcf6431e5f1aa373bd",
+  "index": 997
+ },
+ "01:000ef0f0": {
+  "en": "Great I Dangel",
+  "sha256": "f787a9cf7bd1e51d44a43b046a4398254a8cc3f0d6b042ddd72fbed667caf7e7",
+  "index": 998
+ },
+ "01:000ef1f0": {
+  "en": "Guzard Muge",
+  "sha256": "7190cb19c39edde533867c5ba7797265b6b5308eae42cfceafa869ff138efea6",
+  "index": 999
+ },
+ "01:000ef280": {
+  "en": "Vierres Todd",
+  "sha256": "f18050f02f17b7fdc67e4eb7f2693eb26e3a4cbd23d045be31031c1118071b2c",
+  "index": 1000
+ },
+ "01:000ef320": {
+  "en": "Leprechaun Fey",
+  "sha256": "54dc1f71c79d35ac0d5c8001b3f4935fd9c0bfe427064f3f38e95b20c0799244",
+  "index": 1001
+ },
+ "01:000ef3e0": {
+  "en": "Leprechaun Allen",
+  "sha256": "bb0aafbde6dbbcf85d22cf81d3f442e5a4a1169735c233a36f192dfff81be347",
+  "index": 1002
+ },
+ "01:000ef4a0": {
+  "en": "Leprechaun Jeryl",
+  "sha256": "cd9d0635b4b406d335550672d63ba31ee1b47a418d1a4a184083f73c5670be2b",
+  "index": 1003
+ },
+ "01:000ef570": {
+  "en": "Wryneck Todd",
+  "sha256": "f28d4070bc11afba6208684e607ec6241f6863ea9169cf2c3595ece08e2c6be8",
+  "index": 1004
+ },
+ "01:000ef620": {
+  "en": "Vierres Dar",
+  "sha256": "c163efffeb240fde9a0beb1bb77c2cc0a2634d058b89c0b26f0974028f483e71",
+  "index": 1005
+ },
+ "01:000ef6b0": {
+  "en": "Vierres Niette",
+  "sha256": "3d0f215bf1e759a0f4bd548cb9187ab12b15c96761961fb6b0704be2ea1c89ed",
+  "index": 1006
+ },
+ "01:000ef760": {
+  "en": "Ascalon 07A",
+  "sha256": "30149884d886b1243c3024749bc45162e5640394833e347d8ccbd3b907ae037d",
+  "index": 1007
+ },
+ "01:000ef7f0": {
+  "en": "Ascalon",
+  "sha256": "0b46186bd89188c1a5c1bcbfeaf516761d8619160d6807c5345c9b12942d81d8",
+  "index": 1008
+ },
+ "01:000ef850": {
+  "en": "Inf. Ascalon 07A",
+  "sha256": "39674b98441711d76247a6b17964eb87327a4a452a1ff1388d86c5850e3a0789",
+  "index": 1009
+ },
+ "01:000ef920": {
+  "en": "Blaze ZAKU Athrun",
+  "sha256": "bbe8153efca1c83edb87771ac4de7ce64fbc23a85881e8a8ec4727906f89179b",
+  "index": 1010
+ }
+}

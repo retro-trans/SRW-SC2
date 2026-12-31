@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:05fb7eb0",
+  "sha256": "88aa05c660c435881bb0644ab41de31897e18deac98944cd646529ddd74fb2ad",
+  "en": "Hmm… No sign of 01.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb7f80",
+  "sha256": "ebb4f6dcd4b45b55b5c411531c964461dc57d0e4ae5cb5ae6291e0159962e290",
+  "en": "A pity. I'd hoped to see how close he'd come to matching me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8180",
+  "sha256": "2d362c9eb8ff8554301ca592b1909968fdbc18001bb29b222b47e51d82453247",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb81c0",
+  "sha256": "5ef4eac7aa71537d066b327712cc92034a30b5a9f381dd369b418324765720cc",
+  "en": "Heh. Speak of the devil.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb82b0",
+  "sha256": "7090a4a3569f5eb37f72b7e63885c689416f0366f6b02e87497d7ee723d179cb",
+  "en": "H-Hey! Keiji, what are you doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8390",
+  "sha256": "d905bfa7e37e5c4e833854d1582b1fd70fa1f6257b27f48e0e56317b60a11c82",
+  "en": "Lt. Tachibana! You don't have clearance to launch! Get back here at once!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb85a0",
+  "sha256": "20ed3739925889343fb91a9a6e262cfc577f64a2f4f721b0074b5043f56edd87",
+  "en": "I'm… I'm fine! I'm the only one who can… stop him…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8710",
+  "sha256": "e5927afc80c1ca1652cbd113bd07a120e8d63e0969cfbc3d7e781817f26c514e",
+  "en": "But you still haven't recovered!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb87f0",
+  "sha256": "02adce45a5738d8ade6049bed0c41fc8f776cc69f10590748b62f367188a83f8",
+  "en": "Heh heh. So you came after all, young pilot of 01. May I ask your name?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb89c0",
+  "sha256": "6a78dbfbf98cf5eec521172d3963fe4c8d2d7a7c013e29182f5abca1468b8b13",
+  "en": "Keiji… Keiji Tachibana!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8ab0",
+  "sha256": "3c957c790c2eb234c066743840fc7d3142eff2704ca39bb95799bb5d2ca51ef0",
+  "en": "Yukimura… I'll never forgive you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8b80",
+  "sha256": "f8bb7ed474e9abc07e8537bcfcb2a7e57b09b780dc14d21be2bbedea832f4f13",
+  "en": "What… is this feeling?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8c30",
+  "sha256": "118f183aef5b9517f768f842d97c6118ec3ace19661d7ed2980f54b79ae13bf9",
+  "en": "Something's calling… to me? Is this your doing, Yukimura?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8da0",
+  "sha256": "26a9d36c6fc2638ee5ad830349b75ec2489ce1117b19cfab7e4704c270214cda",
+  "en": "Lt. Tachibana… What are you talking about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb8e90",
+  "sha256": "9f940d38b60d8e39e9aac4e13bd47bd9bcb63a0dd3b6224c7077021f7a3c5fd1",
+  "en": "Oh? You can hear it too? More intriguing by the minute…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9030",
+  "sha256": "1ec59cd92d17e868a42b123ffdc19d56d5352d1f78f6214ceb0ba8642e88aac1",
+  "en": "Like my 07, the prototype 01 has no limiter on synchronization. I suppose it is possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9330",
+  "sha256": "fd83b7d5bd89b343b2fdd68f7281cdd1bfa1bb2ebfa898d211f0f900d8ede348",
+  "en": "What on earth are you two talking about?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9430",
+  "sha256": "61ab40b1fdd9b72fc56d1a818170e5f5225401dd0de5a3382bb0ee0111f55db6",
+  "en": "I'm not the one calling you. Nor, for that matter, is the Ascalon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9630",
+  "sha256": "20cbfa5a094d9442586c521830bde4cfd17e6c8f311dba3f3ecc200d68d28af0",
+  "en": "Something ancient rests deep underground, far from here. That's what's calling us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9840",
+  "sha256": "f988514f3f1c1e693183af78f2334300d8ec44a32856e73da11343d2f1f527d6",
+  "en": "Such a shame… You seem to be in pain. Your synchronization is incomplete.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9a10",
+  "sha256": "2bad66f1b8958e92f67b8a869028dcf064378c59f97c770df5917fbaa374c088",
+  "en": "I can take it… if it means… beating you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9b50",
+  "sha256": "a6b2d472e2a484013e957c8c211c75119d2bb732d8327814aae918ff3d05a581",
+  "en": "Heh. Impressive, as expected!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9c00",
+  "sha256": "e3bfc3074130d2ab6076ad665a4ba2763fb096d6b7e0c91ded997d8e749fabe4",
+  "en": "But I still have business to attend to!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9d90",
+  "sha256": "0be10d8d7b484c56b3e969b99697b500998c15321b0beb1879c592fe8075f52d",
+  "en": "Running away?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9e40",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9e90",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9ec0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05fb9f30",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

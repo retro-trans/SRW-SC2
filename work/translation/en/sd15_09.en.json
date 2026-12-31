@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:12bdca30",
+  "sha256": "4b67f1ca925064ed6e99a298e81c61ec08f2fb857dafd056e80af816838990b7",
+  "en": "Aaaaaaah!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdcae0",
+  "sha256": "a22a3b2e16b7b706b421acfa823784ebf8d68ed2be30002605cdb2ac4e93a882",
+  "en": "Mao!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdcb30",
+  "sha256": "9b0cd78330d65027d1da25f470ee1edd459d389c8f6a9a5d5172850e1b795838",
+  "en": "Heh heh… I never imagined it would be so easy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdcc50",
+  "sha256": "9261f63555764e00e1921ce7177f092c5b2578735c28bbc42658f1a7ade678fc",
+  "en": "Those fools at A3 concentrated all their strength at the oil complex and left the island wide open…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdcef0",
+  "sha256": "603c7c34d61abfa49a07cd8134b8bf43a29a1a0cd14d186531ffc1c2573abdfb",
+  "en": "Mao! Maaaaao!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdcfd0",
+  "sha256": "3d2d46012b19433e20986983a044059b0301add774a93afd5ae8c43c462cd785",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdd030",
+  "sha256": "c156e4510c4ee1db55baf80a9faa94d92c26c255ee4036d67e31c2e5fc8f4b7f",
+  "en": "What am I doing?! This is… This is two years ago all over again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdd280",
+  "sha256": "35858b62f60688b63d294a7c646d6908a3fbc222fc38c1fc6c49d913b7e5ecd8",
+  "en": "Kudo here! Lieutenant Leanica, we've got an emergency!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdd3e0",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdd410",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12bdd460",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ }
+]

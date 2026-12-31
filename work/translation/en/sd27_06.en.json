@@ -1,0 +1,191 @@
+[
+ {
+  "id": "03:1c482020",
+  "sha256": "a22ac909e047aebb6964e69897ed8814f37368efa543875ff2c0722e784c90bf",
+  "en": "Now then, Your Excellency. Where shall we aim?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4820f0",
+  "sha256": "02cdbaac5dcd610323a450e4dcc9070a996faebaae17c2748e8fa9e9c31d1377",
+  "en": "Aprilius, obviously! This is no warning shot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4822c0",
+  "sha256": "a5ee70679938807d45a660ad7521663f03a0e76803f0b44ae31ca77d5f7a1b25",
+  "en": "No, wait… You said the Macross and A-Force were in the debris field on this side of it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4824f0",
+  "sha256": "dd8a5221fff6d4a407a735dbc332d01351731c648193a724de8211d25e64ae37",
+  "en": "Can we hit them and Aprilius in a single shot?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c482680",
+  "sha256": "4aeda9331c4980fc7d62a01e112bc56347dd08630feeea7692ea562bb76aaded",
+  "en": "Certainly. As luck would have it, one of the relay stations is in that debris field.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c482870",
+  "sha256": "4fc553b903dfbb6db8c9f5e77bc94f1367aae43089e35953ee5ebe7457be1abc",
+  "en": "Heh heh… Then it's settled! Adjust our aim!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4829b0",
+  "sha256": "e35622e7144b786b2345c5e0d12064f289a806630cfd5d3072968a3c6117461d",
+  "en": "Um… May I say something?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c482a90",
+  "sha256": "5482523f2589c2b98aa35105fc144e70172bfc53a5e00be96959264fdc961745",
+  "en": "What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c482ae0",
+  "sha256": "a06ced0601a8c0293b557bdce349a20f9491fde05e709029d2074e90c0c911b5",
+  "en": "Sir, about the giant alien ship… The one besides the Macross…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c482cb0",
+  "sha256": "55fb350a680ea43bcf215129df9f714c1090bd6cbbb72683f939b1b4ac0ab0a7",
+  "en": "It's in range too. Shouldn't we fire on it first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c482eb0",
+  "sha256": "d2f1b77af012a57620036eb5d6a83d547826e0f4be325df9d4d6e0aadf558529",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c482f00",
+  "sha256": "1e910841ae67f06ba98d5f0bc4d9f41460107aa8c4bb2a52ab38a02fdf11d03b",
+  "en": "Well, he has a point.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c483000",
+  "sha256": "8f2c9aaffac3628ea44efea23bda43da1b921d76de61d74212b91bfbe6dabac8",
+  "en": "If we destroy the Macross, we'll be stripping the Earth Sphere of its defenses. Please don't glare at him like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c483300",
+  "sha256": "5a815b0713f2b1c172ca054c960c755a909fbaec4c390548e5800f7c3fc2f50d",
+  "en": "Hmph… That thing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4833a0",
+  "sha256": "dad4fef9c34a8448bd676e80a5f3f56e7796b6906c54831e4c21357294a54244",
+  "en": "True, humanity lived in fear of its arrival. But when the time came, what did we get? One lone ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4836e0",
+  "sha256": "39168827a617fe9d251d55cc409ed90f964aa7311d1243b268b45e2f7f514017",
+  "en": "With Requiem at our disposal, we've nothing to fear from an alien ship like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4838b0",
+  "sha256": "360eb8f6827e0b6b7c3ba8e50b475ca1b411dcc3dbeb2d1834a50e45b350b4a4",
+  "en": "Once we've dealt with the PLANTs and A-Force, we can take our time and crush it with the second shot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c483ae0",
+  "sha256": "56cdf2127753e2922f1394a9e5ee32209c20403acd847d5e550113ec73454485",
+  "en": "Very well. As you wish. Target the PLANT capital, Aprilius, via the SDF-1.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c483d90",
+  "sha256": "9871b4ff4ffe991c03df9defb4ac56693a85ea49d5391b0da34459ac448a7254",
+  "en": "Target coordinates entered. Final safety off. All generators approaching critical. First Movement ready.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c484080",
+  "sha256": "fcf20e3b591d7272fd294ab449b62cf882a9445edbcb8585258f9798805c9920",
+  "en": "Requiem System ready to fire. Release sear. Begin countdown. G minus 35 to firing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c484360",
+  "sha256": "63d545414b8a7254ed0ca5b83a8cc45a6e09102b34c7a0212c27c8e1d03f6559",
+  "en": "Give Mr. Djibril the trigger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4844a0",
+  "sha256": "70a7810673d7f58ecc907e095bc58412e588840b427f0179be3ef05164c21e76",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4844e0",
+  "sha256": "ba08d91fa8bb897a3dbebad2af37fdd7fb22e93803cb83271e22365937bda3b0",
+  "en": "Heh heh heh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c484540",
+  "sha256": "3b21eab56904485624c17c26fee664f162fa3fabea045fce7b25bbdbf63499a8",
+  "en": "Now, Durandal! A-Force! Allow me to play your requiem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c4847b0",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c484800",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c484860",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "03:037ff330",
+  "sha256": "c64499b95f582e6a011a31be0766dd2c46d8b01b05cc77a781c654498420367c",
+  "en": "You think that'll work against my aura power?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ff490",
+  "sha256": "bdbb25fc3a4216438ed2433309230a68559200f15312845fb350db39b0cc5075",
+  "en": "It's growing?! How… How's that possible?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ff5e0",
+  "sha256": "7950efd2fc2470236148a64a1684c2c93dab0a95b2883b103fdb088cd746716f",
+  "en": "It grew?! What a sick joke…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ff6f0",
+  "sha256": "8b78fcb3971df4784acaee9ea5d4d96c52a584db1e96c9401782cadb7d3c9f86",
+  "en": "It's no illusion! How did it get so huge?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ff850",
+  "sha256": "0514cd65ae3594d5b347de2887cbf78bd17ec3597a208563a6b17120a61cba24",
+  "en": "However big it gets, there must be an opening somewhere!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ff9f0",
+  "sha256": "852da56d6c205e299f846355dd27ec1d4d5e1c41143b2a8d2a2d0fc8ff4f9ea5",
+  "en": "Hey, you've gotta be kidding! Look at the size of that thing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ffb60",
+  "sha256": "aa34a8ed38ae0012bb08f7b750f86240c4b232ea912ff6f666123f070742cd28",
+  "en": "I specialize in long-range combat. All I see is a bigger target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ffcd0",
+  "sha256": "0396b5ba27d7bdfa3d041657aa7eac272a5c4948b0dee9e786ea1e08c957a957",
+  "en": "I-I can't believe it! It's actually growing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037ffe00",
+  "sha256": "e0eda8824f7623f8d02c7896959dc81d3fcc3a44f8772ebe628cee0c949ad01e",
+  "en": "So you can grow… Interesting. Show me how strong you are!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037fffd0",
+  "sha256": "d53f6e1bdae2753c7c3ec2c7d60d7ea344130bbfa3f8e0eecad90ab44fe52800",
+  "en": "I've no idea how that works, but I sincerely hope my eyes are playing tricks on me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038001f0",
+  "sha256": "55e37b082dc15d6e577ef6ce92ce89d11d61a9efd94de1676c4d28c0b6e41aae",
+  "en": "It really got bigger?! H-How is that possible?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800340",
+  "sha256": "3090b0f62fbf004563562ae38ed73f7e782b9df34ca258fd9cdfe9a428bafed0",
+  "en": "It's growing? Uh-oh… I must still be feeling last night's drinks.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800560",
+  "sha256": "bd237073c91f902e5d28d2edfa3100d5797c483b977468e7090f7eb4389569c3",
+  "en": "Look at the size of that thing! That's cheating!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800690",
+  "sha256": "a2d0c37f539982c62778e57ad8d991bdd5dd14334735e9984f75575cc39cf38c",
+  "en": "Oh, dear… I suppose the normal rules don't apply here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038007d0",
+  "sha256": "d054d553f4e09e0f5ca69b3c50149641ba0a8dfed2f4a7d727035158dd0279f4",
+  "en": "It's growing?! No… That's impossible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038008d0",
+  "sha256": "40e065d2d5c8ee9ab17c1b626e8996455ee52c3b5f44c11a3b75c7ac8f6c0da7",
+  "en": "Th-That's ridiculous! Machines can't just grow!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800ad0",
+  "sha256": "233503e16bc517790da223a7d31930723eebf7725d97bc5dade41d3dc2eadf89",
+  "en": "This is beyond anything we could've imagined…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800c30",
+  "sha256": "b973ef1796b30f4585c202571fc444207f2f0c0188da3756e03e7551cf1eb791",
+  "en": "Jeryl",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800c80",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800cd0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800d20",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800d60",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800da0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800de0",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800e20",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800e60",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800e90",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800ed0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800ef0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800f50",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800f80",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03800fd0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03801020",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03801060",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

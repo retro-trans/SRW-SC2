@@ -1,0 +1,30 @@
+[
+ {
+  "id": "03:021e95a0",
+  "sha256": "371b68d727bbc7e7890c8f1f435d9e6786e8046ce105c56d160d56b28131d5e4",
+  "en": "Third wave entering the sector!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021e96e0",
+  "sha256": "126332970e6e990828f681ff6b9db0e21cb83077a3086f9250713b61b0c9a2d4",
+  "en": "Fourth wave incoming!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021e97a0",
+  "sha256": "133d127c534af8c3bebd1418096aa6cd3c82a4798f9ee2861c94e84e537443aa",
+  "en": "No enemies left in the combat zone! No more incoming, either!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:021e9990",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

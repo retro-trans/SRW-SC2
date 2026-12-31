@@ -1,0 +1,429 @@
+[
+ {
+  "id": "03:21004700",
+  "sha256": "61e07493ab25280aa9dd6ee2e1c3c9d2424b0c4a11d483f1a7c44d08b9b247f7",
+  "en": "Here, take it. That disc contains the results of all my research.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21004940",
+  "sha256": "fcc9d06712d6197c45255705049d988087fbe76128fb65b96ac6f676b7206e80",
+  "en": "Whether a greenhorn like you can make sense of it is another matter, Aoi.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21004ae0",
+  "sha256": "1ca937962e6b53e85eab6f27f452cb6f305c70282b08d41fb59e409ddee2cca3",
+  "en": "Thank you, Professor. This might just save Tachibana.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21004cd0",
+  "sha256": "b35b87a4dd3a04a15622022042706475eb851b0ae4f28ee0fb67ef2d1ec40205",
+  "en": "But what did you mean when you said you were running out of time?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21004f10",
+  "sha256": "5ce7017c87b9027c64b81f49e179189d8d3e5040f0f22b2ec97efdc909b3d3c1",
+  "en": "Exactly what I said. I'll be dead soon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005020",
+  "sha256": "040b95bdabb2815db6dbad7d4e91608c5d6b1bd4d122aa8129dd9e6a0ffd91d6",
+  "en": "You connected yourself to the reactor, didn't you, Professor? And for quite some time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005220",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005250",
+  "sha256": "3d1f4e16a969c21c7bb9ee9a0db2349a59ce723f9cfc17b1298b5633dac0f6e3",
+  "en": "Come to think of it, you were in the Ascalon's cockpit when we found you… Why would you do that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005490",
+  "sha256": "bf2c3b963b1c111f76dba72b698890133c19bd7c82ad7ac615b4ae6e8371d422",
+  "en": "I wanted to know… what was going through his mind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005610",
+  "sha256": "7124ecad8ac8ab2169123f0dbce8632e7e5f4e4dae078a9b19441ad05e2c9831",
+  "en": "Yukimura's?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210056a0",
+  "sha256": "0a450345e81844961525d13a01967fc5aadc557397268b443a3d8d5a34218ba2",
+  "en": "Yes. The Celestial Reactor should retain the brain waves of any compatible pilot who connects to it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005920",
+  "sha256": "e38308fc4632cbb4311cb4880da5f92787bcb5466d17c84028e1b9f2b643051f",
+  "en": "I wanted to understand him. To know what he meant to do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005b80",
+  "sha256": "b151ff8dcf76f46cce81908cff906ae53d1cb4f32add99a38750b6fc4f89d17f",
+  "en": "But I was never compatible. I saw nothing… learned nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005d90",
+  "sha256": "652e312d99aaf43d088f8c5afafeecbd1e28fb3e8c5169229d9d6e5764b56efa",
+  "en": "It was all for nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005e60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21005eb0",
+  "sha256": "c3bba76d51fdf33aa375b16e9e2251f08e7aef3a0ad1c55c0077ffef38b802e2",
+  "en": "Tell me, Professor. Yukimura… Who is that man?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006020",
+  "sha256": "7140db0abe2fea4aeba1f9ac87a187da9da54f5a87439ec0478ec06603c00a2c",
+  "en": "My very first… test subject…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006130",
+  "sha256": "0c2e79780d03ab92e02b287e5b3b89887eef2863615966c54d7ce11287db57da",
+  "en": "Test subject?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006180",
+  "sha256": "1d00dc078c588a49eedee665bf167334581e3949bd0da9ba18250f14183c5a4f",
+  "en": "It was two years after I found the Origin Unit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006340",
+  "sha256": "6d94cb1e29f995542485b1401b9b110a434db0696760ea556e438b63672bc3b0",
+  "en": "My research had hit a wall. So I connected him to the Origin Unit. He was still just a boy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210065d0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006600",
+  "sha256": "4923e9c33c0bee603dd014cee82d93e72df4194c4d527c15943ba4e3f72bc91c",
+  "en": "And then… he changed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210066f0",
+  "sha256": "47ced7d1568be601dfcd5e6916649962a59ed061e5e34deb94c16fb316e59db5",
+  "en": "Into the man you know… a devil in human form…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006870",
+  "sha256": "4c0ebfe81cef72cf1cec99f1c8a7a09937acb472ea13f015e64e58dc09cd4d69",
+  "en": "You felt you owed him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006980",
+  "sha256": "eb68f9432cb93a435f00919046e92a2e93f5fc4a4ea0ad7d2b5354f13aedc0a0",
+  "en": "That's why you went along with him. With Yukimura… your son.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006b70",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006bb0",
+  "sha256": "6cb88eb6247bec46bc4dd93746bdf0737a4b6c7fb37db238c4d754885dd7ef79",
+  "en": "His real name is Shuichiro Soga…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006cb0",
+  "sha256": "9f1c5a98de4086560023634e4ec0afb10805f8d2dd42ef710cef39d29a541a7b",
+  "en": "Yukimura was your late wife's maiden name, wasn't it, Professor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006e60",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21006eb0",
+  "sha256": "fda706b61e5a0b238333c8c0e86e16f3ae3c3163e154c7fc7c9064fb8f0ab70f",
+  "en": "Yes… I ruined everything. His mind… his life!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210070d0",
+  "sha256": "9a01cdfb29a433d62391ca38ebbe7f34a25143147271b5c79ce4ac06ed24b035",
+  "en": "I… I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007170",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210071c0",
+  "sha256": "c2c9f490feb09451d9b257f37e1bc7eb78f8d15a853c4bf92839392e40648d2b",
+  "en": "That's enough of that. We seem to be running out of time. Come in, Ko.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210073f0",
+  "sha256": "32ecea4d934b36de91a96dd0307c7ef084226ed998a5ede1392a2967f20c56b3",
+  "en": "It's been a long time, Professor Soga…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007510",
+  "sha256": "368283cda29452cd0200c960758172593d5f1a4f9a9b593e0b4dcdf4d750f958",
+  "en": "Hazuki…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007570",
+  "sha256": "c7590fce759ab52f460786d362044822bc94ff79e2d19a83e0a505c43f3b70c8",
+  "en": "You young upstarts… Am I to breathe my last with you at my bedside?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007710",
+  "sha256": "e072375044ebdb9622e3bde4df612053373087cca3a395daa2a7a3b928802f9e",
+  "en": "Spare me the joke. A fool… should die a fool's death.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210078d0",
+  "sha256": "b84868ef526e42111ecf71900e4ec5cf53e4a20711776f90c1ae8a38d7f5082c",
+  "en": "I'm afraid it's not just the two of us, Professor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007a50",
+  "sha256": "0b8f93b8b95f06930c55b801b2496766f3549afb08a8156b913566a76f59d0a5",
+  "en": "Professor Soga…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007ac0",
+  "sha256": "0b80f52b7da73c2761332a4c303b6e9ad3b0737a9ead5a0efb14ac9ba7975f96",
+  "en": "Saotome!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007b20",
+  "sha256": "76cebe68759356586801e93b0be9c9d89d57f458db26b320608a5f1dc54162c8",
+  "en": "It's been nine years, Professor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007be0",
+  "sha256": "4086f8b9dd8259d7046bfc61b0ffc0a5ef663e60e0cb2c40484e58f3f1771f8f",
+  "en": "You've changed… But I'm glad to see you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007dd0",
+  "sha256": "fd23b100fbee35fbd44e19aec918c065376ea9b2bc3ec16db09d7634bc7ee413",
+  "en": "To think we'd meet again after all this time under circumstances like these…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21007f80",
+  "sha256": "ac0382f10944b5b0b6d77786b6b003f555094aa12423aff12ea34d199e76e1fc",
+  "en": "Kabuto… Yumi… Yotsuya!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008020",
+  "sha256": "a8d8e42f0997811e0b0d487057de8a50869d59d1ae075be1619104ac05072ad3",
+  "en": "Ugh… Uuugh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008090",
+  "sha256": "f3a5bfd3e6fcaae28b1ea3fca1e2585aef4bd9f3804bbf505617d2288d5eda58",
+  "en": "What do you want… What do you want me to do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210081e0",
+  "sha256": "f8891d057baa4c472c010c806af2d5250f29e106ed7c8926982a56a6d5dd98b8",
+  "en": "Nothing, Professor. We just want to talk.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008390",
+  "sha256": "dd1a91127ee2432252d6ad2da146eea95996eb2e3e59c9c197ef667ab64e571d",
+  "en": "We failed to give your research the consideration it deserved…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008520",
+  "sha256": "51acbf012518e783472fbc0ba2b5c2d6600ecb3637246414d4add78f52580519",
+  "en": "Perhaps we should've made time for this much sooner. If we had, maybe you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210087c0",
+  "sha256": "bb3ba2eb25d0bed3d830a670840863998c5ac8b5495afaf63c88e3428e2a38d2",
+  "en": "All of… you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008830",
+  "sha256": "e038c4c1aa659077fa85bd8ce16b186dbed12bb9edb30e0be711401f1b3046ad",
+  "en": "Major, Captain, would you excuse us? We'd like a little time together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210089e0",
+  "sha256": "cbf913148b7bc2918f77dfb03fdc41a315aa29f577ab2a4d7ec9d4a0b5b2640b",
+  "en": "Of course…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008a60",
+  "sha256": "00c52911a34b0ee6ce3604dea081365229b797e443994ad3557f0cc2e375ee92",
+  "en": "Professor Soga",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008ab0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008ae0",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008b20",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008b60",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008bb0",
+  "sha256": "754d0cf72e2b51283f0b31990ff5805799864337073751b45a8520da16791898",
+  "en": "Dr. Saotome",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008c10",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008c50",
+  "sha256": "edf7292b5649db7138cd98816ba254d9697ea9ce497b90d4ec91fe01ac45076c",
+  "en": "Professor Yumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21008c90",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

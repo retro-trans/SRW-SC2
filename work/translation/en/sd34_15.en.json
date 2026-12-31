@@ -1,0 +1,520 @@
+[
+ {
+  "id": "03:21fcfde0",
+  "sha256": "80271a4cda5a194ad33926131217573c8cb109598ea3cffe076cbe383fe76c46",
+  "en": "Dr. Aoi, are you sure you shouldn't tell Anna?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fcff80",
+  "sha256": "8ea304e39c147cba020e8f7da002fb04a94a6dc4efbf8ff1f07cbee8082788dc",
+  "en": "The one who sent us the data on that suppressant was…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd00b0",
+  "sha256": "40c64a8bc5405508bc9b98bcbbfa8aa1500e8551a330d7b0a28295f48d567a8a",
+  "en": "Yeah. Tacchin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd0170",
+  "sha256": "5416d6a347573a47dd57aa5fc4e88ce3b6e4fd34e5a809905a3a71034b9dc083",
+  "en": "If all he can manage is a little email like that, he probably isn't ready yet. What on earth is he up to out there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd04f0",
+  "sha256": "5ea1c6afa7a7208479d30b5b8aae64b0c89939fd7cc07730417d525a14d531b8",
+  "en": "I think he realized it too. Something else was going on behind the appearance of the Mimetic Beasts…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd07c0",
+  "sha256": "ea729daf60b94298d2b6219cac426d42ea08eb2d6d8c39762cfbd925c4e170e3",
+  "en": "Maybe that's why Tacchan vanished. To look into it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd09b0",
+  "sha256": "a2dd147f3ce5d7e155a4610ef3cb7d1cc753968c0ab89f4f77ab03377dafc7ef",
+  "en": "And that research finally bore fruit thanks to Mira's cell data and the virus data we just made public.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd0c50",
+  "sha256": "529059d70d10282edbc5ed2990311841e418c14a006dc2f657936e9864877bab",
+  "en": "Well, who knows?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd0d00",
+  "sha256": "1c156b19f314106054a301dfbadab205b3c422c797c3189417255f1eb3012422",
+  "en": "What worries me more is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd0e00",
+  "sha256": "2dc841bba3c0942bcf35a206a877a7dfdde2565276086de79e9b0780270a3d99",
+  "en": "Doctor. Director.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd0e70",
+  "sha256": "7615431d2238c45930902d47ec81a9f5a71c48463eefefe137994575920088d8",
+  "en": "What is it, Lt. Leanica?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd0f50",
+  "sha256": "9167ff8302951c9fcc7998997a099937dd79df5e362a920f3bf8c3968f1d8544",
+  "en": "Please tell me the truth too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1070",
+  "sha256": "f4bb4f74b43904efa102526ba77f2181f00bf8d478afa89ef0decdbfc99b9262",
+  "en": "The truth?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd10d0",
+  "sha256": "1d09bf465a63f65669bae30dde540d24f16f402c9b29460f29f8d24229d9c481",
+  "en": "I'm sorry, Doctor. I let it slip. I thought she already knew…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1350",
+  "sha256": "344c80e126991915fd76278fd825f0543d2f6192df3cb9dec055458e8d03e8a7",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd13b0",
+  "sha256": "31a23ff0b6b14f4759261600e7a3c367fee31d787ede477f0b24601e6765e92c",
+  "en": "It's him you want to know about, isn't it? Tachibana?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1500",
+  "sha256": "497c0fe817779c04dd4a3f416af474a66ed5ad07726c3b5ab79fcc66d36bb1db",
+  "en": "Yes. I think I have a right to know. As the unit's… tactical officer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1720",
+  "sha256": "4c8856410aac93ad9587a338e68555aae579f2fca59a003bfbeb38620d23cfc1",
+  "en": "Is that all? Just your duty as his superior officer?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd18b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1900",
+  "sha256": "d9a7cf7b5c4202a6f57a5713b05e7a3d09f3430ed7861f4b6d3eca6e5911dd25",
+  "en": "I want to know because… I love him. Because I'm still so much in love with Keiji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1b30",
+  "sha256": "05fe171d5a9c620b283f2007d1bb0c61df5740f79d9cb7cf2b5e4cb493edce06",
+  "en": "Good girl. All right, we'll tell you everything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1c50",
+  "sha256": "c0a2405e1f8e1795f5286f01df2c3dbb11be045e3d7514e90e73524b2041d6ca",
+  "en": "But brace yourself. Once you know, there's no looking away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1e60",
+  "sha256": "d0d7e54c1ff9def0dd8e530492894e5b0092fc6d0dc2ccfcc831937d0cb50dda",
+  "en": "Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd1eb0",
+  "sha256": "dea9ee75caffbe023f72b67c26169a377284d97d1b203e6c59da9ed58df30bbe",
+  "en": "Professor Soga's research, the accounts from Akira's mother and Sara Nome, the data from the sunken city…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd2220",
+  "sha256": "9cb265c25b6a7f82eaa6c907fcf40ce6b74a36d8a49365532aeeb7923a63341a",
+  "en": "The pieces only fell into place a little while ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd23a0",
+  "sha256": "bc8aeab07d062b551bcd095437385b5e11883a6f1938d4c92e3a4720d5b47ff1",
+  "en": "But it was Tachibana you wanted to know about.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd2520",
+  "sha256": "698518ad361e4ea45ceb8a1c1f73582324c1c0e2bee05779a416b11355b3f7c5",
+  "en": "I'll give you our conclusion first. We can't separate Tachibana from the Celestial Reactor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd27c0",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd2800",
+  "sha256": "1cc951c95dcc00e5e638528e2892378c8740379b69af2a3cc317ef17350450a9",
+  "en": "To use Professor Soga's term, Tachibana is a case of incomplete compatibility.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd29f0",
+  "sha256": "b08278e9faf085f6ee0e0224acc62199d4383c4e16a2ec5da72dd706266aeb65",
+  "en": "I'll spare you the theory, but his brain has already formed a dependency on the Celestial Reactor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd2cc0",
+  "sha256": "43fa5f90c476531af6a33666748f0934c3543b9f13ad5642b77aa302fb3f3bbc",
+  "en": "Keeping him away from the reactor for an extended period would very likely put his life in danger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd2f70",
+  "sha256": "9c309e2929ac1151876021218fae425e5cdf41f063ec74eb05a83771d720398b",
+  "en": "No…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd2fd0",
+  "sha256": "4544fb997c2a3c06cd4e76bf148470692b3810b9a6bc509f015002b5f4145239",
+  "en": "According to Soga's research, we can prevent that by raising the synchronization rate between his brain and the reactor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd32f0",
+  "sha256": "1caf3e93411d430741ff2179cfb46a8d1b34ebab9381a48159417b79e1f2ed1b",
+  "en": "Full synchronization should eliminate the danger entirely. As it did for Yukimura.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd3530",
+  "sha256": "14366ead13271e74d1284c2b3d0253aa339187a7bc2468a351b9ad5238ab5bd6",
+  "en": "But if we do that, he… Lt. Tachibana will no longer be Lt. Tachibana.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd3770",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd37b0",
+  "sha256": "9890e8aa15876140f6887e338de1ab121957c9e5dcbaf938af77a993610b09f4",
+  "en": "The very core of his consciousness, the personality that makes him who he is, will change.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd39f0",
+  "sha256": "949a7dbe867fa115e8d7e276f4e7f5de861c11411ce31305e8227e30536411bb",
+  "en": "Wh-What do you mean?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd3ae0",
+  "sha256": "194de330c52e7fb2dfe53d6efce0d6f310b45de2afae28874d1a5a706593bfa0",
+  "en": "Professor Soga connected his son to the ancient relic called the voice. The artifact on which he based the Celestial Reactor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd3e60",
+  "sha256": "ca5e43eb8a41da67e5b30c52223dae91bc89f915fd4d755ca2c69fb38cff7c2e",
+  "en": "The question is what happened as a result.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd3f90",
+  "sha256": "6b80ca7561487df82af040709234cb7bfbc365a36fe6b1d272617472b119fb7e",
+  "en": "The voice was a weapon the ancients built to install in the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4190",
+  "sha256": "088bcf05f49f612d064395adad1c4e1aef9f0f98da22728ac9324a28843ff7c5",
+  "en": "The Bird Human was meant to create, protect and nurture humanity. They tried to turn it into a weapon against alien invaders.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd44c0",
+  "sha256": "e8301b8f56cc6e123cc11b6f0d5af377e40d301fec8ee623dd682cedf9f4f09f",
+  "en": "In other words, the Origin Unit can rewrite the Bird Human's basic directives.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4730",
+  "sha256": "3bbd6482257dffb12524d0ea777fe6a8b0085129538e67f692fd7ed2e923355a",
+  "en": "And because our biology is similar to the Bird Human's, it can do the same to us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4960",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4990",
+  "sha256": "e8f908d677542b5e7c79d41ef74053984ca324e524e375556a9ca5b0082d2818",
+  "en": "Yukimura was probably rewritten as a boy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4b40",
+  "sha256": "a4f7b9d670d36c3d1640bdd40e329e4cc0d5eed0097788da7673814ce61655d6",
+  "en": "A command implanted in his brain. Something like \"Destroy all who oppose you.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4d70",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4da0",
+  "sha256": "b88ee87f7b973c542a9f618de3ed7e9eccfa9cdab97c8ca9cf86177861f241cd",
+  "en": "He's erased his own records, so we can only speculate…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd4fa0",
+  "sha256": "d4294f145bbfbbf61e929809091e0a023bf80ee4507eb91e5d40afb05068d862",
+  "en": "But I suspect he killed a number of his enemies as a Federation doctor, using his position to stay within the law.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd52e0",
+  "sha256": "65afcb5b9a68435455fc2fe97f40a0033d80b002572542ab1b5875f68cfb7901",
+  "en": "And as he climbed the ranks that way, he probably discovered something.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd5530",
+  "sha256": "7bb8e2cce675e5123c814e4abb210ee5e6e85961e6eae56927ad5524fa4ddf40",
+  "en": "An enemy so powerful even the Federation couldn't stand against it. A3 and its super robots.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd5790",
+  "sha256": "7c4085673d0a8c2cc2b49f3e6648051f1328e89aec9226396faf9e824f3e7845",
+  "en": "Seek out a powerful enemy to defeat, then seek the power to crush it. A life guided by that one imperative…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd5ac0",
+  "sha256": "8fe18a40033bfd0e00d60bab885f8f5017d7c83394705bb14d301832f4e46450",
+  "en": "That's the life Professor Soga so desperately wanted to understand. His son Shuichiro Soga's life, as best we can piece it together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd5e10",
+  "sha256": "7ae120c8f1a0e67892bc66b7e3bbd1742f4f551978e64101aa5831a521f339af",
+  "en": "Ironic, isn't it? Professor Soga started it all and ended up helping his son carry out his plans.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd60f0",
+  "sha256": "2622af3b33c33da0a4eaf06c5a8a189db35bcff4ca9e14a1e95fd84b40be3a3d",
+  "en": "And raising Tachibana's synchronization rate would bring him closer to becoming like Yukimura.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd6350",
+  "sha256": "04ebfbe219ba8138d0a4a6eeda7368d5189857e58a7676bcbaa2d038a6a4a482",
+  "en": "The Celestial Reactor is a copy of the voice. It should share that same property.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd6630",
+  "sha256": "005352eb51ef6866d311c865a6793fcdb9f54100cf30426da52e1f92026e41db",
+  "en": "A life… devoted to destruction…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd6720",
+  "sha256": "437839f483dc85d8534e019b4a6203b3e03a8e610dbbd669de01c6b3a84fbd66",
+  "en": "Now I understand why they gave their machines those names.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd6970",
+  "sha256": "b0b3abf63d227a3d832b2eeb555ffff1affd6ae005284399b1344d380b318bb7",
+  "en": "The dragon as a symbol of a mighty foe… That man must live for the chance to find a dragon to slay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd6c00",
+  "sha256": "916d6ed433077d7a84badc71ac49ad2045190da4af8bdcc1daf565df6a0de531",
+  "en": "Isn't there anything we can do?! Some way to save the lieutenant… to save Keiji?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd6e00",
+  "sha256": "35b6152d737a105d500ff69053a420709ad7ea00a9a2cef44dd9725b9d7c7eed",
+  "en": "I don't know. There may have been a time when Yukimura himself tried everything he could to escape that fate.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd70d0",
+  "sha256": "10ca3d8391d3756a15304f7465532bdb92ad645e2941c18ddb4b6087ba0f80d4",
+  "en": "His work on the Insania virus might have been part of it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd7280",
+  "sha256": "4432ca1c4de7c7ded007871e2597f833b156bc2c86848fce168374c401176401",
+  "en": "Though it's more likely he was trying to create artificially compatible pilots like the ones who flew the Ascalons.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd7590",
+  "sha256": "823d8a49453c93c5bfc256bf09baa84d7a47220e68f5f969f324064079c250bd",
+  "en": "We can't be sure of anything. Right now we have no solution…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd7720",
+  "sha256": "fc428b555a020f781a54f0585e1b2b5e7a3ff346abfedbec24e992001168b3ad",
+  "en": "No… That can't be…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd77f0",
+  "sha256": "cd6ad6862d996c7f5933491c752367124cd4338e62a06bfc152b3f0cabbabe8b",
+  "en": "There's just one thing we can do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd78f0",
+  "sha256": "937a435354c2757757d8220dbf8cd2e701321cf8007a919c79a19cd0c7f907cd",
+  "en": "I suspect Yukimura accepted that he was destruction incarnate. And in doing so, he gave up being human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd7be0",
+  "sha256": "204cc3b2363739d7e0b472cb72e8b4dd74952e0a7977faa53d1fe0896451b27f",
+  "en": "We have to keep Tachibana from following him. Give him the warmth of human contact, a bond with another person…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd7ec0",
+  "sha256": "418998fec78b83e73a3833cff882f0b0b6c0de5193ea0f7fc4fc4371d4f50e4b",
+  "en": "You may be the only one who can give him that, Lt. Leanica.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd8110",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd8160",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd8190",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21fd8200",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ }
+]

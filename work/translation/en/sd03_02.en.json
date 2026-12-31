@@ -1,0 +1,478 @@
+[
+ {
+  "id": "03:0a62bde0",
+  "sha256": "779859c531b3b87a975ccb17f055326b3e03c843b0370660a3d21390350e3dd4",
+  "en": "Some escort job. All we're doing is towing this thing to Japan, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62c000",
+  "sha256": "0e5d1e0c4b07e5d3510a7f0536582afb8203836e493b8d2c6da378177ae07ba8",
+  "en": "If it's just the Titans, why drag us out here too? Can't the Cyber Beast Force handle it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62c290",
+  "sha256": "3fb487f82149a9cd02fda3fda111811c24a10627186cbee8397f140b73ca8058",
+  "en": "Well, look at what we're towing… A Super Robot. We can't take any chances.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62c420",
+  "sha256": "55a7a04c3f4ec003ca88e4b671eae58b1823b9be0b071968ac87c191e456613b",
+  "en": "Even you remember what happened five years ago, don't you, Hyoma?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62c5b0",
+  "sha256": "cfbfa36589509fd5f817fd5e75e3ee25a51ee562fd0b804108c81df32668f4ca",
+  "en": "What do you mean, even me?! Of course I remember!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62c6f0",
+  "sha256": "1c37ee9e8fe66fd27bdf421aa6a1475a2189d5b21eb78ce1bbec3c85bf98c9b1",
+  "en": "Five years ago… The War of the Giants, right? They wrecked the orphanage I lived in. How could I forget?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62c9a0",
+  "sha256": "8176fead5fede44fd194e1f6ee59a938dd6bcae0242b9e9b96b0e388b9f5955c",
+  "en": "Huge swarms of Mimetic Beasts attacked all over the world. The devastation was immense…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62cbb0",
+  "sha256": "a52bbaf5e25b5429b24d8afc5fc457161ca2c2cbe0a9e1baad1967977b2dbb80",
+  "en": "Mobile suits, Destroids… Nothing in our arsenals could touch them. Only Super Robots could beat them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62cf10",
+  "sha256": "0308dbec96a11b37c45715a52d25a7e9e2c238b4b31129e4812fae1774a1a810",
+  "en": "After the war, the Federation rushed through the Special Mobile Weapons Restriction Act. The Super Robot Act, for short.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62d250",
+  "sha256": "ca3eb4eaf602dc7cde69b4a870151a9d235626af7ea0049ac02aeb75f1b9e23a",
+  "en": "Once the danger was over, our one-robot armies were suddenly weapons of mass destruction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62d480",
+  "sha256": "c5080692ee434404bd218d9024003a9d695146cc1dce76ba59026c3d182a033a",
+  "en": "Weapons of mass destruction?! Talk about getting the wrong idea!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62d6a0",
+  "sha256": "fae8ed607176dcecb4e35f0f353a40c98d157b7b715fe6efcf08c130916aa388",
+  "en": "In the wrong hands, that's exactly what they could be. I can see why the doctor's so cautious.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62d9a0",
+  "sha256": "22f42614eb803d989a263476bde2215c476a5126d004441615ab4c35a5be5a06",
+  "en": "That's enough chatter, everyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62daa0",
+  "sha256": "89bd410a870cacce416d1ae0ceba4be13fae3740962068fe668c272ae589c932",
+  "en": "Chatter?! We were just talkin' about Super Robots…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62dbd0",
+  "sha256": "75b53c015c814e192f2d8abe29fcf684c2501cb7c5c7775914b4c44f432e6243",
+  "en": "Yes, that's the chatter I meant. Sending radar data to all units. Take a look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62de30",
+  "sha256": "164c402e565b5b4284628ba3988fc52a10d19ca48d94dc045561199debf04c39",
+  "en": "What the…? Don't tell me those are enemy contacts!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62df50",
+  "sha256": "076a79e71a9402aaa2093fe75b9d88b6532246238fdb910216a86187a06c4639",
+  "en": "They are. Multiple Code 6 alien contacts closing in on Nambara Connection.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62e180",
+  "sha256": "59f5abed18883e60c8bf482906e388512c1e893b6241be2823aa9a6d426ebe2c",
+  "en": "Code 6… The Campbell aliens' Magma Beasts?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62e300",
+  "sha256": "ca2f905d352d41e13c3b2ed9bacbb2ed51338f5c1e11b5eedccb9524ea7635b2",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62e3a0",
+  "sha256": "67c182a9d9da79a2497a93b66bca9bec2b7ec542c67a41f0d42bcd5d251c8c5f",
+  "en": "Let me take over… This is Hazuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62e470",
+  "sha256": "d76b6285f1b97fed453806a5bcb3c4637f8d0adc108b69709a901f159e9a294b",
+  "en": "We picked up enemy contacts in the thunderheads around the low to our east. They only appeared for an instant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62e6f0",
+  "sha256": "769e8305caa161fedbc2e5549201dc9873da3da7b483c043f8f57d1e40ae7545",
+  "en": "It seems they intend to use the storm as cover to attack the Connection. We were lucky to spot them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62e9f0",
+  "sha256": "2d7f3ef0274ae7738a2a181f8302e5ebcb17d0eb8b1a5d5b9c5ee73db3b28da4",
+  "en": "Now, about our escort mission…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62eac0",
+  "sha256": "99b645435f2430163607b78f060094b01ea638902823dabf7068c6462fe9ea38",
+  "en": "Hey, Doc! Don't tell me the escort comes first and the Battle Team has to stay here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62edc0",
+  "sha256": "916789c3fb475509672413fe1cd4c25b70cbe73e5840aa3439e79d4538dd4c0b",
+  "en": "That place is practically their home! You can't expect 'em to just sit here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62efc0",
+  "sha256": "f4deabe724ac52f7fd4941c4b98c7ca5643cc3d473e12e86bd0a958b46c2f7e0",
+  "en": "I wasn't going to. Dannar Base is practically on our doorstep now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62f210",
+  "sha256": "0dca7a45125445cd4b4e4539bb4e2973bfcbd27c23eb12c8251341a152d7ccab",
+  "en": "Cyber Beast Force, Habakiri, stay on course. Battle Team, resume your regular duties. Head for the Connection at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62f540",
+  "sha256": "eb67a6a70bb4dc408fd0ceecd0163e75b2f882840ce6e6b47136fff843f86e86",
+  "en": "All right! That's more like it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62f630",
+  "sha256": "4e829b6406d4ee4196bf8ac47cb2715666fc03fd870632cf957b063acc95218a",
+  "en": "Just a moment, please.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62f700",
+  "sha256": "09b30f08159466b052092655bd14d511ef7b19a327a42b62b8811b634c4ae31d",
+  "en": "What is it, Tachibana?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62f7b0",
+  "sha256": "a82205ed5dfcc955b84bc175f9017f0fcdc119074f6c84f74a6c07f707bfb0f2",
+  "en": "Isn't Dr. Yotsuya at Nambara Connection on the team investigating Habakiri too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62fa00",
+  "sha256": "a6190ccaff8c66271385c202b7eeebe45d8072a924cf55c674e21bf07a7d3ca0",
+  "en": "If we have to meet Dr. Yotsuya anyway, well… shouldn't we all head for the Connection?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62fd40",
+  "sha256": "3ba20adc6d57f5cbc331d313520205a49e41b9434ddac18dcc03fe108690c637",
+  "en": "Keiji's right, Doc. Three machines stand a better chance than one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a62ff60",
+  "sha256": "aec5fa287e77c49731e21bcfa73a2b2c200f045b5aa6b0dba86abf0a6a0944a1",
+  "en": "But taking Super Robots into combat outside the scope of a mission…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630070",
+  "sha256": "18346a95eae7dac835c61c813efa4cb2f28e4854a266a9788e0a2e8a8ffa76f0",
+  "en": "Is against the Super Robot Act, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630180",
+  "sha256": "3b911c02443446e8c142b93c429badf975cdc9d879871ba0b6cb33bf916c11c5",
+  "en": "But they're aliens, little lady. Fighting them off is A3's official mission. The Federation can't complain about that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6304b0",
+  "sha256": "ee3edbdb8098260096062606e7c002489f0d69ba44c881d86351cb82edd6cb71",
+  "en": "Well… That's true, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6305a0",
+  "sha256": "7d838f98e92427042f0fddffc655646133d7fe6e456d288ee1163bc43f157059",
+  "en": "Yes! That's one for me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630660",
+  "sha256": "0039f6920e79840c01ae8af96f03267773aedcb445b669f3a804694148bc02ef",
+  "en": "You sure know how to hold a grudge too, Sara…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630760",
+  "sha256": "5bc5db8f64894dc8fabc4683f7ccfcce843cccd12b0903951be3da113fb02133",
+  "en": "I'll be fine. Maybe it's that brainwave interface, but every time I pilot this thing it responds a little faster.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630a30",
+  "sha256": "b41080ad49f7abfcdc18e052ae087868b945b63175a9a32807c43fbb2cca6809",
+  "en": "I won't… slow you down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630b20",
+  "sha256": "eec464b9643f075fb9b199de9b4607a3795f87b747b59da9b8ff800c8fb4d56e",
+  "en": "Way to go, Keiji! Well, Doc? What's it gonna be?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630ca0",
+  "sha256": "7789b8b89dba5a3059b1b8ef39abd679e7db582a5e258235a3e9b5cf6b3a7a97",
+  "en": "The Cyber Beast Force is one thing… but I'd rather keep Tachibana out of combat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a630f10",
+  "sha256": "ebc4b337c724763cc75e5aa7a9a97ca09dd3ab45d5f96338b06283f173121e3a",
+  "en": "What? You're still on about that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a631000",
+  "sha256": "1df5ed7b79f0438c7a166922fd29501cdeeb58417abbfb381859b516ca66e8ae",
+  "en": "You really don't trust Keiji at the controls? He's already proved what he can do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a631250",
+  "sha256": "e7a219cfef547f539408bb1d60999071fa90de074b3d3ff2247c9a7a22da880e",
+  "en": "…Very well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6312e0",
+  "sha256": "3af53c37de2da2e4aa9afc09a971952b06ab341c2e797a70f59b87c6a90e825a",
+  "en": "All units, change course for Nambara Connection.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6314b0",
+  "sha256": "57c8a02b2f5a73711f2e5ad59fc1594444553d2989faae61bd74effd784bbaab",
+  "en": "All right! Dancouga, updating flight plan!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6315e0",
+  "sha256": "144264babf8a4c21e6ef19a784be1900056c002e4d64b6754136ea70aeb18746",
+  "en": "Habakiri changing course too…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6316f0",
+  "sha256": "caf74543f57c652750bee17cdb65c413621d0bcf91129f85d481d76edc278e3b",
+  "en": "Still… I never thought you'd stick up for Hyoma and the others, Shinobu…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6318d0",
+  "sha256": "83bc18d8f147925b7fa26b1c33bb7c931a87a4b6cf801eb1b263b91ea04c862d",
+  "en": "Huh? Something wrong with me taking their side?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a631a20",
+  "sha256": "f502a7578d3f17c47fd063bfe8f7c9ded71fd9acdd081cac98f2ed3a57cff620",
+  "en": "Oh, no! I didn't mean it like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a631b10",
+  "sha256": "49c00eb23b53368ed424c7acf841dfc7ad423c174c49d91b5daae037407f4602",
+  "en": "Told ya. The closer you are, the more you fight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a631c90",
+  "sha256": "6917937b34c8f7471d363c4ea980c0e1fa1262dafe45e5be08de24d842073b07",
+  "en": "No time for chitchat! Hey, Hyoma, you still want us to stick to rear support?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a631f60",
+  "sha256": "6e7eae3c35df5f1383ea47119adbf17f944567a7bbfb45f91b82d3bda1ab8b33",
+  "en": "Heh! Just don't come crying to me when the Magma Beasts show up! …Let's go, everyone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632130",
+  "sha256": "e0fa94984297d25b93a33312548487f9756a2d11aaedefb01ab1577de0c24df6",
+  "en": "…Yeah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6321d0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632200",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632240",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632270",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6322a0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6322c0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6322e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632350",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632380",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a6323d0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632410",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a632440",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ }
+]

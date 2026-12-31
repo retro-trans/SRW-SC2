@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:17da62b0",
+  "sha256": "3e43fd50b4cdece2be02eaaf2ecde436e3ee16ed13f05c724137c742be62025f",
+  "en": "You're certain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da6370",
+  "sha256": "f26fac6f6c7414a83cff612141aa0a878d7b6a5915b4006bb7a86d6fb48ed81c",
+  "en": "Yes. I double-checked just to be sure. Both cities were destroyed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da6570",
+  "sha256": "6377ec354dbb37e3186372b1a6d798b30477461fe86ddeb36fa8853e7a7176d4",
+  "en": "How awful… There were so many people in that region who supported the PLANTs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da67b0",
+  "sha256": "491c42ff0b91d5e086e1340e988ba0a28ecb52f23124df9d4422fea2fea3f616",
+  "en": "And our orders are to help the rescue teams in the disaster area?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da6950",
+  "sha256": "a2b54e364f90b6ee1f1b3fc7f165b6e5235cae4d71dd8d3558dd6efd18b31453",
+  "en": "Yes, but we're also to send our mobile suits ahead to the Federation's next target, on their own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da6c00",
+  "sha256": "404a08595765e2acaefc3204070dc6cbd039110dc34e20c5cc3687690b40aca3",
+  "en": "What? Shinn and the others are good, but the odds are overwhelming…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da6dc0",
+  "sha256": "e69b4743d1414b3f5a18757768f0c84aa0b148eea6496d0fb74cff213431e168",
+  "en": "One ship's complement of mobile suits can't possibly handle a force that size. Are they sending them out to die?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da7070",
+  "sha256": "613c78364b2d9a35fa910777e4fd830c91af4fbd0fb24a7a828b57e260659224",
+  "en": "We're also under orders to avoid losses. Maybe they want us to avoid combat and just do recon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da7290",
+  "sha256": "1f55f036c20c5a09dd3c2e683d6560ba8bc62fca8d44977ad0135e167e87a691",
+  "en": "That's pointless under the circumstances. Gilbert… What are you up to?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da7490",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17da74d0",
+  "sha256": "61c7e3c8bc665111e042ea9dfd24497ece31059faf64836f07601def47d4e550",
+  "en": "Meyrin",
+  "name": true,
+  "status": "reviewed"
+ }
+]

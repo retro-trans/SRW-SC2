@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:24abeec0",
+  "sha256": "ec31857c5faeae42022207706c8e7b027bb20af69fc1c9f325350578e32a63fe",
+  "en": "Doctor! Look at this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abef60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abefb0",
+  "sha256": "9a43d2f1cca2b07237f98d5ce1167802d5d1da69d2c55b7155cf0f3f51c682e1",
+  "en": "The Mimetic Beast reading's getting even bigger! It's just like five years ago!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abf1c0",
+  "sha256": "54de3d44e2b519c2c48091e9592972e21bf4544d53afd12daffadcc5d2c2cfb1",
+  "en": "The Mimetic Beasts are fusing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abf260",
+  "sha256": "c0f902323b1fbcd758c48bd9e923736fe51d2aa6eae034386e60f6ac02df2564",
+  "en": "Doctor, could this have something to do with those MU cities?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abf450",
+  "sha256": "5d0da4caf4fab9f6245c2927d8fefe76f33555c520605f29e6d54bee3e7eb788",
+  "en": "Hard to say. Still…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abf500",
+  "sha256": "d53f8b24033ffb70acb976d2982f2465299dc1b840115d569aec844fd761dc55",
+  "en": "Still?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abf550",
+  "sha256": "c75841c09d230596383a62d5c9d4de51b4cf5d4baadd3ec699a655f9021ccbc0",
+  "en": "If there are large numbers of Mulians living in those cities…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abf720",
+  "sha256": "8cc5cd0d58072cc1c799cc50106253d7c4cb3b86177168c91feb4cb811f07cd5",
+  "en": "To the Mimetic Beasts, it must look like the number of humans, their enemies, just doubled overnight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abf950",
+  "sha256": "ff7a8cf5c34077f23a015f1d5f588a7e46be5689f61825d1c503985f15abc909",
+  "en": "You think they sense a threat and they're fusing to grow big enough to fight it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abfb50",
+  "sha256": "01273c84b6ce09e82ad2a42851b9725645e7bf896038e1b7fb03a75038686d9f",
+  "en": "We don't know that yet. It's just a theory.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abfce0",
+  "sha256": "ad1cb6cb4e4a16b3cecdbf51f24f135070c42e4043febd7873635b87c0928b98",
+  "en": "Keep tracking that signal. Don't lose it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24abfeb0",
+  "sha256": "fd65a7ec4111a8e4f785ca84716a47caeb969b6464613d621b2b952de4946043",
+  "en": "Get me a line to TERRA and A3 too! They need to know right away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ac0080",
+  "sha256": "5b65467c700c59f1d054e205d151b8704876a7ea269ba2dde18d304b6b8cccac",
+  "en": "Y-Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ac0130",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ac0160",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ac0190",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24ac01c0",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

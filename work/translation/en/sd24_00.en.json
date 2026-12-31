@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:17a70870",
+  "sha256": "95b39befc98d52c43f0cfbe51a9e8d2cdf673a60a8d88e0264079c87a42a215f",
+  "en": "Well… We all misjudge things now and then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a709b0",
+  "sha256": "deaef64f52f56efce17d77dd9043e7ce83a0f5bdee86529ef85b78e29431a853",
+  "en": "Frankly, Neo, you and your Phantom Pain are becoming quite a disappointment.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a70b90",
+  "sha256": "1a2b886afc860d3f02e9db4b67e213e8dce0788d2b9e3db375a14381f1c9665a",
+  "en": "Sir… But the mission we lost Auel on wasn't under my command.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a70d70",
+  "sha256": "ba83d97b677879eaf79def0230083b60a5ef146ab199f02adbdc7910bd1c2100",
+  "en": "Yes, I know. I authorized the loan for some deep-sea survey or other.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a70fc0",
+  "sha256": "182073fdf81e588800435f85a77828568ef0620229118114d108d1d6ab1197a1",
+  "en": "But I didn't think he was such a defective product that we'd lose him on a trivial assignment like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a711e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a71230",
+  "sha256": "2fbb98be91597fd6827ed649de438aa74047d1d15c3a21aed5587885ced80312",
+  "en": "I've been wondering what to do with you. Fortunately, the Destroy is ready. I've decided to put you in charge of it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a71530",
+  "sha256": "3deb734e48e0f8bc357f77b03bb6ded6fae44c5206b9fa206b81c464b8ec9502",
+  "en": "If you'd dealt with A-Force and the Minerva for me, we wouldn't need this operation…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a717f0",
+  "sha256": "70ccc85ec83101a714d5b37fb1d58b83fec7e6ff7e39f3c876e7749a6aebbef6",
+  "en": "But here we are. Leave the rot too long and it just keeps spreading.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a719f0",
+  "sha256": "c24dd3411c42170d39546bbb0374fa21c62d51cb30f8680445fe7400fafbdf96",
+  "en": "Use it to quiet things down in western Eurasia. Quickly, this time. You can manage that much, can't you, Neo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a71cf0",
+  "sha256": "001be7cb6ea210f2128a60037fd54b7fa43d0b5d68bc4520ea5126a9124ad0a0",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a71d40",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17a71da0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

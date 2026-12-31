@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:27d442f0",
+  "sha256": "edcb617aeefcb1c1f64711a48cbe1dd176411d352716b0f8046aaa82fb455905",
+  "en": "Seventeen percent of the enemy ships have turned around! It's a miracle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44400",
+  "sha256": "ca9421af9a332b4ff9c125d92411341ea519745b9c4c8fb47f3ea5530c2b571a",
+  "en": "Their forward formation is breaking up! This is our only chance to punch through!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44620",
+  "sha256": "937f390573c62d247d314065066cea96bbd4d48831ad15b6fa5bd77d963c5d16",
+  "en": "Then let's take it! No time to waste! Hayase, coordinates!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44810",
+  "sha256": "0bc4c52683970cc65c93ef680f4c4fea19e5fc9960193a4d2b5ddd6ed990aae0",
+  "en": "Primary target, A133-G165!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44950",
+  "sha256": "a397fa1c1de2676ca3e0b847cc9e415dd1a33ed0c486b3c72bf4772f891633a9",
+  "en": "Skull Eleven, roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d449f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44a40",
+  "sha256": "a64e1fa0e30e4424c0e3de5d44d36b48a390a8efd347ad7fc5c25de6aaa770bf",
+  "en": "I'll be back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44ad0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44b20",
+  "sha256": "1a9e49b8212cd5061875735823ec7037b380f18139715e1c971581b7bde0ff29",
+  "en": "I'll be waiting…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44bf0",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44c60",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44c90",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27d44cf0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

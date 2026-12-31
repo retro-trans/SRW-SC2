@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:1221e6e0",
+  "sha256": "ef3fbad876671cf41d2fd460b33d753da047222e6c730fdabe38ffae8fd5ba4b",
+  "en": "I hear the operation was a success?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221e790",
+  "sha256": "10be3edcbf087a721df78c1490412eb7dd43aaac82160585cf2052f43a07a32f",
+  "en": "Yes. We worked with A3 and it went off without any interference. Major Yakumo seems to have handled things well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221ea60",
+  "sha256": "b8036b9994d0c238391248ad5c3873b6fbccb55b3de0c1f631c6d12f890fbc63",
+  "en": "It's nice when the people on the ground can make the call.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221eb80",
+  "sha256": "9e6668b40eff0145588bffd0189b6f60aff1f4e5195398e4a4de2ea48ac5c304",
+  "en": "We didn't have that back then…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221ec70",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221ecc0",
+  "sha256": "805a5b554683d93081a315db8fc83ddbc7fb5bb003c305e39abdcc54465de46a",
+  "en": "That's in the past… Long in the past now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221eda0",
+  "sha256": "26ba6b0aea75898172b482ae19be79364e5386803a18d3cfc488527394389939",
+  "en": "Welcome back, Director, Commander.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221ee80",
+  "sha256": "3a2116fe47af7d2aead32af2c90e11dc01403501a6117cd9bd1f49f2353ebe9e",
+  "en": "Ah, speak of the devil.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221ef40",
+  "sha256": "4e5802753d5d4cdba72caf99c43f546c79d3bf4a2709bcde8d9930ad676b03ee",
+  "en": "Sorry we left you to handle things on your own. Here, I brought you a little something.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221f140",
+  "sha256": "2ab3aaf62224d8de1201ea42f1b8ee51d50f1597b3ddd49597932f2b95adcef4",
+  "en": "Thank you. I have a sweet tooth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221f2b0",
+  "sha256": "0690e0586284082e39401eb271f702038c942c78e2201b94356b81e27dd3fc05",
+  "en": "And… I know you must be tired, but I'd like you to take care of a little personnel matter…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221f4f0",
+  "sha256": "838e8cb604618a8ab002b7b6120d3f0116c4ff68284d678df0aeece2a8ed573b",
+  "en": "Personnel, sir?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221f580",
+  "sha256": "df730fc013418771e35159f524c3452938b3b3a2b6709df56488447eabe60c39",
+  "en": "Watari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221f5b0",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1221f5e0",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

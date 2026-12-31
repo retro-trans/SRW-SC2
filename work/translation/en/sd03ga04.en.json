@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:00c898b0",
+  "sha256": "d23b55ba6847705c416338af7e7dcf50c6f7c730df1f81e67d51d4ee65b24990",
+  "en": "Grrrr! Again…?! Not again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c89a00",
+  "sha256": "bba96d656930439783ffbdcaa3ae3bdf8adf4c50b477d10cc02929bf59084d14",
+  "en": "I'll make you pay, Combattler V! You too… A3!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c89c00",
+  "sha256": "4dd469f5a371f49168a4bcef4669307a8df6922f4b2096cab0d9597e08d5ef7f",
+  "en": "Heh! Good riddance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c89d10",
+  "sha256": "aeb11af7d4e84ed6e41cf2726ed2158a3052951ae7e439b0fd3bd9eacdd5c9f8",
+  "en": "Hey, Keiji… That was it, right? You're pretty good yourself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c89ee0",
+  "sha256": "977d40e2859940ebe1b7631679c4f3a2e7cdc5fd1f61d64854509f854e9bf11b",
+  "en": "I'm used to… aerial combat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c89fb0",
+  "sha256": "206e82423e68691dd15bf202810e52939f1c68920940965d56ab9b7c2dd43469",
+  "en": "But I'm still nowhere near the Cyber Beast Force or any of you on the Battle Team…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8a1a0",
+  "sha256": "4dc6cc04826d8397769e68c3ad291088ea94e3ba31229247d55d3e4874217ca1",
+  "en": "Nah, you did great!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8a240",
+  "sha256": "c2b60042e14678c326a5429c7d7d9d8b5f52fe7befa62b2d6b3e6674783f8823",
+  "en": "Looks like it's over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8a2f0",
+  "sha256": "93f5bda1e046dcdf0fc88f925efdd0a434370a37f021f5293c9a75e5b8d81764",
+  "en": "Hey, Pops! We got lucky this time. We spotted those Magma Beasts by pure chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8a520",
+  "sha256": "4f9b76cbf9950201832863edae75cd394d7be5f2bf1891acfbe35f76c2909ed6",
+  "en": "Yes, they slipped past us too. We'll have to improve our radar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8a7a0",
+  "sha256": "5f258067e6659f51f9fd51c0558a2ed589ec1eadf5874d43d94a1348465e902d",
+  "en": "Anyway, good work. Come on home. We've got repairs to do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8a970",
+  "sha256": "70b6ff40a7621dbbb6b8141cf2a4412094a5bf5af933dbea6a9720a85e1a802a",
+  "en": "Oh, and… Is Hazuki there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8aa50",
+  "sha256": "2b109c2300e58cf4a4deba4edb1e4a887576afc568c115e49e915da43c5d5fbc",
+  "en": "Dr. Yotsuya, it's been a while.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8ab70",
+  "sha256": "6f8ba6b017790261bc7d0a0cc06f5a55402f486cafe81c17b4004f04b681f738",
+  "en": "It certainly has.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8ac00",
+  "sha256": "04674b26089d5a9e7412bf641d2bfa511e88331e22303e16cee8f0f32308296e",
+  "en": "Why don't you all stop by the Connection? Surely your visit to Dr. Aoi can wait until tomorrow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8aeb0",
+  "sha256": "185e23e4352574ad4b8ad7f5722ce2d8f86e181271438759df8971d6b999c9a0",
+  "en": "Very well. We'll take you up on that. See you shortly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8b050",
+  "sha256": "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730",
+  "en": "Dangel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8b0a0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8b0d0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8b110",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c8b170",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:01aea380",
+  "sha256": "59cec591cfb2da5b0cc20b695714b55656aa93cd3964223d2b2638ad980d51c7",
+  "en": "Contact at sea!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aea3f0",
+  "sha256": "181bbcf36e0316b62f20869f909b8483fef83705857fe623ec6efce7e33361df",
+  "en": "What…?! Gundam-type mobile suits?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aea550",
+  "sha256": "727d43c07c57d396e4f08f746cc8cff27ce2c90f9e5fdf100711c6fd3f1ec349",
+  "en": "So those are A3's new variable fighters…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aea660",
+  "sha256": "f594dfa829f41c174299c1d08f98c4834bdbea73a7ebf89f79619b030d3e63c6",
+  "en": "Flank 'em, Auel! Let's take the credit for this one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aea810",
+  "sha256": "7b0adb1108251bad02853b1c9aa484b495c72a42d238471a6eb38703c79978e9",
+  "en": "All right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aea870",
+  "sha256": "658f7de0dafe0cebff24b76754d7e93885a376247613d617c7f84fdc1ab3e4d7",
+  "en": "Let's see how many I can shoot down this time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aea990",
+  "sha256": "175914e4caf6d119b7687f8472db00d0ffc7ac33f76fcf7d022715f42713260f",
+  "en": "Tch! One's coming from underwater!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeaa90",
+  "sha256": "c12ca420563f54fb79e327a1f6d98368bc5308abe75454a3565066dfffa8e916",
+  "en": "Judging by your telemetry, it's about time you pulled out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeac10",
+  "sha256": "bf5abdec40c95d3eb84f1412b7408d92e5f12fd4976c096ee970c65274ed52c5",
+  "en": "Sting, Auel. You two pull back first.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aead70",
+  "sha256": "a32b545295f93c95f5829d8e6b2ac240aaa9546e3924ea7c839d4abf7b13b66f",
+  "en": "Sting, Auel, you pull back, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeae90",
+  "sha256": "eb12d6059d833d1fbe8baf93c35cc0f12c0979c261904fd5f26106ed868c48a9",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeaed0",
+  "sha256": "9e1b4440056be04c8ed82da6b8828ec6471f7a5db0693af84d5d366f26e5893e",
+  "en": "We've still got our real job to do, remember? Taking out the Minerva. No point wearing out those nice new machines.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb170",
+  "sha256": "6d8a7788f53c575c1341e1e61f42f177eb357ee22fc1ff860021104d2a9691bb",
+  "en": "The brass just doesn't get it. It's too early to take A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb370",
+  "sha256": "138d0339480e8993eae734416844d44310e7d08c22da4c228161af8d3dbbda68",
+  "en": "Tch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb3c0",
+  "sha256": "32ec6ba67d37c25062974dd864bb2d4f65ac98ef5712617588bd467f4d3618b4",
+  "en": "You heard him, Auel! We're pulling out! Can you shake 'em?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb530",
+  "sha256": "61b9f2f145c09982d63dab1dc867822c30b1eba4bbe8ac66213e455e72c43758",
+  "en": "Ha! Who do you think you're talking to?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb640",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb6b0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb710",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb750",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01aeb7b0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,653 @@
+[
+ {
+  "id": "03:1d9ecec0",
+  "sha256": "9ee18eb24610671af33bb9ce2f42359d6960e3843b0990d9f034869a7201bca9",
+  "en": "Um, Anna, you're a year younger than me, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed070",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed0c0",
+  "sha256": "62877656ef638822de5d8c1e1bcdebd59b9fb9151c9e2c015abed71ac428e9d8",
+  "en": "Oh, sorry. I guess you're not supposed to ask a woman her age.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed260",
+  "sha256": "599435dac8834dc952d47cd51b479f242069ea4c0c7e41300fad1dd6015fa41d",
+  "en": "I just wondered what it felt like to be married so young…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed430",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed480",
+  "sha256": "74c865c86b901d7e9a43f7dd6f901de7df8f865f38b7383efca25d33ab566276",
+  "en": "Man… Does she hate me or something?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed5b0",
+  "sha256": "90d5099446976b1d1d9d6be0b2e4d260ccc5aa943529ab28e37be19f4f533b96",
+  "en": "Oh, well. Let's start scanning around here, then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed780",
+  "sha256": "0faf3f1c3a9e7e45387820975a6456336003652d587a88af963274a33c087b3b",
+  "en": "Could you turn on the phased array radar?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ed900",
+  "sha256": "c0592e1747c451e3a787a7804c3dc2b3ebc6f3f4280f185f514a446f0c363987",
+  "en": "Um… Which button do I push?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9eda20",
+  "sha256": "ae70d3497072a08b2c9f766412ae7db00765a7a186cfaf7668b353d98c16c2b0",
+  "en": "It's not a button. On the control panel to your right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9edb70",
+  "sha256": "45834a42572cb395f2c0848653a7b0f314a013527f49c9c540a170be070b8dc0",
+  "en": "Wait, MINMAY?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9edc10",
+  "sha256": "560c9bd43faeb8c108bb617d74a0057bd8aa6cec8166964416b2fa681270e2b5",
+  "en": "Hee hee… Sorry, Hikaru.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9edce0",
+  "sha256": "4046b22824ebafc396fc6361aab078c64f60c3684416dff71655115436d0f34a",
+  "en": "Uh, um… Where's Anna?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9eddd0",
+  "sha256": "fcf64de05cfd07651143e8b7ac09ec745b8a60939bd1e6c199855a36a995cd8d",
+  "en": "Oh, would you rather have her here than me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9edf10",
+  "sha256": "5b80f913652236d54f0fc33cc5be19bfbb072ac820615b5b2f6f688b7dbeab83",
+  "en": "N-No, that's not what I meant…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ee040",
+  "sha256": "eb634a6e0bdf7e8a5a9d3ad2c93523d2f7133f2f0a11f28873958eeab93e3e1f",
+  "en": "Are you sure?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ee0c0",
+  "sha256": "78b1b22d31bf2365b376f88839da5638b3632c9f4126651b7c43897eed9571be",
+  "en": "Hee hee… I heard you were going on patrol, so I sneaked aboard in her place. I guess that wasn't very nice of me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ee3d0",
+  "sha256": "53a6300dbc16d0476d39644a726e727fc1db5b5f78a2497210ab97aa032c42c6",
+  "en": "Nice? Minmay, this is serious! I'm on duty here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ee5e0",
+  "sha256": "dfaa778f80173dd7155165766bfa03cc2592f2224c9e8e747b620d1eed16b5f2",
+  "en": "We're looking for Axis forces, right? I can do that… probably. Show me how, Hikaru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ee8b0",
+  "sha256": "f47f80331159f2b972ef0c15a3f264a4882caea339e0f8161d15df95009af5f4",
+  "en": "Oh, all right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ee930",
+  "sha256": "ac52ba326a414457d84619b192695efc8e1976da5fed29cb4b90ef04ebcc60e0",
+  "en": "First, turn on the radar from that panel. No, no, not there! Down on the right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9eebd0",
+  "sha256": "e776e12b39b05f3755886ff535a3901c39e8e07a3e96bcfbabd90870291f1d98",
+  "en": "Never mind. I'll do it from here. Just keep an eye on the screen for me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9eee30",
+  "sha256": "655ac61ffd031e7fc80465e07c908b467f9c02d3b540b49c87828a3ba52db596",
+  "en": "Okay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9eeec0",
+  "sha256": "5a843f240f07feed57ac1bf8cf87eeb26795af9b0e4a016b8ec2fb8207881427",
+  "en": "Oh, Hikaru, I almost forgot. Here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9eef90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9eefe0",
+  "sha256": "5ea7306e26e1ddb3ce3d96b9eb90f3e72092c9102883e68ac271ad937ffee082",
+  "en": "A doll of you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ef040",
+  "sha256": "a52a98b29951f7a939437bc6f862d2e74e8795b515478b15df950a338db14d3f",
+  "en": "Press its head and it plays a song. We were going to give them out at my concert at A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ef310",
+  "sha256": "b0dceb60d79fd6cdddd5097796640fd8c8a71b5dfc24313ddb61cd4a4645cafc",
+  "en": "Oh, yeah… With everything that's happened, that concert's still on hold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ef4e0",
+  "sha256": "ceb72c432ac0e91749e1599ae18524291e3f8cac442445c9bfe485439a093fb4",
+  "en": "So I want you to have this one. You're the first person outside the crew to get one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ef6c0",
+  "sha256": "45088fa31085fd75f1867d11071bc4415e42571333ae720093d076dc0cbcaa2e",
+  "en": "What, you're giving it to me? Are you sure?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ef7c0",
+  "sha256": "ccc149e2377eb734c6bcd02426f191943269d67826cf2f1004e0138a054749c0",
+  "en": "Of course! Look, I've got one too. Now we match! Hee hee…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9ef950",
+  "sha256": "1da6f71f62929e3c6e2bf754eacbd09b64d25c734b3474afebe1cde182f59440",
+  "en": "Space sure is empty, though. I thought it'd be prettier.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9efb40",
+  "sha256": "4397c68d7eacc38fd4ae6f2365f593b15b045875c2889512be586f5a63164e0b",
+  "en": "Well, that's space for you. There's really nothing out here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9efc90",
+  "sha256": "f4d8843daf935168f3b603f899e8030e36a9b394160abf49ebb2c716b4448087",
+  "en": "I hear the helium mining fleet gets an incredible view at Jupiter, though. The whole planet spread out right beneath them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9efff0",
+  "sha256": "ea3540f0c4e51f0384a1e17ec0c8d4251b64873c2f899ce0e873fd628b2187af",
+  "en": "Hmm… I'd pick Saturn over Jupiter. Saturn's the one with the rings, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0260",
+  "sha256": "1d4bc1266f117e3c7f1cfe98b81d3870235993d2ada4557657391891c087e11b",
+  "en": "Imagine flying over those rings! It must feel amazing. I'd love to go somewhere like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f04c0",
+  "sha256": "7a5be51ad1ef297db9cb3d3cc30f6c07b564b44f21633753099dd77a064a5aa7",
+  "en": "You'll get there someday.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0550",
+  "sha256": "e95dffce867362bb8f405afa64d9caf01bed8c03834c7fabda149af62432619c",
+  "en": "Oh, Hikaru… This is where you're supposed to say, \"I'll take you there someday.\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0790",
+  "sha256": "58700a520648eecea6f77e1f207f09d3330e0ae1ade244ec806b38024d3a190a",
+  "en": "Do I lose a point?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0810",
+  "sha256": "44c948b44fc05250e35848eba5346946f31c7aa66f8b4276763f4a96ecc4a138",
+  "en": "Hee hee… I'll have to think about it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f08e0",
+  "sha256": "8bae84d509d5c2c3104777ecdf5c40eb6d49f4b59045a94bba5f56cf095d16ca",
+  "en": "Uh-oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0960",
+  "sha256": "5a09f843ad5eea81fb648d75ef08fc93112bfe5827d5e9a0fc1b21f2734f1467",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f09d0",
+  "sha256": "61134445c6d52313d1039dcd9bbfab69f5f7251875305a8ec5fb3b387debadf3",
+  "en": "Lt. Ichijo! Minmay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0ab0",
+  "sha256": "a2b5f26a9088e4b62cf19dd81de1c02256beb2ca80d62b1b81f35ff928fecd10",
+  "en": "Oh, boy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0b10",
+  "sha256": "1b1f263f045f5157eb29f53360ee30f54ed7a301d9def5261fbcac3db418b29a",
+  "en": "There's no point hiding, Minmay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0c30",
+  "sha256": "dcb764d31a815a39075827442d527093e9982ed7a49bd0dd6c6f84882b6d5078",
+  "en": "…Sorry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0cf0",
+  "sha256": "41991f220fa6d71228390142a092b4707e23fe20f780cc345ee71a0b695be883",
+  "en": "No fair, Minmay! No fair! That was MY mission!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f0eb0",
+  "sha256": "80dedc7c9d13412223738f1bd6a3c6a0a43233352e474ad00887cfe9071b7b9b",
+  "en": "You wanted to go on a mission with another guy that badly?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1030",
+  "sha256": "7dcbdbc38c90aab565579a9e8979786a3f55f54475c100183b854e466ecab641",
+  "en": "Aw, is my Goh jealous?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1110",
+  "sha256": "282c42431a47325f9422197a57f01436f435370d6e0adee709e97e9566640274",
+  "en": "D-Don't be stupid. It's nothing like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1210",
+  "sha256": "29b4ce7b5385f92c96f16dd2e9c9d6d6491bc60ed50df06b21826ee83282eaed",
+  "en": "There you go trying to hide it again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1300",
+  "sha256": "047822ce58a24717306663cc7d23099596d6dc41c4daf7fcb5fdb50da7dc461f",
+  "en": "I said I'm not, stupid!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f13f0",
+  "sha256": "846bef228d24c1f9cc63d3ef32f9d5d19144bcd58c0ced1db4649efff8b0f2de",
+  "en": "Who're you calling stupid, stupid?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1500",
+  "sha256": "c29c6aad13a9f597518d37ccb5edea92c9acd7829c617f476c6a6cc1d6ce84d0",
+  "en": "Then stay out of it! This is my mission! What are you even doing here, Goh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f17e0",
+  "sha256": "6a5883b6d95eebc71cd7ee9c8b08fe9ceb6d9482f1ad91dc372cdd34154dfa56",
+  "en": "Well, uh… You're still a minor, right? I've got a duty to supervise you and all…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1a10",
+  "sha256": "4fbe2638be5c0e4558d5af81c9567f64e21b13b2372a872e9b57ebd0de96a92a",
+  "en": "Really, Lt. Ichijo, I'm appalled. Using a scouting mission as an excuse to take Minmay out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1cc0",
+  "sha256": "9147ffedf6e3adccd8b88791cf3a15eb39ae2c40d663232826abd9fe28d55598",
+  "en": "It's not Hikaru's fault. I forced my way aboard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f1e70",
+  "sha256": "a4b5befe9895b11aab8adad4c9580be7b8f74058d01593ffc91ce4544a1396d3",
+  "en": "Even so, he could've turned back at once. Ichijo has a lot to answer for.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2060",
+  "sha256": "425bebf62eff595aaa98c9b62fe476521ffe109ba72eef75349bd7d8930b664d",
+  "en": "Kaifun!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f20c0",
+  "sha256": "894c425add1b0a9bfbde25ab294c07b217192f9a5994b8f5eb11db49148b6dd4",
+  "en": "Come on, Minmay. Get back here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f21c0",
+  "sha256": "754aaa669c66f5b5c772e60f1a173a5df60cb9d85232a6609475c69cbef63290",
+  "en": "Ichijo, what if something had happened to Minmay? I won't let you off lightly for this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2480",
+  "sha256": "54e4bc355a929e3ad24917761e28c22bc94327fd4d8471fa3272532275e06149",
+  "en": "I know. I'm ready to take whatever punishment I get.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f25a0",
+  "sha256": "767f9bf96bbe2dfa91a7385a793ae6bc51f92456c24e9d85aef885ddbd77f274",
+  "en": "Some soldier you are… Get back here now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f26b0",
+  "sha256": "90a19d15658af89ab8602a65f76ef4ba0d8ad5e016c1af1a7d2ef96b80ff0ca4",
+  "en": "Yes, sir. Let's go home, Minmay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f27c0",
+  "sha256": "4ac9a4f8262bf4d38e84f18962da09f780fe67c101346e4e5cc413156e306459",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2800",
+  "sha256": "78883cef1bef0218ffd216bcc89005f382f333ea3bb804250b946578fe2b721f",
+  "en": "Oh, craaap!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2880",
+  "sha256": "32672be6ce26a617c93c586df3fa26738f67dd49a4e87b967206cd5990b3660c",
+  "en": "What is it? Oh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2930",
+  "sha256": "560679b5ba4f5b89cdaa9fe77836cc6feb7d9882ef31117e6138d355df150945",
+  "en": "Enemies?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2970",
+  "sha256": "9d110370b8882ad77f54d974150685006ecc1bbfbba43b8813000b235be51dc8",
+  "en": "Don't worry, leave it to me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2a30",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2a60",
+  "sha256": "6ab3604d761a71e225676c50f6c07e7b3328a196f8671dac758190aede4efa0c",
+  "en": "Oh, no! This thing's unarmed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2ba0",
+  "sha256": "19899709aebc8bdc04096014ef49c7050f04c180967bb615acffcac79632d1c6",
+  "en": "WHAAAT?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2c10",
+  "sha256": "1f2e6e15ec5d66075d095c714e9d72f84baf55762e63b2b3bc500ba40f0fd8b4",
+  "en": "Oh, man, we're surrounded!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2cd0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2d00",
+  "sha256": "a870e382bb8bbaf707d2dea94d0312dbac6ecae748596d83e86ab51272adc9c9",
+  "en": "Hey, Hikaru! Making trouble for me again, huh? Hic!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2e80",
+  "sha256": "4e4a0319d496a25a51ef1bbadbb11ff053957e0de86b48884d54c38d2a3fc40f",
+  "en": "Commander!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f2ed0",
+  "sha256": "becdc927a722113894bfedc2e55108465576eb24e6150191a8513433014ee186",
+  "en": "But nice work, kid! Takes a little initiative like that to win a girl over! Hic!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3150",
+  "sha256": "4502ae72b24c3d2386fa2adb7306faa0971b5ec487e0b0f7b0b8935b203a8c34",
+  "en": "Commander… Are you drunk?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3210",
+  "sha256": "9e1877ba3994d1b6b0c1a5a911b278bc552098c62d0811fa4f392e776c7d7712",
+  "en": "Idiot! How can you face a battle if you're scared of a little booze?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3350",
+  "sha256": "2b9dd9060f88b717e101d77512690abf4ac9cd16d04776d42b9fb3e9c4bbadbb",
+  "en": "Watch this, Hikaru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f33d0",
+  "sha256": "58bd079076e7d3e797400fd377095e3061206629414f3ad535d8fd0ea00fa040",
+  "en": "Yeeeeeehaw!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f34a0",
+  "sha256": "e59caa41daafc4f39718bb187ea186aefe44ae1d966413b724e500872845b339",
+  "en": "Wow…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3500",
+  "sha256": "3f604a3d8b10002e0a828ec6721c32e44322bedea5ed488a8e3bf4168b3b84ab",
+  "en": "Lt. Ichijo! Behind you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f35b0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f35e0",
+  "sha256": "6058aab6b21551e09608311922fb0458f1361f49186755590ac7c79f439baacb",
+  "en": "Whoops… This ain't good…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3720",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3740",
+  "sha256": "f986fb3e22f6b5c1f2ca348caaf5d56012341217e4258737f6a93fa4a0e0dee4",
+  "en": "Minmay",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3790",
+  "sha256": "23b26bd7620b4ece9839e0e61b2cf6a44765639ccc92f38f932353b3f6732afc",
+  "en": "Minmay Doll",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3800",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3830",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3860",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f3890",
+  "sha256": "099b23545f0dbf406240250acab16bf63d09ac6bf38ffaf7a60c3c39241e4b4c",
+  "en": "Kaifun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1d9f38e0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

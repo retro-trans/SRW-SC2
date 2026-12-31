@@ -1,0 +1,401 @@
+[
+ {
+  "id": "03:203b4310",
+  "sha256": "f1665d717583a5e95ea90ffccb12c5dffa5091f52f0fa908c3ec97a07144c6af",
+  "en": "Looks like this place has been abandoned for ages…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b4450",
+  "sha256": "fa8f7236866a3271e1b7c6941b239cb6b34840b3b3fb62433a2da8116514c0f8",
+  "en": "Yeah. No sign of anyone around.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b4590",
+  "sha256": "adc716dfd22bf0a5cd3dd39b0fd2ac244e84854b0ce99f015ebb0d429e3c9ac3",
+  "en": "Some systems still seem to be working, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b46b0",
+  "sha256": "d965e0a8fac1745525d8b74b097a065e3f2068ba83c898d3c66cfd29483ca3bb",
+  "en": "What is this place, anyway?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b47e0",
+  "sha256": "bd818e0bce9afd439928f744ccf5800c0dc0a674ac568e073fca3e018abfac19",
+  "en": "All we're finding are plates and cups and everyday stuff like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b4990",
+  "sha256": "4913b7ec076be7042516cff2eb781545cbee2d669e5ba15a99df2e66195f5c81",
+  "en": "At least we're not on one of the giants' ships. Everything here is… our size…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b4bd0",
+  "sha256": "854cc56ff2b6d51062caf7707ef2d1694cbad47df08a02b92a5c88ab900afe2a",
+  "en": "You look beat. Let's call it a day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b4d10",
+  "sha256": "a15be643da367ad778df00dfc2315bcd9910c2e257370d1a9bfd0590477d42c2",
+  "en": "I'm fine… I can handle this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b4dd0",
+  "sha256": "00459a4448a47ed0cca195d3bdda8f2e15d0fcf82efeffb1f2d2f91a894b5b1f",
+  "en": "Hard to believe you when you're that pale. It hurts, doesn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b4f60",
+  "sha256": "73fc6d6af39a099dc5f6c2fba2bea6eb9fbe4e836501d8caf1c64d37459e982f",
+  "en": "I'm sorry… I'm slowing you down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b5090",
+  "sha256": "20128a5e6edf4f4a498f2ddf35f68f4f1d21e6d0346b8688a10d158999ca8f06",
+  "en": "Hey, we slammed into that wall the second we came out of the Fold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b5280",
+  "sha256": "2692347cc4987af605bd03c57b9beda039d05570011768f4b373ddfe4ad9226f",
+  "en": "We nearly wrecked the VT-1. I'd say we got off lucky with just a sprained ankle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b55b0",
+  "sha256": "8f5d9349a580dd01f29ab939e5414d3fd807d83f23f5fc5897c58fd6b73d0b73",
+  "en": "Let's change that compress. Here, give me your foot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b56b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b5700",
+  "sha256": "9fa9307e492d981ffbab3d4ef3641d347f14692f5be89b56d0cbfd6a41498f1c",
+  "en": "We can't find a way out. We don't even know where we are…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b58c0",
+  "sha256": "fbbfaf0305a6a2da86c40d36afe56e9004d627ae343c1194e1ff96e97bfd9246",
+  "en": "These walls block everything, even radio waves. We can't contact anyone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b5a90",
+  "sha256": "b7f29719284f2acf8253308e10e0b1f11a7b1e5eadd5e18e550f4a652dd57f66",
+  "en": "Without a computer to work with, a bridge officer's no use to anyone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b5cb0",
+  "sha256": "8c2bbc58df80e1a0ebf43080177548eb721c4504612e95c317ce50493cc7136e",
+  "en": "I wish I at least had some stamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b5e10",
+  "sha256": "bccdd8f17c839e09be5e91f6d315127f030b035a8bf276392fe430a9e5eadf94",
+  "en": "But… I suppose it makes no difference. Earth is already…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b5f70",
+  "sha256": "a448b68bd11ecf42da9edbfbbda3fb63ad16dc39c0c9becd23fd8bcb7a630f41",
+  "en": "What are you saying? That's not like you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b60a0",
+  "sha256": "04692a0d229b39d4bdd81293933165d80cd39ef16e463c3900401eb1bdbd9beb",
+  "en": "You saw the sensor logs too, didn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b61e0",
+  "sha256": "4858f9c4ba191cb6ddc047bcf3d3bd3c7815d570549c118d0689d4ef60f076ce",
+  "en": "That instant we got caught in the wake of the enemy ship's Fold…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b6350",
+  "sha256": "76b1638965def3f3c2dd92a76a0edf7100d71744e2155081fa11112c60df99e4",
+  "en": "For a fraction of a millisecond, the VT-1's sensors picked up what was on the other side of Fold space…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b6610",
+  "sha256": "1ba0f4cedb31cb07226e1c76ce7e550dd80d6b2722fc8c94fefa841a66131827",
+  "en": "I saw. Tens of thousands… no, hundreds of thousands of giant battleships packed around a star…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b6870",
+  "sha256": "a3bc2816baa99ed508f58f72de09f8aadffd9cb3dd1d69eaa323e518fdd955f0",
+  "en": "Then you understand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b6930",
+  "sha256": "f60f97ad1814f23f6bcf2fe9d4e7b8d49022ab301a329e339bd3ba6046580903",
+  "en": "Each one at least the size of the Macross. Even if we gathered every last force in the Earth Sphere, we'd be no match for them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b6c40",
+  "sha256": "22d6de15af2dc9a37fe7106438c1368ba8d7323342585b5b90a3d8e2c0dc1977",
+  "en": "They know Earth exists now. Humanity… We don't stand a chance…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b6ea0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b6ef0",
+  "sha256": "b732c545842d417eb73fa9f7b37be22f40f50027934d48a083aeef9c2a3686ea",
+  "en": "What a sorry sight. An officer who knows her side is going to lose.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b7070",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b70c0",
+  "sha256": "c3a40543a15e4ac8d60cbde7243c120e2cfdfb2f96f5fb0c23758a36af5f7e91",
+  "en": "You're so strong, on the other hand. Maj. Focker told me about you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b72c0",
+  "sha256": "a7a4f43eb18f52b06b91bb02d1e34b563e6d0b984cea8660e54dfb0347ff8c5d",
+  "en": "Roy did?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b7320",
+  "sha256": "4297a9cf93d9b026f09754c0e2fcb1cd28f8ab9c2523287eb6491e31824fabb9",
+  "en": "That you have no family. You lost your mother early on, and your father died in an accident?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b7590",
+  "sha256": "f4da148517e164d31f6e6a19c34becdfa495324db7ba2674c76e3ca650fb2b41",
+  "en": "Yeah. One little slip during an aerobatic stunt and… whoosh, bang.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b7760",
+  "sha256": "da76d052298eea38bcd8655bb3a702cff72d205b21aa94e41201399340c7b2f8",
+  "en": "And you've been on your own ever since, haven't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b78e0",
+  "sha256": "0718dd3b0dd23b04715f16bbff1b05bc5bdab7ef64eddc70f70c4bd226909b7b",
+  "en": "I just flew for prize money. I'd been flying since I was a kid.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b7b00",
+  "sha256": "d7520a8732fcbf91eca1e3c9cb36216172d1a086412fd316f917526508729852",
+  "en": "Besides, half the people in A-Force have stories like mine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b7cc0",
+  "sha256": "384672ed2787646885e8c63cfbc80e84fbcc3c84fde9a333a4013585ad7204ef",
+  "en": "Some lost their parents even younger. Some don't even know what their parents looked like.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b7f10",
+  "sha256": "0fd34273a18aa22f12323d89d53b4c0657224d6257b6f68607bd340bd865099a",
+  "en": "Dad raised me till I could make it on my own. Even taught me to fly. I was one of the lucky ones.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8190",
+  "sha256": "fb7ceb7a81a45d9ee20ecb3a7b39cb755f9679b0eef7a047c176f7c4de088b3f",
+  "en": "You're all so strong… That's how you can take all this in stride.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8320",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8370",
+  "sha256": "970152e335f7d64e8c1f867e53354aae57c83b94e461dbeacf0857fb5e43d1c7",
+  "en": "Oh! I'm sorry, I…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8450",
+  "sha256": "29abee773be72164bd9850e536a9aa8953297680c6eafbb850ee87e9549532a2",
+  "en": "Of course you're not taking it in stride… Minmay's on an enemy ship…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8620",
+  "sha256": "603337144fbb150dcc3c616a5a761d5b8b344623d294a810c0ced954833c780d",
+  "en": "It's okay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b86a0",
+  "sha256": "786f67a2f9b90d612ce1e96c7cbe4c64f04afc190137b65d16c9498a7af58b44",
+  "en": "I know I'm never going to see Minmay again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8880",
+  "sha256": "493fc8bf1da0e9bef5b708e10572fec1e51a6959cbfc5e2365fb15c331d8d82a",
+  "en": "If only I'd turned back and dropped her off on the Macross…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8aa0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8af0",
+  "sha256": "e660c648de14c9d25c83eb0b937f334fccc2c110abf91181ed5fc7ecbb11374f",
+  "en": "Hm? What's this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8bc0",
+  "sha256": "341ac9fe6fbbe1966a43a15742b0af72ebbc6328b8b53785fa3104660e8024b1",
+  "en": "Now, what was that about a bridge officer who's useless without a computer?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b8e10",
+  "sha256": "dfd95bb597ce1392977fa9b9a4478ace0ed30af9ac316140117b2197769bd1d2",
+  "en": "Oh, stop picking on me. I know I'm partly to blame…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b9010",
+  "sha256": "deaf95f9b214c902dbc0b2309199cc823a5b55bc2a1cf6e01d4770c94a62c970",
+  "en": "No, look. I found this on the ground over there. Thought it might be right up your alley.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b9270",
+  "sha256": "70b48a0c084200f57bf8a702c04678250029ebf1ea8a2f1d441fe7dd1b47ccc9",
+  "en": "Is this… a disc? Some kind of storage medium?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b93a0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "Wait!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b93d0",
+  "sha256": "f470459f9992ea94adc54a8d33fdb6a37dc20a7f45a6a3e7ac561736f31734c7",
+  "en": "Search the area! There must be a terminal somewhere nearby!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b9550",
+  "sha256": "15a197a2f15badf6c221eaf1c6d6d02d970fc47245330e70fb6cfb26b4136219",
+  "en": "Now that's more like it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b9630",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203b9660",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

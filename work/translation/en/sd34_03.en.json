@@ -1,0 +1,639 @@
+[
+ {
+  "id": "03:2156e3a0",
+  "sha256": "97f0ef36d9538f8611677a45899ce9dabda3399382c03af8b4b649cece427319",
+  "en": "Well, well. Dr. Hazuki's the director now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156e4d0",
+  "sha256": "b3386efd4ed3cefb3087f7fbaa27d97f8949dc95c35d931c48f727cabd05717b",
+  "en": "Wonder if a few promotions will trickle down to those of us under his command…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156e680",
+  "sha256": "2613caf845e4a4ff87e8ceb008044c96e7c9769dfbe5739ce32027e6bf9014de",
+  "en": "Nothing to do with us. Headquarters is one thing, the field's another.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156e800",
+  "sha256": "15df402d899ad5c1eb5baf0293ef1ce2e6b43a4b394f370ed0451728f972a671",
+  "en": "Besides, I'd rather not outrank a certain drill sergeant from hell…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156ea10",
+  "sha256": "95e8842d02312a9164cfd38acff295686bcccfceb4410bc526dcf8b14ac80218",
+  "en": "Huh? You say something, Shikibu?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156eb00",
+  "sha256": "dee7fed003cae13301b91cbe5a36ea48078bbb67ab72eb6caba27a5353dc73f7",
+  "en": "Oh, no! Nothing! Just talking to myself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156ec40",
+  "sha256": "ab531433e556ea8d74f3277f385aacb0f062279efeb82d2c789ca6bf830de944",
+  "en": "Anyway, Kamille! What's all this about a Mimetic Beast outbreak?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156ee20",
+  "sha256": "8196820c1cdf8c9dc43653fcb0f1df848c451fa444a43c7652f42c244b13300a",
+  "en": "Well, I heard this from Captain Bright…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156efe0",
+  "sha256": "a95298f471c93b939e5061a900428ab4c86dbea3e671cf91bd87008ae40c7653",
+  "en": "The Mimetic Beasts had been quiet for a while, but now they're active all over the world. It could be a sign of a major outbreak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156f390",
+  "sha256": "9b6419e220423ded6985f2788a6e3bb5e8091ab9c8d9f9081408960f85cc17fe",
+  "en": "They also found a huge clutch of Mimetic Beast eggs in some canyon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156f570",
+  "sha256": "3f7a7c29e6dcefc34a502c8c44acb32c03763e9893c8f13ceb0464eba6246ace",
+  "en": "A whole clutch of Mimetic Beast eggs…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156f650",
+  "sha256": "edfa1ba9f717dbed723143b63ee2ca89adaa28a3dedea8795972d43635331998",
+  "en": "Ugh, just thinking about it turns my stomach. All those little translucent balls packed tight together, all plump and juicy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156f930",
+  "sha256": "313d283a9008f44c495b3c3ec1ecfe28a18fe1fe8d26d2c1c9bc303de3feeb1d",
+  "en": "Pffft!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156f980",
+  "sha256": "0795f6d8c597b59fff8399503ae82fc9a1883cb815bbb5dbe8f52c47f1ec4dde",
+  "en": "Oh, did I say something wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156fa70",
+  "sha256": "c3628c997222b66ed818680f3be60b9fc670cc7f009bd7ecf8b09fe78a68783a",
+  "en": "Well, um… Shinobu ordered today's lunch special C…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156fc30",
+  "sha256": "afca1f7320607a8664bd67c924126480d405773ab41754c06cdaf60df0173565",
+  "en": "Which means… the salmon roe bowl set? Oops.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156fd60",
+  "sha256": "d38a0683c49dc531c2674d1438cb212c0a8183a65f7c4bb0703862d5eb929b76",
+  "en": "Jeez… I should've gone for that ramen over there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2156ff50",
+  "sha256": "a9222ef2d390ad7c279b65d422f595bd6d8c8faed03d0b330f6c77a24bcc15b1",
+  "en": "Delicious! What's in this stuff?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570020",
+  "sha256": "3fa68430bfde82a10736e90ecd02afc18af364596098cbff270305a27063e8de",
+  "en": "I'm a pork broth man myself, but I could sure get hooked on this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215701f0",
+  "sha256": "38c21bb3c9d4cc50350c89f409a41d76133a253e64807384557ed245545ce5ac",
+  "en": "Well? My special ramen's not bad, huh? Plenty more if anybody wants seconds.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570450",
+  "sha256": "922a02a1e11b1f91c83fe7536c74cab21a8878b2b26273f3625574ed249a3923",
+  "en": "Man, this is really good. You could open a restaurant!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570610",
+  "sha256": "61019c2b71d7009985efbb6bed57802422925eac11096f53d2d1a5d1c920bacc",
+  "en": "Anita! …How does it stack up against her cooking?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570770",
+  "sha256": "39a39ce6f8ac4d1b8349e5da49731e27ab396d73e9ed5852610d4cfc54d2d974",
+  "en": "No, no. It's \"A-NI-TA!\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570880",
+  "sha256": "24d64a61fba5d44120c58aa024c012ce7384f08bf898754981581e5d9c2556ce",
+  "en": "Still, we finally get back to Earth and we're stuck on some remote island for who knows how long. When can we go back to Japan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570c30",
+  "sha256": "7f35208f62a48116e97821f1e8259acdd7b8092ddc39656e76c38056a434dff1",
+  "en": "Quit griping. Just hang in there a little longer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570d60",
+  "sha256": "50aa219e24680900fdb9972ea16c4132ffeaed171c82e8bf4cffcc3126a98a19",
+  "en": "Who knew you had it in you, Chief Shibakusa? I'm impressed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21570f30",
+  "sha256": "64933c93dd8507199362f17fceb8b2719e8157a08c81d431abd6096b88b1e571",
+  "en": "Come to think of it, didn't you just get back yesterday?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215710b0",
+  "sha256": "5611f3eb1bfc03a3db1768e5af1cf595c4f450e1b4d28427c958553d53dc67d5",
+  "en": "Yeah, we finally got things under control aboard the Macross.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571240",
+  "sha256": "ecd39af19aae5ab6fcc6f1322ff3ff73f9077c8709f214e139039e3a1ed1ed00",
+  "en": "Well, mostly. Nothing we tried could get the Macross's main gun back online…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571520",
+  "sha256": "c39c649d00cf6ef3c2cbb609e9134429507c240a67040e3d2c56749dd641b79f",
+  "en": "The main gun?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571570",
+  "sha256": "09a9ad53dd99e7997f59a9f401f76200c051309b0e9acd0c9501f5290f732308",
+  "en": "Yeah. The power transfer block for the gun seems to have vanished in that Fold accident too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571860",
+  "sha256": "b88bb2496adbe54322796b46ad5b454f1f18f73d7a03306a38906614be5837e7",
+  "en": "We can fix almost anything, but it's gotta be there first.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215719c0",
+  "sha256": "c704f5cfc937c1a21f16a9622da8995d8ef6df4cd32e76320b4bff721ea07db0",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571a20",
+  "sha256": "8d91fe6823c5499ecc1a03a34892fa16829ff767f79cca54ff4e899548f8a6d4",
+  "en": "How about ZAFT? Any change there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571bd0",
+  "sha256": "108e41d4aadd1886aa64b9879dd4dc32c77cfd59d4583a14d74abf23ae952ef5",
+  "en": "They're quiet for now, but their forces keep growing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571dd0",
+  "sha256": "94bc5af3f7caaadcd1321a482718a9704c265f2ea308f7dc207665efbf02f82b",
+  "en": "Growing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21571e50",
+  "sha256": "3de922b105d83fd5db243978b46534facddf20be0f057aba7cdc1edf201b04bd",
+  "en": "Yeah. Almost all the Federation Space Force units left at Arzachel Base have reportedly joined ZAFT.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21572120",
+  "sha256": "d6966654d59245917af14b11072bd0a7dc9d7d335d19148d7a80544b06c4c4e2",
+  "en": "Come to think of it, ZAFT fought A3's reinstatement right to the bitter end.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21572350",
+  "sha256": "54f753704df6359399d0c2a414b37f2ce140d7140b55b555d373e838d7180f8d",
+  "en": "I know the people of the PLANTs don't all have it in for us, but still…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21572650",
+  "sha256": "576efe502cf5e022f683b0a1d4526ac3e60ff11bc35a5b8a349761c51c326a1f",
+  "en": "Yes. Chairman Durandal may be the only one plotting anything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21572890",
+  "sha256": "5cfff8602c9f6781061655676c9afdabc6c79d013a7c4414ea74c0b68db0fea8",
+  "en": "But right now, he's the one steering the PLANTs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21572a40",
+  "sha256": "d48284ceef63e6bed0fa83b40fac9f757da04f74197c963274943dd8632c0dcd",
+  "en": "I'm worried about where he's taking them. Lacus is looking into it now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21572ca0",
+  "sha256": "86dcc6f695ceb7b94aff3f0f529d44762cc71b5185cdb48f1d130ae4830745a6",
+  "en": "It'd be different if we could prove Scirocco and the chairman were in cahoots.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21572f70",
+  "sha256": "a9a03a93cf7bc2e6a93d2b0bbd3025c52f0d7f82e2a3b0e9ebda32a653d4c9cb",
+  "en": "If only I'd kept my head and brought those logs with me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21573180",
+  "sha256": "25bd036af9a9c8c0472abaa5d38a444156df5b451bee46be192923d7a8b3f185",
+  "en": "No, I doubt that would've made much difference. Especially if doctoring information is standard practice for them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21573470",
+  "sha256": "dee1c2faadf10eefdc48427890ff0e7e6dded5fa6ce6cb883df457f5f435728e",
+  "en": "Yeah… They'd just cook up some evidence of their own to prove their innocence.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215736b0",
+  "sha256": "4eabeafb068c257bd454105aa52fc1f56925aa2744610ce9bbd75a9f2599e975",
+  "en": "As long as they're the victims of a massacre by Logos, public opinion will favor them. That's how people are.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21573970",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215739c0",
+  "sha256": "3d5deeaad320795faf62fd75053d7f20d2cd02d3e3f2c31c4eea6f13ddc623cf",
+  "en": "Well, ZAFT's movements are certainly cause for concern…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21573b40",
+  "sha256": "60ac848a711cafb867f72f1b9472ea0caee13d869e38badd3405d2bac3ee4fc8",
+  "en": "But right now, it's the Mimetic Beasts we should be worried about. You've heard the rumors of an outbreak?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21573d40",
+  "sha256": "8cd83e514129c3b37c54f9c408c4b749ffb36387f814f525e8d8fb9928dc03a1",
+  "en": "Yeah, they multiply at an incredible rate. If a mass outbreak really is starting, we're in serious trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574030",
+  "sha256": "7559aa419fc9c11a665445014d48f2c111fd108b50525c1231c7bd0d159fd685",
+  "en": "It could get out of hand, like it did five years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574240",
+  "sha256": "e4d91f737da4ca9a611209497fbdc180793e2b1d203bfd11c0bb2e8ac8c0f75a",
+  "en": "But you stopped that outbreak once before. With your own strength, Goh Saruwatari.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574490",
+  "sha256": "d43a7ac2106d60a3403849e4e0c0cdbbc400dbab4eb1473f7ec98cb33f132d25",
+  "en": "I didn't do it alone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574560",
+  "sha256": "bfb7de06078eeb12e23575b957932fcae2b21fe9ac9b17551abd80d034552798",
+  "en": "And we paid a terrible price for it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574710",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574760",
+  "sha256": "2dc2af6b1c06d38980f115267b009d498abf4c7cb96df9cd2dd29765b3cc7502",
+  "en": "You won't be alone this time either. And none of us has any intention of sacrificing ourselves.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574a40",
+  "sha256": "67cb25ee50fea883246c39d9e20957937823264ae199c12877df711cac847ca0",
+  "en": "That's right, Goh! You've got me too! I won't let what happened five years ago happen again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574cc0",
+  "sha256": "ab49b8a980962a5de3d28b9d085ad9401d226c57a975cc8368945ff1e3a0a9c3",
+  "en": "That's right, Mr. Saruwatari. If we all work together, I know we can do it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574e70",
+  "sha256": "68f3c6c650a2d1d5d0180a2d4b018eb17b1ede10873b233eb768382efb3c5532",
+  "en": "Everyone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574ed0",
+  "sha256": "9d62219a0987b8b9f273e2230c6da78ec93f6fe80f1bfdf143f40d073abbb7af",
+  "en": "This is Hazuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21574f50",
+  "sha256": "c1a9f4b3f0d2aaf2f06b2dcc44e5434b3652415aa36e95acfcc3b2b3839bed0c",
+  "en": "What is it, Director?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575000",
+  "sha256": "caa6c815b12316b598aa4bb2bd39e80f35ca9398960269e397ed95cc9aefbcb4",
+  "en": "All A-Force members and support personnel, report to the briefing room. I have an important announcement.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215752b0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575350",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575380",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215753b0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575400",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575450",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575470",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215754a0",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215754d0",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575500",
+  "sha256": "150b94cc13c00de2f8ccb69cf3c3db1d0d1356e7a29d9debd8885eafa2d9b775",
+  "en": "Sugiyama",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575530",
+  "sha256": "609125624b3cbaa1de4c36a84b96dbd2a087f849db1381078d03d8f20ed2ac30",
+  "en": "Hayashi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575550",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215755b0",
+  "sha256": "3c1f3a87deea8c44c06444348ccb166689e489a9c6f767a510c18312010e87c0",
+  "en": "Yanagisawa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215755e0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575600",
+  "sha256": "eabb272d733520dc68cfedb03d3602256bac3ea5ab930958447fc16bdc7232a2",
+  "en": "Hiiragi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575620",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575670",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215756b0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215756e0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575720",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575760",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575790",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215757c0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215757f0",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575820",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575860",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21575890",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:215758b0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

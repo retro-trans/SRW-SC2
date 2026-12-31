@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:0d59e160",
+  "sha256": "cdf1a8dc24ba38002c1cc14e7a124c437dc80809cf01964bd9cfc37e689b61e4",
+  "en": "Ha! So you turned tail and ran? Some army Drake's got.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59e3c0",
+  "sha256": "fa8bf8b3dac4bfdbf89cbadd5b08089a17f4f115f7a385a131d6d89d5f557bfc",
+  "en": "I won't take that from a traitor who switched sides to Ku!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59e550",
+  "sha256": "fab2864fba56d7e46614c428bd221e0ef470297b4b4c533c7de1dda6eb5784d2",
+  "en": "Switched sides? That hurts. Last I checked, Drake's land of Ah and my land of Ku were allies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59e800",
+  "sha256": "304328d6e36ba68d195e07169f45ceaf2837155d57a5587f8e2b5af680c93767",
+  "en": "Easy for you to say! You didn't see the size of those Aura Machines…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59ea00",
+  "sha256": "7829889efe69428f45f4e45b8d2a4b620f496e16ad74c384eab0fd975c6e9762",
+  "en": "From what you've told me, I doubt they're Aura Machines.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59ebd0",
+  "sha256": "4502a9f1bfe31c5168db8f3f251b426d727779144e63a9b2aa22e7af0815c622",
+  "en": "Probably more people from Upper Earth… in those Super Robots the Japs are so proud of. But why here in Byston Well…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59ef00",
+  "sha256": "e93835388fe1e796fc01525aa45aa21bed487bae89d8dd8067bfd16fab1ae3fc",
+  "en": "Super Robots…? What are those?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59efd0",
+  "sha256": "d1b3a34ec3c3697b3ab1300d34fd42073e94ce61289171c80742639a6a9917bd",
+  "en": "(Is there another way to Upper Earth besides the Aura Road…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59f1b0",
+  "sha256": "fb0b9098f8b9eab5b59b0ac1e7cb599c18e0f29764e2a855a26760cc9f932eba",
+  "en": "(Now this is getting interesting. I'll have quite a story for Bishott.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59f410",
+  "sha256": "6409b8123e11d70b092e9a63a3eb6550d956b7ecf1b0118412e7170e4264dfe3",
+  "en": "(Why not make the first move? I've been dying to finish that bastard Show with my own hands anyway.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59f6b0",
+  "sha256": "a7ff6f4b7689d41bdf541a5ce415ba65ce32518121266c7b0d306a3ba2b0d761",
+  "en": "Hey! Are you listening?! Holy Warrior or not, I'll show you no mercy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59f8c0",
+  "sha256": "820698941a3b523421fe4c1153c7971e36c51411e5dea6807a7d2be3d956f395",
+  "en": "All right, keep your shirt on. Dunbine's there, too, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59fac0",
+  "sha256": "26cf69f887eb96d382e5f3bc425ffeba80970d6ee8e28d42541b0550b8927b8b",
+  "en": "Listen. You want to grab this Ciela woman. I want to take down Dunbine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59fd20",
+  "sha256": "2a0147c2e9e1b28cf5662cfe9cfab0cbe3e244f7c4150ca42d77e43d39d9d5bb",
+  "en": "And we both need to find a way out of this storm, don't we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d59ff00",
+  "sha256": "2b20deca823f46a8c6ebe5b4df03238592fc6e1f407c22c1665da35a01223614",
+  "en": "So how about we join forces?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d5a00b0",
+  "sha256": "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660",
+  "en": "Todd",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0d5a00f0",
+  "sha256": "c204c83e8b2a78af0db6bc4fb4b50590bbdf39311a4feef47bb43e746d6137d9",
+  "en": "Drake Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

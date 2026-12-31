@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:00b0d740",
+  "sha256": "fcc2f283886ac33504243211eeacbf65adf91098ac4359de6292baa193c3a979",
+  "en": "Th-The transport…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0d7d0",
+  "sha256": "413d8686d01027ece508629fec7e2d7ff43130081b5cc52191657ac934869008",
+  "en": "Heh! Sorry to keep you waiting!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0d8c0",
+  "sha256": "8c6fa4f7fe1b8397bd1bd0bf2e517197a0485e9e192596f5198dae3717de9504",
+  "en": "Don't scare me like that! I thought they'd got you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0dab0",
+  "sha256": "3cf6423fe5d6c427df8071cc5ba613ed83de532cd936592db4155caf1ea3dd61",
+  "en": "Heh heh! Blasting through the deck was faster!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0dc20",
+  "sha256": "4a84d078a9776409351762e74631c66728e76b0a99681b0bc560eb1bc193dafd",
+  "en": "All right, you Mechanical Beasts! Koji Kabuto's here, and I'm not pulling any punches!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0de50",
+  "sha256": "f454f78ea40a23dd1710c63ff3146073b8db8bca23d686ad2cbb9a9a60013f2f",
+  "en": "That's… Mazinger Z…! The Photon Power Lab's Super Robot that defeated Dr. Hell's Mechanical Beast army…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0e0c0",
+  "sha256": "109bcafe17495446fe13f372624526f61918d448e5ccf8822d4b781440950112",
+  "en": "That's right! Here we go! Feel the power of Mazinger Z!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0e2c0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0e300",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b0e330",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

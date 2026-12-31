@@ -1,0 +1,418 @@
+{
+ "02:00016dd0": {
+  "en": "1 Omen Island",
+  "sha256": "9b49ebccc0d2638f9bd62ef19826079966020ec849c20c921ddd4d33119545f4"
+ },
+ "02:00016e70": {
+  "en": "2 Steal Mazinger",
+  "sha256": "3dd7bde129729cff1c349e6235eb0042414724e1db67f7c96328e60656ce8379"
+ },
+ "02:00016f60": {
+  "en": "3 Past the Storm",
+  "sha256": "a32adaf73cf30a2f0f5e947851ae923f90e53bf3a0b1e2fbb740dca951700c38"
+ },
+ "02:00017010": {
+  "en": "4 Wedding Bells",
+  "sha256": "2ec2b6d1a1c784aac035593c3b252a198a6fac734959c1849830792a964d45cc"
+ },
+ "02:00017130": {
+  "en": "5 Falling Heaven",
+  "sha256": "9dc61d7a2c9eaa96587bcb55952a5dfaaaa7f2ee453994aa9d86cfc6e300e3cb"
+ },
+ "02:00017270": {
+  "en": "6 Overlord",
+  "sha256": "abace6b833087aedb1f766dfba43d7d3b0483931002c6add7cc3f30d9c5e5791"
+ },
+ "02:00017360": {
+  "en": "7 New Threat",
+  "sha256": "e4d1cf38756382eec9ae44519197cf78cdfbc93cc693bf592a8aa489ece1ce10"
+ },
+ "02:00017420": {
+  "en": "8 Storm Queen",
+  "sha256": "be08c715d8957523510b2f5e4415cbb5a2b8544c18651acd6a5c20154267d3cf"
+ },
+ "02:000174e0": {
+  "en": "9 South Ataria",
+  "sha256": "4930a83b144ed84be3a7d386eb9a3d3b9870e88755559217e6c7f49e501b514e"
+ },
+ "02:000175d0": {
+  "en": "10 Homecoming",
+  "sha256": "b8b34eaac18c3c721845c87b3b130b2d7a5e954aecbd946a6a35c5c46c763dd7"
+ },
+ "02:00017660": {
+  "en": "11 Sky Girl",
+  "sha256": "13418023ef2dbdcef79ec4fa8c9c4554e98e3af27b60fb12caf1497c0b7681f5"
+ },
+ "02:00017740": {
+  "en": "12 Break the Night",
+  "sha256": "facc713b75645ce6aee52d15401f2ea1b8e0e64e3ce84e6c09661431a3ce095b"
+ },
+ "02:00017800": {
+  "en": "13 Sea of Chaos",
+  "sha256": "c677cca7e692e9fc9502b688c93907ebaa5df7ad9cc975e3576d0f36c7723f90"
+ },
+ "02:000178b0": {
+  "en": "14 Distant Kin",
+  "sha256": "5bed65699613e7e1df5fc51fe42bdb10976413305219a81847cdeee140ba7c55"
+ },
+ "02:00017960": {
+  "en": "15 Menage Zero",
+  "sha256": "1ca8000f086c6d43409dd93646b77def3ac4b73954c864f2b729794e2528852c"
+ },
+ "02:00017a70": {
+  "en": "16 Exiles Above",
+  "sha256": "5e510d2fa6c92a382664a90834447d61485f0aaae26fababbdd1c29ce3626d54"
+ },
+ "02:00017b70": {
+  "en": "17 Achilles' Heel",
+  "sha256": "ffad5f922e84aa1f84d7ff6e0f1ee2ef1c3fe70228cfd3ed39ee21ba9cb284f8"
+ },
+ "02:00017c40": {
+  "en": "18 Fourth Hope",
+  "sha256": "edd5a7ba2d25c12901d4554c25d64bce8a66c41682055c9bfc00378eab6d0fb9"
+ },
+ "02:00017d10": {
+  "en": "19 One Simple Path",
+  "sha256": "d1362f1e87e793a49ad34e6e053a9aef5f0a3a4c2187b51573d69685591bf4c3"
+ },
+ "02:00017e30": {
+  "en": "20 We Save Them",
+  "sha256": "303c06a5e24f7e9da80074eefdcd5dd42865b63f5ee9753b420cf60f563cf469"
+ },
+ "02:00017ef0": {
+  "en": "21 The Fall",
+  "sha256": "07844f41d4fdb1b2a459127160c46f3295e8a1f87b4c42aae0a1fe8528864196"
+ },
+ "02:00017fa0": {
+  "en": "22 Memories of Ruin",
+  "sha256": "5b40cfdb57a844658f9973562451f18696a00ef989dd9f0ea99cb82fd093255f"
+ },
+ "02:00018060": {
+  "en": "23 Castle of Lies",
+  "sha256": "8460d64ac89c7b12da440604767d43eca72faec7e1a22b48ed6c523a3b4da096"
+ },
+ "02:00018110": {
+  "en": "24 Europe Burns",
+  "sha256": "8b3dce8e0f393047cee115f3827f9b8e7d1f938df021f27ccf2c5ec653bc6636"
+ },
+ "02:000181f0": {
+  "en": "25 World in Flux",
+  "sha256": "e2d1271f28103e7ced3da2c0e62f88da2e8a7228ab0689869436afda4512e747"
+ },
+ "02:000182c0": {
+  "en": "26 Giants Attack",
+  "sha256": "e5af2bd9850da236f0472baa3f0e6f0a9d191a850477dc1486fc71d4c01fc0b5"
+ },
+ "02:00018370": {
+  "en": "27 Sky Flash",
+  "sha256": "d9e576b4ba6542225cf2fc861b316261be37c3a11d76a833723c35c260436835"
+ },
+ "02:00018450": {
+  "en": "28 Lunar Wedge",
+  "sha256": "719bc1e1710ea84594ba97711ab3ac4dacfe76082ef5fd88328c98f83e1cf60c"
+ },
+ "02:00018500": {
+  "en": "29 Recapture",
+  "sha256": "01e217cd80b68d1b2f8ca57845d50f6db52550d3a63636a68c2248f759ea5dd8"
+ },
+ "02:000185b0": {
+  "en": "30 Bird Human",
+  "sha256": "3a27e633ea9eae690564bdc9545e6de57b2528010162d8bdbbb0cc871974c0af"
+ },
+ "02:00018670": {
+  "en": "31 Desert Clash",
+  "sha256": "e34073590903651bbe953e19e8fd223476da856bde3ae0d1bddad24ff8c38e67"
+ },
+ "02:00018740": {
+  "en": "32 Ground Zero",
+  "sha256": "875460191c2d542b66709a81df92b8da2eb9c66e72b630b979f21ecfb4bac008"
+ },
+ "02:00018860": {
+  "en": "33 Bonds",
+  "sha256": "426e366a93daa8516c11150432b1fc337dd97dd05ef2aa07492c6f92702e060d"
+ },
+ "02:000188e0": {
+  "en": "34 Trench Coffin",
+  "sha256": "3567ff0282fe598c69063861f51d4b6652ca0f2202fef40bc0948f90e1ebd8ea"
+ },
+ "02:000189d0": {
+  "en": "35 Fate's Door",
+  "sha256": "64c3b66a94c1399c4c96466607d779d5b08eb4cc89e9c631dfcd4e9a6c357db2"
+ },
+ "02:00018a80": {
+  "en": "36 Endings",
+  "sha256": "e203373c0f69681e3923bd173e7eb50d8ddfcfaf2602d943ed520d38b1b14ca5"
+ },
+ "02:00018b60": {
+  "en": "37 Do You Remember Love?",
+  "sha256": "d2af603a4b91b98c95b7f1542973e0d9ae77c2ef4d9b8c22c90ec412a43d2684"
+ },
+ "02:00018c70": {
+  "en": "38 Tomorrow's Song",
+  "sha256": "ba72c000b5482f92b604736311e696e0ce1ae31ca874e1f557c693bface6a155"
+ },
+ "02:00018d50": {
+  "en": "EX1 Puppet War",
+  "sha256": "7f0e02a4676f63cfffa873157b3e633ce747c23f28e99c51c725cb9fe350687d"
+ },
+ "02:00018e50": {
+  "en": "EX2 New Partner",
+  "sha256": "2af08db4d97e14c47dabca3d64107fd2c810c84a56e9b483c028245eaace3714"
+ },
+ "02:00018fd0": {
+  "en": "Empty",
+  "sha256": "836e72f7314f9ce30b6a4b3032f903a3af10c2b963379a087d0d59cc4bd7cbcd"
+ },
+ "02:00019040": {
+  "en": "Other",
+  "sha256": "154269336c308b0075be1f4c2c91f03f6af0be359c8cba5cd848b8687e949d9b"
+ },
+ "02:000190c0": {
+  "en": "Bad",
+  "sha256": "168c86626ffc8e65a21a8e9b0db10589065c9bd4abc4bdd30180cb84c5c88402"
+ },
+ "02:00019120": {
+  "en": "Saving",
+  "sha256": "8d3fae64cf4a1b74e3b0eede134f719f61cc7990c4324a8431c2c251125f7c8f"
+ },
+ "02:00019180": {
+  "en": "Start",
+  "sha256": "a7200e0a5cc20504de35a598e3dc8ee805141627d52ecf1205a8a49c0a000c1e"
+ },
+ "02:000191c0": {
+  "en": "A OK",
+  "sha256": "8bc2769a2c525872da14f50eef444dc5be085bd8198dd210641b7917b588e7de"
+ },
+ "02:00019200": {
+  "en": "B OK",
+  "sha256": "7250d0989e49d788260ded59d0df20649a73705f35b7b4e6f80da386ac925bd1"
+ },
+ "02:00019240": {
+  "en": "AB OK",
+  "sha256": "0db00cabd76ddfc980519a428c61959d783a29496805109fb36bab72a4d9b3ab"
+ },
+ "02:00019290": {
+  "en": "C OK",
+  "sha256": "ff8b2834fafe541e4c144a358b4a2efd39bb3ee0effda5a0bf7b88a0bf1b7028"
+ },
+ "02:000192d0": {
+  "en": "AC OK",
+  "sha256": "1960c7b52b85208467debce2a2f994b47229061a44e252b8abd57000a2cbe646"
+ },
+ "02:00019320": {
+  "en": "BC OK",
+  "sha256": "723469175420d9d04f8a4654bcfa23caf72731ce6d905255a3ef7fc98b6aff42"
+ },
+ "02:00019370": {
+  "en": "Clear",
+  "sha256": "af37bdb598b1464497ee51b333c2f2340abd361d06fac09b981687f21cbf6c1b"
+ },
+ "02:00031480": {
+  "en": "1 Omen Island",
+  "sha256": "9b49ebccc0d2638f9bd62ef19826079966020ec849c20c921ddd4d33119545f4"
+ },
+ "02:00031520": {
+  "en": "2 Steal Mazinger",
+  "sha256": "3dd7bde129729cff1c349e6235eb0042414724e1db67f7c96328e60656ce8379"
+ },
+ "02:00031610": {
+  "en": "3 Past the Storm",
+  "sha256": "a32adaf73cf30a2f0f5e947851ae923f90e53bf3a0b1e2fbb740dca951700c38"
+ },
+ "02:000316c0": {
+  "en": "4 Wedding Bells",
+  "sha256": "2ec2b6d1a1c784aac035593c3b252a198a6fac734959c1849830792a964d45cc"
+ },
+ "02:000317e0": {
+  "en": "5 Falling Heaven",
+  "sha256": "9dc61d7a2c9eaa96587bcb55952a5dfaaaa7f2ee453994aa9d86cfc6e300e3cb"
+ },
+ "02:00031920": {
+  "en": "6 Overlord",
+  "sha256": "abace6b833087aedb1f766dfba43d7d3b0483931002c6add7cc3f30d9c5e5791"
+ },
+ "02:00031a10": {
+  "en": "7 New Threat",
+  "sha256": "e4d1cf38756382eec9ae44519197cf78cdfbc93cc693bf592a8aa489ece1ce10"
+ },
+ "02:00031ad0": {
+  "en": "8 Storm Queen",
+  "sha256": "be08c715d8957523510b2f5e4415cbb5a2b8544c18651acd6a5c20154267d3cf"
+ },
+ "02:00031b90": {
+  "en": "9 South Ataria",
+  "sha256": "4930a83b144ed84be3a7d386eb9a3d3b9870e88755559217e6c7f49e501b514e"
+ },
+ "02:00031c80": {
+  "en": "10 Homecoming",
+  "sha256": "b8b34eaac18c3c721845c87b3b130b2d7a5e954aecbd946a6a35c5c46c763dd7"
+ },
+ "02:00031d10": {
+  "en": "11 Sky Girl",
+  "sha256": "13418023ef2dbdcef79ec4fa8c9c4554e98e3af27b60fb12caf1497c0b7681f5"
+ },
+ "02:00031df0": {
+  "en": "12 Break the Night",
+  "sha256": "facc713b75645ce6aee52d15401f2ea1b8e0e64e3ce84e6c09661431a3ce095b"
+ },
+ "02:00031eb0": {
+  "en": "13 Sea of Chaos",
+  "sha256": "c677cca7e692e9fc9502b688c93907ebaa5df7ad9cc975e3576d0f36c7723f90"
+ },
+ "02:00031f60": {
+  "en": "14 Distant Kin",
+  "sha256": "5bed65699613e7e1df5fc51fe42bdb10976413305219a81847cdeee140ba7c55"
+ },
+ "02:00032010": {
+  "en": "15 Menage Zero",
+  "sha256": "1ca8000f086c6d43409dd93646b77def3ac4b73954c864f2b729794e2528852c"
+ },
+ "02:00032120": {
+  "en": "16 Exiles Above",
+  "sha256": "5e510d2fa6c92a382664a90834447d61485f0aaae26fababbdd1c29ce3626d54"
+ },
+ "02:00032220": {
+  "en": "17 Achilles' Heel",
+  "sha256": "ffad5f922e84aa1f84d7ff6e0f1ee2ef1c3fe70228cfd3ed39ee21ba9cb284f8"
+ },
+ "02:000322f0": {
+  "en": "18 Fourth Hope",
+  "sha256": "edd5a7ba2d25c12901d4554c25d64bce8a66c41682055c9bfc00378eab6d0fb9"
+ },
+ "02:000323c0": {
+  "en": "19 One Simple Path",
+  "sha256": "d1362f1e87e793a49ad34e6e053a9aef5f0a3a4c2187b51573d69685591bf4c3"
+ },
+ "02:000324e0": {
+  "en": "20 We Save Them",
+  "sha256": "303c06a5e24f7e9da80074eefdcd5dd42865b63f5ee9753b420cf60f563cf469"
+ },
+ "02:000325a0": {
+  "en": "21 The Fall",
+  "sha256": "07844f41d4fdb1b2a459127160c46f3295e8a1f87b4c42aae0a1fe8528864196"
+ },
+ "02:00032650": {
+  "en": "22 Memories of Ruin",
+  "sha256": "5b40cfdb57a844658f9973562451f18696a00ef989dd9f0ea99cb82fd093255f"
+ },
+ "02:00032710": {
+  "en": "23 Castle of Lies",
+  "sha256": "8460d64ac89c7b12da440604767d43eca72faec7e1a22b48ed6c523a3b4da096"
+ },
+ "02:000327c0": {
+  "en": "24 Europe Burns",
+  "sha256": "8b3dce8e0f393047cee115f3827f9b8e7d1f938df021f27ccf2c5ec653bc6636"
+ },
+ "02:000328a0": {
+  "en": "25 World in Flux",
+  "sha256": "e2d1271f28103e7ced3da2c0e62f88da2e8a7228ab0689869436afda4512e747"
+ },
+ "02:00032970": {
+  "en": "26 Giants Attack",
+  "sha256": "e5af2bd9850da236f0472baa3f0e6f0a9d191a850477dc1486fc71d4c01fc0b5"
+ },
+ "02:00032a20": {
+  "en": "27 Sky Flash",
+  "sha256": "d9e576b4ba6542225cf2fc861b316261be37c3a11d76a833723c35c260436835"
+ },
+ "02:00032b00": {
+  "en": "28 Lunar Wedge",
+  "sha256": "719bc1e1710ea84594ba97711ab3ac4dacfe76082ef5fd88328c98f83e1cf60c"
+ },
+ "02:00032bb0": {
+  "en": "29 Recapture",
+  "sha256": "01e217cd80b68d1b2f8ca57845d50f6db52550d3a63636a68c2248f759ea5dd8"
+ },
+ "02:00032c60": {
+  "en": "30 Bird Human",
+  "sha256": "3a27e633ea9eae690564bdc9545e6de57b2528010162d8bdbbb0cc871974c0af"
+ },
+ "02:00032d20": {
+  "en": "31 Desert Clash",
+  "sha256": "e34073590903651bbe953e19e8fd223476da856bde3ae0d1bddad24ff8c38e67"
+ },
+ "02:00032df0": {
+  "en": "32 Ground Zero",
+  "sha256": "875460191c2d542b66709a81df92b8da2eb9c66e72b630b979f21ecfb4bac008"
+ },
+ "02:00032f10": {
+  "en": "33 Bonds",
+  "sha256": "426e366a93daa8516c11150432b1fc337dd97dd05ef2aa07492c6f92702e060d"
+ },
+ "02:00032f90": {
+  "en": "34 Trench Coffin",
+  "sha256": "3567ff0282fe598c69063861f51d4b6652ca0f2202fef40bc0948f90e1ebd8ea"
+ },
+ "02:00033080": {
+  "en": "35 Fate's Door",
+  "sha256": "64c3b66a94c1399c4c96466607d779d5b08eb4cc89e9c631dfcd4e9a6c357db2"
+ },
+ "02:00033130": {
+  "en": "36 Endings",
+  "sha256": "e203373c0f69681e3923bd173e7eb50d8ddfcfaf2602d943ed520d38b1b14ca5"
+ },
+ "02:00033210": {
+  "en": "37 Do You Remember Love?",
+  "sha256": "d2af603a4b91b98c95b7f1542973e0d9ae77c2ef4d9b8c22c90ec412a43d2684"
+ },
+ "02:00033320": {
+  "en": "38 Tomorrow's Song",
+  "sha256": "ba72c000b5482f92b604736311e696e0ce1ae31ca874e1f557c693bface6a155"
+ },
+ "02:00033400": {
+  "en": "EX1 Puppet War",
+  "sha256": "7f0e02a4676f63cfffa873157b3e633ce747c23f28e99c51c725cb9fe350687d"
+ },
+ "02:00033500": {
+  "en": "EX2 New Partner",
+  "sha256": "2af08db4d97e14c47dabca3d64107fd2c810c84a56e9b483c028245eaace3714"
+ },
+ "02:00033680": {
+  "en": "Empty",
+  "sha256": "836e72f7314f9ce30b6a4b3032f903a3af10c2b963379a087d0d59cc4bd7cbcd"
+ },
+ "02:000336f0": {
+  "en": "Other",
+  "sha256": "154269336c308b0075be1f4c2c91f03f6af0be359c8cba5cd848b8687e949d9b"
+ },
+ "02:00033770": {
+  "en": "Bad",
+  "sha256": "168c86626ffc8e65a21a8e9b0db10589065c9bd4abc4bdd30180cb84c5c88402"
+ },
+ "02:000337d0": {
+  "en": "Saving",
+  "sha256": "8d3fae64cf4a1b74e3b0eede134f719f61cc7990c4324a8431c2c251125f7c8f"
+ },
+ "02:00033830": {
+  "en": "Start",
+  "sha256": "a7200e0a5cc20504de35a598e3dc8ee805141627d52ecf1205a8a49c0a000c1e"
+ },
+ "02:00033870": {
+  "en": "A OK",
+  "sha256": "8bc2769a2c525872da14f50eef444dc5be085bd8198dd210641b7917b588e7de"
+ },
+ "02:000338b0": {
+  "en": "B OK",
+  "sha256": "7250d0989e49d788260ded59d0df20649a73705f35b7b4e6f80da386ac925bd1"
+ },
+ "02:000338f0": {
+  "en": "AB OK",
+  "sha256": "0db00cabd76ddfc980519a428c61959d783a29496805109fb36bab72a4d9b3ab"
+ },
+ "02:00033940": {
+  "en": "C OK",
+  "sha256": "ff8b2834fafe541e4c144a358b4a2efd39bb3ee0effda5a0bf7b88a0bf1b7028"
+ },
+ "02:00033980": {
+  "en": "AC OK",
+  "sha256": "1960c7b52b85208467debce2a2f994b47229061a44e252b8abd57000a2cbe646"
+ },
+ "02:000339d0": {
+  "en": "BC OK",
+  "sha256": "723469175420d9d04f8a4654bcfa23caf72731ce6d905255a3ef7fc98b6aff42"
+ },
+ "02:00033a20": {
+  "en": "Clear",
+  "sha256": "af37bdb598b1464497ee51b333c2f2340abd361d06fac09b981687f21cbf6c1b"
+ }
+}

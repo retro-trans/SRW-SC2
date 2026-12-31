@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:00467a60",
+  "sha256": "ad0c520569a894e171affe657b7f5b572c5a05cc85ed25cc8d535e497d93d2fd",
+  "en": "★ Movement Orders",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00467ad0",
+  "sha256": "6cd6961ea9138fdeb1ec30c3a48f5506c4c2191a947404ed17feac243a2a8812",
+  "en": "Let's practice giving movement orders.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00467c40",
+  "sha256": "7df6adb1c58f4902c28802f843cef9d057c5ec8cc2f0c7b6528801a093fb4bc3",
+  "en": "Open Move on the far left of the main menu. Choose Route (Engage) or Route (Move First).",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00467ff0",
+  "sha256": "d96e5d9baa4481ca335ed51bd24a0abb0fe1b2c40c79466b97784b9387e4f1fa",
+  "en": "The camera switches to wide view and the movement cursor appears.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00468230",
+  "sha256": "be8cac2ab923c0b5af89e895c64593f6a472d8fe494b42074b3965cffdc03dde",
+  "en": "Use the left stick to move the cursor in any direction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00468470",
+  "sha256": "04b4a697645ee1caf23b947689047768c6d4b3c440109edba9920ce7ac7296d2",
+  "en": "Move the cursor to a destination and press ○. The selected unit will start moving there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00468810",
+  "sha256": "22e7468e93f337cf7e3bd3c2ff4698771af2f3b1244fa0acb4d31688a5501556",
+  "en": "You can also press □ to set up to two waypoints along the route.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00468b60",
+  "sha256": "a40200fd181d3f6c88c0da3d9aa1464a8f025bf517f78def9da153e0823d9ec8",
+  "en": "Go over the instructions again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00468c40",
+  "sha256": "4d2e4030a3b311217b29aa46250d96cf944122b4e03b1e2ba09e9ff3826c66ad",
+  "en": "Yes, review them",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00468d30",
+  "sha256": "570401aab1d927eeebb60321d84a1063b7221e9220c17a273a38b1393a779be6",
+  "en": "No, let me try",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00468e40",
+  "sha256": "14ab4edce9e7105c75fd262ecf938aec92f49b37a06aef5c4f4ee03e797837b7",
+  "en": "Now choose either unit and give it a movement order.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00469030",
+  "sha256": "910795298bd28db27f9438830c2bf5c0e443f8feacca88892d87d2372e52962a",
+  "en": "Here's your first checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00469170",
+  "sha256": "6d76d5122985f5891455a7f17c9a2fb7896ce1dcac5fff5d75dbd325c60f5bb4",
+  "en": "Next, use □ to set waypoints on your way to the next checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00469410",
+  "sha256": "8be83b2b0054783663743413e0ccba52fb2e3d41a8d5aa30a5462a9175e0890b",
+  "en": "That covers movement orders. Review the lesson from the beginning?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00469630",
+  "sha256": "4d2e4030a3b311217b29aa46250d96cf944122b4e03b1e2ba09e9ff3826c66ad",
+  "en": "Yes, review it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00469720",
+  "sha256": "7d19e418400bc00907c3afcbf0dd4449176e620b5c146e434237a097fafcb965",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004697d0",
+  "sha256": "7a09ac2c806980801b8b429e718c723439105efd0bd4f54b3ac82d897a49b694",
+  "en": "Use □ to set waypoints on your way to the next checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ }
+]

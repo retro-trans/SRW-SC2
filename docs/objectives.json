@@ -1,0 +1,1370 @@
+{
+ "02:00d6f4e0": [
+  14028800,
+  58572,
+  58592,
+  "Captured unit or Dancouga lost"
+ ],
+ "02:00d7fee0": [
+  14088192,
+  67268,
+  67296,
+  "Lure foes away from the transport"
+ ],
+ "02:00d7fff0": [
+  14088192,
+  67272,
+  67840,
+  "Ally lost"
+ ],
+ "02:00d800e0": [
+  14088192,
+  67276,
+  68000,
+  "Transport lost"
+ ],
+ "02:00d80150": [
+  14088192,
+  67280,
+  68240,
+  "Guard the transport until Mazinger Z starts up"
+ ],
+ "02:00d80290": [
+  14088192,
+  67284,
+  68992,
+  "Defeat all"
+ ],
+ "02:00d8d2a0": [
+  14157824,
+  51852,
+  51872,
+  "Find and destroy the hidden enemies"
+ ],
+ "02:00d8d3c0": [
+  14157824,
+  51856,
+  52448,
+  "Ally lost"
+ ],
+ "02:00d9cb80": [
+  14211072,
+  62308,
+  62336,
+  "Defeat all"
+ ],
+ "02:00d9cc20": [
+  14211072,
+  62312,
+  62512,
+  "Great Mazinger or Z lost"
+ ],
+ "02:00d9cd60": [
+  14211072,
+  62316,
+  62912,
+  "Fortress Lab lost"
+ ],
+ "02:00d9ce10": [
+  14211072,
+  62320,
+  63200,
+  "FORTRESS"
+ ],
+ "02:00daa7c0": [
+  14274560,
+  55208,
+  55232,
+  "Defeat all"
+ ],
+ "02:00daa860": [
+  14274560,
+  55212,
+  55408,
+  "Godannar lost"
+ ],
+ "02:00dbf780": [
+  14331904,
+  83808,
+  83840,
+  "Repel foes and guard the Meteor Breakers"
+ ],
+ "02:00dbf8a0": [
+  14331904,
+  83812,
+  84496,
+  "Impulse or Getter Robo lost"
+ ],
+ "02:00dbf9e0": [
+  14331904,
+  83816,
+  84944,
+  "One Meteor Breaker lost"
+ ],
+ "02:00dbfaf0": [
+  14331904,
+  83820,
+  85328,
+  "Three Meteor Breakers lost"
+ ],
+ "02:00dd36c0": [
+  14417920,
+  79520,
+  79552,
+  "Destroy falling rocks before impact"
+ ],
+ "02:00dd3830": [
+  14417920,
+  79524,
+  80128,
+  "Too many rocks hit Earth"
+ ],
+ "02:00dd3930": [
+  14417920,
+  79528,
+  80528,
+  "Dancouga destroyed"
+ ],
+ "02:00dd39c0": [
+  14417920,
+  79532,
+  80832,
+  "DAMAGE"
+ ],
+ "02:00de33d0": [
+  14499840,
+  62396,
+  62416,
+  "Guard RahXephon. Repel foes"
+ ],
+ "02:00de34f0": [
+  14499840,
+  62400,
+  62864,
+  "Ally lost"
+ ],
+ "02:00de35e0": [
+  14499840,
+  62404,
+  63024,
+  "Repel Allegretto"
+ ],
+ "02:00de36b0": [
+  14499840,
+  62408,
+  63296,
+  "ALLEGRETTO"
+ ],
+ "02:00df20b0": [
+  14563328,
+  59540,
+  59568,
+  "Defeat all"
+ ],
+ "02:00df2150": [
+  14563328,
+  59544,
+  59744,
+  "Raideen lost"
+ ],
+ "02:00df21f0": [
+  14563328,
+  59548,
+  59952,
+  "KOKATSU"
+ ],
+ "02:00e03100": [
+  14624768,
+  67812,
+  67840,
+  "Get Dunbine to the checkpoint"
+ ],
+ "02:00e03250": [
+  14624768,
+  67816,
+  68320,
+  "Ally lost"
+ ],
+ "02:00e03340": [
+  14624768,
+  67820,
+  68480,
+  "Escape through the open passage with all units"
+ ],
+ "02:00e034b0": [
+  14624768,
+  67824,
+  69232,
+  "TODD"
+ ],
+ "02:00e11700": [
+  14694400,
+  57076,
+  57088,
+  "Destroy all guns on the enemy ships"
+ ],
+ "02:00e117f0": [
+  14694400,
+  57080,
+  57664,
+  "Focker's VF-1S lost"
+ ],
+ "02:00e20e70": [
+  14753792,
+  61012,
+  61040,
+  "Defeat all"
+ ],
+ "02:00e20f10": [
+  14753792,
+  61016,
+  61216,
+  "All allies lost"
+ ],
+ "02:00e20fb0": [
+  14753792,
+  61020,
+  61472,
+  "Time runs out"
+ ],
+ "02:00e21000": [
+  14753792,
+  61024,
+  61696,
+  "REPELLED"
+ ],
+ "02:00e33090": [
+  14817280,
+  71776,
+  71824,
+  "Find Silkie's water prison in Laas Wau"
+ ],
+ "02:00e331f0": [
+  14817280,
+  71780,
+  72448,
+  "Ally lost"
+ ],
+ "02:00e332e0": [
+  14817280,
+  71784,
+  72608,
+  "Clear the castle and find Silkie in time"
+ ],
+ "02:00e33470": [
+  14817280,
+  71788,
+  73264,
+  "Time runs out"
+ ],
+ "02:00e334c0": [
+  14817280,
+  71792,
+  73488,
+  "ALLEN + FEY"
+ ],
+ "02:00e335c0": [
+  14817280,
+  71796,
+  73680,
+  "Land Dunbine on the prison tower"
+ ],
+ "02:00e336d0": [
+  14817280,
+  71800,
+  74208,
+  "Guard Dunbine until Silkie is free"
+ ],
+ "02:00e33820": [
+  14817280,
+  71804,
+  74768,
+  "Escape to the east"
+ ],
+ "02:00e46f10": [
+  14893056,
+  77552,
+  77584,
+  "Repel Drake's army"
+ ],
+ "02:00e46fc0": [
+  14893056,
+  77556,
+  77888,
+  "All allies lost"
+ ],
+ "02:00e47060": [
+  14893056,
+  77560,
+  78144,
+  "Pillboxes lost"
+ ],
+ "02:00e470e0": [
+  14893056,
+  77564,
+  78384,
+  "Repel the Will Wipps"
+ ],
+ "02:00e57b00": [
+  14972928,
+  66276,
+  66304,
+  "Block their advance"
+ ],
+ "02:00e57bf0": [
+  14972928,
+  66280,
+  66624,
+  "10 foes get through"
+ ],
+ "02:00e57cd0": [
+  14972928,
+  66284,
+  66944,
+  "All allies lost"
+ ],
+ "02:00e57d70": [
+  14972928,
+  66288,
+  67200,
+  "DEFENSE"
+ ],
+ "02:00e69450": [
+  15040512,
+  70716,
+  70736,
+  "Get Cosmo Diver to the far end"
+ ],
+ "02:00e695a0": [
+  15040512,
+  70720,
+  71232,
+  "Ally lost"
+ ],
+ "02:00e69690": [
+  15040512,
+  70724,
+  71392,
+  "Escape Cosmo Base in 5 minutes"
+ ],
+ "02:00e697b0": [
+  15040512,
+  70728,
+  71888,
+  "Escape Cosmo Base in 10 minutes"
+ ],
+ "02:00e7cc30": [
+  15114240,
+  76836,
+  76848,
+  "Defeat all in time"
+ ],
+ "02:00e7ccf0": [
+  15114240,
+  76840,
+  77152,
+  "Gundam Mk-II lost or time up"
+ ],
+ "02:00e8c290": [
+  15192064,
+  62068,
+  62096,
+  "Defeat all"
+ ],
+ "02:00e8c330": [
+  15192064,
+  62072,
+  62272,
+  "Ally lost"
+ ],
+ "02:00e8c420": [
+  15192064,
+  62076,
+  62432,
+  "Enemy reaches the mansion"
+ ],
+ "02:00e9ccb0": [
+  15255552,
+  66708,
+  66736,
+  "Defeat all"
+ ],
+ "02:00e9cd50": [
+  15255552,
+  66712,
+  66912,
+  "Rouge/Freedom lost"
+ ],
+ "02:00e9cec0": [
+  15255552,
+  66716,
+  67216,
+  "Carrier bridge lost"
+ ],
+ "02:00eb3580": [
+  15323136,
+  91508,
+  91520,
+  "Defeat all"
+ ],
+ "02:00eb3620": [
+  15323136,
+  91512,
+  91696,
+  "Getter Robo lost"
+ ],
+ "02:00ec2800": [
+  15415296,
+  61420,
+  61440,
+  "Find and destroy the jammer"
+ ],
+ "02:00ec2900": [
+  15415296,
+  61424,
+  61888,
+  "Godannar lost"
+ ],
+ "02:00ed4420": [
+  15478784,
+  70664,
+  70688,
+  "Destroy the demon army"
+ ],
+ "02:00ed44d0": [
+  15478784,
+  70668,
+  71056,
+  "Raideen or RahXephon lost"
+ ],
+ "02:00ee55c0": [
+  15550464,
+  69024,
+  69056,
+  "Defeat all"
+ ],
+ "02:00ee5660": [
+  15550464,
+  69028,
+  69232,
+  "Industrial core lost"
+ ],
+ "02:00ee5740": [
+  15550464,
+  69032,
+  69568,
+  "Godannar lost"
+ ],
+ "02:00ee57e0": [
+  15550464,
+  69036,
+  69792,
+  "COMPLEX"
+ ],
+ "02:00ef5800": [
+  15622144,
+  63468,
+  63488,
+  "Rescue Mao from Darkron"
+ ],
+ "02:00ef58f0": [
+  15622144,
+  63472,
+  63872,
+  "Kudo's VF-0A lost"
+ ],
+ "02:00ef59b0": [
+  15622144,
+  63476,
+  64160,
+  "Darkron escapes"
+ ],
+ "02:00ef5a40": [
+  15622144,
+  63480,
+  64416,
+  "Defeat all"
+ ],
+ "02:00f06fb0": [
+  15687680,
+  69536,
+  69552,
+  "Defeat all"
+ ],
+ "02:00f07050": [
+  15687680,
+  69540,
+  69728,
+  "Habakiri lost"
+ ],
+ "02:00f070c0": [
+  15687680,
+  69544,
+  69952,
+  "Dunbine lost"
+ ],
+ "02:00f17730": [
+  15759360,
+  65308,
+  65328,
+  "Support Billbine and repel all foes"
+ ],
+ "02:00f17870": [
+  15759360,
+  65312,
+  65904,
+  "Billbine lost"
+ ],
+ "02:00f28fb0": [
+  15826944,
+  69532,
+  69552,
+  "Keep Guzard out of the city"
+ ],
+ "02:00f290a0": [
+  15826944,
+  69536,
+  70000,
+  "Dancouga lost"
+ ],
+ "02:00f29130": [
+  15826944,
+  69540,
+  70224,
+  "Guzard reaches the city center"
+ ],
+ "02:00f3b920": [
+  15898624,
+  73992,
+  74016,
+  "Defeat foes before they cross the canyon"
+ ],
+ "02:00f3ba30": [
+  15898624,
+  73996,
+  74672,
+  "Billbine lost"
+ ],
+ "02:00f3bac0": [
+  15898624,
+  74000,
+  74896,
+  "Foes break through and sink the Goraon"
+ ],
+ "02:00f3bbd0": [
+  15898624,
+  74004,
+  75520,
+  "GORAON"
+ ],
+ "02:00f51350": [
+  15974400,
+  86848,
+  86864,
+  "Escort the Archangel"
+ ],
+ "02:00f51430": [
+  15974400,
+  86852,
+  87200,
+  "Archangel sunk"
+ ],
+ "02:00f514f0": [
+  15974400,
+  86856,
+  87440,
+  "Freedom lost"
+ ],
+ "02:00f632b0": [
+  16062464,
+  72332,
+  72368,
+  "Defeat foes and seal the enemy base entrances"
+ ],
+ "02:00f63420": [
+  16062464,
+  72336,
+  73104,
+  "Great Mazinger or Z lost"
+ ],
+ "02:00f63560": [
+  16062464,
+  72340,
+  73504,
+  "Fewer than four allies left"
+ ],
+ "02:00f63650": [
+  16062464,
+  72344,
+  73952,
+  "Find and seal all enemy base entrances"
+ ],
+ "02:00f63770": [
+  16062464,
+  72348,
+  74576,
+  "Great Mazinger lost"
+ ],
+ "02:00f63840": [
+  16062464,
+  72352,
+  74896,
+  "Four or fewer allies left"
+ ],
+ "02:00f733c0": [
+  16138240,
+  62380,
+  62400,
+  "Defend core. Defeat all"
+ ],
+ "02:00f734e0": [
+  16138240,
+  62384,
+  62784,
+  "Core lost"
+ ],
+ "02:00f73580": [
+  16138240,
+  62388,
+  62944,
+  "Great Mazinger lost"
+ ],
+ "02:00f73650": [
+  16138240,
+  62392,
+  63264,
+  "CORE"
+ ],
+ "02:00f846f0": [
+  16201728,
+  69344,
+  69360,
+  "Destroy all Mechanical Beasts"
+ ],
+ "02:00f847c0": [
+  16201728,
+  69348,
+  69840,
+  "Mazinger Z lost"
+ ],
+ "02:00f84860": [
+  16201728,
+  69352,
+  70096,
+  "Any unit enters the restricted area"
+ ],
+ "02:00f94f50": [
+  16273408,
+  65328,
+  65360,
+  "Defeat foes before they reach the city"
+ ],
+ "02:00f95080": [
+  16273408,
+  65332,
+  65984,
+  "Godannar lost"
+ ],
+ "02:00f95120": [
+  16273408,
+  65336,
+  66208,
+  "Enemy reaches the west edge"
+ ],
+ "02:00f951d0": [
+  16273408,
+  65340,
+  66656,
+  "Godannar or Go Okusaer lost"
+ ],
+ "02:00fa57a0": [
+  16340992,
+  65408,
+  65440,
+  "Defeat each foe within its time limit"
+ ],
+ "02:00fa58c0": [
+  16340992,
+  65412,
+  66048,
+  "Great Mazinger or Z lost"
+ ],
+ "02:00fa5a00": [
+  16340992,
+  65416,
+  66448,
+  "Great Dark General detects you"
+ ],
+ "02:00fa5ac0": [
+  16340992,
+  65420,
+  66944,
+  "Defeat the Great Dark General"
+ ],
+ "02:00fb8570": [
+  16408576,
+  75088,
+  75120,
+  "Guard Audhumla and defeat all foes"
+ ],
+ "02:00fb86b0": [
+  16408576,
+  75092,
+  75680,
+  "Zeta Gundam lost"
+ ],
+ "02:00fb8740": [
+  16408576,
+  75096,
+  75952,
+  "Destroy Sudori's main wing engines"
+ ],
+ "02:00fb8850": [
+  16408576,
+  75100,
+  76512,
+  "Sudori collides with Audhumla"
+ ],
+ "02:00fc8780": [
+  16486400,
+  63340,
+  63360,
+  "Destroy the Destroid Monster"
+ ],
+ "02:00fc88a0": [
+  16486400,
+  63344,
+  63824,
+  "Ally lost"
+ ],
+ "02:00fc8990": [
+  16486400,
+  63348,
+  63984,
+  "MONSTER"
+ ],
+ "02:00fc8a60": [
+  16486400,
+  63352,
+  64112,
+  "Escape to the west"
+ ],
+ "02:00fd7c70": [
+  16551936,
+  60512,
+  60528,
+  "Guard Mu ship. Defeat all"
+ ],
+ "02:00fd7dd0": [
+  16551936,
+  60516,
+  60944,
+  "Mu ship lost"
+ ],
+ "02:00fd7e70": [
+  16551936,
+  60520,
+  61152,
+  "Raideen lost"
+ ],
+ "02:00fe7280": [
+  16613376,
+  62068,
+  62080,
+  "Destroy Barao and his demon army"
+ ],
+ "02:00fe73a0": [
+  16613376,
+  62072,
+  62608,
+  "Raideen lost"
+ ],
+ "02:00ff7f10": [
+  16676864,
+  67320,
+  67344,
+  "Reach the far end"
+ ],
+ "02:00ff7fe0": [
+  16676864,
+  67324,
+  67632,
+  "Dancouga lost"
+ ],
+ "02:00ff8070": [
+  16676864,
+  67328,
+  67856,
+  "Destroy Guzard"
+ ],
+ "02:00ff8110": [
+  16676864,
+  67332,
+  68096,
+  "Destroy Ascalon"
+ ],
+ "02:01007e90": [
+  16746496,
+  63084,
+  63120,
+  "Find and destroy Abyss"
+ ],
+ "02:01007f50": [
+  16746496,
+  63088,
+  63488,
+  "Getter Robo destroyed"
+ ],
+ "02:01007ff0": [
+  16746496,
+  63092,
+  63840,
+  "Defeat all"
+ ],
+ "02:01008090": [
+  16746496,
+  63096,
+  64016,
+  "Destroy Abyss before time runs out"
+ ],
+ "02:01008180": [
+  16746496,
+  63100,
+  64576,
+  "Time up and Abyss escapes"
+ ],
+ "02:0101bfe0": [
+  16812032,
+  79816,
+  79840,
+  "Drive the Gea Garing out of the city"
+ ],
+ "02:0101c110": [
+  16812032,
+  79820,
+  80432,
+  "Freedom lost"
+ ],
+ "02:0101c1a0": [
+  16812032,
+  79824,
+  80640,
+  "Defeat all"
+ ],
+ "02:0102e570": [
+  16893952,
+  73048,
+  73072,
+  "Escort Gran Garan and defeat the enemy"
+ ],
+ "02:0102e6a0": [
+  16893952,
+  73052,
+  73696,
+  "Gran Garan sunk"
+ ],
+ "02:0102e750": [
+  16893952,
+  73056,
+  73952,
+  "Billbine lost"
+ ],
+ "02:0102e7e0": [
+  16893952,
+  73060,
+  74176,
+  "Destroy Ascalon"
+ ],
+ "02:0103d920": [
+  16969728,
+  59660,
+  59680,
+  "Defeat all"
+ ],
+ "02:0103d9c0": [
+  16969728,
+  59664,
+  59856,
+  "All allies lost"
+ ],
+ "02:01052c50": [
+  17031168,
+  85044,
+  85072,
+  "Protect the GOUF Ignited"
+ ],
+ "02:01052d40": [
+  17031168,
+  85048,
+  85472,
+  "GOUF Ignited lost"
+ ],
+ "02:01052e10": [
+  17031168,
+  85052,
+  85760,
+  "Billbine lost"
+ ],
+ "02:01052ea0": [
+  17031168,
+  85056,
+  85984,
+  "Destroy the Will Wipps"
+ ],
+ "02:01052f80": [
+  17031168,
+  85060,
+  86352,
+  "Gran Garan sunk"
+ ],
+ "02:01053030": [
+  17031168,
+  85064,
+  86608,
+  "WILL WIPPS"
+ ],
+ "02:01062e20": [
+  17119232,
+  62984,
+  63008,
+  "Defeat all"
+ ],
+ "02:01062ec0": [
+  17119232,
+  62988,
+  63184,
+  "Billbine lost"
+ ],
+ "02:010721f0": [
+  17182720,
+  61916,
+  61936,
+  "Guard Eternal and defeat all foes"
+ ],
+ "02:01072310": [
+  17182720,
+  61920,
+  62480,
+  "Eternal sunk"
+ ],
+ "02:010723a0": [
+  17182720,
+  61924,
+  62688,
+  "Ally lost"
+ ],
+ "02:010820c0": [
+  17246208,
+  63660,
+  63680,
+  "Defeat all"
+ ],
+ "02:01082160": [
+  17246208,
+  63664,
+  63856,
+  "All allies lost"
+ ],
+ "02:010921c0": [
+  17311744,
+  63916,
+  63936,
+  "Defeat all"
+ ],
+ "02:01092260": [
+  17311744,
+  63920,
+  64112,
+  "All allies lost"
+ ],
+ "02:010a3640": [
+  17377280,
+  69152,
+  69184,
+  "Reach the far end and destroy the control core"
+ ],
+ "02:010a37d0": [
+  17377280,
+  69156,
+  69936,
+  "Zeta Gundam lost"
+ ],
+ "02:010a3860": [
+  17377280,
+  69160,
+  70208,
+  "Time up and Requiem fires"
+ ],
+ "02:010a3960": [
+  17377280,
+  69164,
+  70624,
+  "Destroy The O"
+ ],
+ "02:010b4910": [
+  17448960,
+  67828,
+  67856,
+  "Reunite the escape and rescue teams"
+ ],
+ "02:010b4a30": [
+  17448960,
+  67832,
+  68432,
+  "Ally lost"
+ ],
+ "02:010b4b20": [
+  17448960,
+  67836,
+  68592,
+  "Escape via the checkpoint with all units"
+ ],
+ "02:010c5ae0": [
+  17518592,
+  68296,
+  68320,
+  "Defeat all"
+ ],
+ "02:010c5b80": [
+  17518592,
+  68300,
+  68496,
+  "All allies lost"
+ ],
+ "02:010c5c20": [
+  17518592,
+  68304,
+  68752,
+  "Argama sunk"
+ ],
+ "02:010d8bc0": [
+  17588224,
+  76700,
+  76736,
+  "Repel Axis"
+ ],
+ "02:010d8c70": [
+  17588224,
+  76704,
+  76912,
+  "Max's VF-1A (S) lost"
+ ],
+ "02:010d8d80": [
+  17588224,
+  76708,
+  77248,
+  "Kudo's VF-0A or Ame no Habakiri lost"
+ ],
+ "02:010d8e90": [
+  17588224,
+  76712,
+  77840,
+  "Bird Human's head destroyed"
+ ],
+ "02:010d8f20": [
+  17588224,
+  76716,
+  78288,
+  "Repel the Meltrandi"
+ ],
+ "02:010d9000": [
+  17588224,
+  76720,
+  78608,
+  "Defeat the awakened Bird Human"
+ ],
+ "02:010d90d0": [
+  17588224,
+  76724,
+  79104,
+  "Kudo's VF-0A lost"
+ ],
+ "02:010d9190": [
+  17588224,
+  76728,
+  79392,
+  "Ame no Habakiri lost"
+ ],
+ "02:010ef920": [
+  17668096,
+  90376,
+  90400,
+  "Get crates. Defeat foes"
+ ],
+ "02:010efa40": [
+  17668096,
+  90380,
+  90784,
+  "Combattler V lost"
+ ],
+ "02:010efb00": [
+  17668096,
+  90384,
+  91072,
+  "Enemy takes 6 crates"
+ ],
+ "02:010efbf0": [
+  17668096,
+  90388,
+  91408,
+  "Enemy takes 8 crates"
+ ],
+ "02:010efce0": [
+  17668096,
+  90392,
+  91744,
+  "Ame no Habakiri lost"
+ ],
+ "02:010ff6a0": [
+  17760256,
+  63108,
+  63136,
+  "Locate RahXephon"
+ ],
+ "02:010ff760": [
+  17760256,
+  63112,
+  63408,
+  "Vermillion or Ame no Habakiri lost"
+ ],
+ "02:010ff8a0": [
+  17760256,
+  63116,
+  63968,
+  "Repel the MU Dolems"
+ ],
+ "02:01111f20": [
+  17825792,
+  73484,
+  73504,
+  "Destroy the Magma Beast army"
+ ],
+ "02:01111fe0": [
+  17825792,
+  73488,
+  73968,
+  "Destroy the flying fortress Bramble"
+ ],
+ "02:011120d0": [
+  17825792,
+  73492,
+  74544,
+  "Combattler V lost"
+ ],
+ "02:01112190": [
+  17825792,
+  73496,
+  74832,
+  "Combattler V or VT-1 lost"
+ ],
+ "02:011236d0": [
+  17901568,
+  69312,
+  69328,
+  "Defeat all"
+ ],
+ "02:01123770": [
+  17901568,
+  69316,
+  69504,
+  "All allies lost"
+ ],
+ "02:01123810": [
+  17901568,
+  69320,
+  69760,
+  "RahXephon lost"
+ ],
+ "02:01135c30": [
+  17973248,
+  72740,
+  72752,
+  "Defeat all"
+ ],
+ "02:01135cd0": [
+  17973248,
+  72744,
+  72928,
+  "All allies lost"
+ ],
+ "02:01146180": [
+  18046976,
+  65888,
+  65920,
+  "Defeat all"
+ ],
+ "02:01146220": [
+  18046976,
+  65892,
+  66096,
+  "Strike Freedom lost"
+ ],
+ "02:01146300": [
+  18046976,
+  65896,
+  66416,
+  "Eternal sunk"
+ ],
+ "02:01146390": [
+  18046976,
+  65900,
+  66624,
+  "Ally caught in GENESIS"
+ ],
+ "02:0115d4e0": [
+  18114560,
+  93376,
+  93408,
+  "Defeat all"
+ ],
+ "02:0115d580": [
+  18114560,
+  93380,
+  93584,
+  "IJ lost"
+ ],
+ "02:0115d690": [
+  18114560,
+  93384,
+  93712,
+  "Archangel sunk"
+ ],
+ "02:0115d750": [
+  18114560,
+  93388,
+  93952,
+  "Sink Minerva"
+ ],
+ "02:0116f2b0": [
+  18208768,
+  72352,
+  72368,
+  "Wipe out the main MU force"
+ ],
+ "02:0116f370": [
+  18208768,
+  72356,
+  72800,
+  "Vermillion lost"
+ ],
+ "02:0117f690": [
+  18282496,
+  65144,
+  65168,
+  "Destroy the Super Mimetic Beast"
+ ],
+ "02:0117f720": [
+  18282496,
+  65148,
+  65680,
+  "Godannar or Go Okusaer lost"
+ ],
+ "02:0118fb70": [
+  18350080,
+  64348,
+  64368,
+  "Defeat all"
+ ],
+ "02:0118fc10": [
+  18350080,
+  64352,
+  64544,
+  "RahXephon lost"
+ ],
+ "02:011a2660": [
+  18415616,
+  75332,
+  75360,
+  "Defeat all"
+ ],
+ "02:011a2700": [
+  18415616,
+  75336,
+  75536,
+  "Ame no Habakiri lost"
+ ],
+ "02:011a2780": [
+  18415616,
+  75340,
+  75872,
+  "Destroy the enemy ship's main gun"
+ ],
+ "02:011a2830": [
+  18415616,
+  75344,
+  76416,
+  "Time up and the main gun fires"
+ ],
+ "02:011b29b0": [
+  18493440,
+  63892,
+  63920,
+  "Reach the far end before time runs out"
+ ],
+ "02:011b2ae0": [
+  18493440,
+  63896,
+  64544,
+  "Ichijo's VF-1S lost"
+ ],
+ "02:011b2ba0": [
+  18493440,
+  63900,
+  64864,
+  "Time runs out"
+ ],
+ "02:011c6480": [
+  18558976,
+  78952,
+  78976,
+  "Destroy Azoeb, the last Nemesis"
+ ],
+ "02:011c65b0": [
+  18558976,
+  78956,
+  79488,
+  "All allies lost"
+ ],
+ "02:01245700": [
+  19099648,
+  59104,
+  59136,
+  "Attack both enemy squads at once"
+ ],
+ "02:012457e0": [
+  19099648,
+  59108,
+  59664,
+  "Foes escape after a mistimed attack"
+ ],
+ "02:012458d0": [
+  19099648,
+  59112,
+  60240,
+  "Any ally lost"
+ ],
+ "02:012459b0": [
+  19099648,
+  59116,
+  60464,
+  "Defeat all"
+ ],
+ "02:012560c0": [
+  19161088,
+  65704,
+  65728,
+  "Find and destroy the Mimetic Beasts"
+ ],
+ "02:012561a0": [
+  19161088,
+  65708,
+  66304,
+  "Ally lost"
+ ],
+ "02:01256290": [
+  19161088,
+  65712,
+  66464,
+  "Find and destroy all Mimetic Beast eggs"
+ ]
+}

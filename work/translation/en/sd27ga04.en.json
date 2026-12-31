@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:0578e800",
+  "sha256": "4789fe4e4a844c6dc768266dc87e64ab974da44cd85ca1b90efd3a73d619bd24",
+  "en": "Haman!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578e860",
+  "sha256": "e46983dac116a069a48282710e8baa46f8f4550fea70f38be38aa422596bf6a2",
+  "en": "Hmm?! Char? No… Who is it? A Newtype?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578e9e0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578ea10",
+  "sha256": "6eb0a49da1528b3d258fdc4a86ff70154089955debb12d98f32b40eb6c513ea9",
+  "en": "Ugh! What's this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578eaa0",
+  "sha256": "198323a95b0c832d18a8d60ec6365251fd5b04084aaa55edbe1bfbfad478c351",
+  "en": "It can't be… But somehow I feel like we met a long, long time ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578ecb0",
+  "sha256": "a49b1b1d2e62dc448420af6602b6f695c9e59a8de7ed8c8e953f3edbd7e9ea78",
+  "en": "What does this mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578ed70",
+  "sha256": "b6b264739eec96cbadee7bd8e6bf86e91b84cfba94e140380bacc2fa691da8ba",
+  "en": "Ah! A dream…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578edf0",
+  "sha256": "58fe443a8d46b38b93e04d45fb4073cc10f0d333eb56286dfa320b4bc1da1e36",
+  "en": "Stop it, Haman!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578ee90",
+  "sha256": "9897a3587ddb5ab42b05b9bca8a2ccbdaf8240cabc1e49e661ada2e0c2ff14fc",
+  "en": "How familiar of you, Zeta! So you're the one who shook my resolve!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f000",
+  "sha256": "5ced3b0955bdb7aca5b2990794fab91529a2a4b6e66431efe34b9513b43bf502",
+  "en": "How dare you barge into my mind like that?! Have you no shame, you wretch?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f190",
+  "sha256": "8dd1f044f93c6d2eb066ac0a8d850d94ac905426559bd2b18ea2ad8e7d347855",
+  "en": "Stop! We might be able to understand each other!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f300",
+  "sha256": "bd67c582bfe6562c903f3be816498b65dbd9817e5280235e07918ff1409b529a",
+  "en": "Silence! You're just like Char!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f400",
+  "sha256": "5cff8fefe0b56869a6b2f587bccf6dc04726d0d74f6226105fd7c94734ed7371",
+  "en": "You certainly seem to have remarkable gifts…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f570",
+  "sha256": "3648e760a89cea59cbbecebe740a2c73493e1b135117f4def51e7e364c7463f9",
+  "en": "But I won't forgive your insolence! Die!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f6b0",
+  "sha256": "51fad8e4bb89b43ead525590b3eb05dc683d31fea5d93e7e6889e3a0af22bb5f",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f700",
+  "sha256": "9b244d4c5a40f3a18eb4ca1323fedf824d32b8f265f529dec3ae670000d9b151",
+  "en": "Damn! That's it for now! We'll regroup! All units, withdraw!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578f8b0",
+  "sha256": "76f5dd79b6f060eacd4fdea0b5f7a79d85602bcc2b67cfdcf2ef0abf8d5bf15b",
+  "en": "A-Force… You'll regret this! I swear you will!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578fa30",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0578fa80",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ }
+]

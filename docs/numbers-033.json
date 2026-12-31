@@ -1,0 +1,400 @@
+{
+ "check": "Multi-digit numbers in scenario dialogue, excluding speaker names and glyph tokens. Original source order compared to written English digits.",
+ "findings": "Spelled numbers, implied percentages, date format, thousands separators, exponents and references reordered in English. Restored the addressee in sd11_12.",
+ "rows": [
+  {
+   "group": "sd01_01",
+   "id": "03:09ad4680",
+   "sha256": "e136a9dae60f9f7dee99485f3801c3355c1466b6abee82da9e7206971426ecf3",
+   "digits": [
+    "20"
+   ]
+  },
+  {
+   "group": "sd04gb00",
+   "id": "03:00de1070",
+   "sha256": "f4626dbf25d310f87adf1e283547336343773827f0368deb3567229d48d9549e",
+   "digits": [
+    "10"
+   ]
+  },
+  {
+   "group": "sd05_06",
+   "id": "03:0b234490",
+   "sha256": "340f1e50249d41f1f043016cfc971c748117363f1ef70cc4980cd79f7467fd55",
+   "digits": [
+    "60"
+   ]
+  },
+  {
+   "group": "sd05_06",
+   "id": "03:0b234e50",
+   "sha256": "b8fc6d8f4b8102cb7597051f445991409c3a24d02a8ba0f74d82f82a067941b8",
+   "digits": [
+    "15"
+   ]
+  },
+  {
+   "group": "sd09gb03",
+   "id": "03:01cb78a0",
+   "sha256": "edc01abc0523de096427d1f1a719e359971a48ae15d78656664d7e71d8e18d71",
+   "digits": [
+    "11"
+   ]
+  },
+  {
+   "group": "sd11_12",
+   "id": "03:109ea6d0",
+   "sha256": "eab14c4ea1c207ccc5cd17164eefc5a4db78f7ec1bcbff9efd27c5ec4eae8c78",
+   "digits": [
+    "60"
+   ]
+  },
+  {
+   "group": "sd11gb00",
+   "id": "03:022684b0",
+   "sha256": "b6dbf7b936b3a5c0c56086e27d3c29094d31ff6ffb0a32b244f8224eb66b0116",
+   "digits": [
+    "10"
+   ]
+  },
+  {
+   "group": "sd11gb05",
+   "id": "03:023e4210",
+   "sha256": "fe9414f1abc2529b4cb97674ef3053c1690a4cac0c6cb8ed63f500ab7e2dd499",
+   "digits": [
+    "11"
+   ]
+  },
+  {
+   "group": "sd13_04",
+   "id": "03:1188fb00",
+   "sha256": "6c9f9109f26867b842ba1737804dfe7ad55089496450503bb6b83b25b6c3e677",
+   "digits": [
+    "30"
+   ]
+  },
+  {
+   "group": "sd13ga04",
+   "id": "03:0279a950",
+   "sha256": "0f48479166d7caf4414df758ce671a5fef8d333b5a0a89b827e1c8a868bcbffd",
+   "digits": [
+    "30"
+   ]
+  },
+  {
+   "group": "sd14_05",
+   "id": "03:11f50da0",
+   "sha256": "b30b80848a9a39469663162d8b065b9ac1045bc86459298791ec4e1d65959b0a",
+   "digits": [
+    "11"
+   ]
+  },
+  {
+   "group": "sd16_05",
+   "id": "03:1363bc70",
+   "sha256": "49c0f2ca1b3b56760e77ebd3450da41cf367c87c848c7efb2edccda88855a1c2",
+   "digits": [
+    "100"
+   ]
+  },
+  {
+   "group": "sd18ga05",
+   "id": "03:03b67d30",
+   "sha256": "8475bad661a3efaeea446a50a359ead4d84af537f72b4e00faa9d9b9a1ab7220",
+   "digits": [
+    "30"
+   ]
+  },
+  {
+   "group": "sd23gb00",
+   "id": "03:04bff730",
+   "sha256": "51b5b36116efec23e80fdcfa12f2df136e0f9f8489c67b0562ad1e3f22191aa1",
+   "digits": [
+    "10"
+   ]
+  },
+  {
+   "group": "sd23gb02",
+   "id": "03:04c82610",
+   "sha256": "84acebe7bc4765e9ce87b9b83dfd9ae43437883a2c03ee360f5eebb183356f8e",
+   "digits": [
+    "6000"
+   ]
+  },
+  {
+   "group": "sd24_07",
+   "id": "03:188ef540",
+   "sha256": "657b0b8172d1e4acae66d7596d05cee1b7baf2f60ba6c9d99bb53a343bd6dceb",
+   "digits": [
+    "100"
+   ]
+  },
+  {
+   "group": "sd24gb04",
+   "id": "03:04fc8b60",
+   "sha256": "d22f9fb97db83ae3bbf7033b146941883f891296f20daf44a67505094643a4fb",
+   "digits": [
+    "06",
+    "06",
+    "03"
+   ]
+  },
+  {
+   "group": "sd24gb04",
+   "id": "03:04fc8d40",
+   "sha256": "62cf298062c8bad5822f83928fa65dda7f92894103f4756c932416debc91e2e9",
+   "digits": [
+    "03",
+    "03",
+    "06"
+   ]
+  },
+  {
+   "group": "sd26_01",
+   "id": "03:1a11e090",
+   "sha256": "d4cc416f940a760e519a0d03b8aaf09e40300f78078d872e2e5ba21892f318fd",
+   "digits": [
+    "11",
+    "29"
+   ]
+  },
+  {
+   "group": "sd26_09",
+   "id": "03:1af59e80",
+   "sha256": "714c91a87447aa9198eb3bcd87288218aa705de20d6b7a546ec8a3803f89584a",
+   "digits": [
+    "3000"
+   ]
+  },
+  {
+   "group": "sd26_10",
+   "id": "03:1b103810",
+   "sha256": "350956bdc75140d5b8fc1ce6b16dd038b010173714207f5db69d10146c9b3e6d",
+   "digits": [
+    "12"
+   ]
+  },
+  {
+   "group": "sd26_12",
+   "id": "03:1b3ad000",
+   "sha256": "d240b2c9265d46242aaf66176456cd40223c5c6789d59ba429c02d63085d692c",
+   "digits": [
+    "10"
+   ]
+  },
+  {
+   "group": "sd27_03",
+   "id": "03:1c06c3d0",
+   "sha256": "b5d80b081c60daeac3ea89b56fabc397567aede3999b926592dd7f2bc15c804b",
+   "digits": [
+    "15"
+   ]
+  },
+  {
+   "group": "sd29_02",
+   "id": "03:1dc505d0",
+   "sha256": "a3285f2fce0debd8fc3ea1350e6cdeffb5eff6afa24a7f9ed98a7c2118e74796",
+   "digits": [
+    "30"
+   ]
+  },
+  {
+   "group": "sd29_02",
+   "id": "03:1dc508a0",
+   "sha256": "eb5250fcbe8af598928dceac9d60a840948065a32b20c2b458031fda7f5b8c28",
+   "digits": [
+    "3000"
+   ]
+  },
+  {
+   "group": "sd31_10",
+   "id": "03:200c15a0",
+   "sha256": "6d786ab522535c763a45050ea3241676334d459a8f6c14d991af7c4f3dfcccdc",
+   "digits": [
+    "42"
+   ]
+  },
+  {
+   "group": "sd31ga04",
+   "id": "03:05fb9030",
+   "sha256": "1ec59cd92d17e868a42b123ffdc19d56d5352d1f78f6214ceb0ba8642e88aac1",
+   "digits": [
+    "01",
+    "07"
+   ]
+  },
+  {
+   "group": "sd32_15",
+   "id": "03:2088bf60",
+   "sha256": "399066180fca921bccac8a4d13cb6bf9c4037c4910d14f821ce233250c9d04ed",
+   "digits": [
+    "60"
+   ]
+  },
+  {
+   "group": "sd33_07",
+   "id": "03:20fe8470",
+   "sha256": "ee43dd8265e7fe9d8bf42b9864bd229e841d2c301126972ff6b1f35099d2d0de",
+   "digits": [
+    "15"
+   ]
+  },
+  {
+   "group": "sd33_07",
+   "id": "03:20fe89a0",
+   "sha256": "2abe849b390470eebe596f8deed5ef53490ab64a8abdeed56e391fec1ee41670",
+   "digits": [
+    "20"
+   ]
+  },
+  {
+   "group": "sd33_07",
+   "id": "03:20fe8cb0",
+   "sha256": "95e1efb187e95c797a2eb059e0bb0024572605c463f642f0f80708c5c22cef08",
+   "digits": [
+    "30"
+   ]
+  },
+  {
+   "group": "sd34_04",
+   "id": "03:216cc550",
+   "sha256": "cf84d8975a1c5c67f7fe6843abe632fd162348e124ad13eb996be8e651df001f",
+   "digits": [
+    "20"
+   ]
+  },
+  {
+   "group": "sd35_09",
+   "id": "03:22952690",
+   "sha256": "c9e7e12753cd6f5ad863787d23db5e5b9685db1c59591b7549aa39c799b2a44a",
+   "digits": [
+    "11"
+   ]
+  },
+  {
+   "group": "sd35_12",
+   "id": "03:22ee5780",
+   "sha256": "8929fc4cdfb642176a03751f15bdcef3c29c19b986ae4ab312aa5de6dbd576e7",
+   "digits": [
+    "85",
+    "10"
+   ]
+  },
+  {
+   "group": "sd35_12",
+   "id": "03:22ee5950",
+   "sha256": "25d4e4f66093754653e656f9142e6aa36a19461db8aaced0afb3f573784fe86b",
+   "digits": [
+    "60"
+   ]
+  },
+  {
+   "group": "sd35_14",
+   "id": "03:23718b60",
+   "sha256": "6b00fe34131a630c260febb4eeef0c8c5c3b3131f121664bb8ff91f1d6b3f324",
+   "digits": [
+    "13",
+    "90"
+   ]
+  },
+  {
+   "group": "sd35_14",
+   "id": "03:23718d60",
+   "sha256": "b358b96a1de2897672bcd84a234b4c0d949735a3a52d44e9b6d4f7dcea765c1b",
+   "digits": [
+    "60"
+   ]
+  },
+  {
+   "group": "sd35ga01",
+   "id": "03:06c82030",
+   "sha256": "ca758adf993e108952b65c3d6dfe6fe0bee0d0c8148217b222644fbeac197eed",
+   "digits": [
+    "90"
+   ]
+  },
+  {
+   "group": "sd35ga02",
+   "id": "03:06de9040",
+   "sha256": "251dc695405c63a57c42f5acc9e1046dd0060f136c233ff6fc01370b88363e00",
+   "digits": [
+    "90"
+   ]
+  },
+  {
+   "group": "sd36_05",
+   "id": "03:247e0270",
+   "sha256": "70ade37526d37086d1cb8fd2f3b1d0c7739ee997d1c44118329f2a1f816383f6",
+   "digits": [
+    "10"
+   ]
+  },
+  {
+   "group": "sd36_08",
+   "id": "03:24aa53b0",
+   "sha256": "cc32b4ca41c68be8bd20d95c4e0b90c53c740065dab530a38dd89ed7501296ef",
+   "digits": [
+    "24"
+   ]
+  },
+  {
+   "group": "sd36_11",
+   "id": "03:24cf5390",
+   "sha256": "cbd39050b96f084ef3cc70717630e8856a219c857df05d4a8a937a1be9299a10",
+   "digits": [
+    "10",
+    "10",
+    "27"
+   ]
+  },
+  {
+   "group": "sd36_11",
+   "id": "03:24cf6d50",
+   "sha256": "b667bb52c7cdd22eb34bd481d8f25c0b5c23e8d1584d548df2c111d0e104a6a8",
+   "digits": [
+    "100"
+   ]
+  },
+  {
+   "group": "sd37_bf",
+   "id": "03:27d442f0",
+   "sha256": "edcb617aeefcb1c1f64711a48cbe1dd176411d352716b0f8046aaa82fb455905",
+   "digits": [
+    "17"
+   ]
+  },
+  {
+   "group": "sd37_bf",
+   "id": "03:27d44950",
+   "sha256": "a397fa1c1de2676ca3e0b847cc9e415dd1a33ed0c486b3c72bf4772f891633a9",
+   "digits": [
+    "11"
+   ]
+  },
+  {
+   "group": "sd37gb01",
+   "id": "03:07abd450",
+   "sha256": "b775a618fc9638394254fc9358a8d5992e3337b7bc7c20d453da180afeec4c1f",
+   "digits": [
+    "11"
+   ]
+  },
+  {
+   "group": "sd38_13",
+   "id": "03:28f23be0",
+   "sha256": "a961c8bafc008f39d8d109d21432dabca9383e7eb2d140c3d41d19d279ac626d",
+   "digits": [
+    "50"
+   ]
+  },
+  {
+   "group": "sd38_28",
+   "id": "03:2b65d120",
+   "sha256": "503ced0e53417661c3884393ad8c6e7e6c8b94fb0be67b95c83122d808e185c2",
+   "digits": [
+    "15"
+   ]
+  }
+ ]
+}

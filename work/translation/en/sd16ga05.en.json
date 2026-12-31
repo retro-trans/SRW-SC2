@@ -1,0 +1,16 @@
+[
+ {
+  "id": "03:03364970",
+  "sha256": "79cf1bd7b6a0f217174a31492a983d3bc2549c16271cbe30acb60358056682f5",
+  "en": "Dar! Niette! Let's hit them with the Tripler!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03364ad0",
+  "sha256": "e151f0c766b992a535b496b850451a98397d32625806f92b94889962e952809f",
+  "en": "Galamity",
+  "name": true,
+  "status": "reviewed"
+ }
+]

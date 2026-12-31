@@ -1,0 +1,236 @@
+[
+ {
+  "member": "sd13ga00",
+  "original": 40426768,
+  "relocated": true,
+  "sha256": "7beb16bbf394472d0d525f69b33a15e50f29c54857a345d1d7367b5fe25c5385"
+ },
+ {
+  "member": "sd02_00",
+  "original": 167688032,
+  "relocated": false,
+  "sha256": "6846becd59e23adbdc6204cfe2f8f3e0d0354c7beb3b758d8e631d4d3f01311a"
+ },
+ {
+  "member": "sd02_00",
+  "original": 167702128,
+  "relocated": false,
+  "sha256": "bb9effb3c5fa590b49f6d94ed11c336a35f668451622f9e9a05c9e13469dbd0c"
+ },
+ {
+  "member": "sd03_03",
+  "original": 175250448,
+  "relocated": true,
+  "sha256": "0ceeb0818b91c95cc0a5db07719dfd1668773fa6bdf5f344f96a4e6bc5edfb7d"
+ },
+ {
+  "member": "sd03_04",
+  "original": 175421104,
+  "relocated": true,
+  "sha256": "3283cf2024f1111e12291ef24bf3dd1f4dc29315fd7591b522ae3237ec141002"
+ },
+ {
+  "member": "sd04_00",
+  "original": 175558944,
+  "relocated": true,
+  "sha256": "79dd0b5fc57e56b710b38dece4aa5498ef391a9d6a7c41c7b2fa7462c508babb"
+ },
+ {
+  "member": "sd05_01",
+  "original": 181296032,
+  "relocated": true,
+  "sha256": "414ff80276e3bb090035ea0255465c992fa17e2a8f4ad707c08b3b5ff61c7617"
+ },
+ {
+  "member": "sd05_03",
+  "original": 181936288,
+  "relocated": true,
+  "sha256": "098b1ca88b1704c7ca91e930120f015d16921c2a3bab971ba88978bdc39e8c3a"
+ },
+ {
+  "member": "sd06_00",
+  "original": 190645888,
+  "relocated": true,
+  "sha256": "c1f8b38265511eeb6acb25ed5380a11d56d4631fd45777fa4b3d282b7fc22c16"
+ },
+ {
+  "member": "sd06_00",
+  "original": 190659984,
+  "relocated": true,
+  "sha256": "f57396f1c7157ff1933d4bfbcf669f0df1f8f7e3012076feb240d29f0cf78faf"
+ },
+ {
+  "member": "sd06_05",
+  "original": 204557616,
+  "relocated": true,
+  "sha256": "5b89f32f714dd4ecd22142303b2f100c9058681b5a115a8fd5295330d1aae1be"
+ },
+ {
+  "member": "sd06_06",
+  "original": 204962864,
+  "relocated": true,
+  "sha256": "41e1e3821a80ad0caed6dba95f3ed2232511d045573c85bec48221da8f5125bd"
+ },
+ {
+  "member": "sd07_01",
+  "original": 206779856,
+  "relocated": true,
+  "sha256": "ff726e1394d58340439fa8714a18537c76c350013a0984cb259b3e154c464727"
+ },
+ {
+  "member": "sd09_00",
+  "original": 232680464,
+  "relocated": true,
+  "sha256": "23214bdb470d3ce4955d7b215add8758522a8c75b99eaacad715c45d5de06b6d"
+ },
+ {
+  "member": "sd09_00",
+  "original": 232694560,
+  "relocated": true,
+  "sha256": "1a2516e9cc2a4995739d62617d1dbdc9b4f56d372e08df2757f3926b2a472e68"
+ },
+ {
+  "member": "sd09_00",
+  "original": 232708656,
+  "relocated": true,
+  "sha256": "fa48c102dd233352eca59d1b449a36040193470b6c30db08a18ba6c4539db732"
+ },
+ {
+  "member": "sd09_01",
+  "original": 233872544,
+  "relocated": true,
+  "sha256": "56cd429e3263879660f7c5d72524c9d26a7a77ba0844ccf6828b018b44e3880f"
+ },
+ {
+  "member": "sd10_00",
+  "original": 244419504,
+  "relocated": true,
+  "sha256": "56cc700788e9c90c5edb6563aa122581e0fa9048ad2079fd009df1b5e6181800"
+ },
+ {
+  "member": "sd10_01",
+  "original": 249344032,
+  "relocated": true,
+  "sha256": "e7e97009cb35415d4e35386340b688688e01b7b5fb790c4f00105a899838de36"
+ },
+ {
+  "member": "sd11_00",
+  "original": 263540336,
+  "relocated": true,
+  "sha256": "7ac28c5e10145c4638d465d5b9234b013e265ac1e037df259676468a5c562cd6"
+ },
+ {
+  "member": "sd11_01",
+  "original": 266433056,
+  "relocated": true,
+  "sha256": "56cd429e3263879660f7c5d72524c9d26a7a77ba0844ccf6828b018b44e3880f"
+ },
+ {
+  "member": "sd11_13",
+  "original": 278950288,
+  "relocated": true,
+  "sha256": "6453f2ca853ad2c5cb8abf6f37ec9120bfb44f2b7eff340a066ff36f4bb8fa66"
+ },
+ {
+  "member": "sd12_02",
+  "original": 281397472,
+  "relocated": true,
+  "sha256": "82527812614924b3751952d305e6bfa941136d6500d498daf4b76ab7c5f456b5"
+ },
+ {
+  "member": "sd12_03",
+  "original": 281983648,
+  "relocated": true,
+  "sha256": "1984de9a195c082d68869c392eb27e80db1dd1cd9a7a04d6b42fd8f1243e870e"
+ },
+ {
+  "member": "sd12_07",
+  "original": 286324480,
+  "relocated": true,
+  "sha256": "72292cdb279001a11bc13216efb4c86abf421ca8bff87afcc0c2fbe1f9372da7"
+ },
+ {
+  "member": "sd13_10",
+  "original": 300125616,
+  "relocated": true,
+  "sha256": "734ae7d6d000619474b876b2537c6614e04f27741d0340b8dcf2ee50bafaa491"
+ },
+ {
+  "member": "sd15_04",
+  "original": 311763040,
+  "relocated": true,
+  "sha256": "e3817a2641dadca52b272a2701ea1aafb2667098b57936e9777124412e6307f7"
+ },
+ {
+  "member": "sd16_08",
+  "original": 329160560,
+  "relocated": true,
+  "sha256": "e6279c3e322c7a967443affd854df0dfd06b3cebd599ca589526e636da4d5829"
+ },
+ {
+  "member": "sd19_02",
+  "original": 352516512,
+  "relocated": true,
+  "sha256": "8eff72b4a7c16e1943c15f0c8b81c9d0cb800c0b9756c614ff9db669ebcde26b"
+ },
+ {
+  "member": "sd23_05",
+  "original": 393866896,
+  "relocated": true,
+  "sha256": "6241c81dcbd43b8407c7b60b7c51e6fec2043cc96da81b77e112f7503907c51a"
+ },
+ {
+  "member": "sd25_04",
+  "original": 417888896,
+  "relocated": true,
+  "sha256": "8c955db18475c14e71a8fc1486d2ab123cce05b7246fd55f1357d18eacb11230"
+ },
+ {
+  "member": "sd26_06",
+  "original": 442469264,
+  "relocated": true,
+  "sha256": "4efd43727083cb8f5b4462b2e0b3ede76e2272ef27ebec63e83da5d474f5109b"
+ },
+ {
+  "member": "sd27_06",
+  "original": 474473568,
+  "relocated": true,
+  "sha256": "5a35c3239e828d99b724e35720beb04373244c58c286a5b17e63ce48a2386a5e"
+ },
+ {
+  "member": "sd32_05",
+  "original": 542813024,
+  "relocated": true,
+  "sha256": "6453f2ca853ad2c5cb8abf6f37ec9120bfb44f2b7eff340a066ff36f4bb8fa66"
+ },
+ {
+  "member": "sd35_03",
+  "original": 576359440,
+  "relocated": true,
+  "sha256": "ef6313eadda2fde7b69946b1c20c038a1304a532c09a9a8b8302425d3d6cb63f"
+ },
+ {
+  "member": "sd35_21",
+  "original": 608491632,
+  "relocated": true,
+  "sha256": "16c548763acf190344f319cf1f76c104b2b2699f62653b865bbac67031ac19f9"
+ },
+ {
+  "member": "sd36_08",
+  "original": 615104560,
+  "relocated": true,
+  "sha256": "efce3d59a49ba9ebfb3f9ea878cec1660709a692a9ba9b53bce0127d1b3cff41"
+ },
+ {
+  "member": "sd38_01",
+  "original": 669240256,
+  "relocated": true,
+  "sha256": "d1c6e40156596d72f896ca4955f80bb3025c8901b0ec8d9059fe0ca72a7aef6c"
+ },
+ {
+  "member": "sd38_02",
+  "original": 670130048,
+  "relocated": true,
+  "sha256": "a89c3afd1b82d55959a8fa1730cd3d4425df67fc78cdce22c84af4dba1f108ac"
+ }
+]

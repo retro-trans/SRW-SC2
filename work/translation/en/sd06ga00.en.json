@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:01443680",
+  "sha256": "8106fdafdc27c32c9bb47c7f004db420d0d219cb46a13a12833d634ea05d375c",
+  "en": "The data from fifteen years ago suggests even one of them is extremely powerful! Stay alert, everyone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01443940",
+  "sha256": "8c47bcbe73e3202d2d5c1925e76986a625c8ea0daa983959d9107ebf0bf36b79",
+  "en": "Lieutenant! What do we know about the white one?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01443a40",
+  "sha256": "138f6504343e61fb7b1e2f9fd64a77df575252c17e6038e935f41d242a4bb522",
+  "en": "Nothing… At least, TERRA hasn't sent us anything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01443c00",
+  "sha256": "1678051bb453d5c6cd87cb3f7e1a1e8938f2bcd0227373eaf050c39fd581edf6",
+  "en": "Please, be very careful out there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01443d50",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01443dc0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

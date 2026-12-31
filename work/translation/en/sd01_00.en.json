@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:099548a0",
+  "sha256": "7639db047347eb3bc12cbe85808b8bd001f091131614690fad387fc3b5e6e532",
+  "en": "Keiji?! Hey, Keiji! Are you all right?!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:099549d0",
+  "sha256": "c08e97d6949fc4a76fc0e1136fc20761431500e789652f99138a2b1d7df7dcd1",
+  "en": "F… Fujiwara, sir? My r-right engine took a hit! I've lost control!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09954bf0",
+  "sha256": "53df798c2a67748097cd4effe66c301bc3b2d3e880c615e43468e8eabbda6bb8",
+  "en": "So you're alive?! Damn it! If you've got time to talk, get the hell out of there!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09954e30",
+  "sha256": "7018b94b68af3bbb0da90da1d024b15a946eed67248fc35d5b104421771d5dc7",
+  "en": "R-roger…! Tachibana, bailing out!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09954fb0",
+  "sha256": "5aab9864d4a34d6277fb1b8b2e8a4611450039125e0198a50ac7e65ed4dc8344",
+  "en": "Shinobu! Here it comes!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955050",
+  "sha256": "c83f1b90d961f706f86022fad0fe1d2890c3734305164dbd93f57b2d3825419d",
+  "en": "Damn it! What the hell's going on here?!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955190",
+  "sha256": "3a670120a37fe14b2a0c8238d907bee3966cdf3d463d8b4012bbe33c3a8dbff0",
+  "en": "That hit really messed up the booster! The cooling system's shot!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955390",
+  "sha256": "ad7af0320551313d35941e2102d75797c43f9bb14a733a75c546e35022e08f68",
+  "en": "Looks like we'd better finish this fast. Shinobu, we strike on the next pass!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955610",
+  "sha256": "f3733a6365f15dac5261831463860606488a443e40410a8dd551a80c7ee26353",
+  "en": "2nd Lt. Tachibana has ejected.",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955730",
+  "sha256": "3cca9183bfb10130ff53aa7c924ce8cc3eb0139112dc5dfa80b630dd70310b02",
+  "en": "1st Lt. Kautzmann and 2nd Lt. Shimazaki were shot down, too! Only the Cyber Beast Force is left!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955970",
+  "sha256": "c02528e6f86226cce7bef1cdaa4477ac7798866d9ba6b8f30a08e9b34f9988c7",
+  "en": "I know that, damn it! What the hell is that thing?!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955b10",
+  "sha256": "c1793427de0d9f86910fd5f4820ab72b186df3b35a24c1a36fa536456ad787e7",
+  "en": "No unit in our database matches it. More importantly, that energy reading…",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955d50",
+  "sha256": "c19aa164eb0184177709652cea5550359f8b93a14da38fed908e07f79e673c15",
+  "en": "Tch! We'll talk later! Here it comes…! Ryo!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955e90",
+  "sha256": "f7237270b160383ebfdb5032d33e29280c95cbe9bf80868deca01607a2f5284d",
+  "en": "Leave it to me!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955f00",
+  "sha256": "88f79714a1ad393bbb2458bf9550164f52ba1a888ec9882b5ea509bd22d5c31d",
+  "en": "We did it!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955f60",
+  "sha256": "51240acb5d2de2b8dd1d125a3fb71e174f77a70bbd9322c5235e9ebed8e39d16",
+  "en": "…Wh-whoa!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09955fc0",
+  "sha256": "669d3fdf4816c98dea11e7aff6aa4cf9bddce47b04f78553b9d69584b8cdd3d0",
+  "en": "The booster's at its limit!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09956090",
+  "sha256": "502c1a49a6d58a19ee07f57729a7f0912ddc387693f88703320cc3010fa9f834",
+  "en": "I'm cutting it loose, Shinobu!",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:09956120",
+  "sha256": "ae15d68e9b04562f45071a2be06022043052bd296257eeeb3c9f923beedd542d",
+  "en": "Tch! I guess we've got no choice…",
+  "status": "reviewed",
+  "name": false
+ },
+ {
+  "id": "03:099561f0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "status": "reviewed",
+  "name": true
+ },
+ {
+  "id": "03:09956210",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "status": "reviewed",
+  "name": true
+ },
+ {
+  "id": "03:09956250",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "status": "reviewed",
+  "name": true
+ },
+ {
+  "id": "03:09956280",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "status": "reviewed",
+  "name": true
+ },
+ {
+  "id": "03:099562b0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "status": "reviewed",
+  "name": true
+ },
+ {
+  "id": "03:099562d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "status": "reviewed",
+  "name": true
+ }
+]

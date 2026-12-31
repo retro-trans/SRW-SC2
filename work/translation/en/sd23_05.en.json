@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:177a2c90",
+  "sha256": "1fa3397b0ea9a8b900b199804fea5bd1a83685d62db05dd817d0ed8b15f8c3d7",
+  "en": "The Audhumla's changed course… So A-Force has caught on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a2e90",
+  "sha256": "33bb83c8f47c5d99ab76bc44ae026fcb93fa22868ff223b5759c4bd8e4bff496",
+  "en": "Well, if it isn't Ms. Michinaga. What can I do for you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a2fc0",
+  "sha256": "51527254e67a746c717e0fe4b46e43688dae8d7235e6ce5ede4bb38730fc8148",
+  "en": "Dr. Yukimura, send me one Ascalon. A-Force is onto me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a3220",
+  "sha256": "297d386d093642f56314035ae6fbe9315b3508f4db187340428d79b99ccf32a7",
+  "en": "Ah, but our sponsor already has a claim on the Ascalons.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a3410",
+  "sha256": "cb31f8f226581d562d0e9bdb329195a1fe700e85535c82b93e55acc1c9dde4a8",
+  "en": "I know. But you're only sending two to Europe, aren't you? That leaves you four.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a36c0",
+  "sha256": "09fe54120c37f5c03518c95dd360d80f629ff5de0abaeb066e90adeeb8edba1b",
+  "en": "Well, that's true enough. Heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a37b0",
+  "sha256": "b1d2be1bb4488c78e0e8bd30d48f20d34cc111cc545090077444c33a02d2120d",
+  "en": "Very well. After all, the first stage of our plan would have been difficult without you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a3a80",
+  "sha256": "ada69238d37888ffac366eab6f296b5bd517ece4013a4fefe10079aeab618fc7",
+  "en": "I'll send you one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a3b70",
+  "sha256": "dccbc5c47c1a1016d6522dfc3d3162f37f56bb496cc7a98e3426e9d7afff8031",
+  "en": "One will be plenty. I have Guzard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a3d20",
+  "sha256": "b236043dadf7da7ebc1a073df7f836350420b08a461d1e9c703f9a58f9246c56",
+  "en": "By the way, which one are you now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a3e50",
+  "sha256": "847982d6f2a095d304a3bc52d146be097af5c4744356b19791ce5bb2b523bdc6",
+  "en": "Which one? What are you talking about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a3f30",
+  "sha256": "452967c2157f10719db858086570000838734216031e60da619b2b8b1abc847c",
+  "en": "Are you Sayuri Michinaga, or are you the other… No, forgive me. It hardly matters. Heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a41f0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a4220",
+  "sha256": "2990b7e07930759ef9e6aa06ab57578499bc9abc69bdd8acd32ce6167960cb53",
+  "en": "Yukimura… A dangerous man indeed. Could he have sensed my power?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a4450",
+  "sha256": "1ce1714791e0b99f993cfd773740c92e48dd09c7d40a0424fd3149310818b52f",
+  "en": "Sayuri",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:177a4490",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

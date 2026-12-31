@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:02e92e20",
+  "sha256": "f43e549d1eeff633846f4c586736c1b5d7e6b66cc91c0659a99225c80ddcd5b3",
+  "en": "All right, let's finish it off in one shot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e92ef0",
+  "sha256": "27fd0d08b3cfe1221995f5c7955035304e2f4e91e575e351aa325f41ecacacb9",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e92f40",
+  "sha256": "3d72714bd467dbf6c50e16f717455024cd5231d96876fd7e1fdc856d5cb24436",
+  "en": "Goh, look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e92fe0",
+  "sha256": "5169d7c6e8dfb082fbb740ccc71a23b39ca4c34dc9bd700bcc2127bd13b0014e",
+  "en": "That one's mine…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e930a0",
+  "sha256": "7c7bf20ae207fbad7315d98a82f854bd0847c358c0c8dcbb9823001288cd7985",
+  "en": "That machine…?! Doctor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e93160",
+  "sha256": "bb734092a155e073854189b29b07f631a0bd21e936f71fd1e07217d01900cbcb",
+  "en": "Blade Gainer?! So it was you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e932b0",
+  "sha256": "8d9d2e3c731057bae2d8dfbfbb56d1d3c80c8c649e56ad90fa76be234ec5dcb1",
+  "en": "Ken!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e93300",
+  "sha256": "2bf6ab66870f9a110bf5589203f1413b082e91336b1ce2ae391fc9fff4f5844b",
+  "en": "Why did you come? I told you to stay away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e93420",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e93470",
+  "sha256": "f599019b9f70e5ff73b8825a280f8f819c24fba3f57d7cc0aa991c08d1ed0b36",
+  "en": "The Cosmo Diver?! Is that Lou?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e93590",
+  "sha256": "6d70d6632607edd53b34910688de871da0af8c1bbce09d639b45acdff7ec5a33",
+  "en": "Lou! Get away from him! He's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e936f0",
+  "sha256": "10ba1d9db9d04dfbe4c326905bf3d9c8cc173e767fc05966c52089816e165671",
+  "en": "Are you… the one who killed Rosa?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e937d0",
+  "sha256": "5563c8157b549fb724b26eb69034fb9d6c52cf545eff33e4072a7b195abc1eb0",
+  "en": "Huh? Ken… What did you just say?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e938b0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e938e0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e93910",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e93930",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e939a0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e939d0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

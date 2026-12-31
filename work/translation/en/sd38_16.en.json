@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:2a7ba1c0",
+  "sha256": "5f71fa537c21f2a02a3ac4263a4aa9d82117e239b2c537eb4ccabf802242f0aa",
+  "en": "Did we get him?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba230",
+  "sha256": "92c741e1080c533f6f20f5665eafd46db6ef5faf48c8cbf19f29ad171e935504",
+  "en": "No… Look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba2c0",
+  "sha256": "c815311726e99606484bab1725190b39f225a272162f68ad7360c1ddbf8dfd3c",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba310",
+  "sha256": "c408e8dbd18327f6fa498d80e91dd5699013703a1557268e265c92ddd5a9b478",
+  "en": "Heh… Hahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba3b0",
+  "sha256": "988abcdf8ea76b1bab0ba0155bc5766344fcd21256551665c9421651ca7bdbb6",
+  "en": "One step… too late… The Origin Unit… is… reconnected!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba660",
+  "sha256": "d702f20778e48d5f9d07824760f0147feebae739bb14802b2283271e70db0175",
+  "en": "D-Damn iiiit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba720",
+  "sha256": "963782b4eb9af265ffbc0b7ff687cbd6c2a3e342d2445a5a2c58808b01e9eda5",
+  "en": "Vanish… Just… disappear…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba810",
+  "sha256": "6db6d548e809237b3237b80bd47f30fdc16c5e9ece949e54ea9d1552de7452bf",
+  "en": "I won't let you! I won't!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba910",
+  "sha256": "fbe88a0d79450f0764d337c998cd952bdc981fcb21ea8d717549ed25ba8c3916",
+  "en": "Keiji?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7ba970",
+  "sha256": "4e863317a0d6926ec2e73526b0e4c9fef2dacbbfd1ae3bf6db58391b6f970456",
+  "en": "If Habakiri was built…\nto end things…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bab20",
+  "sha256": "8476dbce6593d4cd05ac21323a46b71dd983d5282e48d5a1e9fd898ce6da9598",
+  "en": "Then I'll…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bab80",
+  "sha256": "9888a307f39fcf1489345a8f774c7cf25d1efdffc729f57a906ec97ee6642e95",
+  "en": "I'll erase you from existence!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bac40",
+  "sha256": "519c11b158e315079b0e4103cb170633df91263ed8a7c1a9808bd8fe691794ab",
+  "en": "End… you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bacc0",
+  "sha256": "1ddad0e20e64eebe967b610a1742dcaf8a32273c022b3fcdcd4b83e1eb2859a0",
+  "en": "Disappear!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bada0",
+  "sha256": "3d92358ad017856d4fa1b45a945fbc93725a7d717dbd05a6e27886801022ca27",
+  "en": "Keijiiii!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bae80",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7baed0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7baf10",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7baf50",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bafa0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bafd0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2a7bb000",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

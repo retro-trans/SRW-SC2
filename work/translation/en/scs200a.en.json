@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:003fe310",
+  "sha256": "6778bed722de8fb195b647bfd7ee912b6c0c5be2765359f2df511ea8966a7b65",
+  "en": "Welcome to Basic Controls! Here you'll practice the skills you need to play.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fe5a0",
+  "sha256": "afe26c29ded86ec3948dd94b1d1be025a826d3713e3862b75e987e5bdfeb4b12",
+  "en": "Camera and Menus",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fe660",
+  "sha256": "1a102496bc718e8a40e921d171b4720c832253603ad2fa7dca87abc5ff49d0be",
+  "en": "Movement Orders",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fe6c0",
+  "sha256": "cbc403a0d7331c8fab524c2df7dbfaceda966d18c0526a48885234dcd17fc315",
+  "en": "Basic Tactics",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fe740",
+  "sha256": "be7c769164557157bec2337a3b283c488ffb15f428e03b41b82f9829b90e1caf",
+  "en": "Manual Control",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fe7c0",
+  "sha256": "1537503286027170e83ec487cbace3634e0ac80b5581382fca59118a39140940",
+  "en": "End Tutorial",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fe8b0",
+  "sha256": "52200257c5009f3d188d234b6a63fc448a399b9ad168335e82a6998d8aad0338",
+  "en": "End the Basic Controls tutorial?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fea00",
+  "sha256": "3b342f8e5ca084ac4a8e12febcc6fd24eff845d8ada801892e44209c9cb18e2f",
+  "en": "Yes",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fea30",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fea70",
+  "sha256": "57b97b82d238d5ffcede8b97225e4fc4b007c66bc8f065073587166ea0ca3519",
+  "en": "You haven't finished Camera and Menus yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fecf0",
+  "sha256": "50be9d64a1c79ebdc641e9ed90df0ee057e06f59f8c34d0bf750f67dbeb1f88a",
+  "en": "You haven't finished Movement Orders yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003fef10",
+  "sha256": "a9f59f7c030c1780966c64f16c9dd89b59e837744f4c2a74d9fc6dc6b8c1b654",
+  "en": "You haven't finished Basic Tactics yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003ff150",
+  "sha256": "926652f5d639021fbc8c5bcdc8f1d66b803f53c3b202620ce0e35556fab45bca",
+  "en": "Yes, start this lesson",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:003ff230",
+  "sha256": "16421959ffda5cd5bae1d048256ff8b83b09fb67a70a81cdc3f445d60f8952e3",
+  "en": "No, go in order",
+  "name": false,
+  "status": "reviewed"
+ }
+]

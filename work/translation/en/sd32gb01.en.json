@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:0625f190",
+  "sha256": "80dce1bb2bdd01d271a6163b4e1001e6aedcdd1cb1131097b7093f9270a0f597",
+  "en": "Whoa!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625f1f0",
+  "sha256": "85bb96aa6838625be4498134c3991f3e299ea0dacb723416baa8015d090b1245",
+  "en": "I don't think this place will hold out much longer…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625f330",
+  "sha256": "818e4c20a1d3e56590834cc5e111f3f18c30eab83d8381dd290e1772f943c9ca",
+  "en": "I-It'll be fine, right? It stood up to all that pressure at the bottom of the sea…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625f510",
+  "sha256": "c0a79058442178e21ede4c9ac4cc70aa052645c56ece2691d3beb6dcd3037495",
+  "en": "Will it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625f580",
+  "sha256": "ed6a6bea8ad9d01ca9ba7fc367a4155bd41277a911909c6f3ce98a1b715cb99c",
+  "en": "This city slept too long. And it's already been through an all-out assault by the Demon Empire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625f7f0",
+  "sha256": "13bb28ea1045a081d24a76a976b37d3de5f667540022a251f51d41007e79505f",
+  "en": "It might have used up all its energy surfacing. Whatever's protected it all this time could be fading…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625fa80",
+  "sha256": "307a64b882f9ec892080d96f5c09a827de9880d07b08ae0330257a227ff3d2eb",
+  "en": "Then let's get back to the VT-1 and get out of here. Come on, hop on my back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625fcc0",
+  "sha256": "7a36ede6b20e9c32aa6a86522670add224c8e588fc0cc160593a3296b2ea5c11",
+  "en": "You want to carry me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625fd70",
+  "sha256": "2bf2851e8b4c7e2abccd41dcc8636ff366a90fbd0d78eab33bedc37acb29ec6c",
+  "en": "You'll get there faster alone. I'll wait here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0625ff40",
+  "sha256": "43b12964fdbbebaf92ad34cbb2d6fe12e2b1e9282f095b19c68dce08f6b238c3",
+  "en": "What are you talking about?! We've both had enough of waiting alone and going on alone, haven't we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260190",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:062601e0",
+  "sha256": "95b6cfb4aaf04948daeddeddb9c3015a0df37205ca985f9cacb5ca4ae8f2b154",
+  "en": "Yeah… We have…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260270",
+  "sha256": "97c7b23ddf7a6d8d7a00c9b5a88514ed8aff0ff94002957a487ee16736f40d7e",
+  "en": "Curse you, Combattler V!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260330",
+  "sha256": "ccb6aee8d551dada1f7bc3626011142bf8a93fc5fefefafd6e1b0efa4ab07180",
+  "en": "What are those blasted Magma Beasts doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260490",
+  "sha256": "fc40219d06dd6b88195f8d8a2924425ad928a7ebd4495a21ce85e0a96f7546fb",
+  "en": "Warchimedes! Janera! Your luck's finally run out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260640",
+  "sha256": "65e8830c18a00c4a27f91da46dbfddb13f67bd754c0aee612a995ea4f6b62b84",
+  "en": "Hyoma… Aoi! I should've spilled your blood long ago!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260840",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260860",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06260890",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:062608e0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

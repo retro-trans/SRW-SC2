@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:0a15c3e0",
+  "sha256": "3c3dd2c7e90a809906e11ad57fed70b4bb38bc48a33ad1804c0afc08770e4c46",
+  "en": "What are you doing?! Keep up the pursuit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15c540",
+  "sha256": "80487252dcb9b8cf2ef02a4be3200fc23cb684c44e2f8d6625b9ca46c027581e",
+  "en": "Don't worry, Duke Gorgon. There's no rush. Once we've driven them onto the reef, we'll have them…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15c7b0",
+  "sha256": "9a8cce91350fc47a580ec472ad54cc01bdd7ead25c04436b652a689bc036ba2e",
+  "en": "Too slow! A3 could intervene at any moment! We can't afford to waste this chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15ca30",
+  "sha256": "30ba79d21728ef91d80594c738d79ab847220e53e258f919fab050eef2b6f290",
+  "en": "Great Mazinger grows bolder with every win for the Fortress of Science. The Photon Power Lab keeps fortifying…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15cd20",
+  "sha256": "db8071eb9c77788c446bbb583c6db73c026d7e9e494a8e098d3532ea01094374",
+  "en": "But aboard that ship sits Mazinger Z, defenseless and without a pilot! This is the chance of a lifetime!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15d080",
+  "sha256": "d881068fad14bf465fc8901404b80aa55d0adeda676157e016aa80038593162c",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15d0c0",
+  "sha256": "1bd8a781fb99f93f0cf3de16d24a527fe5de55ac12a68da0bf09574f92c840bb",
+  "en": "If only… If only we'd had that intelligence a little sooner, we could have taken it with ease…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15d300",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a15d370",
+  "sha256": "3d200ea76eec0cf6c1173fc1a98c2073b3b912db4908f45d4f831e69cb4578ee",
+  "en": "Mycenaean Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

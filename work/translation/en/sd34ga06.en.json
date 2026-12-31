@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:06a8a2b0",
+  "sha256": "8d9d2e3c731057bae2d8dfbfbb56d1d3c80c8c649e56ad90fa76be234ec5dcb1",
+  "en": "Ken!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a300",
+  "sha256": "26226236caffbe2771df29d31da1b9428badb2c303eb052fbfa56cbb7a83db2d",
+  "en": "Lou… I'm sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a3d0",
+  "sha256": "09558df4d1ec885fac4e0179380380ef6f1876c9f63fd05e4ef2cd718fde4d53",
+  "en": "No… I chose this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a4c0",
+  "sha256": "0c8ae464f3323de6a9cefbd2a2e99682feba99d28d905b099d09c156716b6d3b",
+  "en": "Lou…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a510",
+  "sha256": "580272549b66584d486d1cb6b6bb119760122ffccf8075198c6d72b85610ff23",
+  "en": "Look at me, Lou…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a5b0",
+  "sha256": "3ecbfb19a9812e3fb03765ecb2f74a79ed5c248797943ad2445cb8ec18d1a445",
+  "en": "I am, Ken.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a640",
+  "sha256": "286b1456ebffa6618c9da57ee0759fc44bd264053a54cd66701d53daad8cc35a",
+  "en": "Remember this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a6f0",
+  "sha256": "e0b7ffb0fb9055d9d554c9c3ac26fa5ff433a8a965775a0280edac5932af9d89",
+  "en": "This… hideous sight… This… loathsome sight…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a860",
+  "sha256": "1fbddaf151811eba8d053ed4c9233cc4d1f2520858b395dbde3db93ab6ef1cfd",
+  "en": "This is how… a man who lives for vengeance… meets his end…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8a9a0",
+  "sha256": "8001a603db5f5b99825446048aeb7f6821072bef9377ec0f7c4415b086c3bfe9",
+  "en": "You're different, Ken. You're you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8ab10",
+  "sha256": "ebdd6926a9ccd8e6a0dea29bf35dd08a22051df3eba67ecfad34ceed1ebea01e",
+  "en": "So don't go! Don't leave me alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8ac60",
+  "sha256": "d517ebe7486d2e1189f17f6ce45c0b54296e188fa10d8cdc32b8b81635c4a6fb",
+  "en": "Keeeen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8ad00",
+  "sha256": "0c8ae464f3323de6a9cefbd2a2e99682feba99d28d905b099d09c156716b6d3b",
+  "en": "Lou…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8ad60",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8ad90",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06a8adb0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

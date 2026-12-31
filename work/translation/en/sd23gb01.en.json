@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:04c3fb70",
+  "sha256": "05bc829f84a02be0865f7ac023e2c6b516af27da5ba57494e43cca6f094fe7aa",
+  "en": "Tch! They're shooting at us! Benkei, we've gotta fire back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c3fd60",
+  "sha256": "0408edaddd08930dbd793730bb708dc2397cab54c647a081bddb707ca739e2af",
+  "en": "No choice… Can't say I like it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c3fe70",
+  "sha256": "94cfec265523b8856fa0380ea98ea631c1154a1810f3fc29d3858e3e61ed3038",
+  "en": "I told you to wait, you bastard!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c3ff70",
+  "sha256": "ccd6877260f4f8322a1a300105996eaab4a49b01b3c0d38c2fd0f0b6d07b0f5a",
+  "en": "Gah! What's ZAFT doing all the way out here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c400a0",
+  "sha256": "acfc6fb3fca77c7f92f3d347efe87f8299e39f6214d36c2e8ebdaeb659d68c66",
+  "en": "Guess they want a look at the tower too. Hey, Benkei!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c40230",
+  "sha256": "8c05856a0181781530112c8de119f0c593f833606eed07a4a12c90fdb85b2f5e",
+  "en": "Yeah, I know!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c402e0",
+  "sha256": "d68160508fd682efed58a4c3414c0596ce394b6fc401acebc83e1c2d1e38c379",
+  "en": "All right, data transfer complete!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c403d0",
+  "sha256": "b91713e2c6b29d9eb5661a31ec0fba1a55c3bcebdf8ab0f9d29f92d3f05948af",
+  "en": "Now I can really let loose!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c404a0",
+  "sha256": "fc76e276e73f1a21349ec239c95daeac591bb8ebf3a1ad70486ba379ba0614be",
+  "en": "More coming from the west!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c40580",
+  "sha256": "c0503ef2cbe066267e1c7ffe9735f9671c411587a02b5b7e5d6f58c2e75154a5",
+  "en": "Damn it! There's no end to 'em!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c40680",
+  "sha256": "0a6884ada92e5d15c1c4c8dd42bede49f91ffeb8184feb323a72b38da478b9a8",
+  "en": "Heh! You're pretty good!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c40740",
+  "sha256": "f338ac4658ab7601174b15214fa1a1316f7f55ca9aaafbd7341e4756be5c9001",
+  "en": "But I bet you're starting to feel it by now, huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c408b0",
+  "sha256": "abdacb6604cfeacc174e3950e948649e7b81572babccde70ba8b7a4426b53e3c",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c40910",
+  "sha256": "b0aa4767c1371ce8ccd82795aea707360db125941cef3e95a99dcdb7d2b026d2",
+  "en": "Ugh… Gah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c40990",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c409c0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c409f0",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04c40a30",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

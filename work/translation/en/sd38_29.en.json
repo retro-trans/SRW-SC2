@@ -1,0 +1,471 @@
+[
+ {
+  "id": "03:2b75aec0",
+  "sha256": "8ba45e11ebee6ea8396f058b2e77dc2f4f872cdffa6a9fce7caf67ff24b93348",
+  "en": "Is that… me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75af40",
+  "sha256": "80dce1bb2bdd01d271a6163b4e1001e6aedcdd1cb1131097b7093f9270a0f597",
+  "en": "Whoa!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75afa0",
+  "sha256": "ed5fb1eac163cc5301f2f6c73a47fce571bf6c59a53fa82853ae7f43d6152ee2",
+  "en": "Sorry! Did I scare you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b0a0",
+  "sha256": "50b18c207fc160dc7a3f6e60d7782d74308ea8181538d07299ed9ab41ecc6945",
+  "en": "Oh, no…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b110",
+  "sha256": "7d52365025eef9b429f86edc011fbd881b2af5d755d7b519b96c82112f617037",
+  "en": "I'm the one who should apologize. I started sketching you without asking…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b2f0",
+  "sha256": "f91e5802f0025aa58764a7afa7a2fb53d3d4586b9e45a7a0157c2e46f0400e96",
+  "en": "It's just… you looked like you belonged in a painting.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b460",
+  "sha256": "acdf9a37d833892b3076ae4e2c704abd13ecde71c8dca532c497fa2eaf014c3d",
+  "en": "Hey… Let me see!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b4e0",
+  "sha256": "27e2db1914fd4ae9554e924c0527e439d4c8410414918343288ff65c0f8f457d",
+  "en": "Huh? Oh… Sure.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b560",
+  "sha256": "b3833f1879713c0de517e2fe14fb752ac608854f94f0c30e02a4ec03c8aa28f7",
+  "en": "Wow… You're really good.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b620",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b670",
+  "sha256": "a1c1293be16ccccfd732b13c06feac89c3741cab347bd0551ba9983f4fffa9e8",
+  "en": "Are you from around here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b6f0",
+  "sha256": "81679a9ac2e9bdba8058952718d9b927a2252e577b34b74e241b6d173af16a26",
+  "en": "I'm from Tokyo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b780",
+  "sha256": "98aa27f0391bb4db424bbc60dd16a26962cdc621e79f1cbccb2b5f640c91010e",
+  "en": "M-Me too. My dad's here to survey the ruins on the island. I'm helping him out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b970",
+  "sha256": "c1a088bf3bd29257287bbd9dccf4741300a83f29dfc525b0dc107f056a2fc241",
+  "en": "So's my uncle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75b9f0",
+  "sha256": "9c0467d9ec7124382288ae62da90dfe7fefc4b690ee35dc461c680f4879a8ed3",
+  "en": "Oh… Wait, are you Mr. Rikudoh's niece?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bb60",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bbb0",
+  "sha256": "4ff9a6a6e7a598edacd6b06cd6375e538a5400a1bf485697a638008a6542268a",
+  "en": "Oh, sorry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bc30",
+  "sha256": "0b122e1cc9fa8b475d8ae838398c310a2a99ebeb878fa76e79718a5492f7a8cf",
+  "en": "I'm Ayato. Ayato Kamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bd00",
+  "sha256": "ede23e4706ef8eb4d0ec144c799e82202690948783d9c0e15b683de658f554e1",
+  "en": "I'm Mishima.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bd60",
+  "sha256": "54c8875dd28c94c4f0c7c2fbc55eb4298520d577094924fe13083af628bbee67",
+  "en": "Haruka Mishima.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bde0",
+  "sha256": "8d3f4fc1a5d70f26dc1d992ff690904b7660dc59dffb64e85a993c304d90bf2c",
+  "en": "Haruka…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75be40",
+  "sha256": "2cbc64b8d34cdfa33c7d0851ed754fbada79b987a2e71470eaaed336ba44db4f",
+  "en": "What was that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bea0",
+  "sha256": "d5bfecd816f44bd12a97af87ba001a5bc136a3dfaf6cd72c0cd8853b5b52ae9b",
+  "en": "(The path Ayato Kamina and Haruka Shitow chose.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75bff0",
+  "sha256": "daaa5e4e840af87c1c03e352e64aeb494748db086d51e8763923236f1b96eb5f",
+  "en": "(They're starting over from the day they met.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75c1c0",
+  "sha256": "ced89c095b1b6e40f8d57aa605f76d92a641fa67079a53910536963ddd774957",
+  "en": "(That very first day, when they felt drawn to each other, exchanged a few words and smiled…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75c3f0",
+  "sha256": "515615aef95f012b37f0100938811ffecaed44689ea44ece91174ead54df0b8c",
+  "en": "If that was Ayato, then who are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75c500",
+  "sha256": "4ce1f69eb40b8deb782b2535568a010866453476d44183424f49045b67509cce",
+  "en": "(I was once a part of Ayato Kamina.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75c650",
+  "sha256": "401808af10c65af5dda1cd01d8af5833664cc64e39f1f5abc2aaa88fd113f3b0",
+  "en": "(Now I watch over time. I hold the world in shape in the spaces between moments.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75c860",
+  "sha256": "fc4217fd31ccd2d664b3e0fc3d1403db3bc459886600ea22f699d68cd29151d2",
+  "en": "(We've already set out on our journey. Only you two are left, Keiji, Lt. Leanica…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75cb00",
+  "sha256": "412c3947e4ff5943e17ef320b7edcd532d1ffaf9af43b761dc90f625fcba68bd",
+  "en": "Just us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75cb70",
+  "sha256": "e71f723cf8643fc1d5b787dafea9f0e13eb972b97bb9b10e23f1fce0edf2e5d4",
+  "en": "(You two had almost dissolved into the chaos…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75cd70",
+  "sha256": "f8a1774da0b70943f94e4b3b1ad0f6b1ff46c4a9956e1481aaacd69b8aedafc1",
+  "en": "(Your ties to the world you came from are very faint now.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75cf50",
+  "sha256": "e4b78b1a4dd455c661d42c3305382ac00552ee942c65eb741b27f99e897b0399",
+  "en": "(So… you can go anywhere.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d060",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d0a0",
+  "sha256": "a04568c0bb4dce92a6769d9d3a8162b09155a6b5f1974234b15ed308147e538c",
+  "en": "(You can choose any world. Go on, choose…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d210",
+  "sha256": "b47a403fc1aef05af93ae245d902ec49cf1d69f015dec256a95bf3d85c2df5dd",
+  "en": "Any… world?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d2c0",
+  "sha256": "3d384bbbf03df024d24c957cfa572615456107ba3c578927862cca3394fc00c1",
+  "en": "(Yes. Any world that might have been. Even if there was only the tiniest chance…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d500",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d550",
+  "sha256": "a7c778482372c9e7764320e2529dcad51dd5e07a49e44319d49e1c100e1965ec",
+  "en": "Go ahead, Keiji. Choose the path you wanted… A world without war…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d790",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75d7e0",
+  "sha256": "605c4ba19a60d30434fc5b99711c157278a73ec8d8525390aea38b5faf2ef858",
+  "en": "You said it yourself. \"If only I could've lived a different life…\" Now your wish can come true.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75dab0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75db00",
+  "sha256": "532010d55e9fd6313078340474ccd9d41a7a56007345ab0285cdfa4339a894e2",
+  "en": "Ayato and Haruka were torn apart. The past they should've shared was stolen from them. So they went to get it back…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75ddc0",
+  "sha256": "072b17effe753afb304e5d9a3f7471c5b233f3417114d721969c31685d5941c6",
+  "en": "But it's different for me. If I went to a world without war, the person there… wouldn't be me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e050",
+  "sha256": "cbacdc84bb0a8abd84b9087fa46125d288721d3413e40e66c78c337f00c786ee",
+  "en": "What are you talking about? You'll always be Keiji, no matter where you go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e280",
+  "sha256": "88c0c153ea339c1cef43deed15b9a621f808b45bc833486f58b27fc49839442d",
+  "en": "No. The me in that world…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e360",
+  "sha256": "469de7be91ef1f2cd998904824765fb7f39e841373e48711bb0dcc5826e15de6",
+  "en": "He probably never met you, Lieutenant… Valentina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e4c0",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e500",
+  "sha256": "53a0d79e7e511aca642e5b8edfe10345ffe7d60fba6b53c30ec8efc906e6f03b",
+  "en": "I finally understand. I really do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e5c0",
+  "sha256": "15cf5463e2718ed5e09847884b6e240002170134293039a2c6bff21660e2ed7a",
+  "en": "There's a world where someone cares about me. Someone dear to me, who thinks of me… Someone I want to protect.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e890",
+  "sha256": "07928cd3060015004a8f33f9388bb911cf2e54d76a6be384bc77c6fd56b07b67",
+  "en": "That's where I want to go home to.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75e950",
+  "sha256": "0526ca8084fd812956c7feda0f02f3989f7506525f6a425b55960aae7e9e9fa8",
+  "en": "The world where I'm more than just Keiji Tachibana. Where I'm the Scarface Kid too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75ebc0",
+  "sha256": "a2e8ed17398d3c2e3151a0f9f094173bd5ad314db16bc3212a1191caa62b496d",
+  "en": "Keiji…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75ec40",
+  "sha256": "72e32d60a1e97c56b63cba5be6b265b7fac49273f95fc27ab3858a634a58d7d2",
+  "en": "(Then you've made up your minds…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75ecf0",
+  "sha256": "56fd201bb6eab15bb69ad5ded340ea7fb921474d4b6f0efadc252e9f67f5cd24",
+  "en": "(Listen. I can hear it already. The song of your world…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75eea0",
+  "sha256": "1b4fa1170af4d429fa74f72a82c2d2354e56ee2496fe3920df866a18b8815d7e",
+  "en": "So let's take that step together, Valentina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75eff0",
+  "sha256": "cdda822d502e0f49d68d1795beea8234d5cfcf1861b2217da2c60ff071a6ccb1",
+  "en": "Down our own path. Our first step into tomorrow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f100",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f150",
+  "sha256": "51142ae0b37f385d78a07836d90d134ffb7cad720edd2d0922943d35cd5f424d",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f1a0",
+  "sha256": "2077b401cbb94b844bde5717b146abf6158f8e2fa97080244b2ec1b47fc4c995",
+  "en": "You're right… I can hear it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f250",
+  "sha256": "6bb738189452710ac08f21bf911b37cc3630af183b80ab57cb717f1e74bfbf5f",
+  "en": "Yes, I hear it too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f300",
+  "sha256": "5a6fbaf5cbf5770472f633535caccd118cad783987288ffc63e0f4053170f712",
+  "en": "The sound of singing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f380",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f3a0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f3d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f440",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b75f480",
+  "sha256": "07dcb07c1427e117797f6449bc05bf7ce29556ead007bce18c55bb22a12d866a",
+  "en": "Watcher of Time",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:016ff080",
+  "sha256": "690cce04878fbd606ba446df4b95482ad35ab03553d089f293111984f0f70811",
+  "en": "Those are Fossil Beasts…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ff110",
+  "sha256": "c23e83a657da0474d0ec2e27d38413b4fb89f2f870aacacd2a41e1d3cc3b76d2",
+  "en": "The Demon Empire must really be scared of Raideen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ff2c0",
+  "sha256": "849fec8cde9c31f8326cf46bd22212853c215996efa67fbd9d7b7031992a2ea9",
+  "en": "They're ignoring us completely and going straight for Raideen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ff460",
+  "sha256": "e5022f6289ab6e8f938c0762cc1780e587db455f59ca932217d47c6bbf2196ad",
+  "en": "All right, our turn, Jinguji! Let's play decoy and draw them off!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ff690",
+  "sha256": "a7fd75c2ab6d0e4ca4033a34d01b9b7f6a53245125ae2150ec6091a209d40cc2",
+  "en": "Roger. Let's get at least one of them away from Raideen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ff870",
+  "sha256": "eae3ae3811bb5da24ae7270c01a9749b3779affe88c8cee5571b7f48c4dc36c9",
+  "en": "H-Hey, you want us to get in front of those monsters?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ff9a0",
+  "sha256": "a21906aabc62b2437f6e09402ac429dbac5a9bdb5ed162942731e781dcb78c81",
+  "en": "You'd rather sit back and watch, Kakizaki?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ffaa0",
+  "sha256": "42a7ce88da14753118b4d3b56896bd71ba1dda420f68339b00e055defd3e4603",
+  "en": "D-Don't be stupid! Th-This is my big moment!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ffc10",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ffc30",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ffc70",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ffcd0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:016ffd20",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

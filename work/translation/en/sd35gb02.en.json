@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:06f23140",
+  "sha256": "2f46be9a3e9ec7c3e40bf18a82cbcd6b4e76cc6a5a5adb89a24193fe9c188564",
+  "en": "The Impulse… Lunamaria?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23220",
+  "sha256": "2a3c9ea560f4c766fcc13a3af8ed51e3a5213e2bf1ef8b0fb6abed88f922c7fb",
+  "en": "Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23280",
+  "sha256": "3e5699c646fca2c95c9421dbd4c7fa9fe94e6c03f8034b4edbdfe43ee8265da6",
+  "en": "But why did you do that to Meyrin?! How could you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23450",
+  "sha256": "e5195612417c53f31bf2331fc4df8ceb0dbcfdd05081291ad9ae17df2d0d9b5e",
+  "en": "Stop, Lunamaria!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23510",
+  "sha256": "00c210790c5f45b57fc682a7764e529b2d555cc95bfde3c5349c252f31c1ac33",
+  "en": "Don't run away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23590",
+  "sha256": "64b7302a5bddcc4a0873e1e846ed7ac59390e8e4a576f0451af0e255e6c28793",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f235f0",
+  "sha256": "486114c84876bd8a23d8533f17e15898c4e9702dacee259bbb79ec0610e0a235",
+  "en": "Stay out of my way! I don't want to shoot you down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23720",
+  "sha256": "e8e19b145129d3016fcc2fe86cafe0429f0714c59228b46d3047d576e429ca81",
+  "en": "How dare you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23770",
+  "sha256": "6a6ddd38b51b990d2ddfb2eb43d82ede3aee82e7aa7145ad8a07a61727c04907",
+  "en": "Are you okay, Luna?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23810",
+  "sha256": "08ae788970eeacebb83eec2f92363fb4e76bb8dbd3088a4a077323739804013d",
+  "en": "Shinn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23860",
+  "sha256": "3cc2e2be1f8e6f7b242d5c5b141cb782effa7fdb84c61e5a9ed2ad32dca138da",
+  "en": "Fall back, Luna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f238f0",
+  "sha256": "7ee7431211da606ab9a2ec7a2f1ae03039dc46fbe026429dfd726ff919bdfcd4",
+  "en": "How could you do that to Luna?! To Luna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23a10",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23a60",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06f23ac0",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ }
+]

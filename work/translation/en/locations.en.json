@@ -1,0 +1,275 @@
+[
+ {
+  "member": "sd13ga00",
+  "archive": 2,
+  "offset": 255248,
+  "sha256": "c97528bcd93bb9972657a6d1236a4ed2d3cf66883a0bcfa6b13cca42861b9dfb",
+  "en": "Orb Fleet Flagship, Carrier Takemikazuchi"
+ },
+ {
+  "member": "sd02_00",
+  "archive": 1,
+  "offset": 2217824,
+  "sha256": "cf87fb111d774931a0803c653190229069981453f147998519abe5cdc60b19f6",
+  "en": "Anti-Alien Assembly (A3)"
+ },
+ {
+  "member": "sd02_00",
+  "archive": 1,
+  "offset": 2231920,
+  "sha256": "6b44aee3b562b8f205f67195dbeffbf8a0cbefb6189844825d590a135c3e1540",
+  "en": "South Ataria Island, Autonomous Territory of A3"
+ },
+ {
+  "member": "sd03_03",
+  "archive": 1,
+  "offset": 979984,
+  "sha256": "8d88bad019897e10aa4c4864b0c4867d53eddabc511cd7a3c0e32d71f40d18e9",
+  "en": "Campbell Aerial Fortress Bramble"
+ },
+ {
+  "member": "sd03_04",
+  "archive": 1,
+  "offset": 124592,
+  "sha256": "13d0b2023ae621c5b6ef3b2b3add133d9ca03921891c2651af28c5c8c1e50047",
+  "en": "Nambara Connection"
+ },
+ {
+  "member": "sd04_00",
+  "archive": 1,
+  "offset": 104736,
+  "sha256": "96c3c8bb5cac9e64d4e87e571320a27d02ae055b4c2cfa5fc56b582fd9623a8a",
+  "en": "Dannar Base"
+ },
+ {
+  "member": "sd05_01",
+  "archive": 1,
+  "offset": 1080224,
+  "sha256": "fd4659b42b58772b719642d990c21ac7a60eb111017813637bac0b658b866ae1",
+  "en": "ZAFT Space Battleship Minerva"
+ },
+ {
+  "member": "sd05_03",
+  "archive": 1,
+  "offset": 508064,
+  "sha256": "1cdddb93302cfb17fa817d0b0a191ca8a45a3dcf5165dfa088ad2376b2d4aaa6",
+  "en": "Tanegashima HLV Launch Site"
+ },
+ {
+  "member": "sd06_00",
+  "archive": 1,
+  "offset": 147072,
+  "sha256": "1580a46a093f868aceec2da513e25e80cc0be95880f487f670d2a5ab2eaa6749",
+  "en": "Off the Miura Peninsula"
+ },
+ {
+  "member": "sd06_00",
+  "archive": 1,
+  "offset": 161168,
+  "sha256": "14edf5ba01a0a8ded9da3f34216d3a1baba0eedc1ba887a176cde95438d366b3",
+  "en": "TERRA Flagship, Carrier Lilia Litvyak"
+ },
+ {
+  "member": "sd06_05",
+  "archive": 1,
+  "offset": 103728,
+  "sha256": "4dd0ffd4a3081e3070c7702be487846186cba835e8ab16ff8d97976e8e591cd8",
+  "en": "MU Headquarters, Inside Tokyo Jupiter"
+ },
+ {
+  "member": "sd06_06",
+  "archive": 1,
+  "offset": 379952,
+  "sha256": "0f0831a7bc34ddc548c630520abbd6e8cc248ad1f0bb6905421d55695092d23b",
+  "en": "Karun Mutiara Island"
+ },
+ {
+  "member": "sd07_01",
+  "archive": 1,
+  "offset": 150992,
+  "sha256": "cd15c02a28485c95038a9709f33d7a3cb9a1e8d105d443377be9db430d49f446",
+  "en": "Mutropolis"
+ },
+ {
+  "member": "sd09_00",
+  "archive": 1,
+  "offset": 111632,
+  "sha256": "4ff79c43de0a293a309a753700530f118d020854b568b44f88e5ac52dc8b007b",
+  "en": "Kamishi and Negoro, Kumate District, Kagoshima"
+ },
+ {
+  "member": "sd09_00",
+  "archive": 1,
+  "offset": 125728,
+  "sha256": "25436e704b561cd9d2c27282a9a78455b15fe168682f673d664886eea683b3e6",
+  "en": "Better Known as Nirai Kanai"
+ },
+ {
+  "member": "sd09_00",
+  "archive": 1,
+  "offset": 139824,
+  "sha256": "85d30c4557f232679abc268ad3856afee4000dc8644a7d3e06d5b53bd5e9838f",
+  "en": "TERRA Headquarters"
+ },
+ {
+  "member": "sd09_01",
+  "archive": 1,
+  "offset": 1123488,
+  "sha256": "13d0febf1be8237a313ea28dc0baaedbce737f120e31ba842481d21dad4af7da",
+  "en": "Meanwhile at A3 Headquarters"
+ },
+ {
+  "member": "sd10_00",
+  "archive": 1,
+  "offset": 103344,
+  "sha256": "c370f78b0b124addfe994b59e8cca2fd515f28fe342805c467367adeef4a1935",
+  "en": "Land of Ah, Byston Well"
+ },
+ {
+  "member": "sd10_01",
+  "archive": 1,
+  "offset": 4900896,
+  "sha256": "629f5a7f872abdd6ef6c75834260a907b9a76358b4a704e0f38a616562b001f6",
+  "en": "Anti-Drake Alliance Supply Base"
+ },
+ {
+  "member": "sd11_00",
+  "archive": 1,
+  "offset": 925296,
+  "sha256": "a3bdbeac85f1bd5610a5a330367a83e513d37ca6fe35b88f18f9038727e4d5bb",
+  "en": "Cosmo Base, A3 Space Station"
+ },
+ {
+  "member": "sd11_01",
+  "archive": 1,
+  "offset": 2871840,
+  "sha256": "13d0febf1be8237a313ea28dc0baaedbce737f120e31ba842481d21dad4af7da",
+  "en": "Meanwhile at A3 Headquarters"
+ },
+ {
+  "member": "sd11_13",
+  "archive": 1,
+  "offset": 102800,
+  "sha256": "7b767cb109915a6d79aa861661181505c724f5e38e488867717e929950d6ac10",
+  "en": "Nirai Kanai"
+ },
+ {
+  "member": "sd12_02",
+  "archive": 1,
+  "offset": 626912,
+  "sha256": "8d7cd412846c32c40011484f05a409e096d554670ec1af11c0bf3f5f8041e374",
+  "en": "New Hong Kong City"
+ },
+ {
+  "member": "sd12_03",
+  "archive": 1,
+  "offset": 109216,
+  "sha256": "61f814562071fc6743b88a044d535296c2745dd06339c366be067179cd048912",
+  "en": "Meanwhile in Orb"
+ },
+ {
+  "member": "sd12_07",
+  "archive": 1,
+  "offset": 827136,
+  "sha256": "47132d95aa49a7612ca62fbf341b0207b1f820d9acadda2e87fb7b53d221307b",
+  "en": "Asteroid Axis"
+ },
+ {
+  "member": "sd13_10",
+  "archive": 1,
+  "offset": 632240,
+  "sha256": "bcaad53c8ebe34e798e82f3e5f0d3e740a381dff448daa3ea20982fd302f874f",
+  "en": "Seven Days Later"
+ },
+ {
+  "member": "sd15_04",
+  "archive": 1,
+  "offset": 387168,
+  "sha256": "c3bc2930f1627bb3e81458b50e19819e8c12d0efdd72f9b04baeb64e8ca71c66",
+  "en": "Mayan Island"
+ },
+ {
+  "member": "sd16_08",
+  "archive": 1,
+  "offset": 903024,
+  "sha256": "e0a1a4fb8d7b4532798f9f69ca8b5f2310d72f0126e8f3130311a0704ab48115",
+  "en": "North America"
+ },
+ {
+  "member": "sd19_02",
+  "archive": 1,
+  "offset": 102816,
+  "sha256": "49c49710fd2dcd2e328c87c641576db778d451e1fb0141d9b0180a11814892a7",
+  "en": "Mycenaean Fortress Beneath Bardos Island"
+ },
+ {
+  "member": "sd23_05",
+  "archive": 1,
+  "offset": 102032,
+  "sha256": "c094c86fa2992416fc5afb48a9e0d909c579b9dc684eb08d469e503f739cceee",
+  "en": "Japan Central Bureau"
+ },
+ {
+  "member": "sd25_04",
+  "archive": 1,
+  "offset": 1165952,
+  "sha256": "5801e66dc9c998e933ab2efb1cba6654fb027fed8d0340cb1ffb6ed6fc1d1e98",
+  "en": "Titans Flagship Dogosse Giar, Lunar Orbit"
+ },
+ {
+  "member": "sd26_06",
+  "archive": 1,
+  "offset": 174992,
+  "sha256": "5fa6c5a8980137d0e54da5bf283fa5ccf368890b545a8790d7ca72eb96b2e588",
+  "en": "Daedalus Base, Lunar Surface"
+ },
+ {
+  "member": "sd27_06",
+  "archive": 1,
+  "offset": 664672,
+  "sha256": "797ba8b1372dfdfb22070fe43be5cd50dbc17d1a3092c393d10d7b440332ae3f",
+  "en": "Five Minutes Earlier"
+ },
+ {
+  "member": "sd32_05",
+  "archive": 1,
+  "offset": 105312,
+  "sha256": "7b767cb109915a6d79aa861661181505c724f5e38e488867717e929950d6ac10",
+  "en": "Nirai Kanai"
+ },
+ {
+  "member": "sd35_03",
+  "archive": 1,
+  "offset": 697360,
+  "sha256": "b5e6c72f2a9bba0eada8e7e9a3c28107970ca58efbe2474751e41f54705d9eee",
+  "en": "ZAFT Space Fortress Messiah"
+ },
+ {
+  "member": "sd35_21",
+  "archive": 1,
+  "offset": 108656,
+  "sha256": "f7ca923f78889898102b1405b5e242967b919eaf8c18549c6d4c4aa908f3ceaf",
+  "en": "Several Days Later in Orb"
+ },
+ {
+  "member": "sd36_08",
+  "archive": 1,
+  "offset": 1409072,
+  "sha256": "2ec9e4e016948d374c31184d4f505cc311ef9c037c9bfcc0bcca16c5f98975e9",
+  "en": "Hours Later at Nirai Kanai"
+ },
+ {
+  "member": "sd38_01",
+  "archive": 1,
+  "offset": 895936,
+  "sha256": "96a3ee2af92abf77d90b9f3a15e82699bd6d3a99873e7f9af04d137a0ce2797d",
+  "en": "Off Karun Mutiara Island"
+ },
+ {
+  "member": "sd38_02",
+  "archive": 1,
+  "offset": 860032,
+  "sha256": "16ba70562fa0113556749e3132eb0363f57853bfbc3d3c733d6b9713c2ff8cf0",
+  "en": "Meanwhile over the Sea of Japan"
+ }
+]

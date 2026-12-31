@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:01b2a070",
+  "sha256": "2822e4c84102e9c0b19a9641c2534f841c8c5ff41eab134b947096bf6a65b94a",
+  "en": "That's one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a100",
+  "sha256": "471b92229294e736af7efadc99eaf42e68e568d1e99a4b52b66db211c3cde6c5",
+  "en": "Tallgeese was built for assault… Here's another way to put that to use!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a300",
+  "sha256": "7051b011d9ad6287bf5500e759994b82340c9408289582f8753e31cdee5b9c4e",
+  "en": "Guns silenced on ship one!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a3c0",
+  "sha256": "6ce52262faf569792db8dd31c49971143374a063ce33736950d2bc64cefd77c9",
+  "en": "Guns confirmed destroyed on ship two!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a4b0",
+  "sha256": "553dfe19f263998c0d94e1ed2555e2873cf1e9719bc0a66897e7bdacbb69011e",
+  "en": "Guns crippled on ship three!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a570",
+  "sha256": "8ce8ebe549a51efc280431b18bd0f0dfa7eb58a7ad6e9ce2739a8b567898490c",
+  "en": "Guns destroyed on ship four!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a630",
+  "sha256": "391e1315c3d733c8e1dc9c03357c422b9f0594a1051732b70a60f724e2fef6d0",
+  "en": "Guns silenced on ship five!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a6f0",
+  "sha256": "92f7550838a3abdd76800160876ce13c953a498623d884590133a45e085d864f",
+  "en": "Guns confirmed destroyed on ship six!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a7e0",
+  "sha256": "31c72f205954bd2f0cbe8c7ff2011e20b77b2d7f9cdb5a060bf59a098096b466",
+  "en": "Guns crippled on ship seven!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a8a0",
+  "sha256": "342452acbb8089562fad01eb718615ed4df7fd742e4074ed00bbf993e1eb2158",
+  "en": "Guns destroyed on ship eight!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2a960",
+  "sha256": "213a137d31bbd2e7c6aecdeeb49f5d27cea35feba86f5199ee7d13eb3b078e32",
+  "en": "All right! Three to go! Let's finish this, boys!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2ab30",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2ab70",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01b2abe0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

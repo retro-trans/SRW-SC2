@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:0120b110",
+  "sha256": "e25bd4ddd6f5b8c19404e8ee3b8bd136e7103d9697b31956f8bd419837a33399",
+  "en": "Damn you Naturals! You won't break up another piece!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b280",
+  "sha256": "8656c63aae8a526021e64aafabaff397aca1fce618e3337aa806a983f12b72c4",
+  "en": "Wh-Who the hell are these guys?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b370",
+  "sha256": "f0ba5eeca18f6d2c34ad24dc1ab7d1d694754078fcc89c71a7b8d64f1c89002f",
+  "en": "Shinobu! Behind you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b400",
+  "sha256": "51fad8e4bb89b43ead525590b3eb05dc683d31fea5d93e7e6889e3a0af22bb5f",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b450",
+  "sha256": "1201f3b586a49b2d3b5195217254dd51ca9cc998a91087f5da3a61c194efaec8",
+  "en": "Don't let the mobile suits distract you. Focus on destroying the debris…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b620",
+  "sha256": "25aac2a826af5d4bc4021cfed8acb07190cfd792d65ed969543b3118e9f91624",
+  "en": "Who the hell are you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b6d0",
+  "sha256": "776a917d9f37bc48424b2ed1a1cfc799354c32d3ace0430522b41b529a430cb4",
+  "en": "No time. Don't waste your energy, either. There are still large fragments coming.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b930",
+  "sha256": "01c64368068860a01207e342d1853aa2cf04cec3d87f8d834305bc775f3dad21",
+  "en": "Tch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120b980",
+  "sha256": "35d4ca7d5fc52d1cb29ac3691704ec8e2a1f8eeab91fdc79e4c6b3591db00f85",
+  "en": "Hey, Shinobu! You're just gonna let him go?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120bab0",
+  "sha256": "e90ff5d74a5e3b1a1b7ecef02369b0db14e0f7bf818d38e846cac37c6e2fa893",
+  "en": "I don't care whose side he's on right now! The debris comes first!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120bc90",
+  "sha256": "4063a4d964718a8a122a23d87302c4518ace28af3c3dc3da0fd5c95b9e90d49f",
+  "en": "ZAFT Terrorist",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120bd60",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120bd90",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120bdc0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0120bde0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ }
+]

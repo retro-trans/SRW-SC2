@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:00ccab60",
+  "sha256": "35f9f912b5c4f4c45ba4e10755434470ce2f55d3b27e5f2aa1dfc4d763165071",
+  "en": "Damn… Mimetic Beasts on top of the Mycenaean Mechanical Beasts? We've got our work cut out for us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccadc0",
+  "sha256": "b989965227664cb64872de12cc8e26c240fdb3ac11f825e34857b837baec48da",
+  "en": "What's that on my radar?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccae90",
+  "sha256": "83f8826ea0ad40e6a926bd7257aab994970f704e12c0353e2180dc633b7576ed",
+  "en": "Those are our reinforcements, Tetsuya.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccaf80",
+  "sha256": "16fdae30b9fecb7cb28b00311f626d52b9bebbfdb51327c606e8df05a5c82072",
+  "en": "Reinforcements…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccafd0",
+  "sha256": "bcdb1dd27fa9b3a6bfb04535066a5a6b1651f37af189ab18ac5441bbd188ddea",
+  "en": "Yes. The other labs and A3 are sending help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb180",
+  "sha256": "fbb009495ab57941289331e195447f3829a11b06f833682d66d87d79b5b29a9a",
+  "en": "Tetsuya!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb1e0",
+  "sha256": "bbc28de9ce131459b7f91ccd9f5b2dc7c2978b1fb5f8007640fc716466f0b780",
+  "en": "That voice… Koji?! You came…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb350",
+  "sha256": "b1fdda47960cfd2edee57ae63f2ed044e6c7bf3ecf46d8264a1a803dbe2f6bcb",
+  "en": "(Koji…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb3b0",
+  "sha256": "fad6855a7b2ea767fc350e5d9b2101762a7212e3c2490d35227b4c07153aa459",
+  "en": "We're here to help, too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb450",
+  "sha256": "c7d27877ed330037e6633b0ac5236d719f4ad9709c69314d77246759e6fef24b",
+  "en": "A3… Glad to have you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb4f0",
+  "sha256": "40c84220a483e61082e1cc9c97e75193ccbda6685bce679777f1a37cb99e1ec7",
+  "en": "You know, this is my first visit to the Fortress of Science…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb6b0",
+  "sha256": "16895949b044596ad7c2f70ca813e29d086aa21a72d3c6335d683d4523227346",
+  "en": "It's every bit as impressive as the Photon Power Lab or A3 headquarters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccb880",
+  "sha256": "119bad4c663d64cf6807a35a5039f2b788123819f4f54ad88382833103b04852",
+  "en": "You flew straight to A3 after the battle with Dr. Hell…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccbaa0",
+  "sha256": "85f161993e22d21d80bc14fcb00c6c122ee26b2a594f36bc5d24ed5d9e408d5e",
+  "en": "Hey, Tetsuya, how'd you know me by my voice? We've only met once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccbd20",
+  "sha256": "f81786344f7da1dd3a7cc7630f92c8d5ecbfd57c8e2c5c5b93bbd58ebaca6cc2",
+  "en": "How could I forget? You're the doctor's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccbe50",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccbe80",
+  "sha256": "e05a18218c4cfc97f3e49941166fea0f1252b9bfa4df984e8931ebc6c3e87dce",
+  "en": "No time for talk. Mimetic Beasts and Mechanical Beasts are closing in steadily from the southeast.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccc0d0",
+  "sha256": "575a61f7b155f3ae7cab27b5871821c1844080d134736d87fd9d4d3c98cbfe22",
+  "en": "They'll probably come in under the surface. Be ready for underwater combat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccc320",
+  "sha256": "92c17304b78fc29545ddcc75f760b6e6fd5bba54a0ddbe28450d1c18bd9c8ad5",
+  "en": "Roger. We'll hold the line! Let's go, Koji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccc4a0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccc4d0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccc510",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ccc540",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

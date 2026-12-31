@@ -1,0 +1,513 @@
+[
+ {
+  "id": "03:21cc99c0",
+  "sha256": "70e65f4ad5a4e840dee286ded94d553e349b7e838ded7ff9a5d0a5a335baa4be",
+  "en": "Of all the times for the Mimetic Beasts to attack!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cc9b50",
+  "sha256": "641db74c2809ac3f6b857fc6d60d32f4b794307cd4192756c23e94ca474f2958",
+  "en": "Hey, wait, Mari! Where are you going?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cc9c70",
+  "sha256": "d94b0e12ade8002989aa749fbc1740952c9db33ad93fb2c675bf86465fbf72c3",
+  "en": "If you and Mister can't fight, Akira, who else is going to go?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cc9e10",
+  "sha256": "a1447b85157df058b0b1c2964711840b1e52293be1b415a7fde71a6e85097c04",
+  "en": "Forget it. You don't have the piloting skills for this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cc9f70",
+  "sha256": "d1563432a5f9135234ad2c2920f7a4dfd8a4ada57321020502fcea2e4795df17",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cc9fc0",
+  "sha256": "f4bb203e6218f6041761d42c00f55050ec8eae6ee7692fa67496382135bc48a6",
+  "en": "Listen to him, Mari.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cca0a0",
+  "sha256": "0d31f0e7355ca66cabe91cee24f6acc7d593c3be16bc1bf1940ed92ef144380d",
+  "en": "Same goes for Chizuru and me. If we go out there at half strength, we'll only slow Anna and Shizuru down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cca370",
+  "sha256": "1240c55c7ed3a9dfd4895850eb642de09835c4052312c22e0e22f07f60afc8f1",
+  "en": "You sure, Marvel? You're welcome to take the Billbine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cca550",
+  "sha256": "269710a0c6c38207083c9ffbde72c0735b46b779dfbc042dbb9bf89a11ebe56e",
+  "en": "I'm fine. I'd rather stick with what I know. After all that time you spent flying the Dunbine, it's incredibly responsive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cca8d0",
+  "sha256": "7225dc3a9c21a62f56ce4d80a67a099f9620222060bce388ae9d01604d433f45",
+  "en": "Um, Elvy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cca980",
+  "sha256": "4ac9a4f8262bf4d38e84f18962da09f780fe67c101346e4e5cc413156e306459",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cca9c0",
+  "sha256": "d7e60adda7830009af4d67bd7540984a2b48f539469ed8c0b84d6b389c1f4146",
+  "en": "I'm not sure how to put this… Take care of yourself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccaaf0",
+  "sha256": "976bc034b90fa9222f8b2081b005d7d285b1e544f762b67708403947f5d0b884",
+  "en": "Heh. You've got your smile back, Kamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccac20",
+  "sha256": "e2748b16e03f39a44d9d742745d645bd226197b4eaac24f0933c841af1033a5d",
+  "en": "Yeah, leave it to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccacd0",
+  "sha256": "079bbf489a78bfb5df7f4da3ba29d57e492772325a0a834b40ccdbcac281e98e",
+  "en": "You too, Four. Be careful out there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccae10",
+  "sha256": "ecc94b204f668ef37d4f891a4b1acfaaf146bf41e44498fff4b1c350ecffc132",
+  "en": "I know. Don't worry, Kamille.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccaf20",
+  "sha256": "dec05225c8e8d7d5fcf49e8fadb1043765294e71a90010afaeb170e2996131d8",
+  "en": "You're up against Mimetic Beasts. Are you sure you'll be all right, Lt. Emma?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccb0c0",
+  "sha256": "a76c4695a77fa90b41351107c8410e6998ba6098133046b088ecd431239a608a",
+  "en": "I was one of the Titans' best, you know. As long as I stick to rear support, the Mk-II should do just fine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccb3b0",
+  "sha256": "db2246e6756d31034a4b87998e169aaf4aa3253e7ee3f307207b1312d0b8a4ad",
+  "en": "Anyway, Lt. Leanica, what's in the enemy's path?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccb5c0",
+  "sha256": "cbb46a36da6dbbc69b224d317ed8d2cb62d8d457c951f0fa341822a45721ea81",
+  "en": "Judging by their heading and speed, Base D-302. A mining facility in central Australia.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccb850",
+  "sha256": "3f25e6200095ee697302a78a4bcc9c57882b21d19925e3b2db6d782b4ac19bc4",
+  "en": "D-302? Dr. Aoi, that mine…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccb990",
+  "sha256": "41b72bae7c7aa2572287a259c4e1948df2b08befa70d0bac3a6646b8da85e4a0",
+  "en": "Chrononium!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccba20",
+  "sha256": "d2301976979c326ca302563e85f4755cfb3d1bd8fb93e5b35253a85599730084",
+  "en": "Chrononium?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccbaa0",
+  "sha256": "249b0ca108c18776122ab4917ebb43ea14e9bfd8d5232749b338b4f18b1efc76",
+  "en": "Yes. Our research shows they need a rare mineral called Chrononium to reproduce.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccbd90",
+  "sha256": "833f0a0f4e9c6b9c7965dc727104c308ccb151533d53cda142e66b313fc90d1e",
+  "en": "But after so many breeding cycles, they've nearly exhausted the supply close to the surface…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccc0c0",
+  "sha256": "36b737ef9775ff0b282e3afe2f7886336e498dfffbbe637e11ae9c306036f7c7",
+  "en": "And they've realized it too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccc1f0",
+  "sha256": "9179fec265e032a6ea01e9594105acde0eb5c1c7ad06673ce1d53441ae6ddc11",
+  "en": "They're going after Chrononium mines and storage facilities so they can keep multiplying!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccc460",
+  "sha256": "a8c11d69d4db418e60770c9c62a7517eb91ab678db4a0376f5114a320b028468",
+  "en": "If they hit that mine and get their hands on all that Chrononium…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccc660",
+  "sha256": "1980fe446e3202aa293606ee68ec34f4438741a966de9a4c8fbbed5f9ac7727d",
+  "en": "A massive… outbreak?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccc6f0",
+  "sha256": "4ce972b725e6431ab791456db2defae726d38554c6c53aa525dccebde4fac3df",
+  "en": "Yes. This time the whole world will be overrun by a swarm of Mimetic Beasts too big to stop!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccc940",
+  "sha256": "ae57b90cd56954ca4489e9354c475e74b241dba5d449eb393325a14ee926c90b",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccc980",
+  "sha256": "c2e2e6f08e03e0576a9b69293bbc88ebc4ad3c7c34a545b9ace8fff451fd48ea",
+  "en": "Director! Doctor! Commander! Please let me… let all of us go with them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cccbc0",
+  "sha256": "dfbd7e684ea3d5122527e8452b3988c519089ec0f9c15ae6e777f99104473b20",
+  "en": "Goh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cccc30",
+  "sha256": "1052c76cf2e5af8315f5a2af8f9a4db16854425a097fcb81bee6bac1cf3ce80e",
+  "en": "Didn't you hear a word I said?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cccd80",
+  "sha256": "23eb4f6d2851fd78f059521c16f25a7fa937f67d52c0e9c2d99bb7c92867f417",
+  "en": "We're asking too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccce80",
+  "sha256": "0f0c2d8fe80b1f56d05bd9957acf18ff408026cd318493f23d7d8cd61dd6c721",
+  "en": "So am I! There are a lot of enemies out there, right, Lt. Leanica?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd030",
+  "sha256": "1706513b586da53693812b7d8d54cee0cacdeb7f64c0c9856b19c53eec4e18ac",
+  "en": "Oh, yes. Quite a number, judging by the radar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd1a0",
+  "sha256": "46c9d44397c92a287d67533e0e2c97e2d6160839d19904faec95a614463d68c2",
+  "en": "Then we should go too! If Shizuru and the others get overwhelmed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd410",
+  "sha256": "96568d8ea84c73268797d1f85b8026d0f81c10efee01eda50da10493e37c53f1",
+  "en": "Just who do you think we are, Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd530",
+  "sha256": "744d82fb376789809ee5a1eb2ccc96e42b3e5307c4d89f62f68878be725b6f5e",
+  "en": "And what exactly do you plan to do if you go berserk?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd700",
+  "sha256": "b7dedddb12f9e7f71e418abea47d256d39a874c7c66963f0d813ac90c28ce3a6",
+  "en": "I-If that happens…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd780",
+  "sha256": "4ef8994ed85f328ccaa8744c05f16627fca9627a755275aa853dd15c0d6fb05b",
+  "en": "If it happens, we'll stop it ourselves!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd850",
+  "sha256": "a300712a2c53f323108b839088f40724b1a24b29af85c5c044096e83d885f146",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccd8a0",
+  "sha256": "872266ad832774bfee9f65f0b5921cd50d2cb3caa2f614817223569852f0562b",
+  "en": "If one of us goes berserk, the rest of us will take responsibility for stopping him. Will that do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccdb80",
+  "sha256": "fda3fbc8c27d6fcfa1fbbe3e71cb82132bf4750eb063787ad9ae8e9329550566",
+  "en": "Are you all serious about this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccdc70",
+  "sha256": "07bf1bc0856bf44cb2413a751cb487bd94a7ec66fd156b1cfc3073c884a0ccfb",
+  "en": "Very well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccdce0",
+  "sha256": "7dce533b0c78aaa905e0ccfad76adbcb16c6254b2c1463ec75fe6f19ffa38b15",
+  "en": "H-Hold on, Ko!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccdde0",
+  "sha256": "f4649154b2f2463858272df39d592813d975c16098fb8b5a82867ad74225b463",
+  "en": "One of the privileges of being director. I'll take responsibility.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21ccdf20",
+  "sha256": "79c66292aafe12f7c99f79641e3f4ebd15fbc8e6b955ab31376f79afd0d47dfa",
+  "en": "But the women will lead the charge. You're a last resort. Nobody launches until I give the order.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce1b0",
+  "sha256": "fd6bc2a1ab9e73c59d27c0e936bb27354a056c85351857c8c1530cd0e6881db6",
+  "en": "Yes! Thank you, Director!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce320",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce350",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce370",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce3a0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce3e0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce410",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce450",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce4a0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce4d0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce520",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce570",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce5b0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce5f0",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce620",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce690",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce6e0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce710",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce740",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce770",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce7a0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce7e0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce810",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21cce880",
+  "sha256": "b6645b83db00a1f29dd0a440ce879bc89ad37dff9104fb6a01768923ffc2c155",
+  "en": "Dir. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

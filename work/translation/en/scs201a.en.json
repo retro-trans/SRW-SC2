@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:0042fa20",
+  "sha256": "54dd6993742024f9d95ee67bace29beec94b725ebc0737a4272e7a51b2b3228c",
+  "en": "★ Camera and Menus",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0042faf0",
+  "sha256": "b59ddeb0a268d5a72fb6908676baeded18a4a99e1c4cca8a5ca7adf70c7f6044",
+  "en": "Tilt the right stick up, down, left or right to rotate the camera.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0042fd40",
+  "sha256": "dd365dcaf6d0e977ee9fcdf833c73317d96f7710ce92a560e8c030b37de29a5d",
+  "en": "Press R2 to zoom out one step or R1 to zoom in one step.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00430060",
+  "sha256": "ccdee5f637664f6a59be75429d1a3a86c527e4541948bccfde7818adc1575dcc",
+  "en": "Press R2 twice to switch to the wide view and see more of the battlefield.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00430310",
+  "sha256": "368011c5598d467d5ba38ef95029ddb89e558c2d78b4139e549dda62fd5cc03d",
+  "en": "Press up or down on the D-pad to focus the camera on another allied unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004305e0",
+  "sha256": "fe5bb240c5d1633850d7a102228d5cb3e6834f9c420e2682e40778906d9373e8",
+  "en": "Select an allied unit and press ○ to pause the game and open the main menu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004308a0",
+  "sha256": "c99e5bf4bd4c8f034480157dcdd72b37ce5e7fd69ca28edb44cea4462443f54e",
+  "en": "Here you can order the selected unit to move, change tactics, use items and more.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00430c60",
+  "sha256": "0e18c0fea99c60ce73d4df35fb4f2f337ce9c92401f100c7012bb0dfad82fb37",
+  "en": "While the menu is open and time is paused, press up or down on the D-pad to switch units.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00430fe0",
+  "sha256": "2ccef391d81e5ff416643b5a78bd3f8226ecc1c55bdc2ee2abb46ca430aec7c4",
+  "en": "In the main menu, both ○ and □ confirm orders. Here's how they differ.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004312d0",
+  "sha256": "88728cf84c9b634fa73458eaa2ecde05f74874d52efb24cf264dedb9ad3e0521",
+  "en": "Confirm with ○ to close the main menu and resume play.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00431550",
+  "sha256": "9485ad72ff7611cb2b0c7ef65badf9efd6711a5c1fb7f74078bced92e79e0ce9",
+  "en": "Confirm with □ to keep the menu open. You can then give orders to another unit while time stays paused.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00431970",
+  "sha256": "f38fc58569eacf9a4e77aac5944a0b26357efdbf6a9efd86e08e82ff210eb68d",
+  "en": "That covers the camera and menus. Go over the lesson again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00431b60",
+  "sha256": "4d2e4030a3b311217b29aa46250d96cf944122b4e03b1e2ba09e9ff3826c66ad",
+  "en": "Yes, review it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00431c50",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ }
+]

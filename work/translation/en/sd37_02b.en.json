@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:259f86f0",
+  "sha256": "6f8cd53e473c5ff5d0f562aeabbd8d5432260dc6deb1f6e51b6785d2432b5de0",
+  "en": "Success. The Meltran have withdrawn.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:259f8840",
+  "sha256": "99f9df93f33ea6a00eee0de17027344efa4844ab8dcf7f0c0413d12eee9e5978",
+  "en": "Fodants…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:259f88b0",
+  "sha256": "994226ebce1befdffebbf131e5bf6790d4998a291bdd0205fa396ba31b0a1499",
+  "en": "With this Mizon and those lyrics Minmay spoke of, we can force the Meltran to surrender!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:259f8b60",
+  "sha256": "aee77ca391e0360e1923a98e34cdeebf5256e850640491d7212b60cc7d08dbdd",
+  "en": "Exsedol 4970",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:259f8c00",
+  "sha256": "a6d6568ba42af80715fe04508f193c5e1a6056b5226af6e78439c50886b745b7",
+  "en": "Golg Boddole Zer",
+  "name": true,
+  "status": "reviewed"
+ }
+]

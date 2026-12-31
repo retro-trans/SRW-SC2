@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:0500df00",
+  "sha256": "ddf19b0ac5ab45e5e6bf6814f002e9100de06153ae5f478a71befc5e89ff3fa7",
+  "en": "Are you sure about this, Lord Shot?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500e030",
+  "sha256": "1cf3a737e63c71be08d6164eab01501b4deaa939de38d23b5ba0ac5ced906a8a",
+  "en": "Yes. It's fine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500e0b0",
+  "sha256": "901c8e12bb8cee95f0351d817679a5cf715282c01d89d2d10e0b06bc92e1238e",
+  "en": "Drake's lost sight of the battle. All he wants is to settle his personal score with Ciela. He's finished.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500e380",
+  "sha256": "3f0408b0340623073fcc7b355649a4beef59aa2880f7fc5047598b9df7250cbd",
+  "en": "I'll concentrate on command from the Spriggan. Musy, I want you to lead the Aura Battlers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500e650",
+  "sha256": "a492f7d41ed06ede09bfb2e9f807dbe75f7178167f01914118a2ac3eb28a0b83",
+  "en": "Understood. Please be careful, Lord Shot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500e7a0",
+  "sha256": "204419ae831520f72cd2e9cf2802530ede63a7ffc535375271959e985e77e47b",
+  "en": "Don't worry. Yukimura assigned me one of these as an escort.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500e9b0",
+  "sha256": "6a5d78e72ff64a302ddfe7bc6263433f334be50e4b7dc15efa3ea05723d8d744",
+  "en": "I envy you, Yukimura. To think you'd built a machine like this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500ec30",
+  "sha256": "e5b0d29db9f675eb956aa0a9bcce4b51ab52e695a97e1afde69022c479adcd93",
+  "en": "But Ascalon's reactor uses a system much like that of an Aura Machine, driven by biofeedback from the pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500ef50",
+  "sha256": "7f44a95558189ed402fb94bbb627163d13223aefd9b109908a763ffa8b559257",
+  "en": "There must be… There has to be some common ground.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500f090",
+  "sha256": "7e36eda96c759fa781e1e114abad4029e5bd4432bc0da89386be77afa637bc6c",
+  "en": "If I could combine the versatility of my Aura Machines with Ascalon's immense power…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500f320",
+  "sha256": "e88482acaa64990a211a6c08aa13fc03563d01f0a6a7e1d74d57d8768a9cdaa8",
+  "en": "Then I'd have a machine that surpasses everything else! I know it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500f4b0",
+  "sha256": "de7d0412bb90f4f7369bc1e134dd11db8d44b5b36c1b6f770d05314fee92f538",
+  "en": "My… My dream…! Musy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500f5f0",
+  "sha256": "31c0df58b33ecf18a77d225881fae2f120c3bb8514f2d44c0b055debf893f647",
+  "en": "Lord Shot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500f670",
+  "sha256": "6570b2bca5112476465f7842b0a4730d0f7ca04db843a8a68ecf6c0150bd6f4a",
+  "en": "Lord Shot… LORD SHOT!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500f780",
+  "sha256": "155c0b43db91b944786d33162b6c79c258600fce79b3b443a9c8949d26b2cc4b",
+  "en": "Damn you! I'll avenge Lord Shot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500f880",
+  "sha256": "2bb48e86a9ea12ae03305902d3a1e9057ff6421040a4ea3a1e08dec2b07ab30f",
+  "en": "Shot Weapon… What a shame. I thought we could have made good partners.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500fb40",
+  "sha256": "8f4b77101dcc56acb70ffcb017a814531ca85b2f19d856d326d3a4118f601aa4",
+  "en": "But rest easy. Everyone will be joining you soon. Yes… Just a little longer now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500fde0",
+  "sha256": "09aa9cb7623b51cba27a47f9de8ef3060a52e858329663bedfc7cce9445af2c7",
+  "en": "Lord… Shot…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500fe70",
+  "sha256": "e324776f4a29479eccd7aeb434757275f414ef644bc9b6caa0d0975caa4823e6",
+  "en": "M-Musy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500ff10",
+  "sha256": "bb2a5b228d8099f78769f9ee0e7e0aa8fcaf12512ed9c69f03e54ad6dc713df6",
+  "en": "Curse you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0500ffa0",
+  "sha256": "a49a690c942e881bccfb1fc9d68341cbc9031ceab171a00c66e2c9ed56097019",
+  "en": "Musy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05010000",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05010050",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

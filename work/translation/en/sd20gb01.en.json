@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:04374dc0",
+  "sha256": "9c81646c73e8614b483fcf316d2424b8038571a611a5241b242fa7b1e882230a",
+  "en": "It's enormous! Is that the Federation's special Newtype unit I've heard about?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04374fd0",
+  "sha256": "edea133970cddde47c5d9dbb25263bb81745186fe49f9ccbbd761d3a2e14dd4d",
+  "en": "The Mk-II!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375040",
+  "sha256": "1321548c383b57b0d2caaf2ff0edc24520eb04dc6783bff98685cc5d850e7fe2",
+  "en": "No, that's not it! Someone else is piloting it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375190",
+  "sha256": "a5e05858310f984e109b12a8ad8d76f6e148f5a6c3496e7e891b5af3905fecc5",
+  "en": "Stooop!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375210",
+  "sha256": "31df9334c10e9b22d247d3b15e2c11e6bd877cdd23dbb03dfea10690b819f9c3",
+  "en": "Huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375250",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375280",
+  "sha256": "e5857c5097a6967b8b372a89ddd202e21ce9fca2ec6c3f0b8f570ebe65ece85d",
+  "en": "What's this? It can't be!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375340",
+  "sha256": "ae12e2266800d47ac8461e72c9fb5315d5b97aba45a33fc32af1607ef1d6c1cb",
+  "en": "There's no mistaking it! He's in a different suit, but it's him! He's the one I sensed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375580",
+  "sha256": "7ccd00b64baffc18ed2e079c867a1b5a71f92684feaa565402ca18ae28af16ce",
+  "en": "That feeling… Could it be… Four…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043756b0",
+  "sha256": "a75af5c2eb040356e3eea34736480a17482a53e5c3c01dffde5b6947420799a4",
+  "en": "Captain, hold your fire! Four, can you hear me? It's me, Kamille!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043758b0",
+  "sha256": "77d17e7e4d9dc410e5b5da14f7681fc3a6a03d60abde5177caee9f4c86776c2a",
+  "en": "Kamille…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375920",
+  "sha256": "0286c055e199132fe829ac3ce98e7a8730753c54655cdf728d103413612464b1",
+  "en": "A woman…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375960",
+  "sha256": "b81bc55320e80ad167db95f1c312e2a04fa0a039b0e01112658fa19678aaf054",
+  "en": "Four? The girl Kamille met in Hong Kong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375b00",
+  "sha256": "53729432f208177d497dd829fe137f26beb3f1f3d8d6052b9de8a37d067be46a",
+  "en": "She's piloting that thing…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375be0",
+  "sha256": "3af04fbb0361b0e5b7bfda1f46a66825402e8c4ad5d27242ed85d2d5d4176951",
+  "en": "Is Kamille making contact with her mind?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375d30",
+  "sha256": "73adb89d16832ea2976a3cc7ca91ba0ec0eff6ab58edbe13be72cde7011b70ba",
+  "en": "Stop them, Char!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04375e10",
+  "sha256": "2b5bccd2e7234b8c078d33048281ac1b43aba8dffea82446614e65a504ac7b39",
+  "en": "You know what's happening! Are you going to let it happen all over again?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043760a0",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043760d0",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04376110",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04376160",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043761a0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

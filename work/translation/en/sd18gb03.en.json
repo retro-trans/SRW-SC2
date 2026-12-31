@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:03d8f780",
+  "sha256": "6b63673a60dde3ec0cc646598fca7d278dcc602e39cdb2391ed8076706997bd2",
+  "en": "Heh heh… Couldn't take the pressure, so you left a gate unguarded!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d8f8e0",
+  "sha256": "277ff08b22d4a2cc00bec2167fd9b43f8e220bc56e00605ddcf1e44e96d2ca3e",
+  "en": "That was a mistake! Warrior Beasts, pour out through the open gate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d8fb20",
+  "sha256": "32802786cdfd1eeb36a7867ae0373abccbce010782e679453b362e646e80bf45",
+  "en": "Gwahahaha! You got careless because they were coming one at a time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d8fca0",
+  "sha256": "20424fd87ce232182778c9eba50c2da54896af837d5c1a7a88acf3dd4f45bf90",
+  "en": "The blockade's broken! Warrior Beasts, pour out through the open gate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03d8fef0",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "03:0541f340",
+  "sha256": "ef5c2df3a2c47f56f0858b8932e79e099d0d27c75d995767fa85b3b262cf363b",
+  "en": "Hmm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0541f380",
+  "sha256": "d28e316481bda29f3e18ea2e80d6d11c545bd6e92dca330482cafb42420cfc26",
+  "en": "Multiple contacts approaching at high speed from orbit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0541f4c0",
+  "sha256": "6bbe05d834ba4e1abbe9776e218b2b97c63da8a1f3c4dec44156f5f1a1c932d5",
+  "en": "Those readings… Alien Code 0! They're back! Alien battle pods!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0541f6f0",
+  "sha256": "f711a45836106c3ab0324ec5c0365789aca503f38664ba57bb1a7495d279c91e",
+  "en": "Even your prized Ascalon seems to be at a disadvantage. Are you sure you won't reconsider?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0541f970",
+  "sha256": "a065c667ecb08087b3c70447a64e0c54f63e242dfffa6a0f4a344260f9b2b9f9",
+  "en": "Quite sure.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0541fa10",
+  "sha256": "3ab126d1e4faaaaeebc17c98543a7677db9989247d5e7350008d635d8bd8ba40",
+  "en": "But I suppose there's no helping it. If I can't win the game, I'll just have to find a different set of rules.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0541fd20",
+  "sha256": "923364a489e3f222f0866bf440093901a7366fa9887444b88aefdff866c13c16",
+  "en": "07A to 02. Your final order.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0541fe50",
+  "sha256": "a012f7dba4dcba432d7b9d45da6c5af0f18c95e5f76a2b63fb420f088515398f",
+  "en": "Go for the high score. Keep fighting until game over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420000",
+  "sha256": "111b75e73c92fde4dc2729ccdd7100518ec584ec5377611241213bb219f20996",
+  "en": "02, roger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054200a0",
+  "sha256": "9f3cdcf5c07693b2cfd4e16a5369657f0a125f63f83d3597b90fedaa7f2052df",
+  "en": "Continuing combat until unit destruction. Endgame option selected. Self-destruct to preserve secrecy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420300",
+  "sha256": "adfa59c191b4a0e26bdaf127095fc211c8595623595a9c8f9e7781d446cebdce",
+  "en": "What?! How could you…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054203b0",
+  "sha256": "146ee86f56c80092986203446733bd8543a831c7cad878d503755d8d31120899",
+  "en": "What do your soldiers' lives mean to you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054204c0",
+  "sha256": "f5edb50b0a93ec77620ee4236ea939a04cb2dc02de42c5eb77d3eedfa38a7d7c",
+  "en": "They're my soldiers. I'll thank you to stay out of it. Heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420630",
+  "sha256": "6401ab637e2f1a969128eb127c18a30a832d56747f57017bd93162617bab9a6f",
+  "en": "Well, I'd better start getting ready to say goodbye.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054207a0",
+  "sha256": "eb3dd01974553e30327d8bfb7b20da3ef06a101ea45d30d037fbcaffcafcd8d1",
+  "en": "Aah! What was that?! What's happening out there?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420940",
+  "sha256": "e72b040c215d870cbb2fae8007a0f3e0a7c2c97d567cce4f6a5c1b306a9fb587",
+  "en": "Hard to tell without windows. Damn them for locking us in this cramped little hole!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420b40",
+  "sha256": "e48d37e921d2407044094a8cfa31b8e2afa3083efff07d2699b889ecc503c191",
+  "en": "Hey, Sugiyama! How's it going?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420c20",
+  "sha256": "bca337f7e46cf8a2dbdfa89bb900943a1a5374c89f2c713ba9688a52f722eade",
+  "en": "Almost there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420cb0",
+  "sha256": "4b2384a21dfb11681b30ade3a9a41afc54e17ec4f9643b8ba717ce75c65cb3ba",
+  "en": "What… are you doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420d70",
+  "sha256": "17069e22ad8e1d838d80935bc4f3b2871c6bda115a86d4961edaf38d47de0c8d",
+  "en": "Just fiddling with the comm lines. There we go. We're connected, Chief!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05420f90",
+  "sha256": "9c5932b40fa37f9f7964a6c070a22192986f8ad134fe53fb7aa2cf88529f912b",
+  "en": "All right! Skull 11 here, one down! Who's next?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421110",
+  "sha256": "08c8deac0bdba41d1c49a2088c00f730b045949b1617db9d97ba3a25642dfc2d",
+  "en": "That voice…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421170",
+  "sha256": "74d269b77cb2fec40c3935e6c10b506ae177754b9c6790622063a9822a14534b",
+  "en": "Right on the money! It's A-Force! They're out there! They came for us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421370",
+  "sha256": "d3bdfbe2756a26d1a1b6c2083e2651b6f06ae58f5bd2b4b7cf5da713912fe776",
+  "en": "(Hikaru! You came for us! Hikaru!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054214d0",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421520",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421590",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054215e0",
+  "sha256": "cf3be7fcb6e2b01b3b7512be0d6fea011d713131d5181dc684ba26facabcd517",
+  "en": "Nemesis Pilot",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421640",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421670",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:054216d0",
+  "sha256": "f986fb3e22f6b5c1f2ca348caaf5d56012341217e4258737f6a93fa4a0e0dee4",
+  "en": "Minmay",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421720",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421750",
+  "sha256": "150b94cc13c00de2f8ccb69cf3c3db1d0d1356e7a29d9debd8885eafa2d9b775",
+  "en": "Sugiyama",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05421780",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

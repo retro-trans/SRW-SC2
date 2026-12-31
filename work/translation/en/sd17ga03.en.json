@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:0362f750",
+  "sha256": "6b250b76f10247f0458463935893974df865843f12af7c18ae491862e891b8cb",
+  "en": "The monster's changed course! It's headed for the city center!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0362f910",
+  "sha256": "9d8288cfb9840936b9bf608a1128882e4b2f95d9847e56e634c6983f244dbe1d",
+  "en": "We can't allow any more destruction… any more lives lost!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0362faf0",
+  "sha256": "3923e5362f194b3099477ed2c2d2c3017cd082e4631a643fd80fbda9c0b1a340",
+  "en": "Stop that monster's advance at all costs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0362fc40",
+  "sha256": "44a85c7fea55c316e10b136a30cc34fde98070dbf3fe5be469fc8e19b33dd7db",
+  "en": "You'll pay for this! This one's for Masato's dad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0362fd90",
+  "sha256": "d29319545185b8060427857fda409060273810ec7ff6b20797a97ade803f7e30",
+  "en": "I'll smash you before you get into the city!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0362fea0",
+  "sha256": "afa0b36da9b1b00b007a8c4a1e5a68898cc751fa5dc57dbaefa3545d7320208a",
+  "en": "No…! It's entered the city!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0362ffa0",
+  "sha256": "6a71e6c88d953035fe0411cd690268911458cbffb39824aef34097f3a43c2739",
+  "en": "All these super robots, and we couldn't even slow it down…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:036301b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03630220",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

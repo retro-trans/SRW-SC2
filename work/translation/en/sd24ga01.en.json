@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:04d43cd0",
+  "sha256": "5bdadf78d445fcb085d1fbeda47fbddd0c379c011b4d8949e4c414746daa1fd4",
+  "en": "Ugh! This is as much as we can take…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d43dc0",
+  "sha256": "900bd6f078bea2578c0f26b632bfb8beae82c2fb8c6bc867eb01ef7298bdc544",
+  "en": "Curse Neo for breaking his word! Fall back! Retreat!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d43f50",
+  "sha256": "c34940a8c2590fde9468f5f37c049e97adeb14e2bdf6d4cb770d590b76383ef0",
+  "en": "The Gea Garing's pulling back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d44040",
+  "sha256": "b5c324988360c0ec89d8b736db541fef304aab4499e8d8716af41c7dcad372fe",
+  "en": "High energy reading to the west!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d44160",
+  "sha256": "02cbed46353e698f28799b886b23dd5c594dc30ba83b803537d0361fedbb823e",
+  "en": "What's that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d441c0",
+  "sha256": "47b6b4e6ebcce600afa6a3b78e2ee288e20be6bad656083efdc336747aa57774",
+  "en": "Tch! It's too late now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d442a0",
+  "sha256": "a52863b1898c7daac202616eb1c5dfb831d8a3a8f0cdb53d4357c99ec251f447",
+  "en": "You sure about this, Neo? We're awfully late.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d443f0",
+  "sha256": "cf4ce72d806a0845e36d3531efb8ac19ca53e0dde459e0f4dfe09e4f6bcd544d",
+  "en": "So what? We went to hold up the Goraon, did the job and came back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d44670",
+  "sha256": "d0b0f2aaaaec0c24e7a01b2c2e53dae4047c2aaa2d75309c79e4b34c0aefada5",
+  "en": "We kept our word. Frankly, I haven't got my heart in this one. They can cut us a little slack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d449c0",
+  "sha256": "e3da5158bcf2c5f033fc7cfff50edbc8e85f14eb6271cea6b6e5ee9e12df9747",
+  "en": "That's it… That's the one that fired that shot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d44b20",
+  "sha256": "2f2bac117ba52926d31d2cf1eab052c7299d444a8ee137ea480c78d8d19dee8c",
+  "en": "Mobile suit contact behind us too! Watch out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d44cd0",
+  "sha256": "00d05ba88c6173d6565349aea10b056042c6f88c9dc786d3c5c5798ae3f66083",
+  "en": "That's ZAFT's Impulse!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d44dd0",
+  "sha256": "e0838d8eab8a07156f57628b5305c97922ff9b0812a33fef22fcbfc3a292297c",
+  "en": "What's A-Force doing here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d44ef0",
+  "sha256": "4fd274279ea3a31212c2aa7d96d9d2afa8501ff733d3ce7485c353866a1cc3ab",
+  "en": "Never mind that… Is that huge thing the one that burned those cities?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d450b0",
+  "sha256": "e30db7655afc5ae98931426954ebf0f716a7b939ef6f92a8ad65a48b3e62608f",
+  "en": "Bishott",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d45110",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d45180",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d451e0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d45210",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04d45240",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ }
+]

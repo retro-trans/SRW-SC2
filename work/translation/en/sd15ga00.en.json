@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:02e4e2f0",
+  "sha256": "64001a0c666031b2020483873c40d84d8b4b49845818ec7bdc70426dc54d486d",
+  "en": "The Mimetic Beasts are coming ashore!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4e3e0",
+  "sha256": "b8783f4bb01975c8302875cde94095d7679da75349e73cd2f8b9ecd0cb29b4a5",
+  "en": "Your top priority is to protect the heart of the oil complex at all costs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4e590",
+  "sha256": "f0a9029b7c7ac22d19d524eb95610d6664568f2ce1608d3f59a5492a9eb76392",
+  "en": "If those facilities go down, contamination will spread across all of Mayan Island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4e7d0",
+  "sha256": "cdb5668b48bd4ccef0dd138cf1bc503acf38aae9016c7c823040efa8ab61a300",
+  "en": "Got it. We'll manage somehow! What about the Magma Beasts?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4e950",
+  "sha256": "6731331b8e7d5701d68649d6dce31f7e3734cf8d5857e5b4bb2febc4e96eb5ae",
+  "en": "They're holding offshore. They're probably waiting for the Mimetic Beasts to wear us down before they strike!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4ec60",
+  "sha256": "5b1436a0f2c926765a178dfed0c6d884e16cf40754c4c8ae25bbcfd07ac2ffb0",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4ecc0",
+  "sha256": "6fe5e85f92328922a52cce1a61a0e021ff6d0386afb5941a6b5ffb1d9c586883",
+  "en": "The Magma Beasts are our job! Goh, you and your team concentrate on the Mimetic Beasts! We'll handle the rest!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4ef80",
+  "sha256": "fc1adf0dc80632d1747c1334cafdb7c3ab9ecb6fce37d7283fce773b019a876a",
+  "en": "Thanks! We're counting on you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4f060",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4f0d0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e4f100",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

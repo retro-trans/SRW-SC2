@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:1085b280",
+  "sha256": "75cf9b067ac97ac465efcc1712bc67f7ea2114bdd69c1d74b519c5705d78eb44",
+  "en": "Cosmo Base engine section… destroyed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b370",
+  "sha256": "0b9d9fa7996788ee31358f7267b9af7513bf8ba83d17597de06fccdd60d6a6a3",
+  "en": "The entire entry team appears to have escaped!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b4b0",
+  "sha256": "881d1349ee04ef5614ede475657f70bb5173bd5d42ce745242d08a3bb02c8c29",
+  "en": "Whew… You sure know how to give a woman a scare.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b600",
+  "sha256": "6cdbaf324f338cb58b7da8de8fbdc42ff4c57f974a05eef24feee9a593a549d9",
+  "en": "Even a Mimetic Beast couldn't survive a blast like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b7a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b7f0",
+  "sha256": "e330a1ca5cabb1ab5dfb5d8bc4d7f657d553615ad310e68f8ba8da41d621b8c7",
+  "en": "It's still… still out there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b8a0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b8d0",
+  "sha256": "cf706e98534fcd0980993e4a310a682d95d4a0cf296bd19ae8928332c55f1dfa",
+  "en": "It's still there! I can feel it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085b9b0",
+  "sha256": "c9e9d9a2cdb590d6c7c7fba08626b3b2a79ae23181216f8db9458938d37f17ca",
+  "en": "…! There!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085ba40",
+  "sha256": "1bc8b470e51c4ae0bbfe3379987ebe02f58d05bbc9b6b4ded982a447b635b301",
+  "en": "It survived that explosion?! Damn it all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085bbe0",
+  "sha256": "14a948a7dd1a9fe4a70e2b7e6b659863edada321061815b3a996c900c1defd4b",
+  "en": "That's the thing that took Lou's father! You're not getting away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085bce0",
+  "sha256": "a326447ee4dab4628ba81bee449431e2c72a8ecfa76b2bbaf9247c2b19fd65ac",
+  "en": "Ready, Lou? Now's your chance to end this! With your own hands!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085be70",
+  "sha256": "d0285217d5f83f951314c83079f7331b4b505a970b04da4900b4b97439dbec0a",
+  "en": "…Yes!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085bec0",
+  "sha256": "d231a19ff8ddbf221fa594b1cdf61d1e26cb05d28ec217ad2682f1e00d72cbb7",
+  "en": "As long as you keep him in your heart… your father lives on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085c040",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085c070",
+  "sha256": "22e97ba8cba106b049134fa23efefb5345ff8199c334e0b1d0a15d5d88dd3daa",
+  "en": "Daaaaaaad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085c170",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085c1e0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085c210",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1085c240",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

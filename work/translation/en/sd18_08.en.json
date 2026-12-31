@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:14bfbbb0",
+  "sha256": "44207823ef377e1a74a152a1986c7c917b0787fcfd596c4613554f8d37a38052",
+  "en": "Cap… tain… I'm… totally wiped…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfbcb0",
+  "sha256": "762b21b0c22f61543fac9e395e355ae9bd232b84dc29a2c759edb8d36113d8bd",
+  "en": "Anna?! What happened? You look awful!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfbe20",
+  "sha256": "c62a8499f14693666badcd49075f714fb55ed27ccb4344f4b013f61f73631350",
+  "en": "Don't tell me you've been in the simulator since yesterday!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfbf70",
+  "sha256": "aadbdd08d394a608de71b2ce407faf542ecff8979398ef6d4b2355ab10a86731",
+  "en": "Looks like you've still got a long way to go before you can pass that screening test.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfc190",
+  "sha256": "8c42b20c3cf3a915eea53e83bf67f6f073e32b77ab72b67ee2c55b62e8957671",
+  "en": "Screening? I thought it was a training program!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfc300",
+  "sha256": "989fb1bb5878bbef4325b94093b944187da53c4969f85630a825f7794f86010c",
+  "en": "It's a screening program. It tests whether a pilot has what it takes to handle the machine we've kept sealed away.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfc630",
+  "sha256": "def1de30720cea1ce549faa09be22714d9268c185d3023a931c0bb9dad03a23f",
+  "en": "The machine… you sealed away…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfc6c0",
+  "sha256": "61b9074f3e67bd0d42b1f2d44e5b54640fe1b4df39a2132ba3fee6d318719d95",
+  "en": "Yes. Even Goh's partner Mira couldn't master it. Neither could Shizuru, for all her skill as a pilot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfc9e0",
+  "sha256": "26b5619abeac78a6df864556313a6504f84967aeec794b041c09bad076ab6a0b",
+  "en": "It was built to be Godannar's true combination partner. Neo Okusaer is merely a substitute.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfccc0",
+  "sha256": "8f2e253f23770b4c60e61bf865586b50689e442b690b6ed54cba410c272bbf3e",
+  "en": "…! Its true partner…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfcda0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfcdd0",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfce00",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14bfce30",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

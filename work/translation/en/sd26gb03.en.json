@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:0562d700",
+  "sha256": "845c0ed9df0f773b1454eb209c23bad9269c06e5e762b3cad087d13bd1de7b0c",
+  "en": "Impossible! Twenty-five ZAKUs and GOUFs… All wiped out?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0562d860",
+  "sha256": "bb74c3e4ca114163e41d85894e1b3d6b884b11ed524a5b8e04235bce1a2820c8",
+  "en": "F-Fall back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0562d8d0",
+  "sha256": "b2874e26c82d755d8ffed9316392edb9c6f866d901fb846d6ef4e6dc6d5a9b6f",
+  "en": "Enemy withdrawal confirmed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0562d970",
+  "sha256": "d3c2792ffe28659fa062f91437bd8a367a37133d525155b7ad069aa0dec7d6ce",
+  "en": "All right, Eternal, change course! We're leaving this sector.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0562db00",
+  "sha256": "d55b129fcc5eb60c6a7570e34defc0eac04435be4536228dfeb878e0bd0c90a8",
+  "en": "Hee hee…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0562db60",
+  "sha256": "175469ac823740639e6ec112ae29439e4fe404f1ccdf071079df9e6b6cb9e3d0",
+  "en": "ZAFT Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0562dbc0",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0562dc00",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ }
+]

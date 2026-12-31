@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:13394450",
+  "sha256": "9914bc1c888212cc7a770d468c98be438c82cdf488826aa7fa9b1d2de771f70b",
+  "en": "Where… are we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:133944e0",
+  "sha256": "f0d2d5a7d1dff1e006623933dac91b55ef38d80ff38e4a3fe03b33e80622efc0",
+  "en": "Hey! What's that blinding light in the sky?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13394610",
+  "sha256": "abdc00cd875ab6f76286dc891838a7c38405ffa3783fd5414f411e5c86214bcc",
+  "en": "What's happened?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13394670",
+  "sha256": "6d8053f5f56346e9e4cd5d43c8cb107dfef830ea4111c17b55a9b486958933ab",
+  "en": "This is… Can it be… Upper Earth?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13394770",
+  "sha256": "d07ed826f631c36e71692e16b073c54720a20656707cbe5429fae7af75300f90",
+  "en": "Upper Earth?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:133947d0",
+  "sha256": "b72c238e8b6d78b145594276716d174d8fa0632f7eddd36b65683a1303cef71d",
+  "en": "I see… I've returned to Upper Earth, and brought all these Aura Machines with me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13394a20",
+  "sha256": "c204c83e8b2a78af0db6bc4fb4b50590bbdf39311a4feef47bb43e746d6137d9",
+  "en": "Drake Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13394a80",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13394ad0",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ }
+]

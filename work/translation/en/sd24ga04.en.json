@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:04e1e350",
+  "sha256": "c815311726e99606484bab1725190b39f225a272162f68ad7360c1ddbf8dfd3c",
+  "en": "Gah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e3a0",
+  "sha256": "1eba2344d8d4dd1d73f827c0ecd88a9b26e63eea61b59751b274a2855fe1d9c3",
+  "en": "Guess this is what they call divine punishment…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e480",
+  "sha256": "a527d0f23f10ea60e9b7765547c063e66ac6dcb79e935798399503772b193385",
+  "en": "It's stopped moving! Now's my chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e570",
+  "sha256": "c813fb782f0aea120537c83f6872db0ee356ea19fc60eb07a3c9d1390d954fd5",
+  "en": "Stooooop!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e610",
+  "sha256": "0175348cbd453d420f3f880c4ab856c50c457a34616de873ba5dcd1da20ed586",
+  "en": "Stella!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e670",
+  "sha256": "a1e7f664c17de12c7eddc7f92a5a46d47dbad3a6d9cbfe6c32a8f533cf8f7cde",
+  "en": "Shinn… You said… you'd protect Stella…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e770",
+  "sha256": "f4546fc4a082e611c62269f33795f0229487ebaeb4f00cec76eff791252f26fc",
+  "en": "STELLA!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e810",
+  "sha256": "496bec58086d1b40547c52091a73f7e4d82ec88b70379b176c6f22b537a8052e",
+  "en": "Ah… Nngh…!\nAaaaaaaagh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1e9e0",
+  "sha256": "6e2def5cccf75799cac6902b1f94fbd63ab4acf6f68e0b99010b3dff8bfc9711",
+  "en": "The machine's at its limit?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1ea60",
+  "sha256": "388db99b7fd22fef1d1698aed90b512d3f94feb1ddda110d4dbf63152c78bfe5",
+  "en": "Stella…! Damn it all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1eb50",
+  "sha256": "40152738d496ec43907773729d68636db1d7b664a7953de04da759dae8dbcb17",
+  "en": "I'll never forgive you… Never!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1ecc0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1ecf0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1ed20",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04e1ed50",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ }
+]

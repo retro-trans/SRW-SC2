@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:0103d700",
+  "sha256": "71fc9243f7734bff887252ffd4211eebfc905fcc36b209075b6a7b31c1ca5b3e",
+  "en": "One Meteor Breaker destroyed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0103d850",
+  "sha256": "9059fa8f4b15f94938ad2dd032e7d5e8749a0e35424f3f6a43a1323c1b2a64a2",
+  "en": "Our calculations show that if we lose two more, we can't break up the colony!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0103da00",
+  "sha256": "aefd050f61782f80cb8975ab3ca39c567438dd05fc8da56f85b0dc602b7c2367",
+  "en": "All units, guard the Meteor Breakers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0103db10",
+  "sha256": "2dd1c71f1e6346ae2f6d816e666c2d6826368abe089750a82d7c4c3abc1357ce",
+  "en": "Meteor Breaker destroyed! One more and we're finished!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0103dcf0",
+  "sha256": "6adcb1d11c8b0a0f620b7116d674de4259caa4726bfc4a73722ca783c68758bf",
+  "en": "Please… You have to protect them at all costs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0103de70",
+  "sha256": "28daee8982eb07757d3c10a71a64645c05c6aabe0ba354ba739de986e7a047bd",
+  "en": "No…! The Meteor Breakers…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0103df80",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

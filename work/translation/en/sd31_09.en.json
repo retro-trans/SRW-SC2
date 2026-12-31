@@ -1,0 +1,856 @@
+[
+ {
+  "id": "03:20095c80",
+  "sha256": "a1cdb6e405cfa032de356e6b35bbfff3ba8bd5b63f7b9ec92be87ae1868edddc",
+  "en": "I knew that Bird Human was more than your average monster, but damn…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20095f50",
+  "sha256": "6b6e746e0303d077857e424f8267cb0e89f1f3d021b6328fd596748ac39cece2",
+  "en": "A machine that made us, then tried to cut us down the moment it saw us as a threat…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200961b0",
+  "sha256": "a95f49e6af76575bb733c220841cd534a993ad812dde167a237cb7d4f2d1a27f",
+  "en": "Look, I don't like the idea of someone hitting reset on us either. But I think I can see where the Bird Human's coming from.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200964f0",
+  "sha256": "4554fbe1cebb396df45d66b6b675d8ccdc9a1da9b5525505dba6ee2276f2c19e",
+  "en": "Yeah… The wars never end. Just look at Area U2, those cities in Europe, the damage to the PLANTs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20096810",
+  "sha256": "dfbd7e684ea3d5122527e8452b3988c519089ec0f9c15ae6e777f99104473b20",
+  "en": "Goh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20096880",
+  "sha256": "8241e326f45e718195727017a2534a773846af7c128a2d1159c7a55c492dcebb",
+  "en": "But we can change that. We have to. Right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20096a70",
+  "sha256": "60e3895d36b6d915f7cd02575919f998d9827542456f59ddb43945f0613fc07c",
+  "en": "Yeah. You're right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20096b10",
+  "sha256": "38ddaf06bf057d4639dd5a2f7ad9af3032368bedaacecea8301089bd5e824d90",
+  "en": "There's one thing that's bothering me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20096c10",
+  "sha256": "9145908367d23c33966c09ec18dde071faf982f8701c9af37fa7b53904a69517",
+  "en": "That explains what happened two years ago. But does it explain what the Mayan legend says happened 100,000 years ago?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20096ee0",
+  "sha256": "961308e5d291826269ac487632669d5ff299a4242767214ab702478754f50961",
+  "en": "That Song of Destruction thing? Why wouldn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097020",
+  "sha256": "9644b5a436964d15203d1d5b4c29eab1405906e87d262a44b1cff6ef9e7cea27",
+  "en": "The Song of… Destruction…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200970a0",
+  "sha256": "dbc22f00fc1e9b824e3af6cb7b0a0f32525786e4eacf0126bc9dd032c62a27d5",
+  "en": "There's something that doesn't add up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200971b0",
+  "sha256": "e5b0afe0690aa688b3a8637ca460f3113ff2aff41fb0edfda8aed5ef767c4ea8",
+  "en": "In the Mayan legend, the Bird Human cut off its own head to stop the song, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097420",
+  "sha256": "01e75f22344aa0d915793219c451402a3d85e491692e460c74241c2f6200a726",
+  "en": "Yeah. Right, Sis?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097520",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097570",
+  "sha256": "b2731705d1e14e95031acec5940c9ef85b6ab139bebaa9be2b366f4ed9ec42a4",
+  "en": "If it attacked the people back then because it saw them as a threat, the way it sees us, that doesn't make sense.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200978a0",
+  "sha256": "f30479865eb88962f0025d58fb9e48c21c978f8835669d4c7f79420b7df494b0",
+  "en": "It would mean the Bird Human decided to wipe out humanity, then went out of its way to stop itself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097af0",
+  "sha256": "a1f4af7002e41535024adcb4a62a4fcfe99ff3f8c4ab2c04b84b0c5787f71d81",
+  "en": "Now that you put it that way…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097c10",
+  "sha256": "5042c1b6bd41e4daf565d1f6c07d25ffae715c944f66668bbc0d3c6565a09ba6",
+  "en": "Did the Bird Human say anything about it, Sara?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097d40",
+  "sha256": "c8ab2eaf3bfd2620985845513b17d299151ae8e49e42f1a9f1a2dffa9c246adf",
+  "en": "I was one with the Bird Human… I lived through that moment in its memories too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20097f70",
+  "sha256": "8679be86c1dab3bd07485ea971e88f134d4212d96e33fafa2ccab057826e2d9d",
+  "en": "You lived through it? Then you know what happened! Tell us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098100",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098150",
+  "sha256": "4af0a6234c16bb7a369efe906d9d1ffc700c553c74fc6cb80295c5463b662d6b",
+  "en": "Long ago, the first humans the Bird Human created lived in a vast city afloat on the sea. They lived in peace, free of strife…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098470",
+  "sha256": "b2f35e06f6055ff3f3791c7584de8a61374a2f2ecc92a495771a879ffdd8198d",
+  "en": "Altira, the city of our ancestors. The one Akira's mother told us about…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098600",
+  "sha256": "a2976544e9df4215c8a608e6c6a1e2193794fbe19a240cdfc86d4d9d89e98a1e",
+  "en": "But one day, the people tried to give the Bird Human a voice so it could sing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098850",
+  "sha256": "8d0cee0fa8aa541246bd666ac6f59004ff64bebd48a7635f0894ea5b97ea80d7",
+  "en": "A voice?! Hey, that's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098940",
+  "sha256": "da1ed2124f5f34dfb58d702e04f20a2246ad5f631da7180fcf05db2fcfd9b74e",
+  "en": "Yeah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098990",
+  "sha256": "f559263dab4489a222fb16a81d48e41feaa3f15114a2445ab1fba492a838b8af",
+  "en": "The Bird Human resisted. But the voice they gave it became the Song of Destruction, threatening to destroy the world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098c60",
+  "sha256": "8360f6d8a689db8eb4a6fafae3df0125d93601a1716594e050ca5972999a05ca",
+  "en": "To prevent that, the Bird Human cut off its own head, cast away its voice and sank into the sea…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20098ed0",
+  "sha256": "417c1f1d8d16b265878c6dc56191d023d0da9cede44746b5deff57e30a5896ae",
+  "en": "\"The Bird Human cut off its own head and stopped the song…\" Just like the legend.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20099100",
+  "sha256": "aa2e86aea5c529bc805476b34c7c7af64bf31d4ddc8b6d9e18cbb5a5d33aafd3",
+  "en": "Yes, Mao. The voice was lost that day. But the Bird Human still hates it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20099380",
+  "sha256": "e14b6328914a569d3a515c227f3c51bca987c3c64748040408aca32a98919b16",
+  "en": "That voice we made is the very reason the Bird Human tries to cut down those who won't stop fighting…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20099660",
+  "sha256": "6a79d76b9f9da6d375babe444e77818025ef11e2a2b9c6f0312fc419241f5a24",
+  "en": "But what was this voice, exactly?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20099800",
+  "sha256": "63fbf661bfe938ccff129ac34907def4a3cba38d9d58feb1f09da830f1fe08f8",
+  "en": "I… don't know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200998c0",
+  "sha256": "2dac66612925d4f8e285eb735b5463f9b06d33728491bdbca30f67c82f5702b8",
+  "en": "Huh? Isn't any of that in the Bird Human's memories?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20099a50",
+  "sha256": "1603742c76e8c14f2228d4f38555529be1462d185ed2df8d2d4aabc53d88cea4",
+  "en": "I lived through the Bird Human's memories, not those of the people alive then. All I felt was fear…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20099db0",
+  "sha256": "f0b450e80df6079a76a8d5a539c326b6e291141b3ef11ac7c2c9e01ac7cfad14",
+  "en": "Fear?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20099e00",
+  "sha256": "10e97e101888fbbb40a23e64fe4b059a186f3044cad98c5dbf08a220082b2c07",
+  "en": "Yes. The fear the Bird Human felt as the people surrounded it, about to give it a voice…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009a000",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009a050",
+  "sha256": "f5e79119d09a901348f36dd077212f8852b28162d9d7c97a816996ca89832c05",
+  "en": "Hold on. Let's get this straight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009a150",
+  "sha256": "efd6cf22aacafa404e91a8ae0e9ed47e169a2baadcf4b5320b01cbab465cc2c9",
+  "en": "First, at some point in the distant past, the Bird Human came to Earth and created humankind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009a400",
+  "sha256": "0e00346a10766d1a77e3ed77b70110dbc8f74f26c2794cd29859b80bd6fe2297",
+  "en": "Or aliens used a tool called the Bird Human to create us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009a600",
+  "sha256": "e3d1039262128bc1413dae182d8bfd9c0203d0f3651c605d59fdec740c0ec4ca",
+  "en": "It makes more sense if the aliens came here and the Bird Human was a machine they brought with them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009a8d0",
+  "sha256": "f0a04519396575179a3c2d6bd420439d702fe0d22efa87d897e9ab25a1081efb",
+  "en": "Then the humans they created, the people of Altira, tried to install something they called a voice in the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009aba0",
+  "sha256": "3a5ec8dd84e95ad3a6697ea5f9ede675b21b28430866b8061f6f924130d3d217",
+  "en": "That brought the world to the brink of destruction, just as the Mayan legend says the Song of Destruction did…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009adf0",
+  "sha256": "14c149ce4cca560bae83bff26550ae33ffaa89ebd83b5c63b8701abcd62e8856",
+  "en": "And by tearing itself apart, the Bird Human allowed a handful of humans to survive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009b000",
+  "sha256": "f438e271f42e351f0f255cdb6857c0a62ef3cc9e8c483c59baa5d411466566c1",
+  "en": "At the end of the Mayan legend, there's a god called Prokacha who made the Bird Human sing the Song of Destruction…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009b270",
+  "sha256": "0f32f1237135df8f954a9c957f7a5066bf1fe993596ab4e71c7dc54d518fc51d",
+  "en": "Are you saying that god was really us? Our own ancestors?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009b470",
+  "sha256": "1255e35987a8deee7d30553918403fc2eef5abc638f0f95dec9aff5b9076a454",
+  "en": "I don't want to believe it, but… that might be the likeliest explanation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009b640",
+  "sha256": "4fcaa3bc0bf7dcc844efb969350064c1d5fe5ff75d53c4fa6bf0d4a5378c0475",
+  "en": "That voice the ancients tried to put in AFOS… You think it was some kind of weapon after all?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009b930",
+  "sha256": "15adb481a0c2d3e4121358b9f56f2e0e6281c9b235ed06657a6a17ec4fd783dd",
+  "en": "A weapon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009b9b0",
+  "sha256": "8319c98227d8fb8376c54af36d787c8e87ffeb738dfca3861c362d9c470a6b04",
+  "en": "Well, what else would you call something that nearly wiped out the world?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009bbf0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009bc40",
+  "sha256": "8a291f20074ed4fc922236d1653479876e36722ea84b890c5c1dcd0d46086c0f",
+  "en": "Even if it was a weapon, why would the ancients build anything so dangerous?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009bf00",
+  "sha256": "460da4c1e6ecbfd734489b0229b9649f005b4e3d59f7079c8687e7c99fa786a7",
+  "en": "The Bird Human's own powers are dangerous enough as it is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009c0c0",
+  "sha256": "9e0d406891f0a9043bf2512509a8d61b49e23c66069c63972bb491b36aae64ad",
+  "en": "There are only two reasons to make a weapon. To defeat an enemy, or to show them enough firepower to deter them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009c420",
+  "sha256": "722bee162e12930647d7317f4faba3702bb172cc30d3a79418c92066b84c1db4",
+  "en": "But who was the enemy? Was there really someone back then they needed that kind of firepower against?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009c6e0",
+  "sha256": "4f0549c543c6f170301458006050759d0cd8556c7896568b5a5b3101ce4c830a",
+  "en": "Maybe it was an internal dispute. Humans fighting other humans, just like today…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009c980",
+  "sha256": "4de491e512e47d6147d5b03da177d0d5860d84964ac60953d824e813fa16d3b8",
+  "en": "That goes against what Lemuria told us. She said the people of that first city built a very peaceful society.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009cc90",
+  "sha256": "a7b4b9b605a86afe937dcaf01915578456441922e346f74939408c65dfe6c0ee",
+  "en": "And Sara said the people who lived in that city were peaceful too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009cee0",
+  "sha256": "aa281526a444b8553aeda777c250f5c35910418cfcfb5b0c2598d22638002ed9",
+  "en": "It was them…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009cf40",
+  "sha256": "1e328175048c48f68d5488406c17be08f3bcfda253cf2985acd79dcf60da7105",
+  "en": "Hm? You have someone in mind?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009d030",
+  "sha256": "a4cc78e36fb5ee077ed29894f92b2adf61ba7deaad96a802ceb9833d43c92abe",
+  "en": "The giants. Those damn giants.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009d0e0",
+  "sha256": "0b8eb4c11b3bdcde0b3badf233def7074b8d6bf5875fd7e4ae06491374706152",
+  "en": "The aliens?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009d160",
+  "sha256": "1fcc7ce4a669b9b58d59cc0ecd3c9287474aa6c9cee9275ca3ff09a8da22dfd7",
+  "en": "Yeah. We know for a fact they've been around a long time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009d300",
+  "sha256": "1d1899878f9a7be06a5939d3f40adaf5bfec19590760120bf5697861cc8f3ae7",
+  "en": "Hell, the dating tests on the Macross put it at tens of thousands of years old.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009d530",
+  "sha256": "2eb6d86acfd49d8a84112d19e80e809baa59e9f4c6c2a1841c1526cdc614f21f",
+  "en": "If the people back then knew about the giants…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009d6e0",
+  "sha256": "3dd03abf6bfbc55c47f24f8f3d0459f3d8a989a2518567f4202541b159d5edd6",
+  "en": "I see… They might well have built a weapon to defend themselves.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009d8e0",
+  "sha256": "f37d48737180bc001706176e0f65df867a43016324e2e27cffa287b7589ad4c7",
+  "en": "And the Campbells are after that power… Is that why they went after Mao before?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009dbc0",
+  "sha256": "16d7d27a7ec4018b0a664a38d104a3dedd091fccdd1484a1029cf5eca2fa4d15",
+  "en": "Me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009dc30",
+  "sha256": "9584b75152b25fe64e34e5409b45d4e70bab6c7f8dcb856b2d5bd4e6ba1374d5",
+  "en": "Yeah. Two years ago, a blood transfusion from the Bird Human saved your life, remember?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009de40",
+  "sha256": "893bdc5b7f4a2a65e39b70a4e0448fa67599cb392a7034fce44671707d1cab60",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009de80",
+  "sha256": "4fa06dc95deea816a8f011cfd3bdc7b07ac05972255450bf8ca5b2dd160dfad3",
+  "en": "Aliens chasing after an alien relic, huh? I sure wish they'd take it to some other planet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009e190",
+  "sha256": "3aaf5dfc89f709c8ba67bc43e2f221e94619d6566e5d2b8434514986671215b4",
+  "en": "Well, Earth is where the Bird Human ended up. There's no helping that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009e340",
+  "sha256": "84287a4940237b8ad75bdd12246d9f3e07105b1536ea8f80e364f9d2c67ed25e",
+  "en": "The question is what we do next. The Campbells are very likely to make another move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009e5c0",
+  "sha256": "6f01853005aecfeb99c20b5142d3e25696ed57637409df68895dea262b313eec",
+  "en": "So is Yukimura. That man's dangerous. There's no telling what he'll do next.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009e770",
+  "sha256": "9c41e350188073908e6349f8bf249a6581c0be3dcd263f8f3e990b72719176b1",
+  "en": "And out of all our machines, Tachibana's the only one with a shot at taking him head-on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009e9e0",
+  "sha256": "002060cf9a3625e75e3c8466d65f0348277463d9dd1b0dbe9358bc0dcbf338d5",
+  "en": "Speaking of which, how's Keiji doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009eb30",
+  "sha256": "8caebbb49fda704393461e1373c892da25bbc1a5041495020c0a7de540236538",
+  "en": "Right back in sickbay, of course. But the docs say he's starting to stabilize.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009eda0",
+  "sha256": "9ee6d3d64a3bf2cb95fe96ec6f99b66e1ef9424c1633da42c1b25c0ea2348c2f",
+  "en": "Good… As long as he's on the mend.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009eee0",
+  "sha256": "65fe85ef8a6c2ba5fad2104894dfde3c2dc4737eca4f425c01b0fdf010cf23c7",
+  "en": "Well, he'd better get what rest he can. Him and young Valentina both.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009f150",
+  "sha256": "286a8dfd14e388baa7562752965bab08748771e9c3a3d92bf34ba9d476531622",
+  "en": "Hm? What's wrong with Lt. Leanica? Come to think of it, I haven't seen her around…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009f350",
+  "sha256": "513616f27db191bec782def613621b5bc510e2a3cdb53efebc88b0ced9271457",
+  "en": "Huh? You didn't hear, Goh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009f450",
+  "sha256": "ee42cdf9144690c0e6963583f365825d531e709c7d342e6a972753c304c131e5",
+  "en": "Hear what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009f510",
+  "sha256": "1d509f0b5d3853e8724a7905d32d12aa9d960bf2b02150c4c498a48885669019",
+  "en": "Lt. Leanica collapsed the second the mission ended.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009f6a0",
+  "sha256": "c62476af7fb7c6b266f6300b120a3148c5151784ef86108ae4099dec13d8353f",
+  "en": "She collapsed?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009f700",
+  "sha256": "446b1cd4dc4c5b7a2384b57c4c18fb2494f34c09a08c781947a0440c1b846b6c",
+  "en": "Looks like exhaustion. The poor girl's been working nonstop for months now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009f9a0",
+  "sha256": "9ca0de079df140ac13d8bd0951587cbe7a50df09c78526dee17daa743eb93724",
+  "en": "So Chizuru, Anna and I hauled her off to sickbay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009fbc0",
+  "sha256": "a22c27fdcb0c0c203f4fdfe489514fb7250476ef122a7e47b988226d96137bf4",
+  "en": "Huh? Did we even have a room free?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009fcf0",
+  "sha256": "87b28ba0894403c8f11fbf823b53b8f3e31d66c724db91be166a9be83ccbcbcf",
+  "en": "Well, there's always… Right, Sara?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2009fdf0",
+  "sha256": "e3cf10213a9e59ed6ae443764d3f71b5f2f803fc839d5d877779d651593e89ea",
+  "en": "Yeah. It's about time she gave in, don't you think?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0020",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0040",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0070",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a00a0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a00d0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0100",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0140",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0170",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a01a0",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a01d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0200",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0250",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0280",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a02b0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a02f0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0320",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0350",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0380",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a03e0",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0410",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0460",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a04b0",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a04f0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0530",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0570",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a05b0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a05f0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0620",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0650",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a0670",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200a06a0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

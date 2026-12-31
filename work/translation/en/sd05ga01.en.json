@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:00ffe940",
+  "sha256": "7b60551d2385c9f4662cee7a81a0e971a944150b64f1e66993d21e20f383285a",
+  "en": "What the hell is that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ffea10",
+  "sha256": "b5807be86034cf19b17eb149ca3719d537c404a48dfd49d3cf0417965906ea7a",
+  "en": "Whew! Big one, huh? Got the guts to match?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ffebb0",
+  "sha256": "fc06ddab77c86bf636db5084f35cb207c40de51c19f221d888909d0704a148e5",
+  "en": "We're here to collect data. I'll get a reading on this one, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ffed40",
+  "sha256": "0b7f463f9515d37679cab67abf6a96b0d0a7a52eb7de75afb2f0882fc45ae625",
+  "en": "You've got to be kidding! Picking a fight here of all places!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00ffeea0",
+  "sha256": "0021ef896d965b9dcb2f5ac2ec0bcf04ce96cfce3ad7f984daa385dc3aceb4f2",
+  "en": "Was it you guys?! Did you set this thing in motion?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff000",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff050",
+  "sha256": "3a01f8d05a2241206fca82717396e97b72a39a19e3fd97b61586c322de5edd96",
+  "en": "Damn! Those guys!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff0f0",
+  "sha256": "6e13d1e27b1ffe4c64958500f1ea8051bee7f68353ee24fc289860f2d558e5a9",
+  "en": "What are those three doing here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff200",
+  "sha256": "c3058add318a34d32a87364b2c0c5a364e40ec8c0240a1f8ee4f25bf8be0bf16",
+  "en": "Tch! Auel, Stella! We're pulling out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff310",
+  "sha256": "0dceccac709745c8f670e2edc5d686aca5c6728dfb6a533977098d55884adc83",
+  "en": "Damn! Guess that's really it for us…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff410",
+  "sha256": "be06d21d8a101c46f1f83abf758a9958eac3c01e9cc2f152fe6d36e5fe7cb449",
+  "en": "You bastards! Next time we meet, I'll…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff530",
+  "sha256": "508d88242770dec25b9dd92f4bb728e1eda6a08ff43e1527b19ac284741bcf2a",
+  "en": "Damn it! You'll pay for this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff630",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff690",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff6d0",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff710",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00fff740",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ }
+]

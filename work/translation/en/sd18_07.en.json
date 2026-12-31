@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:14be0bf0",
+  "sha256": "8cff73eb50155bcbbe9efcbd1bef644abbc8c917d75569da8debcd1006a8e490",
+  "en": "I'm not one to harp on the past\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be0da0",
+  "sha256": "4350664f59b70f9154d08b2086b5e05c26b0d58ca74cc920d364aa09a545b569",
+  "en": "But my tolerance for failure does have its limits.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be0f20",
+  "sha256": "70a7810673d7f58ecc907e095bc58412e588840b427f0179be3ef05164c21e76",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be0f60",
+  "sha256": "fcb169702ae6bbda1ed10a72d771f181f9ea5432f406a540c20e35caa6383942",
+  "en": "Another mission unfinished\u2026 I suppose I was wrong to assign fleet officers who panic at the sight of Mimetic Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1250",
+  "sha256": "c0934b446581914fc40c04cd66ebfbe0fb4ecf518516314cfb6fa2458b1569fd",
+  "en": "Now, what's this I hear about one of the Extended needing reconditioning?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1480",
+  "sha256": "c63ccc9ff268e33a9b8454393876733e14100211c74b493caf63800abc631f42",
+  "en": "Yes, sir\u2026 It seems Auel used Stella's block word on her.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1680",
+  "sha256": "46f79f8be5edea8109789c09e286cd21ca145c0b4836840e75068567ed42ad0e",
+  "en": "Frankly, we'd find it easier to work without those measures\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1870",
+  "sha256": "f73d1f058a4e1082e242feb4c888c551e8b4e30fbdec7df1890c17e4ded46506",
+  "en": "They turn them into mere dolls.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1950",
+  "sha256": "361e38772215344133099009e7a81a397abb18f01c816f75388452a99ff67b98",
+  "en": "They ARE dolls. Fighting dolls built to bring us victory.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1b00",
+  "sha256": "71188976f6c29ccbbfdbca25d5b8ab4624c5f9d4fc7aca34fd21bf3efc20f9d7",
+  "en": "Well, what's done is done. I understand things won't always go the way you want.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1de0",
+  "sha256": "20da8197c5fc690c1e26c86525bc9c8c972d2a89967c7bde8612488107ca677f",
+  "en": "But the objective must be achieved.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be1f50",
+  "sha256": "85297e8c96a6512f4e8b4fa1e6764ae32b651a70c0572653cb74b5d6e6f8d02d",
+  "en": "Every order is issued out of necessity. This is no game.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be2180",
+  "sha256": "83bbe45f67bc6394dc99fc23252ca49d5e3d8080f956dd3c7952ecd9491892d9",
+  "en": "Yes, I'm well aware of that\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be2250",
+  "sha256": "9f4d815775dac7ba2e5e9f24f7b32d0cf0b55aa977a07f02e019d502175965e6",
+  "en": "Then I'd like to see that awareness reflected in your results.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be2410",
+  "sha256": "c1aa21e412635e52bb29e29766018e3c9975134dfaa89503ff7406482da397a7",
+  "en": "And remember, yours isn't the only special forces unit under my direct command\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be26c0",
+  "sha256": "b5b8d80730e7d9fd78c61a3f35c71d635f593977121f2b547d4606407e1157ee",
+  "en": "I'll bear that in mind, sir\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be2780",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14be27e0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

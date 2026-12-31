@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:2b04e870",
+  "sha256": "9200b6e24cbf8535839b5b0390ada6eb8feac6fad2f8a738d77c1b1a9bb1c3f5",
+  "en": "Hey, Tetsuya!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04e900",
+  "sha256": "ec02fe4d694a372871c91436758ed24a6b0e598a8a090ab01b8a6aa9ed87910e",
+  "en": "How are the rookies coming along, Instructor Shiba?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04ea30",
+  "sha256": "458482017defb1edcd80c72b603c2573162749976e1d104f8aabef396841b72c",
+  "en": "Slowly, I'd say. They're all still pretty green.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04ec50",
+  "sha256": "bb9e2b2d3e538e8696a93ae98325056b7c4ca896573715c8402903ec494a7372",
+  "en": "Tetsuya's been drilling them hard, but we've got a long way to go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04ee50",
+  "sha256": "77af62be30a5ad28ca187952ba8b1a2218d3294ce4000318b45e3b812f5d9869",
+  "en": "You're the strict one, aren't you? I'll have you know I take good care of my students.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04f060",
+  "sha256": "cb12c78b8f57deb470867e865f08c48a66a59002e54545e8afb074065a6fc47c",
+  "en": "Heh! Hope they grow up fast, our next generation of super robot pilots.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04f210",
+  "sha256": "c973b93a97aa059b1825dd56125819518b6c0de2d9569972d5f00ac6cb21142e",
+  "en": "With you and Captain Shiba as instructors, they're bound to turn into fine warriors, Tetsuya.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04f450",
+  "sha256": "d41c05ed35edc54e01be7b09aac6d9976d70cfe7b20e0731583033c5a7b3337a",
+  "en": "Let's just hope they don't start showing up with roses between their teeth…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04f600",
+  "sha256": "770b5e651b50d2089c9dfd8738de6b971ac9428d10e756e59b163fa73cd8bed6",
+  "en": "Enough about us. How's it going with you, Koji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04f7b0",
+  "sha256": "f1330e28170d75e5672187858935dcbae6cdbe8333e5b7d9ba6c3de66b6c58c4",
+  "en": "Oh, I'm still a complete rookie at building robots.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04f9b0",
+  "sha256": "51b5e70b10c332b2482fda7ca8ece688c4b55e554ea628dd5967e91866654988",
+  "en": "But someday I'm gonna build a super robot with my own hands that'll rival anything Dad or Grandpa ever made!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04fc90",
+  "sha256": "5627843e64de933efea3abc734d4d894d9a216dc3a9a9365fa1e10d1659adb7a",
+  "en": "When I do, you'll find me a pilot, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04fdc0",
+  "sha256": "59aa122c9554781d598aaa8c96cba40bbb2a4e5087490d0c17ac2d5906c719c6",
+  "en": "Yeah, leave it to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b04fe60",
+  "sha256": "a2d8116b16e1a51b956d4901eeb5d7540d143b9ce87b84d0bb8ad2cacd0b3f0c",
+  "en": "I know you've got a lot on your plate as the new president, but take care of Koji for us, will you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b0500c0",
+  "sha256": "cb65010d0450728fe6f8142fb0ebecc023c9948b857d2bcfa55ba5ce9d0f1c13",
+  "en": "Sure, sure. No worries there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b0501c0",
+  "sha256": "4d45316428bb07800b3b5633aad0b7603c18bf02fc4cd09f36afaa8a38321b48",
+  "en": "Work started last month on the power plants and relay satellites that use photon power and Getter Rays, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b050530",
+  "sha256": "600995d499fd4f97a058aba2bbb4a7d71f7dc2c1783d5ba6497c73c55de40ae1",
+  "en": "That's put all Dad's investments in the labs back in the black.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b050760",
+  "sha256": "48c860c2a1c2eede4d2fc6da205e1488a27c8d15f91113bf1e085b828a1ef5ce",
+  "en": "You can count on me to keep the labs funded.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b0508f0",
+  "sha256": "2da7b601dce0d8e2603201b5307a594709b6cbef319e758528e404e5cc964bf7",
+  "en": "Hey, Akira and the others are coming today too, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b050a20",
+  "sha256": "e288c6275122cffd2f0249c6fd28252b9cc47fba64e7563ad9fee84a3f51d2b8",
+  "en": "Yeah. They'll be here this evening.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b050b60",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b050b90",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b050bc0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2b050be0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

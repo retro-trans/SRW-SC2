@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:0113f2d0",
+  "sha256": "a7bbebaf652a917c910cad937b789aa1c91067e090f5b7cf2921ecfd784c5ddb",
+  "en": "All Meteor Breakers activated! The bedrock is about to fracture! All units, get clear of Junius Seven!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113f5c0",
+  "sha256": "41bd07858e88242d96f127c7a7b2a97b1eb7001c621e661651b68e4c0755d480",
+  "en": "Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113f640",
+  "sha256": "3f758d5b340f74e65bd023e85d633721c7c5196b72a8301390add35b2ecaf4be",
+  "en": "What?! The fracture's stopped spreading?! No!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113f750",
+  "sha256": "ebcfc75b3d5f97395bf7daea269142a307c36145bdf4fbeca2b38db245e4f402",
+  "en": "One Meteor Breaker failed to activate! Apparent equipment failure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113f960",
+  "sha256": "4b9b9aa5f270f6ffe0b10fb2879baea85efa1dd4d0a039f734e0d38ac00c2d15",
+  "en": "So much for the PLANTs' precision engineering! Hayato! This is where you come in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113fc30",
+  "sha256": "41ccd2473c9a516fed43c9407f040ae7c13bc710da619a81d4d8d41441f29ef0",
+  "en": "Way ahead of you, Ryo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113fcf0",
+  "sha256": "82ad02476ce559dc5c1bca9d55aff774904e0b1b953b20d52348bfcc544e38c3",
+  "en": "Drill Aaaaarm!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113fdb0",
+  "sha256": "4e7b224d7febba0d413082194073d6e06ef34035f6b34541ae0fd628f6fb59c3",
+  "en": "Stress has passed the critical point! Junius Seven is breaking apart!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0113ff40",
+  "sha256": "347e5ce51608487386570ac4734a02562f17b9b89609ef789f13000f80ba4a0a",
+  "en": "So that's the power of a Super Robot… I see why the Council and the Federation fear them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01140140",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011401b0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:011401e0",
+  "sha256": "61c7e3c8bc665111e042ea9dfd24497ece31059faf64836f07601def47d4e550",
+  "en": "Meyrin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01140230",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01140260",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ }
+]

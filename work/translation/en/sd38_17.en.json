@@ -1,0 +1,723 @@
+[
+ {
+  "id": "03:2af46d20",
+  "sha256": "9750b4e3f8bf7e6b6ec4548ba03a416796e5909cd2ce64989bd28b1b71d31c17",
+  "en": "Is it… really over this time?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af46e30",
+  "sha256": "425c8b187e445d7e93add13d770cd2f123ba15c2129b23e1065d8762d96bd789",
+  "en": "Keiji! That damn fool! Damn iiiit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af46fa0",
+  "sha256": "e5638cfd9bf4ef196e37897d9eb33ed169dbb0a10d3fcdb0a6a3b71753cbf60a",
+  "en": "In that instant, none of us could move.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af470c0",
+  "sha256": "65e4fbc33e10514c6910ae45570704cbb736b7c7fd536e127ccc5047a1d2d86d",
+  "en": "If it hadn't been for him, we'd all be…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af471a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af471f0",
+  "sha256": "54a60e1b14f4798ec1524751f96d86912107100ba1fa16fb48c13fff015de950",
+  "en": "Well, who knows how much longer we've got anyway?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af47370",
+  "sha256": "8dbaf6a0e4d46c6357dad0919ca37caf3a5562615ed51eaafeb188c2bfc068d7",
+  "en": "Can't be helped. The world's gone, after all…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af47500",
+  "sha256": "759c4200dcc1ebc91b60917d3886d4ef7c58abd80d383cb4c351bb29e5e9cb30",
+  "en": "Y-You're giving up, Shizuru?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af475f0",
+  "sha256": "723ab3efb5b4ecc135b7ba7818785e576ec57e5a1c44c29ea454b4b9aa1af752",
+  "en": "What else can we do? The moment that man unleashed that blast, we'd already lost.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af47890",
+  "sha256": "8c5a87b7e58ac1c45e7ea6a025d1c0917d78a8686a915bdde8960789c287bfda",
+  "en": "Even if we die now, there's no Byston Well left for our souls to be reborn in. A total defeat, all right…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af47b50",
+  "sha256": "aeddccfed384158a8dc427906bde92df39282cfe98428f6c68c065179b4dfb85",
+  "en": "If I'd known it'd end like this, I'd have stuffed myself before we launched…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af47d50",
+  "sha256": "0659d60c45e476b242f0df7e38ac8c89dc0a0458036896fe38e95d58cda9c65b",
+  "en": "I can't begin to tell you how much I hate that it turned out this way…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af47f50",
+  "sha256": "b4824d3f526670e8e727cf5136932adc22f5dfb49694128865355b2286bd1084",
+  "en": "But you know what? I'm glad I got to fight alongside all of you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48100",
+  "sha256": "cfe85de95c7ad8e769ea8c2a397e8b960951c280fe5ffd3e10d938450d887b5f",
+  "en": "Yeah. Me too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48190",
+  "sha256": "fb6c43136da13afb797a0a04e2056ae62f6179a2da0bfa2e4703b9e82e687873",
+  "en": "Wh-What's going on? That's strange…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48280",
+  "sha256": "4455ed6c3d8b14cf8863d1764236e0e4bd9f9de2429189b910861ac93c804aa7",
+  "en": "Everything's getting blurry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48380",
+  "sha256": "6f938b113de75e1dcd8893eeff3fedcb6f4eb1578c71169bd75abfe30c074277",
+  "en": "N-No! We're the ones going blurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48520",
+  "sha256": "2eee86f777a575b330175a9199b579e2e72e6feb200e526a597c4b655d497441",
+  "en": "Damn it! What's happening?! My body's fading away… Even the outlines of the machines!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af486f0",
+  "sha256": "eb2fc5e71952e0998d247ad212dc3b954b177cba803f2f90d95a9e3570aa0344",
+  "en": "(It's all right. Don't worry.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af487c0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af487f0",
+  "sha256": "28e98b95a2e75ea7a073f2f6b535f0bc7c77b57b328710790ba5c3954d64dfd6",
+  "en": "Ayato? Is that you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af488d0",
+  "sha256": "528cee11ebf16b817795250cd754fcb6355dacaf0b8b4393ba7c0e6eba92ec22",
+  "en": "(The aura of everyone fighting against destruction, and the Mutron energy of the Star of Ra Mu…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48b70",
+  "sha256": "3ab3e77919d892f2736d2bb0de0d03eab234dacc4c3a842cf212c7600f80b58d",
+  "en": "(The other me was using that power to hold this space together.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48d50",
+  "sha256": "d2d566aa0448038a9bb59cfcd3d752af56323e084adad34c86579a256d1d399b",
+  "en": "Ayato! You…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48de0",
+  "sha256": "50de8ebc362fd12ececfb9dc02f51a5b3d01e12ad2cce6327feecf6052f8e136",
+  "en": "(The source of all that malice is gone now…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af48ef0",
+  "sha256": "98090ef803d07e4987a00f1a38b3a5a7dd101fe5578695660b00f0cbcf4cabc5",
+  "en": "(So we have to move on. Even in this chaos, there's still hope…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49160",
+  "sha256": "4188696f1ee27bb86c4e7eb56c5d43c963a684076e26fbeb81ee1d23ce8d7bcb",
+  "en": "Hope?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af491b0",
+  "sha256": "1f1e0063bcdd45062cc078357dd9de31250062984494822eb9876d998c899e8d",
+  "en": "(Haruka and Lt. Leanica… Keiji and everyone else… They're all here with us right now.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49450",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49490",
+  "sha256": "b11cc8946566d0a64c1742b0b3d74e6bf241bca66ad4216d4ee7439fc1abbf20",
+  "en": "(Possibilities dissolved in this chaos…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af495f0",
+  "sha256": "f896ed142082c5eff35b02a39ad2b88d53f46822e6baebc2f381acf14ff207cd",
+  "en": "(You can't see them, but pieces of the world are floating all around us…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af497c0",
+  "sha256": "70e3383dc87c1064bcb7e9da15b95d007befcec73ba6e4d196f79790dd4a9615",
+  "en": "(And there's more. People from worlds we've never known…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49990",
+  "sha256": "f004eb25b51713ed8de003434db34fb8452e846cd8c92c2baa1ed562477ca70b",
+  "en": "(Look…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af499f0",
+  "sha256": "070c34ddfd5f680e92da914a39beb118651e7e59421bae2ce1858cfd10830ede",
+  "en": "This place… Is this the War of the Giants?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49b00",
+  "sha256": "966b6dab4d6b87eaba3e52a00ca104e8f657fc648cdce7ff8b7674d34b81ff0e",
+  "en": "That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49b60",
+  "sha256": "cb01e120f2b0b73e524b439083ba4f166846546bbb66b594d6b74bd8dd55093d",
+  "en": "Mira's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49be0",
+  "sha256": "805982155ee72f03415579a662cbfedb9e4e2e94db1df594fd8c4f3f47f1e0ec",
+  "en": "What did I just see?! Char!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49ce0",
+  "sha256": "e97a3ec850dfd03c6858943e587efa9fb00d8eda4acb6f61e539fb9888be857e",
+  "en": "Yes… Me, dropping Axis on Earth?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49e10",
+  "sha256": "d412a5781a21612fde9be81bdf30e7747a13ddc153cbac6472adaaa8db1adb49",
+  "en": "Impossible! That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49ec0",
+  "sha256": "fe08bb95a4ce643dc0f3b6c7596ca3ae37ed929b8c9fcc5d2072d287e43f9eb2",
+  "en": "Musashi… How can he be alive?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af49f80",
+  "sha256": "272e584edabf1a1f8738850eb2d7a645ca17272893228fa485308ff482c6e966",
+  "en": "That's Musashi?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a020",
+  "sha256": "1bf790cc037c4e616ecd424b75fb6583f0e8aa93014a7782514ca1a240faa831",
+  "en": "The Seven Great Generals of the Mycenaean Empire?! Koji, what was that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a200",
+  "sha256": "959a3bc5bbd29886843b75af5ad1de69c3526ffc459e01395a91855dcd6add46",
+  "en": "I saw something different, Tetsuya! Dr. Hell was back in a mechanical body!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a420",
+  "sha256": "027a6c62208c9dd2c742910f7b2062e66148e41d13a560a3e45bf3fa2a650211",
+  "en": "Is that Dad…? Mom?! Mayu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a560",
+  "sha256": "b07240f25ce040004ac135ee19e0d3dee08ceff3bd8ce887cbde4aa46bd1c569",
+  "en": "No way… Orb hasn't been burned to the ground?! Father's alive!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a750",
+  "sha256": "ea03c4e23f1e0c9fff03f1872e93ec065780b91644caababce6fdbba91fbad04",
+  "en": "(…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a7c0",
+  "sha256": "e759ef282b959132139836d2e32aedaa32dd15fd2c077e38adb47b10cf264a89",
+  "en": "What… What was that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a840",
+  "sha256": "017011d5b72aa7a17b8170dd4925b7ef9574b2fb48b5cfa2fdd10ba7f07fa945",
+  "en": "(Universes.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4a8b0",
+  "sha256": "8921cced909a53d9eb56101f8a933524d72ffffcbf676aa91144a9fcc6e59c09",
+  "en": "(Just a handful of glimpses drawn from a sea of possibilities…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4aa90",
+  "sha256": "04456660a779838faf97ea77e14dd60a234b2269d9eb9f1c64617aa2c3bc7da2",
+  "en": "You mean other versions of us in parallel worlds?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4abf0",
+  "sha256": "8d65e1ecfe67b41b9498d01338a4ce2d6265650e9edac299b58e8a1b7ab32e7e",
+  "en": "(Yes… Every possibility in the multiverse is mixed together here.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4ae30",
+  "sha256": "853c1f1c7f6a53bd202f3bcaa98face59146b655033769803259b4c6554f40a5",
+  "en": "(Worlds full of happiness and joy, but also pain, sadness… even hatred. Just like ours.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b140",
+  "sha256": "5f158d3b2a451ef80ec7b47308c95f9b5c81db69218c0d42a35eda276cc9819a",
+  "en": "Every one of those worlds is the only one of its kind. Irreplaceable, I bet…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b370",
+  "sha256": "948fcf80aa505d2f227587b0e30aecbd1a5cb07b544713b34f88f41197af6441",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b3e0",
+  "sha256": "eddf741a518a9e7e82c13c69d3fc1608d04fee748fb49a080d1845d96ccd2e85",
+  "en": "I sound like Keiji, but there must be worlds out there a lot better than our own war-torn one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b6b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b700",
+  "sha256": "9c17adb0928c59b50ab6e8475b038cc613887eb23195e4d86a429c4ecb54578a",
+  "en": "The MU world and our world… Just two among so many…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b8d0",
+  "sha256": "e7e0ab47cee7b13eaa72d4900c6f8464da4fb8e92ba001673340e504f8371414",
+  "en": "(Yes…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b930",
+  "sha256": "1d27c1820366abde620a53e32b52a446c12a92eaca366eb17c9d760bc46ef0cc",
+  "en": "Heh heh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4b990",
+  "sha256": "3f802922047a2df1548911d22ee2dd15825588545e0f967d914e5952f295d75b",
+  "en": "Talking to you without even a body left, I feel like I died ages ago and now I'm chatting with God.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4bcc0",
+  "sha256": "98d6a032b25a091d6bf42db2966bed2ecad3bea75b59090abbd7a28e65231d4b",
+  "en": "Not half bad, having a god for a friend.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4be60",
+  "sha256": "ef1484e8ba74de5a70a224c09cbf11786e68632ff19a684281b598b9d37db8e4",
+  "en": "So, Ayato… You're gonna do it, right? This tuning thing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4bfa0",
+  "sha256": "dfb7273a77bb2ad8f938621ba6b9853a65d56c99f167af98ed144e29be8866e0",
+  "en": "(Yes… There's no going back now.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4c0e0",
+  "sha256": "5249f543baeac58906863d5b3a99b05421955145795f3c2a4c1340f0d7abe696",
+  "en": "(If we leave the world in pieces like this, it really will fade into nothing…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4c330",
+  "sha256": "bd75bb2f5036d397aa6ca7e77da854778779da4093ca69a01dcc5dcf9f3f932f",
+  "en": "(This is my… purpose.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4c410",
+  "sha256": "8f5027a3661a57e018a6c62175682026e1e9f038fc4728b9d3f79b76bdf93e2a",
+  "en": "We know. And we know it's your decision.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4c580",
+  "sha256": "6787e24238e1bfbdd45522a6e7f15576d270c042ca96312c2f34aad55df1be8d",
+  "en": "Whatever you choose, nobody here will hold it against you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4c7c0",
+  "sha256": "8f56a060b75b46a54db1440f70b5339c91f41f2864e1e5083b514f94788a0e8b",
+  "en": "That's right. So don't worry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4c8a0",
+  "sha256": "ea03c4e23f1e0c9fff03f1872e93ec065780b91644caababce6fdbba91fbad04",
+  "en": "(…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4c910",
+  "sha256": "af20adfc31ce702ec950d3b162de9a450ed4f241f0cc3a0864530eaa93af6301",
+  "en": "You're a Mulian… But you're also a comrade in arms. A friend nobody could ever replace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cb20",
+  "sha256": "37e44298675e2a4346128981119c965db61472147c86e572716dc0cf588f3e15",
+  "en": "And I can trust a comrade with my life.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cc10",
+  "sha256": "4fa21f539c41294c013340f744ee206abe2c69d5178f08eecdc94e0817dbf75c",
+  "en": "Yeah, that about sums it up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cce0",
+  "sha256": "82c0fc98a2e6ee413378036ad25832f81744742dfa306e134efbcc34863ff378",
+  "en": "(Everyone…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cdd0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cdf0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4ce10",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4ce50",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4ce90",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cec0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cef0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cf30",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cf60",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cf90",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4cfc0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d010",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d050",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d090",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d0d0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d100",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d130",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d150",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d180",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d1b0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d1e0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d230",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d260",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d290",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d2c0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d300",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d320",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d370",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d3a0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2af4d3f0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

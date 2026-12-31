@@ -1,0 +1,310 @@
+[
+ {
+  "id": "03:0c537390",
+  "sha256": "ddb368e5eb5f173af2b7a1ae787059b0efd70cf3af860f9a9ff67dbff329979e",
+  "en": "I'm Sally Po. This is Lucrezia Noin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537520",
+  "sha256": "a8bb2f98f859ed2c9160ebabd14d914f6ac4457ec3e7cc4b8cd48b3a6f5c1bbc",
+  "en": "We're with the Preventers, A3's special intelligence division.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c5376d0",
+  "sha256": "6105198b460c8152f15734b040a9b9a8dad170c1821ac08fb4b8faf7ff526bbd",
+  "en": "Intelligence\u2026 That sounds rather ominous.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537820",
+  "sha256": "3a1db954da78e6dc8c43db0edc3ac2cd11034753a043ff0e64adc53d7f0facc6",
+  "en": "What can we do for A3?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537950",
+  "sha256": "b6e54d908c930f31f75126e89338247c922258c254965373ef0b29b139df8358",
+  "en": "I take it you've heard about the recent incident?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537af0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537b40",
+  "sha256": "900e6ef9d7d5c907bbade47cb55212c99ac8f500d8eaa3ded60373d7e4031dcb",
+  "en": "That thing sure is fast. New model?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537cc0",
+  "sha256": "26d06d75755ee64434351a8efedf8ca32ff6dd38fda7c6f7e27e793e9868c1e4",
+  "en": "Think that radar contact offshore is the carrier Prometheus everyone's talking about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537e70",
+  "sha256": "b2f25ccb24424d0fcf2b7d46fb73c9a06c6af4b3edcda375d1b54cc5dc29227f",
+  "en": "And that's A3's new fighter up there\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c537fd0",
+  "sha256": "6dc7673120865ad65ad673a2639ecba1da32d9591a6d514dc1f5739d450e07c6",
+  "en": "They said they were conducting patrol exercises off Japan. Told us not to worry, they had the government's permission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c538300",
+  "sha256": "e783fd06dc612f4c360707000ba8d1c9bfc5fe1ad0699303d6755871225b1d91",
+  "en": "Japan has certainly had its share of invasions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c538520",
+  "sha256": "581835f719abbf2687de0a18ce6175629b8d00dd0167d6759aecb369001c55e5",
+  "en": "We couldn't stop the MU. The Dinosaur, Hundred Demons and Mycenaean Empires ran wild. Then the aliens and demons attacked\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c538860",
+  "sha256": "1d181177e0d9f4805b9115d4c16d4b64803f1423ede067a2239387ca3c3cd651",
+  "en": "That's why the labs with Super Robots joined forces with A3 to defend the country.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c538af0",
+  "sha256": "2c179933d76901660719956c3a706e96094df9309877aa981bfa00ef4743451a",
+  "en": "Still, security or no security, bringing a carrier here for exercises is unheard of. Normally there'd be a political uproar.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c538e20",
+  "sha256": "565c482f8d6fd93ac028500be2782c42f319ddec1c6c54211bcdbd69b797aaa6",
+  "en": "They must have a damn good reason.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c538f30",
+  "sha256": "fdfa1935f84f594e7c44a3d2e6841102d6dbd2fc7ce2ed0bd6a579e260b16a0f",
+  "en": "I'm more interested in that new fighter. Just look at those maneuvers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c5391e0",
+  "sha256": "4bc15c3ffd0ed914c5d6eb491956dcc4581316a0a3bdd08f4df15f2b0be0c4f1",
+  "en": "Is that a challenge? I could pull those moves in Bluegar, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539420",
+  "sha256": "49d5d92d0c01a24b2539375b60ab99a42a8dd998ae061ae3bb32ec5676741218",
+  "en": "No, what interests me is the skill of the pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539620",
+  "sha256": "7d23be1f3c26ec4b33c19245547d7f5fe069d6253857350f18d9f9adcc8f2792",
+  "en": "Hey, Professor Sarumaru! Mister! What brings you two out here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c5397c0",
+  "sha256": "70aebe33b231bdd84214eb9756532fa706c3434ff1242e02d7ced6ae902610ae",
+  "en": "I came to God Face Rock to check the repairs and tune up Raideen. Somebody left it in pieces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539aa0",
+  "sha256": "e520371d6a775b0257bc5556e28759af0afddcce54d1e60ef0e29c16bb8bc484",
+  "en": "I'm here to get you, Akira. We have visitors from A3\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539cb0",
+  "sha256": "74a9767cb0aa50b64d0092718cfaf97e9235df11a6e48c139c37711aa4a7db94",
+  "en": "A3\u2026?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539d10",
+  "sha256": "eb0f4d65be49966dbab86fc93ed0038fb9cce99ba65eda1749b1bbacc43c3c7c",
+  "en": "Jinguji, back on duty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539dc0",
+  "sha256": "f15c944770660655a28f9f4d5d9122fc928cc8c6f14e3043ed00199b2078327a",
+  "en": "Raideen's adjustments are complete.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539ed0",
+  "sha256": "94ff77f5c32cef70b5cbe1be0948f05e9dda869d7e58be10709c9e96a16e2264",
+  "en": "Dad, who are the people from A3?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c539fe0",
+  "sha256": "d22050e68f2300633d3f13391931c18dc2b94e0514de411809868909088ed54d",
+  "en": "Is he Raideen's pilot?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53a110",
+  "sha256": "9a70e319743026b18442d7c3c58cbf51850a14020d8c244901332ad40e2921a3",
+  "en": "Yes. Let me introduce you. Akira, this is Sally and this is Noin, both from A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53a370",
+  "sha256": "a707323f3f37a38de9d55cc88706b306e0c4bd7f7d36ad79e75ec18ee90791d7",
+  "en": "This is my son Akira. As you guessed, he's Raideen's pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53a580",
+  "sha256": "c18be1b668bfc43626f6f042a98e1690bd919f23fb604349fc3b2b7dc9d31a36",
+  "en": "Nice to meet you, Akira.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53a630",
+  "sha256": "b65a2dfe073386b6f240a658f7eecf51dd68186e1132c9bdf94f87526fb4b955",
+  "en": "Oh, nice to meet you, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53a6d0",
+  "sha256": "e39097f008d51405e453de6de478ff8a1efdcb3ddbe52851b5550b7e12200b79",
+  "en": "We've come to ask for your help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53a820",
+  "sha256": "5704841bdccd6e15c9887f08bda8720550201eb9e629c0c57d6d23ec7d75d70f",
+  "en": "My help\u2026? What's going on, Director? Dad?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53a990",
+  "sha256": "a7ea21a25b9d32fab212e41c761543dc309c7a00dbb1c37c1d6060a28d571f24",
+  "en": "It happened two days ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53aa20",
+  "sha256": "ca6b7709535c22580a4c52e2008a81f16bb95011b4b1be955817dd98d9b9904a",
+  "en": "A3, the Photon Power Lab, the Fortress of Science, Saotome Institute, Nambara Connection and Dannar Base\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53ad50",
+  "sha256": "60fd0431615da32b365498b906db063f5fedace0d62b5702c513a3e3629758b3",
+  "en": "Eight Super Robots from those groups vanished in an instant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53aec0",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "\u2026!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53aef0",
+  "sha256": "5a7746970c1cf380ab1e184bc4fd8c8282b824c7b7129a9cbfe9581e00c0bd7b",
+  "en": "Vanished\u2026? What do you mean, vanished?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53b060",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53b0a0",
+  "sha256": "3eaba9526a1b48dad02e614bf99e9c86cc9bc24804c60efc4227bae5b99f4240",
+  "en": "Dir. Higashiyama",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53b0f0",
+  "sha256": "b6cb7dcad4abebd22d17c35f7da49a1afce7d46920668079650e074ab58ee2af",
+  "en": "Dr. Hibiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53b150",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53b190",
+  "sha256": "ec467416a3936b1a106dc41e9e189792d5adff00df3aea3dca2473d957845039",
+  "en": "Sarumaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53b1c0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c53b1e0",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ }
+]

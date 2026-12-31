@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:00596b00",
+  "sha256": "0229b54af54483c3b1065805939cffd8a5e47562d539a4c3a0c544359fd975b4",
+  "en": "★ Decoy and Pin",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00596bb0",
+  "sha256": "ac94146249b5b4cae2ed2632dd42850dd5f2e3385fd74fed6a442d1cc6292d8b",
+  "en": "Use Decoy to lure enemies toward you and control where they go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00596e10",
+  "sha256": "c32345b521fad5c517746a931ee4fe29aef24bf775879a6f61155322a4cd5911",
+  "en": "Your unit loses much of its attack power, but enemies it hits will target it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00597180",
+  "sha256": "e2a7f6e1c4057ff8356b91c3999a40e1545b7adfddb2f081fb0dabbc4412c141",
+  "en": "Pin restricts enemy movement. How it works depends on your unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00597510",
+  "sha256": "60910cd3a764506c00d44b446a54ee741641fc29141851c2e73bb44e316b7cf4",
+  "en": "Some units grapple with an enemy at close range to hold it still.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00597760",
+  "sha256": "d81dd996a9c296c65d4ab5fcca7b4b7513357b10956d24c326d314edd08dab38",
+  "en": "A successful grapple stops the enemy cold. Be careful! Your allies might hit you when they attack your target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00597b40",
+  "sha256": "766f9c6b3bb5ae3b3478d6fee00c162483a2af4a469bdb7dbd79a473d27b08ef",
+  "en": "Other units use gunfire to slow the enemy down. This won't stop the enemy completely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00597f00",
+  "sha256": "0c4188e9b68bead66416cdea9649fd7675741bce34b6238f834fb43741af4997",
+  "en": "Powerful units like Super Robots grapple. Units with plenty of ranged weapons, like Real Robots, use gunfire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00598240",
+  "sha256": "30692c322c95bb96d69d78e8ee75f1976ddbd616bcd16fc0290a227230fff555",
+  "en": "Try these tactics in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005983a0",
+  "sha256": "c424026dff294d036ac450990660f54a985dec377db79ceba17b096624b33559",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00598480",
+  "sha256": "d8bdd0ca5df217cd1b936af8b2f4e4893dbe8566711087c08aefa8b45cdd5e22",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00598580",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00598680",
+  "sha256": "c59447cc07cf7a0ffd27444253263a6cbec1fadaab7ab8168af8b0a9e04295ca",
+  "en": "The enemy is after Dancouga. Set Mazinger Z to Decoy and attack to draw the enemy's fire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00598aa0",
+  "sha256": "debe5c73d50a3dce19dd85c93ccb13b0f6e9e1cf69cd326ccfa210016f54abfb",
+  "en": "It worked! The enemy is targeting Mazinger Z. Use Route (Move First) to lead it away toward the checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00598ee0",
+  "sha256": "cb4ee9ca15bbe45063455dcb71284865b1d9e3db85bf2c765c386e8b69b5da9a",
+  "en": "You lured the enemy away! Ready to try Pin in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005991a0",
+  "sha256": "c424026dff294d036ac450990660f54a985dec377db79ceba17b096624b33559",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00599280",
+  "sha256": "78bfa039fd5e30d99a2656c203aa54791ca35f2a6dafbbbe04b09d60a86438a5",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005993b0",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005994b0",
+  "sha256": "eae6d65253bf48ea1688d00f3ed2daf7a4e84488f31336e737bb95c32bc3af52",
+  "en": "The enemy is after Mazinger Z. Set Dancouga to Pin and attack to stop the enemy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00599860",
+  "sha256": "39823cc87376770182e7deafe4f7721e310d82d49712fed08274d78097318a10",
+  "en": "You've pinned the enemy! Keep Dancouga on Pin and finish the enemy off with Mazinger Z.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00599bd0",
+  "sha256": "670c70047338648e81df8afa4d9b2f8c108b7a087a8e50110cd616eb4c0523c7",
+  "en": "That covers Decoy and Pin. Review the lesson from the beginning?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00599e40",
+  "sha256": "fa49a1396f6b4949f63dd1bb3cde39c969e96b2ec5f22c26a36d8f53607cef69",
+  "en": "Yes, start over",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00599f70",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ }
+]

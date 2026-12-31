@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:023e3b20",
+  "sha256": "00e87d391b13628b2e4f98a769da3536d96d687e5e63209a98d0b851576a705a",
+  "en": "Hey, what are you doing?! It's about to blow!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e3ca0",
+  "sha256": "e31984d002475bbdff4004cafc466ebc0e00d9e893679cd6c92faffda6ff6790",
+  "en": "Damn it…! In the end… we couldn't save this base after all…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e3e80",
+  "sha256": "9b6d450bc1d1a94f9c2dd9ae467d7c0645bb058cca2ec25376b54e2b65d01195",
+  "en": "Sorry, I'm outta here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e3f70",
+  "sha256": "6eb435c7c403a12a510f98fedae154b5dcbece96b23cf4c1b9e90f30dc3b2ed7",
+  "en": "Sandrock, pulling out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4050",
+  "sha256": "dee5e81be8941ab97f94b82c18fe428ef61de4b26281b8c44bddb6b88c49655f",
+  "en": "What are you doing?! Hurry! Do you want to die for nothing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e41b0",
+  "sha256": "f983c7a70b6e62d509aea1cf0b773a31c7791d7ba3cc2bb02184c2fe8c4665d2",
+  "en": "I'll go on ahead!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4210",
+  "sha256": "fe9414f1abc2529b4cb97674ef3053c1690a4cac0c6cb8ed63f500ab7e2dd499",
+  "en": "Skull Eleven, pulling out! You'd better hurry, too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4360",
+  "sha256": "2723b5e7bab034a58f4e2f6eb5ec92fa6631443ec4ee38af45befcbe8f1416ea",
+  "en": "Damn…! Couldn't even save one base… Skull Leader, pulling out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4580",
+  "sha256": "4eb887e561e92f24bffe66992dcf1d40839f4271d46fa9d56e77c8864c46284e",
+  "en": "Max here! If you'll excuse me, I'll be going on ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4710",
+  "sha256": "8a02bcd1fd178c3748297275f10b944c02803f3b465e9020d21b94505a42fc32",
+  "en": "Whew…! My heart can't take this…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4830",
+  "sha256": "ea680348809c306e5a1cc6355eb14ec4eea9e330eef7d1e974e92bdb0dc2bc99",
+  "en": "Hurry! We're out of time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4910",
+  "sha256": "af4de6466ce75387746da818d7380309396848dae039b273c5b953c9338f74d2",
+  "en": "Goodbye, Cosmo Base… Thank you… for everything…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4b00",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4b30",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4b60",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4ba0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4be0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4c10",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4c50",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4c70",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4cd0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4d20",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4d50",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:023e4d80",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

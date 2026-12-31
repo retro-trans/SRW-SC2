@@ -1,0 +1,310 @@
+[
+ {
+  "id": "03:0408b7a0",
+  "sha256": "bf0e799f8aaad9443f0d71c6a187c7f8b081c99b14683442a9023742a421fa91",
+  "en": "Dense concentration of bioenergy detected in the Type 16's chest!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408b960",
+  "sha256": "e360e98b76f63e43aae33cdf96d9c6186f5d06588c18ac7976150b75531a454d",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408b9b0",
+  "sha256": "50346bedbe0e6c9369c4ea9f01096dba03e950a546e187d76a75329c7771c5bc",
+  "en": "The Type 16 is regenerating!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408bac0",
+  "sha256": "e889b29392fa9cc716abcafc1257820ae036b85bec1c4d406abaf0b508d22e3d",
+  "en": "They're evolving… A few good hits won't cut it anymore!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408bcb0",
+  "sha256": "333dda51aaa3bf5df4d3d15bcfbf61ff2c0107a36a1c095961862962d4d3f5e7",
+  "en": "Goh, hit it with everything you've got and finish it in one shot or we'll be here all day!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408bed0",
+  "sha256": "6d0d782d41b7e29e357c3249fa442e745dbdb026cb1b67b727e768ed99ac3109",
+  "en": "I know! If we pull back now, they'll tear the city apart!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c070",
+  "sha256": "c126f8911378b1d4392bc74c4a17cac1206edd29878637de4dca74f37f5c4cd3",
+  "en": "And there's no way in hell I'll let that happen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c170",
+  "sha256": "fb453a2fc89b720476cbfccec872a478f59060faff8729d2277c0d9bb26063e1",
+  "en": "Huh?! Is that…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c200",
+  "sha256": "d8287bb7b4e843e9a47aa5b10aa0c93c2479a69cbbc999b1e63a87e57d6fc349",
+  "en": "Go Okusaer?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c290",
+  "sha256": "b1ecf6a5c60679b2820166ce8d7db13f89cb4e561961fc01d6a51193519469a3",
+  "en": "She did it… She cleared that program!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c3c0",
+  "sha256": "a7cd56552d5ab7bdd7b80799f61bb601a8a86795f8f41f91de618cf777409ba0",
+  "en": "I'm home, Goh! I'm here to help!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c4f0",
+  "sha256": "68a732b48b971806f1d091956fe6d0ccc436bf16872a0b1db6a6e5482f06587d",
+  "en": "Anna?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c560",
+  "sha256": "a681b35e1c3217637cf94c5ea5bbd52370099d8d9d60318b9c1cd6d4421dda28",
+  "en": "Are you kidding me?! Go home!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c640",
+  "sha256": "772e8ae4f1eb670d6ba4c3ce89a481c5d781570f902972d53252fd200c98a20f",
+  "en": "I'm sorry, Goh! I know!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c750",
+  "sha256": "3305145110a5a3fbab174e1bd240a11fda8f3d92ad339f9785eb8fc773498c58",
+  "en": "You don't know a damn thing! You walked out on your duties over a personal matter!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408c900",
+  "sha256": "7845b798298ac04d7c3545e26e1f92f1addacff5e0b7c0dec8f91f7388bc8e04",
+  "en": "Do you know how many people you let down?! How many lives you put in danger?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408cb90",
+  "sha256": "6ea4b0fb301de98f989f52270039cb16c2ab73be345e60c53d601916cf6eb698",
+  "en": "I'm really sorry! I… I don't know what got into me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408ccf0",
+  "sha256": "1de66ed31ad7765f766cafe987049dbf2eb23eea47b3f7eef4333dbcb5f83cf7",
+  "en": "Sorry won't cut it! You've got no business piloting a robot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408ce70",
+  "sha256": "77fbdd32e378e6911381b9befc2d1a9b630cad0356fd9fbccd84554e0ff08aae",
+  "en": "Wh-What?! I KNOW that! That's why I couldn't come back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408d0f0",
+  "sha256": "5e51b3ee9ecce78135e46b8c98404098816ea524f27460cc2a8abacdd590d819",
+  "en": "Oh, boy. Here we go…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408d1d0",
+  "sha256": "306043d4debdba490c161e5e562d400bd62f94938cebd421440ca5a681f9395e",
+  "en": "And you know what?! None of this would've happened if you weren't such a wimp!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408d3d0",
+  "sha256": "a91807ca64e0f94dd92eb8078d8df748244d5f8291215d8e949bbde0c46b1973",
+  "en": "I didn't do anything!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408d490",
+  "sha256": "1234c24807fa11d0f578a2749e67ed648f121396a1337ff5f7b1ae0ab3651468",
+  "en": "Ugh! I hate how rough you are! I hate that chin! I hate how ridiculously huge you are!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408d700",
+  "sha256": "91223b4e2fe789272f40eb1468c3f1229e07d022c1ed377478a0de8a2350ce6f",
+  "en": "I hate how mouthy you are! I hate how selfish you are! I hate how long you spend in the bath!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408d930",
+  "sha256": "8a0224645f94187b9a91f3970dc660bfa9a69c5b81f74bc3a5f0735df86250e4",
+  "en": "I hate how you wander around naked after a bath!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408daa0",
+  "sha256": "ba073768ae90e6b1fd86828aa107ff83413e5bad9a76a08d5383573c53451c04",
+  "en": "I hate getting lectures from a high school kid!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408dbd0",
+  "sha256": "7631225deb16a160ad046be9f6ba5672eca5358b7518894bb1c1c8f51383d98e",
+  "en": "I hate how you wear the same socks for days!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408dcd0",
+  "sha256": "04436639bb9623fbcdfd21adbd01c7a4124599e3dc876002c54e4e98e0a36934",
+  "en": "It ticks me off that you've got more money in the bank than I do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408dde0",
+  "sha256": "e9af322e91e87b626c9540adc330764c142f2bee2db5463ce683d8526b874efb",
+  "en": "I REALLY hate how you're just as sweet to every other woman!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408df40",
+  "sha256": "ad69808517cdb1241e3018cad854402c71a46a16c4995bfd55981035bd028f05",
+  "en": "Quit starting dinner without me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e020",
+  "sha256": "d3252967136ea8fae3139bb56dbc87d1c44d1b30668161fbd85f7c9efbcc6825",
+  "en": "Doesn't bother me one bit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e0d0",
+  "sha256": "b74680021ee069cf277491e99bbcab03d3feeb228d4458929b71e0eb24c1407a",
+  "en": "Fine by me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e140",
+  "sha256": "f26af899a3aee89d895335fa54d9daf3187708846c92a1a425141c96c7bd2d5d",
+  "en": "Say whatever you want! I know everything there is to know about you, Goh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e340",
+  "sha256": "e09443e024898ca45c79a08dff4a848426fa1e216eda328872953b506dd2556b",
+  "en": "Say whatever you want! I know everything there is to know about you, Anna!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e520",
+  "sha256": "584f1664232d93ccc3449bbf8860416f2e49743483e1b55e533cfe14c58aa6b4",
+  "en": "The Mimetic Beasts are moving again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e5e0",
+  "sha256": "2296bbe7126156041e247f211a4d387a2766b74d1d1d39ff35918ad536465999",
+  "en": "All right, Goh! Let's combine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e6d0",
+  "sha256": "645dee5b2a4326a4fed9dd9e92720b91cbb184e41f725e5e1040bfdcfa9fc296",
+  "en": "All right, Anna! Let's combine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e7a0",
+  "sha256": "789528922c51fea04f2715b7c51a6e0a2e8f810c7637f9304a06098d370a752d",
+  "en": "…You are?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e830",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e860",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e890",
+  "sha256": "63d455b81c53e6a77a3df080f628da216f6992f18f2da30fd72a4d43430eb24a",
+  "en": "Konami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e8c0",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e8f0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0408e920",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

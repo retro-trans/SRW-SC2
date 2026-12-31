@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:19a43050",
+  "sha256": "f4cb1d860189ed58c3cef5ee2b5aa1e63ec1b5e2017f6178ee4c754a6bfd0046",
+  "en": "Drake Luft… Gone at the end of his quest for power…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a431b0",
+  "sha256": "c0b6f6baa303682238fc9e9ff470e3c1419762f717e5e0fc3e6dbbe34c8b516a",
+  "en": "It's over, Show.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a43270",
+  "sha256": "1826e5127c496071e375fb1190db4342ecee9133101ec962e5ff62fb9ed3b907",
+  "en": "No, not yet. He's still out there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a43380",
+  "sha256": "5b25df426f627caf66516cac7c228a5e3075f12ec094c8d36abfd7ec6c54c23d",
+  "en": "Who? The Black Knight who got away?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a43470",
+  "sha256": "704f68ee096762fc88e7b1b69d95886609ffba38cbaa1645d89f26b3b34cafae",
+  "en": "Yeah. His aura's immense, and it's full of hatred. Leave him alone and he'll plunge the world into chaos.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a43700",
+  "sha256": "13b55fde4daa14b944cbd360090c46795fa5cc09147e0c77ffe15e084e82058c",
+  "en": "Quite right, Show Zama.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a437f0",
+  "sha256": "e7b6451d541264a8573599a24e2f0e534204d59b3f3ed043c8a79c277475cd82",
+  "en": "Lady Ciela, is the Gran Garan all right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a43960",
+  "sha256": "9faa1b24af8c1c1d7d3c35726313f682de6714f79869ebcab978db774f72d463",
+  "en": "The engines took heavy damage. Even so, we should be able to make it to South Ataria Island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a43c50",
+  "sha256": "0658f177b967a91f9c520398468ca244ebeec8e7f288589c40542e5848b2d2ac",
+  "en": "But Show, about that knight in black…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a43db0",
+  "sha256": "f2510d1a6b33774a7a1cd73525c2cefbd8df919523d8c312ef1189c7c9db2ba6",
+  "en": "As you say, his evil aura will surely harm this world. He must be stopped… He must be slain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a440f0",
+  "sha256": "4be8e1768fa50f7dde2f7336be72c897ef2726ff065b9e94818b2eadd4853920",
+  "en": "And Show Zama, I fear you may be the only one who can do it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a44310",
+  "sha256": "75073c533280a46b56639e27a9d93f23be3231a7af5d32187a34881b086829b3",
+  "en": "Me…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a44370",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a443b0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19a44400",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ }
+]

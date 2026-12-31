@@ -1,0 +1,4184 @@
+[
+ {
+  "id": "03:00017fb0",
+  "sha256": "8999fcb3c2a913488aabdcb2d045c64fa76dd67a25fffaae9e98c89137dfae89",
+  "en": "Dick",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00017ff0",
+  "sha256": "dfb4e8f4630b04e9abe28d8c0d7daf046cc2eb3bdf4fe73a3f3eb9b217a129d4",
+  "en": "Pursuit target down. Resetting.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000180d0",
+  "sha256": "542871d0480b01bf786c95c443bd7065549ac69eb5f25413fff67beaccf72979",
+  "en": "Leader changed to No. 2",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018190",
+  "sha256": "6f9fc07c47a363ea3cb56d7c1fe284e7ef04b4898f59f9e932ec50174ee784b2",
+  "en": "Leader changed to No. 3",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018250",
+  "sha256": "87678797a51b24d1289f78e21ced2aea407bdffccc0458bff2d2bce26efb4f97",
+  "en": "Leader changed to No. 4",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018310",
+  "sha256": "4a2073c3f769d58e2245570fd6e75fbe1118f89532fa959e5df65646168bbb1a",
+  "en": "Leader changed to No. 5",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000183d0",
+  "sha256": "a9f6faab120622ecef8e83c94cea426c41e790a21bb92d9693afcb65b741c461",
+  "en": "Leader changed to No. 6",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018490",
+  "sha256": "cb1130f72d420e1eecaee0ec7e6fcb6130de068ed021b603667257efbbfe8c8e",
+  "en": "Leader changed to No. 7",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018550",
+  "sha256": "b7f81a554b37f40f3253c3f155e49706a050338db749f0445a6983517351f89a",
+  "en": "Leader changed to No. 8",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018610",
+  "sha256": "b3e10b3733f0d9ed5bf480737a5d4d74ec44446bdffe2a960a2e1ff2ba2b5730",
+  "en": "Target ally 1",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018680",
+  "sha256": "c52ee7f83a3de0e544c6f9556324050466a716ba6813a7521513b0711b67ee56",
+  "en": "Target ally 2",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000186f0",
+  "sha256": "1bc82f8980fe8f4c15aa513c093263280906c3de64311f90fc01b493e11aac1e",
+  "en": "Target ally 3",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018760",
+  "sha256": "4a0a02373f53e28881fa7be420985154a0e193603970c6e86aabd2a482ea6530",
+  "en": "Target ally 4",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000187d0",
+  "sha256": "5a432a6a7f38300ee2fe2f89eed203cb83096466b81e3f8dbd32ca6f502468f8",
+  "en": "Target ally 5",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018840",
+  "sha256": "a963ec9070ec22f83e484b1958932e34000cb2cb4db4949fb19bff92257d0203",
+  "en": "Target ally 6",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000188b0",
+  "sha256": "79e9d3a1729da8cf7a039b3a2b794d3970165fbf160c9b293a5740cd875cfc28",
+  "en": "Target ally 7",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018920",
+  "sha256": "dbd7e94c38ca6ac75a8d8d8ca46af526fe984dc29c0ce3e21c8de65b959ca488",
+  "en": "Target ally 8",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018990",
+  "sha256": "ca7c99817ff311a39877ef2aeeaf2b9bd988a1ac4db6b95161a2be016b382a3e",
+  "en": "Time elapsed. Reacquiring target.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018a60",
+  "sha256": "877c8d186623a3d623e32e09551d26144a1300828351b80b29cd1d79f577537a",
+  "en": "All units destroyed. Ending routine.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018b00",
+  "sha256": "ea592716a8c0c5b0c6595f027dbe883681123d3fe39af50c4d1e8411faa40fe1",
+  "en": "Enemy Team 1",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018b60",
+  "sha256": "e37723b542783b9c3d90a3fdf2e30fc3a755f2a449073e385c450504c8e42771",
+  "en": "Enemy Team 2",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018bc0",
+  "sha256": "096fe8fb32097cb6bc87e7a6b60d7270c3a967ef2ddc76432ba4dca8e84b5eb3",
+  "en": "Enemy Team 3",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018c20",
+  "sha256": "993101e8bf63af9cddf2e6591222c0b3ea1dd6e10f9b9a208395d62825c0d482",
+  "en": "Enemy Team 4",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018c80",
+  "sha256": "a92b2457d09acb686e1ee40820400c38fb832891fcf98be0a901d884cec9cf8a",
+  "en": "Enemy Team 5",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018ce0",
+  "sha256": "cff518732a12473db361757ed6ac0903b3c9a6d9669a91bcd2a6da1f4135e6a7",
+  "en": "Enemy Team 6",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018d40",
+  "sha256": "e425898342e39fbe67d8bab6b335a867c1113fae2de32cb01e56f71b622373c6",
+  "en": "Enemy Team 7",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00018da0",
+  "sha256": "5c4be54abba106ca73f8be7fb2e92b30a1eeb25a09317f5781dbe5dce3643b91",
+  "en": "Enemy Team 8",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00030dc0",
+  "sha256": "80421ec0256d587286bca99abae030247601fee443895469e19a42788bc7bf97",
+  "en": "Enemy ground MS are advancing through the southwest side of town! Intercept them at once!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00031050",
+  "sha256": "8ca1680f8dde7b736252f2d407b6fbdeaf9073eb24699e473e36fa114b57a0fc",
+  "en": "Damn you…! We're not done yet! Next wave, move in!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000311e0",
+  "sha256": "c5a398561c196a6ea51d307f464b09bbedb9c52784a4ec239dda228b299e9d0a",
+  "en": "Two Titans MS platoons have landed on the south and northeast shores of the city!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00031440",
+  "sha256": "352c44f53425ffb882ac22e590f550d00e7fcd512d1749e38b0e359104d67a22",
+  "en": "Intercept them within six minutes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00031530",
+  "sha256": "b1a4fa4204346571792d18469c33717838f1215eb1e232718811f68bd6869613",
+  "en": "Fossil Beast spotted at sea to the northeast! It's advancing on Neriah Temple with several Dromes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000317f0",
+  "sha256": "e0db51bffd1eb9e074ebd20c8709d2721528770f6e49b4cbe26cb035494aa0ca",
+  "en": "Stop the Fossil Beast from reaching Neriah Temple at all costs!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000319e0",
+  "sha256": "99e8211097d1df1e170c35d5ef65ee9088758b0a006b570db6fbb3fb772aeefc",
+  "en": "Fossil Beast and Dromes destroyed! No more contacts. Mission complete!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00031c20",
+  "sha256": "694ddfb8466d1468d06001d9f928286d8df23204cf03d0dd2f62405d94e0a85a",
+  "en": "The Fossil Beast… It's reached Neriah Temple!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00031d60",
+  "sha256": "446b7b35d72a5c580db6166704ca8fce2347a167760bdfa2bdd4c87d9a777a73",
+  "en": "Federation Soldier",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00048180",
+  "sha256": "fac91899dafa19c0429fd2e6298fd214fabc6d0ac8987ddfddd77a0d25a558ad",
+  "en": "One minute left!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00048280",
+  "sha256": "4b5387b96a905c9c48b4a3582673c0d640c3a979237ef68d815d83bb3ba2b6b1",
+  "en": "The Fossil Beast is 500 meters from Neriah Temple!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00048430",
+  "sha256": "a092992b4832fc620758076df40072d7e781c4b19eb87ba71d85909abe5fbdbe",
+  "en": "Less than 200 meters to Neriah Temple!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000485a0",
+  "sha256": "1db7978702963b0cc548d86d9670f987fea34fffc9f3f6fa87e275412b0a506d",
+  "en": "The Fossil Beast has changed course! Keep drawing it away from the temple and destroy it!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00082980",
+  "sha256": "cd0de640c19b9b4f6af20193516dc24e6327344f0b910a645d5ddd8cf472205d",
+  "en": "Mechanical Beasts are advancing on the Fortress of Science from the west coast! Intercept them!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00082c00",
+  "sha256": "502b0bbe48a28c8be835eaca0ca37b3320aa9511d346ae6a4ec2a7a284648f07",
+  "en": "Mechanical Beasts on the cliff, too! They're coming down! Watch out!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00082e00",
+  "sha256": "8e5b54c3dbec898d18266a4547d1a70934d229cb3f95d9ee6ffcd7af65f96931",
+  "en": "More Mechanical Beasts underwater and on the eastern cliff! Destroy them within ten minutes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000830c0",
+  "sha256": "f7aec2edefb631bb6540b0e3e701942ad7e80a14cb6904a96e5cf8902726f638",
+  "en": "Zentradi drop pods overhead!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00099af0",
+  "sha256": "84ea26bcbdbba4114e3842e2e81adb223818670f1f0841858e4af7c32b900159",
+  "en": "Destroy 25 enemies in ten minutes.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00099c40",
+  "sha256": "c6cffcc4d9401a208025029e44360801965fa8c80356bb1e6146aec6042f24fc",
+  "en": "Ten down, fifteen to go.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00099d20",
+  "sha256": "9c8da0acaa9ee4ad2c423f124d96d293e8ced6256e280b7206972759db6dc346",
+  "en": "Twenty down, five to go.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00099df0",
+  "sha256": "e7384a062c0b5a81d937a0cb527c6f0bd4ef6aa23f827aed2bf8a6a846fd50a8",
+  "en": "All 25 destroyed!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00099ea0",
+  "sha256": "b3067c87b7a9274d9f35259f976d79dc00770b66f8438d49c288dce87d435c21",
+  "en": "Release enemy macro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000b02f0",
+  "sha256": "b4baf86d1469f239f94dfba2947b0e592af737a490c5b9ab9442db057d17cde6",
+  "en": "A Titans Marasai squad is approaching. Prepare to engage!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000b0500",
+  "sha256": "300bed91faa33e9a8af54abe9a760c4628ae051fdce9be9bb71b3128752db0a1",
+  "en": "Multiple alien fighter pods approaching from two directions!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000b06c0",
+  "sha256": "7ec69b1abaddef3e11957d74e8db46590f662202d2600b648305c5eb4e732255",
+  "en": "??",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000b06f0",
+  "sha256": "d3686e73da04125a9811639f9aa66b8dead298e6d5a5f14e7d01c29b39fbcdf4",
+  "en": "All 50 destroyed!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000b07a0",
+  "sha256": "b3067c87b7a9274d9f35259f976d79dc00770b66f8438d49c288dce87d435c21",
+  "en": "Release enemy macro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c8aa0",
+  "sha256": "bc91cb7c6426b6f76b8d25946d75ce012bfcda2f292126a7a1a11e6f98a2847d",
+  "en": "Enemy spies are escaping with our intel. Pursue and destroy them!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c8cf0",
+  "sha256": "61aa5e574fbd2ecf6352b9bd36485a703beef7b2338046cc220e3e05818baf4c",
+  "en": "We intercepted a transmission! They've called for backup and they're splitting up! Don't let them get away!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c8fc0",
+  "sha256": "78474912180041b386fe6455c77656fb16baa2b5a969776f0f5c25d4db7fd26b",
+  "en": "Lost one enemy!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c9050",
+  "sha256": "3fc708efa9c7c8bf95d9109ff9126f4fc8475743915a5fd086db50f5d6ef2d46",
+  "en": "We've lost another!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c90e0",
+  "sha256": "2be3361aebe7be4da2b8c2a7ebf7ea350bf372640e2c1a7908680ed5fd39a0a2",
+  "en": "Another one got away!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c91b0",
+  "sha256": "f5785d4a2f142475c3b500440f668a40f4c76958a1abe07e7156fe99141671dd",
+  "en": "We lost the last one!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c92b0",
+  "sha256": "da7f21a6078424996a383e6176fef336128487319bb54b589425ef198f0efa29",
+  "en": "We've lost them all… What a shame.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c93d0",
+  "sha256": "0eea0a39ea70fb11ef4729270dd6cf2701d17f926f9d01a9d18cf2cf01858d3f",
+  "en": "All enemy spy units destroyed! Nice work!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c9530",
+  "sha256": "2b69fb3f2fc80e68a7834f4ee1c8cb4b09f134b1dce134fb8f3f40f0ef615112",
+  "en": "The ones that escaped called for backup! Reinforcements inbound! Stay alert!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000c9720",
+  "sha256": "f4bad800928a56cfbb12337c4c664b44e98f2a5f3831107118e25c7e7ac067ef",
+  "en": "All hostiles destroyed. Return to the ship.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e1ca0",
+  "sha256": "087e9b77540f0a1faa766f4b3f0d45d08917a4a3d7779e5fab58d1f080b950ab",
+  "en": "Several enemy factions are crossing the debris field en route to the damaged Cosmo Base. They'll pass through this sector!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2060",
+  "sha256": "aefc74aa7ef936de3b0382d53ea9399a52b2b41b6039c1efc0a6aadfc25bd4af",
+  "en": "Draw them in as soon as you spot them and take them out. If ten get through, the base is finished!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2340",
+  "sha256": "683749008d83eb603517d42742fb8a194a6388cb4ab26eae8a341e3bf664ec05",
+  "en": "Second wave entering the sector!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2440",
+  "sha256": "c17aab2fb60c002e3861e118870c6bb49af26ab240734e93e1b061ca7769f0fd",
+  "en": "One got through!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2510",
+  "sha256": "f7902e75b2dd91b541f20808a9e7c4400810d0f98806c9cdf11a9304393c27c5",
+  "en": "Another one cleared the sector!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2620",
+  "sha256": "f32213fbd4325154d939695a138a8ec2a8a7b4159d38f3400d3a9ccc79f24058",
+  "en": "One more slipped past us!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2720",
+  "sha256": "9b0650a7faf5eac9e0b00899ea5c35402781206e27de5af537dd52325c00f6b5",
+  "en": "Another got through… We can't let any more past!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e28a0",
+  "sha256": "a57db74888724db81a7a8ad46d9fc31cafbabe6cc5e814691b83a0bcfc6a7d1d",
+  "en": "We've lost the signal from Cosmo Base… I'm sorry.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2a60",
+  "sha256": "6ab88971b573a7247b01ffda92120425c9f849fa9385103f947bfb4d0063970f",
+  "en": "Third wave entering the sector! Intercept them!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2c30",
+  "sha256": "3526ce9319881946d44449e71e4cbf4dd9e41638c8a45a334fe532c367cc9887",
+  "en": "Here comes the fourth wave!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2d10",
+  "sha256": "5c59ce6ea931c21106382ea51195321425f6a4916619982016001f6bc4c8104d",
+  "en": "No more enemies entering the sector! Cosmo Base is safe!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000e2f90",
+  "sha256": "13769ac4cc98ac64816cea29717df8c5245c193c3b651db81d0e02eb5ae269ae",
+  "en": "Spawning new enemies now!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000f99a0",
+  "sha256": "daaca836943f4d8fe2bcbaef40c655bb5a9bc2bc6dae8fea969c31cf08217382",
+  "en": "Aura Battlers dead ahead! They're going after the Archangel while her engines are acting up!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000f9d20",
+  "sha256": "7cab00945d9a1958e6a9523740226e0b075efe44d1921ca3628aa6e3263bb0dc",
+  "en": "They're small enough to latch onto the hull and sabotage the ship. Take them out fast! Protect the Archangel!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000fa120",
+  "sha256": "0b07ec11cc0b9df956df484f168d6deb3494d05aef0923a0bebf0650f3f7eb3e",
+  "en": "More Aura Battlers on both sides! Same tactics! Prioritize the ones trying to board us!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000fa4d0",
+  "sha256": "1364d739a2ae032d8c11e28f029f92f3db2efdaadc9fa7375af46f04d0679a63",
+  "en": "Damage is spreading from the weapons mounts to the engine room! Keep them off us at all costs!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:000fa790",
+  "sha256": "55fce63abd0afdff3d0ede4e9aa45f83b01d1bf8d5f7986f6abcf9402e09adca",
+  "en": "More Aura Battlers incoming!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00111810",
+  "sha256": "641fd83394e5b3c78ceff56e46315b455a52ca191d5bc09a998324f9af95cddc",
+  "en": "Gottfried damaged!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:001118f0",
+  "sha256": "a682e921a18cb1ddd2bb67f1ef15902b7038b4712d0c2c33ccad51ed9e4ba691",
+  "en": "Gottfried critically damaged!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:001119d0",
+  "sha256": "7c108d07c426ec33a482d9c6dc2be169fa0382ac1f15e35b16561a33a9ae3280",
+  "en": "Igelstellung mount hit!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00111af0",
+  "sha256": "35633c136ecda5cda7aaa8a106ba233c69e9000b85f6d6dafb683a1296abfc9c",
+  "en": "Igelstellung gun two is down!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00111c40",
+  "sha256": "4ed38ac807db66dc93e87cbb89fa3b0f656297ab583c30278b0fc5b2cc92ea5a",
+  "en": "They got the Igelstellung!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00111d80",
+  "sha256": "d513fccd9215ff9e23a9ee0a0cdddb7966c5cb1b8c45d1b50846ffc0deb4b2d1",
+  "en": "Igelstellung gun four is down!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00111ed0",
+  "sha256": "e315ab3dc490c4678095e642c0f5b97a72c3acf21f4bffd0809bca9d07ef1d27",
+  "en": "Hull damage! Closing bulkheads!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00112000",
+  "sha256": "69ebdbd53db5c9aaac1797e4b01c7c2d016c655b36b39ed10dd4e77d60dc68bd",
+  "en": "Second bulkhead breached! Reactor bypass malfunction!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:001121a0",
+  "sha256": "8d9ff6971121a9723c81416ba23a6c606f57fb0e34148ca78ba9d041855b2d73",
+  "en": "We can't take much more of this!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:001378d0",
+  "sha256": "6272663b6251fac70f32bcba048398a313f8112ef54c6a8be8cbec953531db6f",
+  "en": "Intel says the Mycenaean Empire and the Titans are advancing on the chemical complex independently!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00137b90",
+  "sha256": "57313dfd33eee41355edb6b70d7f30c89f33acb8e6417c5882ad3e16794e3096",
+  "en": "If the complex goes up, it'll contaminate the area and cripple our supply lines.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00137f50",
+  "sha256": "20eceaa507321afe2dab51c083cd35f99775efe4717815ce5d9452369db66411",
+  "en": "Their most likely target is the control center.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00138160",
+  "sha256": "198800d6d6e20a5a57099c55d52050364acf9db7b7afdcf74f4d623ba610440e",
+  "en": "I'll mark the facility with a checkpoint so you can find it.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:001383c0",
+  "sha256": "d744f4c9714bdb3522b8923a48afca56d75227165769ee472309c249fb34d917",
+  "en": "They'll be here any minute! Hurry to the complex and form a defensive line to the north!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00138750",
+  "sha256": "83f5ef8d97c05d0e4737f5512f9b1b23b2aef1de8c64fe54a926e728213036ce",
+  "en": "Here they come! Mycenaean forces, just as we thought! Approaching from the northwest!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00138980",
+  "sha256": "9321317a85eade12934b42b2c4e93a1b701367f6c7c772188579e109e856cfdc",
+  "en": "If they reach the facility, it's all over! Take them out, fast!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00138b50",
+  "sha256": "394a1ff104f870a5b4f928fe32317a0d526a46371d5bb10c55f82a39b81d78b8",
+  "en": "Second Mycenaean wave from the west! Intercept them at once!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00138da0",
+  "sha256": "cbb2d9588d9d0bd44ca2136a341a645754c45ed749d5b789614b98e614fba2c1",
+  "en": "Large contact on the high ground to the east! What is that?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00138f10",
+  "sha256": "741fce4136ad29104aaeaac945c173d970960887f41a968e20623a68819e8875",
+  "en": "No! They've reached the control center! They'll destroy it!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00139150",
+  "sha256": "fb448532e333d684a0aad84bea9610ddb3121d969e0661aa0a48e308b88b8206",
+  "en": "No sign of reinforcements. The complex is safe!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00139340",
+  "sha256": "29fc3b271333b4e15a5d27fecab8bf5c97a3d4e9c541d878c4398747130a63f5",
+  "en": "One enemy within 200 meters of the target! Watch out!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015e770",
+  "sha256": "7583e7cfc0c0d6dcc91d8877778f18aaf790a7817389e6da11cb9b243083ed92",
+  "en": "We've detected a strange life sign in these waters. Your mission is to investigate.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015e9b0",
+  "sha256": "8ce7b323572f1dbb6f48a5cb1b0d02411910bb719b7136a446c8073d0d16a1c5",
+  "en": "The signal's coming from near the center of the combat zone.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015eb60",
+  "sha256": "b48bf8092d9dc859249a89470f01f88d6f3298ff6d7af63c9339cd4053c5303f",
+  "en": "Wh-What's this?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015ec00",
+  "sha256": "5005a9416697b4340eb27cd7f14eef816ab63c89bb71c91c9b2ce9fcc5364d3f",
+  "en": "The Demon Empire may be using these reefs to breed Dromes somehow… Drive them back, quick!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015ef60",
+  "sha256": "d4edc9eb6ff10ba27023b997f1797b61c45cabc2b90d0f64bf2032cd77515fda",
+  "en": "The Dromes are back!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015f050",
+  "sha256": "39e74c2c2d9593e6fa12e49b56e4530a407e958ce5f6b2119caa76cb2cb35439",
+  "en": "They're multiplying! At this rate we'll be here forever!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015f220",
+  "sha256": "8f889b0dac8508177a11ee7484ab9d8909e143b12c63e0f53c8f2250877d0f2f",
+  "en": "There's another energy reading somewhere in these waters!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015f380",
+  "sha256": "7fc2d8d191a95a62783b793d56585062cdac90e00d069e15ab6508d36cc28d32",
+  "en": "That could be what's making them multiply! I'll narrow it down and mark the spot!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015f700",
+  "sha256": "35be295b67b1e03e7ea566d1cd2e2453d389819141efaa950b347a557700614a",
+  "en": "No good! The Dromes are interfering with our sensors! It has to be one of these points…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0015fa70",
+  "sha256": "c271cda452bf44f092ed5bc8136d42d73b8b279102707629cc27a0ddc25ee136",
+  "en": "That Fossil Beast is behind it all! Destroy it and the Dromes should stop multiplying! Almost there!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00177370",
+  "sha256": "ccd34c7f0ed3543d6063ccd0750bbe01e92051ef2ad4b4f96d4af7d8e13f39ad",
+  "en": "Two Titans platoons are waiting on the cliffs to rendezvous with a transport.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00177640",
+  "sha256": "d76ccd91ad21b078e5ac799adf426f2c2b653df5d86e240a77d31c1dc3e1a7ec",
+  "en": "If you engage one group, the other will probably flee.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00177890",
+  "sha256": "1603a420c61fccdbae95e2a184e24dafdd7da6734325c98d11b275ec215ca71f",
+  "en": "Hit both at once to cut off their escape. Whatever you do, don't let them get away!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00177ba0",
+  "sha256": "a79e8dd5e084ad2370abbe52cb135c5c0733fc63aa7739bf5247fe520cd676fd",
+  "en": "The other platoon is pulling out!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00177cd0",
+  "sha256": "a35f6a941e22f741e7d1ee8ddcca1e964b4c894a8ce167dd9a760b3c04305b1d",
+  "en": "No good… They got away!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00177df0",
+  "sha256": "0008894a37a4b7a5436eee83229d236f3421f7aec1d3474df44a51f056a4624f",
+  "en": "You've engaged both groups! Now pick them off one by one!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00178020",
+  "sha256": "cbe882ef56522e2ff3c675dc6e636b542d578abc5a7772938262a1012171f5e4",
+  "en": "What did you do?! Both platoons are running for it!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028f6c0",
+  "sha256": "1ba2918cf7d4d52f6fb417574ad554e1ef74a2c808cef7cc0091f7a1200195e1",
+  "en": "Welcome to Tutorial 1. We'll cover the basic controls. Choose a topic to practice from the next menu.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028fa80",
+  "sha256": "0e785dc2e081bbb1cafa02eba6ece2743acbe0aaa44daef49000e92c0167c2a4",
+  "en": "Camera controls",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028faf0",
+  "sha256": "41a0162522c25880fe03d9d8f96b2fcc23f44b97e9bf26080abc5e37f8cef980",
+  "en": "Movement and routes",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028fbc0",
+  "sha256": "3e1f58531b6262d4a56167894d23d220f5d6b23e96a55a680dc559b0edc33ba0",
+  "en": "Pursuit",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028fc20",
+  "sha256": "946f17da17e11f7a9b6347c3d7a9852b65091872c2a551bc285285c9f471cd31",
+  "en": "Setting tactics",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028fc80",
+  "sha256": "31780dc9e69acbe742133894212a421d568913a15bc904a2bd6f81e20bea4a97",
+  "en": "Commanding multiple units",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028fd70",
+  "sha256": "70530fdc91d6fdfde04711400e42fef5ff12b6b09a61c8f762f83896029bbb36",
+  "en": "Using special attacks",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028fde0",
+  "sha256": "c634320484e70d9bdf6102b7d727f6da0c253fd9b16b8f334f425e62443a331c",
+  "en": "End Tutorial 1",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0028fea0",
+  "sha256": "e7aea73be7f458435dcac8e6c3507f22b666fcee3865166f0f82a8c150d305c0",
+  "en": "You haven't finished Camera Controls. Continue anyway?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002900c0",
+  "sha256": "4427cf9a91774cbac634d884ad58866690ff425b92900ecfb2ec760d1f320cb8",
+  "en": "No, choose again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290180",
+  "sha256": "7ea942764ac1ef40d2c65d6a6613013460433a45b86946f1bafe5c6f181234d3",
+  "en": "Yes, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290240",
+  "sha256": "065e610780200e086f92d5bc91c05bc8c2d2b492cf28af4bccebcb09f6725ccb",
+  "en": "You haven't finished all the preceding lessons. Continue anyway?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002904c0",
+  "sha256": "4427cf9a91774cbac634d884ad58866690ff425b92900ecfb2ec760d1f320cb8",
+  "en": "No, choose again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290580",
+  "sha256": "7ea942764ac1ef40d2c65d6a6613013460433a45b86946f1bafe5c6f181234d3",
+  "en": "Yes, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290640",
+  "sha256": "065e610780200e086f92d5bc91c05bc8c2d2b492cf28af4bccebcb09f6725ccb",
+  "en": "You haven't finished all the preceding lessons. Continue anyway?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002908c0",
+  "sha256": "4427cf9a91774cbac634d884ad58866690ff425b92900ecfb2ec760d1f320cb8",
+  "en": "No, choose again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290980",
+  "sha256": "7ea942764ac1ef40d2c65d6a6613013460433a45b86946f1bafe5c6f181234d3",
+  "en": "Yes, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290a40",
+  "sha256": "065e610780200e086f92d5bc91c05bc8c2d2b492cf28af4bccebcb09f6725ccb",
+  "en": "You haven't finished all the preceding lessons. Continue anyway?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290cc0",
+  "sha256": "4427cf9a91774cbac634d884ad58866690ff425b92900ecfb2ec760d1f320cb8",
+  "en": "No, choose again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290d80",
+  "sha256": "7ea942764ac1ef40d2c65d6a6613013460433a45b86946f1bafe5c6f181234d3",
+  "en": "Yes, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00290e40",
+  "sha256": "065e610780200e086f92d5bc91c05bc8c2d2b492cf28af4bccebcb09f6725ccb",
+  "en": "You haven't finished all the preceding lessons. Continue anyway?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002910c0",
+  "sha256": "4427cf9a91774cbac634d884ad58866690ff425b92900ecfb2ec760d1f320cb8",
+  "en": "No, choose again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00291180",
+  "sha256": "7ea942764ac1ef40d2c65d6a6613013460433a45b86946f1bafe5c6f181234d3",
+  "en": "Yes, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00291240",
+  "sha256": "ba17ab98a26564854a85b7142498753d9d934feb063cff96e69d5ae3693947e7",
+  "en": "End Tutorial 1?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002913a0",
+  "sha256": "3c9c987ce024638aa9129ba3a8374e9ef2f86f04d00aa4897bd9d5d98d95560a",
+  "en": "No, keep practicing",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00291450",
+  "sha256": "58bdb9e97319ba94ffb7519c51ec91666a44c59cb4adb83dd0543a1da833a88f",
+  "en": "Yes, finish",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002bfc40",
+  "sha256": "6c6bec863accd8312589642832f7d701732be82b59b7afa80c91ac3f51efaa0e",
+  "en": "Your units act on their own in real time. You control the battle by giving them orders.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0000",
+  "sha256": "b3dcc309c0c83855fb32adb615767f3af8cb47f61cfed66cbd99efe64869bbe7",
+  "en": "To keep track of the battle, you'll need to master the camera controls.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c02b0",
+  "sha256": "dd2d98368209ea46cb445cab764794f61d59decee469c4daf60ac6d78ed12082",
+  "en": "Use the right stick to rotate the camera up, down, left or right around your unit.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0570",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0660",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0700",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c07b0",
+  "sha256": "02d393ec99630a743321e3782f648b43794eea36876e32f46ba8fbbbf88a5f2a",
+  "en": "Press R2 to zoom out one step or R1 to zoom in one step.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0af0",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0be0",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0c80",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0d30",
+  "sha256": "e5f1fbb19fa5ea6e2624d1ad6bd422d604f719164e5d7ebeaa17b475fb9ead55",
+  "en": "Zoom all the way out to see a circle around your unit and a green frame on the map.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c0fe0",
+  "sha256": "939734e2e8604506121f6a48c088c0bc6fb36ea5a08a1526daff20c557ff8006",
+  "en": "The circle shows your unit's field of vision. Units automatically engage enemies they spot inside it.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c1340",
+  "sha256": "c174a5e393d6650028cf28b76495a134238e038f8e60300686931c2d10de855f",
+  "en": "Read the explanation again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c1420",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c14c0",
+  "sha256": "699d39cfe9364aa130f09a011129c319ca2ebb906a6e00e6b69c770d8b0ae30a",
+  "en": "Yes, read it again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002c1580",
+  "sha256": "e31cb64284f7353ae1763021f1581a4d4559a8e06aa27b5fa9bde544d80424f0",
+  "en": "Now try the camera controls. Spend about 30 seconds experimenting with the right stick, R1 and R2.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002f8ac0",
+  "sha256": "7d14b694c9d6f53d32498e81081bc0de82d261de14155147bcf936fc3d03121f",
+  "en": "Use the route command in the main menu to set a destination and a path for your unit to follow.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002f8e70",
+  "sha256": "52201fb91f2650b90401df6dc982672afa8b8dc77818ebcf8ff75e91ddd39327",
+  "en": "First, press ○ to open the main menu at the top of the screen.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002f9090",
+  "sha256": "0e1fa3e4b4b9c3a807ec2aa17f554480d773334e300f617829903fd26e7266df",
+  "en": "Highlight Move and press ○ again to open the movement menu.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002f9390",
+  "sha256": "e21d085d885dbab86fb288b689f648fead71c2fe2df6bd71c48dcd686f523549",
+  "en": "Choose Route (Engage) or Route (Move First) at the top of the menu. Press ○ to confirm.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002f97f0",
+  "sha256": "4eac063c5ab329c131abe088aec29781316f20fde1b55379d3f02d538b57593f",
+  "en": "Use the left stick to move the cursor to your destination.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002f9a50",
+  "sha256": "d49f5e9f1d3eb123ef24ab272435763a0a3b23921464b9583384719da937fdc2",
+  "en": "Press ○ to set a waypoint at the cursor. You can place up to three waypoints.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002f9e60",
+  "sha256": "519f4aae7e81947b91099f4b29fe5f15b3fde6a84cf45412121eec75c0f7512e",
+  "en": "Set a fourth point or double-tap ○ when placing a waypoint to send the route to your unit.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002fa1d0",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002fa2c0",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002fa360",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002fa410",
+  "sha256": "b33dd6e10eaac4641294c60e936996cd5e80d9343bf84eb588bec1a1d2b140d3",
+  "en": "Now plot a route to the green spot northwest of your position.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002fa810",
+  "sha256": "e566dbe4909aecae1790ab986fb2d0392a5d24783df60a3485c199aea4732400",
+  "en": "Next, move here, to the clearing in the forest east of you.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002faad0",
+  "sha256": "56b157e21a9717e3a752b64f0b19136046969a3e2839e9806e8204d0239f855f",
+  "en": "Well done!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002fab80",
+  "sha256": "e3eed55843ed4ab8ad216639fa80caea7dddb696c52802a69b632158d0113b31",
+  "en": "Choose another lesson",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:002fac00",
+  "sha256": "f3888cc0ee798050ea58fea228cc2afa1ebf97b68eb80948724219e31f842c01",
+  "en": "Practice moving for a minute",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003308a0",
+  "sha256": "a54fd406a1f79c58f05aca3f3b0f462221ed4f94d49f592fdfb140ee85b1c757",
+  "en": "Use Pursue to order your unit to follow an enemy in sight.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00330b40",
+  "sha256": "4db1af3a237a1ba290c76ba01b3daa8b6cb20081b43d7a0bcd1a07e4b479801f",
+  "en": "First, open Move in the main menu and choose Pursue.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00330d80",
+  "sha256": "f3cd9e309607efe7c1e63bf635e0203dced1ad3634603df869e7923e3ed6ccbb",
+  "en": "Press ○ to display a pursuit cursor on enemies within your unit's field of vision that are also on screen.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00331160",
+  "sha256": "533acc49860900d699a2f66bdde43219aa27909ce89f082965c636ce3d71da93",
+  "en": "Zoom out to see more potential targets. Use the directional buttons to select an enemy.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00331500",
+  "sha256": "6d4b7846def7dc6b3f4c822b50e7bade593b391804b5f3c864d11cfdefd1ae76",
+  "en": "Once you've chosen a target, press ○ to confirm.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003316d0",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003317c0",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00331860",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00331910",
+  "sha256": "2da6d70275389a93194fe69139d6b7a3800732289eded2c5a7e3d23ff65617ef",
+  "en": "Try it now. Use Pursue to approach each of the three enemies in turn.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00331c40",
+  "sha256": "b46f3920e0a545b467dd331bd9e066ca9a98e4349f315934b99b4f5facc9ee50",
+  "en": "You've reached the first target. Now pursue the other two.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00331e40",
+  "sha256": "056c7ce50ee76d7a8125c96ba66a010df795c8b519603814edc7f837b3f189ed",
+  "en": "That's the second target. Now pursue the last one.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332070",
+  "sha256": "f0b14ede9c36d39613e611b1089c4b89005a846f17f1c3c9142916eecdfd60ff",
+  "en": "You've closed in on all three!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332190",
+  "sha256": "3ae446c2014f4d3f61fad1631a76bcc237fb39c8fbe1038c30ff589f21bd351d",
+  "en": "You can also use Route (Engage) to pursue an enemy in sight.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332450",
+  "sha256": "b856c1a53f9ce072a54ebd42df74076fe81d6d99682dc35b625dcc975726aeb0",
+  "en": "Move the route cursor over an enemy and it'll change to a targeting cursor.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332720",
+  "sha256": "b4f279aa0485f728f8cdfcedf1a9fbe8af99e81d220e79d1264c129e2062a469",
+  "en": "Press ○ now to pursue that enemy, just as you would with Pursue.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332a20",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332b10",
+  "sha256": "85df4cc592a8e9772d6fe0239fd953a88428d81842a47a5a3837f6704697deda",
+  "en": "No, I've got it",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332bb0",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00332c60",
+  "sha256": "a4c72371a1792772bdc4ce005a00024e1b2c088c4fb62878bd9f9faaba841fee",
+  "en": "That covers pursuit. Returning to lesson selection.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036a7b0",
+  "sha256": "c04a16f1ecc2050a771d828a9a66975122149d7f21fff271a6a9ad4a80ac7ead",
+  "en": "Tactics change how your units attack and defend. Let's start with Attack.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036abe0",
+  "sha256": "d1ac93b5a3184ee3bc96d3bb4f97ca33bc4055431aa61fa9b82bc8dac2c817bf",
+  "en": "Choose Attack under Tactics in the main menu to bring up a gauge for setting your engagement range.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036afa0",
+  "sha256": "b90cbb786d5b08a0fe620e2984b8a6f373318032a1c5ddfe736085831d3260f3",
+  "en": "Press left or right to adjust the range. The attacks your unit uses will change accordingly.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036b2b0",
+  "sha256": "b098c5612d20f584dfc05231ba0279e6cf85a8b0f25f8eae7b09fde19e264ab9",
+  "en": "Press ○ to confirm. Your unit will attack enemies in sight at the range you set.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036b640",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036b730",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036b7d0",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036b880",
+  "sha256": "9a54112b76ceb3555afdb33e0c87919272301ed7a10f447354fdb56fdac9ed29",
+  "en": "Try Attack now. Experiment with different ranges and defeat the enemy using only tactics.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036bbe0",
+  "sha256": "2f89cf104265fe61e0e6f96d711751fe698ae962204297fc46b9d9e0c77a2850",
+  "en": "That's how Attack works. If several enemies are in sight, use Pursue to focus on one.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036bfa0",
+  "sha256": "f72ee5eab7a3ca18d72c82d5487251617e1e3df7806c74cbc5164ec0131a47f2",
+  "en": "Defend favors defense. As with Attack, you can set your range with the gauge.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036c2b0",
+  "sha256": "0b8fc2aa41b22015fa394f664401274a8e727fcbeda9d895fa95720650be7811",
+  "en": "This greatly improves defense at the cost of attack power and other stats. Set it just like Attack.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036c6a0",
+  "sha256": "920b3f49097aaeae7ce2409638ba3aa75e27a310528e3f12453fdae76bff38b3",
+  "en": "Charge sends your unit straight into close combat. Attack power rises sharply at the expense of defense.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036cb00",
+  "sha256": "26e8df30c003e8ba599b356c0b77ece7be1ee7b427cf126507694965250cffbf",
+  "en": "Snipe does the opposite. Your unit stays put and keeps firing from extreme range.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036ce60",
+  "sha256": "13da7a08662e949586ece401bc283804609d53b4824fa4a6091bfb54befca6a3",
+  "en": "Charge and Snipe have fixed ranges, close and long respectively, so there's no range gauge.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036d240",
+  "sha256": "3503249c0990b687fce3b527479dbe22cbcc107833f32013c571cf6645d94485",
+  "en": "Read the explanation again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036d310",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036d3b0",
+  "sha256": "699d39cfe9364aa130f09a011129c319ca2ebb906a6e00e6b69c770d8b0ae30a",
+  "en": "Yes, read it again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036d470",
+  "sha256": "dfc5bfd5f38746a13c35a1ec38a8a33b53f14c7fc6f7a9ff4b3e532e6b8b9bea",
+  "en": "Use Decoy to lure enemies away or draw their fire to protect your allies.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036d770",
+  "sha256": "f05b4d6633e19b6a236324cef15e7136784fdb9f20f771c65625f29bd19f80c9",
+  "en": "Enemies hit by a decoy will focus on it. This won't work on every enemy.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036db20",
+  "sha256": "b0c138be758666e3e72bd568559097083ebb0096c4fab555ca39c4abce483772",
+  "en": "Use Hold to stop enemies from moving. Real Robots and Super Robots do this differently.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036df10",
+  "sha256": "ad90c77dd6ae6c40042c514e4f3f60266bae7f2a7dc20e46012c10264e84c2b4",
+  "en": "Real Robots pin enemies down with gunfire. Super Robots grab them, stopping all action for several seconds.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036e370",
+  "sha256": "75eb04a0b9f6e21b13e7f304e76878a2e64dc6188c80f179af08d7728e8bc2f8",
+  "en": "Avoid Combat makes units follow movement orders without fighting, even if they spot an enemy.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036e790",
+  "sha256": "3503249c0990b687fce3b527479dbe22cbcc107833f32013c571cf6645d94485",
+  "en": "Read the explanation again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036e860",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036e900",
+  "sha256": "699d39cfe9364aa130f09a011129c319ca2ebb906a6e00e6b69c770d8b0ae30a",
+  "en": "Yes, read it again",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036e9c0",
+  "sha256": "0469f460cdfdaf02e7f8bb5456e8d1ddcf5e730149ff81104833092cc82466d7",
+  "en": "At the bottom of the Tactics menu is Custom. You can edit this tactic freely.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036ec00",
+  "sha256": "5d2c81c0661a1f351bc6fc85960981a4cc60f55690364901b566d413275097a4",
+  "en": "Use the five-step gauge to select attacks. Your unit will use only the moves you choose.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036ef00",
+  "sha256": "559767220cc254870c5f82f10985caf61bd4ca2de4bc7e90592fa55f07c88866",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036efd0",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036f070",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036f120",
+  "sha256": "1d80a2edeec711716586265629f3ef4ee681de7c05c5f1892f3db38d753473a4",
+  "en": "Time for one last exercise. This time the enemy will move and attack. Fight back with any tactic you like.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0036f4d0",
+  "sha256": "deae13baaea55b00a651fdf5d62aaef9a3a771c56b9508abad16b095d0702834",
+  "en": "That concludes the lesson on tactics.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039dd80",
+  "sha256": "ebf50026883ad2f880d62c997cfd4fad3e1647e4c0bcbb9e2cdd977f1b8b7ee6",
+  "en": "In battle, you'll need to give orders to several units. Let's see how it's done.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039e150",
+  "sha256": "b60eddf7aa44af27b00a2c6853ea616d3dfdb60980a6c253503540f768a15ed0",
+  "en": "When you have several allies, press up or down to switch the camera between them.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039e4a0",
+  "sha256": "4854aeda10e23582ab0484864ba984ccca85d5e2736464c39046d2837398f4d5",
+  "en": "Switch units this way to give each one separate movement and tactics orders.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039e7e0",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039e8d0",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039e970",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039ea20",
+  "sha256": "4d135e8582f5d57975aca20b1ceadda5c8e93affeacbc64f4ef2e40a9a14478c",
+  "en": "Opening the main menu pauses the battle. You can still switch units with the directional buttons.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039ee80",
+  "sha256": "295bfd5d12fd3642423d96e8ff656e0269a6a4eede39ad2fae87c8b2e9c0a66c",
+  "en": "Normally, pressing ○ to confirm an order closes the menu and resumes the battle.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039f1a0",
+  "sha256": "27c5fce9895f8e5e2388623b5f03d25bcb98a30757278b9b16fd1961a5d28167",
+  "en": "Press □ instead to confirm without closing the menu. The battle stays paused.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039f560",
+  "sha256": "ad5c82ec5f444ba4a33e1dd01c01ca3814a0c4f8a442fdf915a5aa1caaf91383",
+  "en": "You can give the same unit another order or switch units and issue new orders without losing time.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039f980",
+  "sha256": "9b90a21b7ca006366f3a7ac9c55c7dda9c20bf582792e1dfa2baba01819172f6",
+  "en": "Practice this until it feels natural. It's essential when setting routes or tactics for several units in succession.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039fd10",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039fe00",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039fea0",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0039ff50",
+  "sha256": "ca32666d59ff0b184592148a9d244003649813679b17c09deaff4f6f48abd257",
+  "en": "Now try it in battle. The enemy won't move. Remember to confirm with □.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003cd8a0",
+  "sha256": "93e66b92ae3d5aaec0681f904ce91ee39179ce6f52087040f43482434b325dc1",
+  "en": "Special attacks are powerful moves. Few enemies have them, but every allied unit does.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003cdcd0",
+  "sha256": "0e54a21ddfba737fa5a232f918e62cc3f25dab22ac3dda3783fa8df24dbc58b2",
+  "en": "Some hit many targets, others hit one hard. Some can catch allies in the blast, while others only hit enemies.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003ce140",
+  "sha256": "a31f0d9d0515fb3112898690c5a0d4139f9e14148c3f824da5b2e63a144eb054",
+  "en": "Choose Special in the main menu to see available attacks, their power and other details.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003ce450",
+  "sha256": "4908a54e1829d54f62cad9a0293cc7c8ff39a93362345c6686b90f16d25ff987",
+  "en": "Press ○ to zoom out and see a frame marking the attack's area of effect.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003ce760",
+  "sha256": "36ab00e6cf2c64fd5254af2ee930758644d3f4983ab8a3f8c6f97b8487a422cf",
+  "en": "Move the frame with the left stick. Get the enemy inside it and press ○ to launch the attack.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003ceb50",
+  "sha256": "fa9551094aa98d4adde0eb74fa6a23e12caf61bef0ea4fffb4a708739c11e7f5",
+  "en": "Watch the demonstration again?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003cec40",
+  "sha256": "f098c5f2e18cc66e04bac919b4d68d440cd621fce151e507d488510141cfab12",
+  "en": "No, continue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003cece0",
+  "sha256": "53d2a66c602d3ac5838a7f41d0ef6126618fd14b854d1ca3c36e5e70636b1a41",
+  "en": "Yes, replay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:003ced90",
+  "sha256": "9d117e99942c94029061010c40d9dc65a4bbc6a49a13f015c34fd008eb46c54e",
+  "en": "Now defeat the enemy with a special attack.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008300a0",
+  "sha256": "8e42fe0eb7de4b5331559d198bb8194d0f33fff7b765d063742312e4398c826b",
+  "en": "Camera control mode",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830130",
+  "sha256": "279aab12b8a56ea0adcba6d0dd7a5ffeab4968e48882b8432d2e34956559daa1",
+  "en": "Cancel",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830180",
+  "sha256": "dd54aa9c829c154fc12b861cb69f3157d1eb390fdcce4d04e80b14317999958b",
+  "en": "Do nothing",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008301f0",
+  "sha256": "ad48e65f95c1c957dc1ca987e001046746f990ff1fe702f36efe77ec28128413",
+  "en": "Destroy all enemies",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830240",
+  "sha256": "cf054c02407818926a4a3f38c44d90d7273a8a148d8faba0d9453ee13b2aefb0",
+  "en": "Restore all HP",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008302a0",
+  "sha256": "aba835a589de39eb5ad13e10adff3d0e7446fed421580eec72c25da868237c65",
+  "en": "Zero HP (destroy)",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830330",
+  "sha256": "169470251ebbd4dd35595f3fd27dc177fdb77d03c21b5e5b2c693382a2d80c9d",
+  "en": "Set HP percentage",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830390",
+  "sha256": "d7391d318d9f83656a607f5693cf56eee7b347b9f485fe7716300ccde05da997",
+  "en": "Set HP percentage plus one",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830410",
+  "sha256": "0311b35de95129dcbee36081d79db88b6a19538b89c3be82a8bd386b8670ceba",
+  "en": "Damage HP",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830480",
+  "sha256": "277406b407d0dc1d634c6fe9addbbda8439d44319860ad7b5bde5991f917285d",
+  "en": "80%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008304c0",
+  "sha256": "11588f19c720d828a7ce72d3d09fb59e55b0897bd8a6af2ab525df9c7a6771fc",
+  "en": "70%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830500",
+  "sha256": "e96bd34460292072fe5fd5df93f8ebb7f1f1a77ea1d225d9745b2eb4a83cdced",
+  "en": "60%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830540",
+  "sha256": "a9cfd7e05984f56cbe3b2150c24cb3220e1d4cf6712e889a0ec6ff8fb2a02350",
+  "en": "50%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830580",
+  "sha256": "3bd6b5713e53422c0200f1296698ee07b11a9c2800f986d60a362940bf2b59ea",
+  "en": "40%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008305c0",
+  "sha256": "1726ce46683fee1db5ad44672c0f17aa8b41c4b420a001a5f60420dd6a3b05bc",
+  "en": "30%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830600",
+  "sha256": "7ced21fa29af8fa93c872a26f2ffe7db8b7822653d4fe8655c9ca6cb113dbae8",
+  "en": "20%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830640",
+  "sha256": "7fd281333fb7c92f41f874b73c1972fb7e3d58f34d03ee9a4e3c8b850b25614b",
+  "en": "5%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830670",
+  "sha256": "9e8ac41992ef259dc8ef2e55a186d0f666a465bedc0d7c0adf51b67607a78d8a",
+  "en": "81%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008306b0",
+  "sha256": "001cf2c9b0b83b5f36e150f6d5f6a6da1fdedf20cb6f1257fed5f16324b1936c",
+  "en": "71%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008306f0",
+  "sha256": "ab900f47839315f74e38a14bcff668244cd47cd52408e35a8fdb1e8830b49158",
+  "en": "61%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830730",
+  "sha256": "8c0b2cfc7c19adb130ecd334c14981ad6773ddde6f644c5d7f991433e9f3664f",
+  "en": "51%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830770",
+  "sha256": "077b0eac9552af3296fab16aa42bdaf3d327cb2c58d9b09128a5bad503e227f0",
+  "en": "41%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008307b0",
+  "sha256": "6024ce0b8423069c7d0f99ab18b37e286ffbc1bf2436af34c40fe3ac6a364722",
+  "en": "31%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:008307f0",
+  "sha256": "54331f2592af9ba5daee4b43ec7fdd395fb0ab42ecfbafd87f6d7220f173b896",
+  "en": "21%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830830",
+  "sha256": "39cc9ec5a56916d64bbe235b2f355557fee275d00087000de4558425de020620",
+  "en": "6%",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830860",
+  "sha256": "03622ff2b23049ee9206347c9b8c747411984948631d752310a399658ca087e8",
+  "en": "Deal 10000 damage",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830900",
+  "sha256": "fe783fc6e9c4cdcd29d1d1aedeb6d46b7203ab261ddd85f1ca5c82ef1948ff3a",
+  "en": "Deal 5000 damage",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830990",
+  "sha256": "0de84442efb3fda99c6d7737dbed0639f16924145700f72ea6b8401a92474f14",
+  "en": "Deal 1000 damage",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830a20",
+  "sha256": "2d4f5bf219a5f5eb9442a71157372668ac3b4c51d15ca042c000052ce1f79d77",
+  "en": "Deal 500 damage",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00830aa0",
+  "sha256": "a31124fb7b8e767394f65302b7c5aca0316c6a128de0376331ae96892a208098",
+  "en": "Deal 100 damage",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d48de0",
+  "sha256": "6df8e013e1188af4f9a4ef5eae29ffa55f8ee86124cc3f445472798614f3de34",
+  "en": "I knew it'd be rough, but this…!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d48f20",
+  "sha256": "ce6e553af5b6af29bba91c54b7c8f3aa2776b9af3795ec118a1e892b10a986e1",
+  "en": "Listen up! Mimetic Beasts can't reason. They act purely on instinct!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d491b0",
+  "sha256": "7f4249c1bee1ae9c0d1df85081a25c70fa0b7fa2fba7001c45bac275592ebbdd",
+  "en": "If we can lure them into the army of Mechanical Beasts…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d493d0",
+  "sha256": "92e3c424a48c6aa9780d0cf92c352d05a410b292c0ac08f60d3096af8fa19556",
+  "en": "Their instincts might tell them the Mechanical Beasts are enemies!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d49580",
+  "sha256": "7c4afb8595efe509936ec9c4cee996a9e177709b2692bcfdf5e9bac0991c97cb",
+  "en": "I get it! Let 'em tear each other apart!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d496e0",
+  "sha256": "a0cdf7f6f940061f569ccdccd54c71fa9f5457f969d9fb75eb0a2cf630d0bd88",
+  "en": "All right, let's try it!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d497b0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d497e0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:00d49820",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01404b80",
+  "sha256": "734c6ad981c1c03a997ac5f5a941879331d0773fdabf67b96289db06e4088a2d",
+  "en": "Rock off course",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01404c40",
+  "sha256": "a43ba39dcbdfb522eebd67bfa4ac826a4492f2a8d266e98216f9519c19eb427c",
+  "en": "Rock fell to Earth",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01404d00",
+  "sha256": "3b142fc4d416ad0f03fdd3664302aaf1e2ce2e584c793fb1f8dbaa9f5018a315",
+  "en": "Another rock incoming!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01404e30",
+  "sha256": "4d434ab1480ec3f787082def982e74665d1717b1ab4c8f149d9a2cdaec0f9a45",
+  "en": "Next rock spotted!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01404ec0",
+  "sha256": "39b1bae2136bdcbd1a584ddd02265ae71f009f1027201e0d08ecd6e563601cf5",
+  "en": "Yeah, you don't have to call out every last one. There's plenty more coming, right?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:014050d0",
+  "sha256": "1caabb14ceb64bf2fd7241cfdb44ed887c9e0968b56cce7fffb4e72adf79d5bf",
+  "en": "A rock's past the interception line! It's going to hit Earth!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01405290",
+  "sha256": "8cb5b2e028c53534c5b0637caf13c61c1cd132df86ca1b88ed3d523ef0d1a76f",
+  "en": "Damn it! We missed one!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01405390",
+  "sha256": "9f426e8e15933ddcb313efb13e83b4ace7e227b3b0ecefc505abf58ec7c5ad63",
+  "en": "Lt. Leanica, can you put the impact damage forecast on my monitor? [Window] Yes! I'll try!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:014056e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01405750",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01405770",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01a6bfa0",
+  "sha256": "1a8d1ac88f5a02db8d7fe3586aff53be3190d581362007e3882e221b2f2e9d00",
+  "en": "Arrived",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01a6c030",
+  "sha256": "52465dd53b14df35a19ab4d4bd2d5c0bc4966c3692df2acb85c199565eab45ea",
+  "en": "Out of range",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01a6c0c0",
+  "sha256": "4cad807f302e8dcccf26f16772591816e36d948ce7020f3f4fd94feffd5761b2",
+  "en": "Time's up",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01a6c140",
+  "sha256": "52de2e9093f1c04e87e2533228a7814e917c4a3773de654bfbca48b2b5e94695",
+  "en": "Start effect",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01a6c210",
+  "sha256": "c77b38d359c453b85f716fd75b84589c8b4bbeaad0945ff2542a7e532a7ad31e",
+  "en": "End effect",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7370",
+  "sha256": "7d0f4f0c03559a06ae58004c28b74b4f36c67d8e5e5f46017e67bd3fcc12264b",
+  "en": "All right! We've silenced the Federation fleet!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7490",
+  "sha256": "55b462860242636aaa53fd8c4800f4104257d1471fd4c9ad0cdc1fa904aeb60d",
+  "en": "Confirmed! They're changing course and leaving our waters!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7690",
+  "sha256": "2426f016237e5993aa7a83109a92c48efa9a8f282afa0d23e436449ab8084adf",
+  "en": "Whew… We pulled it off, Captain.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba77b0",
+  "sha256": "8e3ef65e6aacf4296d7d519398435668fccf1a0bdecd765e088ca42307061c03",
+  "en": "Wahahaha! Better luck next time!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba78f0",
+  "sha256": "37920b22b212ecac0a6e25b14f8c103d1b4057244bc6bc57e722039d7a7cbe1c",
+  "en": "Stay sharp! We're not done yet!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7a40",
+  "sha256": "2caf749a46d287688db284329804ac6ec5a8f3d64b3894d91fd8fdc0e2aa2a22",
+  "en": "Now to mop up the landing force headed for the mainland!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7bb0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7c10",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7c80",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ba7cd0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8300",
+  "sha256": "9a81c7f7b1b965772fc32027d4ccd7b22629eba5a7baadff940f807f428eee74",
+  "en": "Dunbine entered the area. It'll be targeted.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8490",
+  "sha256": "28b8f07f8c6d7f859a1da88ebe3cabea0259a70ce2500e0498fb1ee715216f92",
+  "en": "Habakiri entered the area. It'll be targeted.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8610",
+  "sha256": "c6045b4af5423257f8dec1bc5d7b31efd48635fa3e2124c3f427f5d72b0be8ed",
+  "en": "Habakiri engaged Allen or Fey.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8760",
+  "sha256": "57864eab16c8951742669ce710488791254e9057da3406cb914688d7ec8acb6b",
+  "en": "Dunbine engaged Allen or Fey.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef88c0",
+  "sha256": "6351201d19d447ebd5047bd05b05b256f83ab152078a26cd954d6ecf418a7f5f",
+  "en": "Dunbine is fighting Allen.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef89f0",
+  "sha256": "9ebf186e684443fdb305dcffb037331225a957aa2556bf54ccf56731064a3ccc",
+  "en": "Dunbine is fighting Fey.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8b20",
+  "sha256": "121714c066b77ae47e4b9d5e5f67915f135bf42eae07e74b85052f92ace803f3",
+  "en": "Fey died before Allen withdrew.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8c60",
+  "sha256": "6974c66966707fd303a1fdf694de4a149cc2cb0135de747464d479ddfdc622b7",
+  "en": "Fey died after Allen withdrew.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8da0",
+  "sha256": "94bb7f7862071dc0831734a0413c0e356c7198106c9942127a044adb6404a8df",
+  "en": "Allen withdrew at low HP.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8ec0",
+  "sha256": "65928089f30e3e2fcf4f3553e86ca205c0301efd3c826177cc700235d8078e19",
+  "en": "Habakiri scored at least ten kills.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef8ff0",
+  "sha256": "c2f3f562c1d357bf37e2994d0b0738503ebf8f4acbf3120d30a58ef42b801b82",
+  "en": "Reached the top of the castle with enemies remaining.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef9120",
+  "sha256": "5bbafe337612ad6763e99dafe293ffa73a2ea2d61769c69b3220437454920893",
+  "en": "Reached the top of the castle and found Silkie's cell.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:01ef9280",
+  "sha256": "dae7bb8a068b2e9fc9b63ce447bc48b6e86454532bab5030269b0e6aeed0584d",
+  "en": "Dunbine began rescuing Silkie.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264e320",
+  "sha256": "8b726fba4e7c1d094ae356323aa071a58589bc651fb40e6788d2efa21acaccb0",
+  "en": "Looks like that's the last of them.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264e440",
+  "sha256": "075787a77f9a2e4aa0650853c6750d9eeb119a3f1ded52aec3cc34affee28fa6",
+  "en": "We made it through all right. Lacus, too.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264e570",
+  "sha256": "63160b51cf4e7237b4a33962ee48159cf40dcb6f502bb5adc6366647da0cc32d",
+  "en": "An ASH, though… Looks like PLANT really was behind this.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264e7a0",
+  "sha256": "4f5bb500e2bbf155afb6ca80f916c961dd49550a82d7e2e860cdd71765d90560",
+  "en": "An ASH?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264e800",
+  "sha256": "23b71c187c879392ad2b3d1bb277fbffc09145d469a2695f5971aeafb3ccbe04",
+  "en": "Yes. I've only seen the specs, but only regular ZAFT forces should have those.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264ea30",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264ea80",
+  "sha256": "bfe0da05b3033cf09564a7bd33cb8d308d4fd20c5edb17ba9b5a9641cbc2f783",
+  "en": "I was their target, wasn't I?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264eb60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264ebb0",
+  "sha256": "291429557e6554b199a2f83597a42ee35ba29306ca7ac1fca762d12979a22612",
+  "en": "But why would PLANT go after Lacus?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264ecf0",
+  "sha256": "85ef609051b125d0f02cce452779f2b23aca63fed3539cd74b68f21b184d204d",
+  "en": "Beats me…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264ed50",
+  "sha256": "de1af04fd4593eedf6ba1d731ae1de47bfdb341dd2b2b6774ddb4b331284b767",
+  "en": "Either way, we'd better put that move to PLANT on hold.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264efe0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264f020",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264f0a0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0264f0f0",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8d800",
+  "sha256": "07dd1405bc7bbd3a608907968bb49bcf50640768bf417b47d85eeafd1780cbdd",
+  "en": "Aaaagh! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8d8d0",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Agh! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8d990",
+  "sha256": "56f10cb19b225ca78a2b9c2bdb8c27888fcd576b8164ea98405f5691d8148733",
+  "en": "Damn it! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8da50",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Whoa! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8db10",
+  "sha256": "6065621f32c560a66b262ff2a9b496ee4c84e5ccdaaacfad28bc3bf8aa01e294",
+  "en": "Ngh! I've been blinded!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8dbe0",
+  "sha256": "1cd6df6d2b0e4292ba3c7bc622cf38823e5e82da005ee7e3fa49aaa6a746a07f",
+  "en": "Ugh! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8dc90",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Agh! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8dd50",
+  "sha256": "a4fc76e36e83201c1650ae71e013d303f48622ef1958fc07288b06d53dfe5264",
+  "en": "Tch! Trying to blind me?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8de20",
+  "sha256": "549434fb166256773ca7c91e665a3e9c8d08d099a3e6cca26e855282c9a294b4",
+  "en": "Gah! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8deb0",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Whoa! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8df70",
+  "sha256": "d50254d9a772032dccad912ca8bfad059d7efd186ba1c294024eb4761366661f",
+  "en": "Aaaah! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e040",
+  "sha256": "2b3426415b130781d92059cd884f45d5de6b18e73d7753ebf8205a94eff37c8c",
+  "en": "Guh! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e0d0",
+  "sha256": "c32e619a214e616b9a5195b0105440c027eeb7326479790d8b3ede1e3a85f432",
+  "en": "No! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e170",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Agh! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e230",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Whoa! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e2f0",
+  "sha256": "7b6fbddf9c94095d7e6bbf38f6cea747b6849532a923b53e146e2637193e3911",
+  "en": "Aagh! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e390",
+  "sha256": "6065621f32c560a66b262ff2a9b496ee4c84e5ccdaaacfad28bc3bf8aa01e294",
+  "en": "Ngh! They've blinded me!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e460",
+  "sha256": "6065621f32c560a66b262ff2a9b496ee4c84e5ccdaaacfad28bc3bf8aa01e294",
+  "en": "Gah! I've been blinded!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e530",
+  "sha256": "cb1edba2590bd29434d0e2914551f385db5dd714e91b693535436514a80c7908",
+  "en": "Ugh! Damn it, my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e610",
+  "sha256": "6065621f32c560a66b262ff2a9b496ee4c84e5ccdaaacfad28bc3bf8aa01e294",
+  "en": "Ngh! They've blinded me!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e6e0",
+  "sha256": "6065621f32c560a66b262ff2a9b496ee4c84e5ccdaaacfad28bc3bf8aa01e294",
+  "en": "Tch! I've been blinded!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e7b0",
+  "sha256": "6065621f32c560a66b262ff2a9b496ee4c84e5ccdaaacfad28bc3bf8aa01e294",
+  "en": "Ngh! I can't see!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e880",
+  "sha256": "902fe977e038db7a356318506faf6bc25d9b3c84f5913abd21e589e0d7c394e3",
+  "en": "Whoa! Trying to blind me, huh?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8e980",
+  "sha256": "2b4d0cdd25eb5240806859a48002ce1ab361aa588ce7343c825f74a124156774",
+  "en": "Ngh! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8ea30",
+  "sha256": "2b4d0cdd25eb5240806859a48002ce1ab361aa588ce7343c825f74a124156774",
+  "en": "Gah! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8eae0",
+  "sha256": "6065621f32c560a66b262ff2a9b496ee4c84e5ccdaaacfad28bc3bf8aa01e294",
+  "en": "Ngh! I've been blinded!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8ebb0",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Whoa! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8ec70",
+  "sha256": "b687b3d8b20e77e370dd8ce47e1af23cfcfd28697fd9251c01f39466277234cf",
+  "en": "Ngh! They got my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8ed30",
+  "sha256": "fa4d77ac951fb6ddd21fd2b058ec2567728724e9ff8bd0e6b69543e1640fd5c2",
+  "en": "Aaagh! My eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8ee00",
+  "sha256": "0e06223c356e6b2f1eb7afc55710f2aaf7e5cc0b7685f0770e2990627576154c",
+  "en": "Agh! My… my eyes!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8eec0",
+  "sha256": "53aa2397f2ade9bd4a42e8cdf493a8ae82b6b445765a4e1c8705398864bf4221",
+  "en": "Gwahahaha! Can't move, can you?! Crush them now, Reizal!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f170",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f190",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f1c0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f1f0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f220",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f250",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f280",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f2c0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f2e0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f310",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f340",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f370",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f3b0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f400",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f450",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f470",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f4c0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f510",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f550",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f5b0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f5f0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f630",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f670",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f6b0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f6f0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f720",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f750",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f780",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f7b0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f7e0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:02d8f820",
+  "sha256": "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47",
+  "en": "Gekido Kyoretsu",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0304b020",
+  "sha256": "d6704c26df14ad44ed34724209566577e5c8db6bde5488812cde675e18a8ae31",
+  "en": "The enemy's closing in on the heart of the complex! Stop them at all costs!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0304b220",
+  "sha256": "1f00be08d4cb48e793b906fb051161f4264d5e3a5f24e917fa27265f6e648872",
+  "en": "The central facility's under attack! Clear out the enemy, quick!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0304b3f0",
+  "sha256": "b0a86ac6f75d64d0ef99bde8e9f9366f61e6a175b147f82de7f55d3a2fe89f19",
+  "en": "The central facility can't hold out much longer! Destroy the enemy now!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0304b5d0",
+  "sha256": "bb7e616cd2993f929c06bb8d5ecfcd726500dcac5000403e8b7023691b574c70",
+  "en": "Oh, no! The central facility!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0304b6a0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08880",
+  "sha256": "f6e43af67604ab7943f8ab5e2c93568d403ef51aa645948b6ce01c8f99d4b38b",
+  "en": "I'm going numb! What the hell is this?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d089a0",
+  "sha256": "4e0c8d7a62ed3b5418d9ded95d65f23d82e0bc8ef5e43e1b8f8ed9284de0a2e6",
+  "en": "Nghhh! What the…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08a70",
+  "sha256": "c23e52af69d7fafc8c6b1b5922e24e96a191b01d7b4de420573e16b87e88c17c",
+  "en": "Gwaaah! What is this?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08b60",
+  "sha256": "801846597f7635716488823daf1cb774179360a4b116711d8b4183c0bb57fd06",
+  "en": "Gah! An electric shock?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08bf0",
+  "sha256": "d12145175e1bb452f9e7013081c7bff2053b166e4b0b635da881243e8bb7cea9",
+  "en": "Aaaagh! Wh-What's going on?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08d00",
+  "sha256": "05707a66106cbd98cb7581157d5678347b14464c866c1a6948cd6917e198589c",
+  "en": "Aaaah! My whole body's going numb!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08e20",
+  "sha256": "e4bf0c98e2a7abb27b5791dd85495c4a13addb39f062c4996a7b355fddb5d2fe",
+  "en": "Gah! That shock…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08ed0",
+  "sha256": "643535a7b819f06ddf8ff31be42b02e0301a4f4fcc7f375a0fdcb7abe1089fa5",
+  "en": "Is that… an electric weapon?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d08fb0",
+  "sha256": "1b5d636eded310c68156e0c94c45428e7092f3c42503736c2fdb78b4c4aa6059",
+  "en": "What?! I can't move!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09090",
+  "sha256": "3e57dc6ef8310ed64011ec2db5a8b8fb1e23e0b9ea30980f576cac97d71ad4ec",
+  "en": "What the hell is that gun?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09170",
+  "sha256": "7929a21983f23f134dd11237b72f2bf930bcd1f51120b504f8003dc368fcb0cb",
+  "en": "I… I can't move?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09200",
+  "sha256": "957998c71bca2c76343ac109f7c7623951e47823120d88165567e172e675a148",
+  "en": "Wh-What?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09270",
+  "sha256": "f3e35108be551434be4848b4563630c8aebeeda9d6baaa0fc1fda218ebf00300",
+  "en": "…What?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d092f0",
+  "sha256": "127569798a6ddf4497b438da0da1ae8046e74646e68c7bf6809a2ff506e1edba",
+  "en": "Ngh! What's this?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09390",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d093c0",
+  "sha256": "2beb9c4ca301ae933382097a3451ecb897cfbadb0ab7de40ce0bedae6086cb6b",
+  "en": "Wh-What the hell?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09460",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09490",
+  "sha256": "45ca957f86cdcbf2e3be3aa83e3ef2066c25e80fe43a660ae0719bb8d957a295",
+  "en": "What's happening?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09510",
+  "sha256": "abdacb6604cfeacc174e3950e948649e7b81572babccde70ba8b7a4426b53e3c",
+  "en": "What?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09570",
+  "sha256": "f3e35108be551434be4848b4563630c8aebeeda9d6baaa0fc1fda218ebf00300",
+  "en": "…What?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d095f0",
+  "sha256": "621fec96d2589c1d2f2ae1b242b32d54eee094250611850e2e209cda8af7e6bf",
+  "en": "An electric shock?! No!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09690",
+  "sha256": "3d9d77fb5c59dce9dffc19b4693dbd536fe6157a904ca764ea6ea4207536460e",
+  "en": "E-Electricity?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09720",
+  "sha256": "ce15b28c03960558669f4b8c614fb1b3d6d535145223f29dce8cf2bfe5ccbe8a",
+  "en": "Aaaah! What is this?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09800",
+  "sha256": "eda91427293d3162aa7d1b0ff234a1242f92748329f91608269bb9a0a21a9df1",
+  "en": "Gaaah! An electric shock?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d098c0",
+  "sha256": "de83374bd8d599bbb95b5ee2038846cbc12d24aa0048437a4bc8f3eabb1525dc",
+  "en": "Hey! What's going on here?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d099a0",
+  "sha256": "260afd71b2b25bc53a940c59952eea7820e5f65efab8db375b414508cbb0abe4",
+  "en": "Wh-What on earth…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09a40",
+  "sha256": "d0b3466b9700e4500f310292ed3ebea1d99e805ae04a719daa831af9de035581",
+  "en": "Ngh! What is this?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09af0",
+  "sha256": "3d92416d0fea49e2e9bcd20ef6dd36e9efa3bac7c04d3b6cf98d55e7e7561f3e",
+  "en": "Aaaagh! Wh-What the hell is that?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09c00",
+  "sha256": "9fc5e1e6f909adb7dd72e6ce485bebe647c47f711d89acd7d26f99a3de398fb0",
+  "en": "Ngh! Is that… electricity?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09ce0",
+  "sha256": "1786b8f9116ce7802d07784c1c30013c7e975f65ac64d6163593a25949691d7f",
+  "en": "Ugh! Wh-What is it?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09dc0",
+  "sha256": "5017778dba6d632803ad5b99d0a1cd9e41e136ebdffecc6556c1b0482dd4de58",
+  "en": "Aaaagh! What the hell is this thing?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d09f00",
+  "sha256": "21e346e998e29f21d8a620d13b69cbf37eede8d7d39e3df8b220d67d1c375725",
+  "en": "Aaaah! I… I can't move!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a000",
+  "sha256": "7e1466239c10c4d3faac7e02c56b4d15c924cc7693d1e5442d94bdf6bc9927d2",
+  "en": "Gah! Is this… an electric shock?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a100",
+  "sha256": "e04c159a1072d8e79812e7fcf33aac6be62cdf3fd28d69f13996f560b29f5ed8",
+  "en": "Wh-What… is this?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a1b0",
+  "sha256": "15f0d25a439d4910c48f5b8dcdd1d1d3eff6789ebcba7305c257600c24675ba0",
+  "en": "Heh heh… I'll give you credit for finding our forward base!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a380",
+  "sha256": "efefa4ee59f8f5294a4b88a6cc00b704d16a6d600011d213e8a4a68ac043711e",
+  "en": "But you're the prey here! Attack, my Warrior Beasts!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a610",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a640",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a670",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a6a0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a6d0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a700",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a720",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a760",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a790",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a7b0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a7f0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a840",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a890",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a8e0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a920",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a960",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a9a0",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0a9e0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0aa20",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0aa50",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0aa90",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0aac0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ab00",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ab20",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ab80",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0abb0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ac00",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ac50",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ac80",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0acb0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ace0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ad10",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ad40",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0ad90",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:03d0add0",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:0470b9c0",
+  "sha256": "0dcbb226634aeb9316fe6ef1d205d2747726501dfed0b4147a37a8f412cca753",
+  "en": "[Time up sequence]",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296032d0",
+  "sha256": "adf0d0543cce96e1871417582616a14f10e94fb6dec34b143b1cd8ebc38194d3",
+  "en": "Two… RahXephons?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296033a0",
+  "sha256": "15b81efd02b621d5b506340b8c2730d4a0c11e73989b990b3a0fac9b1048cb4f",
+  "en": "Is that… Quon?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603430",
+  "sha256": "fb3f208e9640a5d3b4a644b3a34fab77f28c8da95caf6942072ea13d310d0e1d",
+  "en": "One of them vanished… No, did they merge?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603570",
+  "sha256": "4b6959b08beac40c2c6db9d06f823c03e68d3035f8dbea8ab66926d20dc5700b",
+  "en": "Damn! I can't see clearly from here!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603680",
+  "sha256": "b63312b3a8f96503c7213aa54a3fe119e594021ee92746417101c59a2be3918a",
+  "en": "Ayato!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296036e0",
+  "sha256": "b4eff9040ee6f9599a2aa9587538d6c256c507c2589edd456262ba3ba898793f",
+  "en": "Ghh!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603720",
+  "sha256": "e6fdc37d895423fca324c4a0f52119f64585da3935e7ef68fdf55041f9f80a5a",
+  "en": "What is it, Keiji?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296037c0",
+  "sha256": "55d5fe3b85c5d4b2df999018c361103192758c61937fa08a3d01ee55805963d0",
+  "en": "H-He's coming…!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603870",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296038a0",
+  "sha256": "8e503bd922ca12d407ead611a2d33a97ba4fe3d486fa54abc1b9a10a9c227485",
+  "en": "It's huge! What the hell is that?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296039a0",
+  "sha256": "d1273140c769cf2a2a0a1ce3821737ef01a51d2a63eec98313407b33831eb58f",
+  "en": "That's… the last Nemesis!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603a90",
+  "sha256": "7e2164ded96958a0572c063e68951ae8de4985ea5805fd5574db185c520868e1",
+  "en": "Max, is that our enemy?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603b40",
+  "sha256": "5a98b33ad390c17ea56421e63002b38662f3f05f541802298ed6071bb72bbba0",
+  "en": "Looks like it. This'll be different from anything we've faced so far. Stay alert.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603d50",
+  "sha256": "1ed7331a14e8384d58ff5e9ece42adfd11e5bd4bab08681fd1e3b965426bc8c9",
+  "en": "Understood.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603de0",
+  "sha256": "d2c0707454c90f81163c0e51bc2cad1758ad723cb9e98d5f2e8f8bc2ea12eca8",
+  "en": "Heh heh heh… It's been a while, everyone.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29603ef0",
+  "sha256": "d76e560551a7745de63c19b220fe94397462169c51ae4dc0e24a3b4aa694a18a",
+  "en": "It seems so long ago that I was trying to destroy you… Heh heh.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296040f0",
+  "sha256": "e7132ecc0c06777f2c086dc3e7f65db50dfc43addfe2c32f4e50eea0f8882727",
+  "en": "You bastard!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604150",
+  "sha256": "31d063026e0c11fc6d1febecb135676da0170e6634f69fb16942ff5f0aadbcb2",
+  "en": "Rest easy. Now that I have this much power, you no longer interest me.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604410",
+  "sha256": "b1059484003dd80e50af462af802076ee3ee32f80cc23f4573bc3655f1a9662b",
+  "en": "Every time I gained new power, I sought a new nemesis to destroy… a new dragon to slay…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296046a0",
+  "sha256": "e5002ae3452b252a8f396d2b9db78adb6545d2f9163c80aaf8188fa87d01deeb",
+  "en": "It seems that life of mine has finally reached the end of the line. Heh heh heh…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296048b0",
+  "sha256": "306c7b0feb8fa12d3719b9cb72b093196bac73657da491d8a325d90a55a39c17",
+  "en": "After all, I've gained a devil's power, enough to destroy even a god…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604a80",
+  "sha256": "80037e684ca0958601a70ff344a338f273f1d3d933e51f9c92f9536d141f4bb7",
+  "en": "And before me stands a mechanical god about to remake the world itself.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604d30",
+  "sha256": "f3b9ab2d76548c37734e606615534395cf112d25c0ce9ef40192cebb3d2cbfeb",
+  "en": "Now…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604d70",
+  "sha256": "61ffee624f2212c51b652bb498e23f72d777dfcbd43294fbb0982d468faa07df",
+  "en": "Perish together!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604e10",
+  "sha256": "37241818bf7988c3bc5c61b02ecae8210fe21201ec2a105c3f3f9cd52273ae68",
+  "en": "Hey! Is that what I think it is?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604ee0",
+  "sha256": "3ae76c94be7e3cc4b5d83494c007c4c85a16937afe5c8fbdecb2b42b30ade4d1",
+  "en": "All units, scatter!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29604f70",
+  "sha256": "655c5fe2ce0adfa19a5f553cf6b8bb9590c039ea13d4e9baaa09f50910820036",
+  "en": "No time! And if we dodge, the Gran Garan will take the hit!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605180",
+  "sha256": "c3d82c4c696f0bc9b719dabe9d5115d3387b8bf97bc94d9f1f41c708f20da0bd",
+  "en": "Ayato?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296051f0",
+  "sha256": "d64226f882950a2970272afd028a847777851f53d6fe82c50d08052e2c4cb78d",
+  "en": "Did he just protect us?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296052d0",
+  "sha256": "8e4cc846c3045486467a314651bfcff943eaeefe069769ff09a08ed9d868ec8f",
+  "en": "Heh! No matter how much he changes on the outside…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296053c0",
+  "sha256": "1f00d42b02ec7a1cdb60ce178265c195c1f2dd9a6c5445f7b2975ed234003f7a",
+  "en": "Even if he ain't human anymore, he's still our Ayato!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605600",
+  "sha256": "c48e7574114e927f31f7f1da1b6f69b9548a8bfec96b0bd7198e9460e4e3e250",
+  "en": "Hmph. So you stopped it.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605690",
+  "sha256": "07e2b09214bec0a691da871467e90fb03b97d65e9172d0627f05a91a56df6406",
+  "en": "But this Nemesis… the Origin Unit has limitless energy! I'll overwhelm you yet!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605950",
+  "sha256": "82abcffb5a3a9288230182f6fe2a99770c63486836a29aba4b2dcb20feeaf39e",
+  "en": "Ghh! His power just keeps rising!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605ab0",
+  "sha256": "6a3f442f54b0ff2a59b881ac5f46f834ddd621e4852ab510421afd35c98951bb",
+  "en": "We can't hold that back forever!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605c40",
+  "sha256": "2ccc99e3bffbe4da4d0b9d30177322192be6a36843c2308373496907e3b765bf",
+  "en": "Then we've gotta get in there and do something about Yukimura!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605df0",
+  "sha256": "f1b8c69f194bfbb0e572da8a20cfd750d344a3f10c6782acfc38f63936014da3",
+  "en": "Don't!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29605e30",
+  "sha256": "9d78447bbe18ac9728b9ecc12103e99ada3148b0064ac6267b8aee1f9f3607e7",
+  "en": "Look at the energy readings where those blasts collide! The shock wave alone would vaporize you!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296060c0",
+  "sha256": "aa65e51a78590ea4b5dc33e578239375b60584cd9337c34172c891380fb194a0",
+  "en": "Then what do we do?! We're out of options!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296062b0",
+  "sha256": "5572c92f858ac37a3d3ec2e9eb4ba2f3244640b541b66a7553938460a8a7c2b2",
+  "en": "If the guidance of the aura has kept us alive for this moment… for this very moment…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606590",
+  "sha256": "8a2ae9c53d43fb66b3d5722b2489e032b82bc9b4338f7fbb9d384c43594dda1d",
+  "en": "Then now is the time!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296065e0",
+  "sha256": "092d8558b3e81fee6586b42457c2dd961ab9175af4aa747e90d1a0294ceb5d51",
+  "en": "Ah! The Gran Garan… It's glowing!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606720",
+  "sha256": "265ce2d2ea6991802c8cd3406cd8cef1f0b467d01a9d492d4c10fc2485195b5e",
+  "en": "Look, Show! The light of the aura's flowing into Ayato!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606860",
+  "sha256": "ce06300e5b338ad992d76c71ca784a4ba6cb2cb8722cd0023b324ff5772c2ce6",
+  "en": "Yeah! This might work!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606940",
+  "sha256": "750022d2e18069976fae3d410b27beeb851944fa7da80d350fa86d1a6afe6e77",
+  "en": "Ciela Lapana! Purify it!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606a40",
+  "sha256": "4c2c5fdd63f79602af80e2d054e8c811cd13fdf8d888b024409503d0ea57e6b2",
+  "en": "What?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606a90",
+  "sha256": "2f19dbc5a556c93a4bae24016baa347439ebacf0e5e5736803b1093be28eb223",
+  "en": "Even that isn't enough?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606b70",
+  "sha256": "626063248646e44c8b08aa1aedeb64a065cbf6ccfa904260a7e10db5012f31bb",
+  "en": "Heh heh heh… It's useless.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606c10",
+  "sha256": "c54b8bbace34d556b082ec13fbad632874f0ba6fb6b501fa2690072d52b7b828",
+  "en": "I told you! The energy of the Origin Unit is limitless!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606de0",
+  "sha256": "f2fcc0b2c32dc60e414aef27378b91537232e9966b1baff7dd61e377bc616f25",
+  "en": "Gah! Aaaaaah!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606ea0",
+  "sha256": "bc6bdea210d5aa85c5784ce91f4bec8f9c9ddf476a18949bc9bbc71c4f549fad",
+  "en": "Limitless… energy…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606f60",
+  "sha256": "55e80ec0cb01a39d39459668a613874888dd6642f72142693bee611cb3bbf300",
+  "en": "Akira?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29606fa0",
+  "sha256": "89c56ed8c692bc8cf794d001a37f1bbd967226ef8e2ff299a25bcdb0c18cd540",
+  "en": "I'm my mother's son… If I have the psychic power to move Raideen…!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296071d0",
+  "sha256": "4f53673b94027876cc2279bcbf09e80516d8450452202330cedd53a3917bd13e",
+  "en": "Akira! What are you doing?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296072a0",
+  "sha256": "9022de20bc4f45b3538adf95e69773b7cea35d0e2cefe19f2e2b6c889cb58c68",
+  "en": "Mother… Lend us your strength!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607370",
+  "sha256": "cfafa1cf380f9b191a68c206841286fd8508768dc791069794ca0d333bb4a81e",
+  "en": "Release Mutron, the symbol of Mu's civilization, from beneath God Face Rock! Grant us the power to save our people! Raaaagh!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607620",
+  "sha256": "02cbed46353e698f28799b886b23dd5c594dc30ba83b803537d0361fedbb823e",
+  "en": "Is that…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607680",
+  "sha256": "b2f6f3a4f2cbf19f8bca8d5d51845545e22061fbbef876c81b86806f8aa6d614",
+  "en": "It's the Star of Ra Mu!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607720",
+  "sha256": "5fa050e782fd9213759c04421dd3d956714615c78900048b01e887a862a74acb",
+  "en": "Akira… He did it!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296077f0",
+  "sha256": "c98ad7572accd8c387e0e75de3a0befed1700dfe07397544bc359649eec75a27",
+  "en": "But I thought only Lemuria's psychic power could activate it!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607a00",
+  "sha256": "470570d8bd91b6fc255f9958d6af7318fa45ea1c697f4fa314045e68761418d7",
+  "en": "And even if he does activate it, it'll cost Akira his life!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607b80",
+  "sha256": "c812de66ef772467ab9134bb52c6739c22200e404ce65a7f484ba1143f5d631b",
+  "en": "Akira!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607bc0",
+  "sha256": "f5c23e8000746d1ee8b012a7c3be15d83671f086a520b6a73e144c9075bcae1a",
+  "en": "♪-♪---♪--",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607c60",
+  "sha256": "f9c78d1aed066986ed34b5207a66e896f01c75743fe57d5a7d5728fac324eeff",
+  "en": "Hm?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607ca0",
+  "sha256": "6a41a2f8a78d93b516b7d1523141cea88058e7b31ddd8d22ad704a5d832048be",
+  "en": "What's that on the radio? A transmission from the Macross?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607dd0",
+  "sha256": "86a110ebca002a7eab06d8cfdb45677a1a5295ff3706575c33efc64c542a18e1",
+  "en": "That's… the Song of Life from Mayan!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607ed0",
+  "sha256": "f1e7f1fd03d5b32a55c55786637443712db27e613dc35706c2866635a4af0140",
+  "en": "Sara?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607f20",
+  "sha256": "b5e274d3e537b463d90b2003507abedf8aa1fdba4715f4a850054eecc122f7df",
+  "en": "♪-♪♪--♪-♪--",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29607fe0",
+  "sha256": "1f9897198381c46d7c1d9502bf9921dc79300cc15b4e897bdd16072eb00ee0fb",
+  "en": "♪-♪--♪♪--",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608080",
+  "sha256": "7c57d66815cb08a546d7a00b011a734e1efa58a9faede60ec4f81813dca2bdf4",
+  "en": "That voice… Minmay too?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608150",
+  "sha256": "265ccf01adc4550250987b34f00774deffb124984a133fa2425e1197e703896a",
+  "en": "♪--♪-♪♪-♪--",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608210",
+  "sha256": "e46e5e06ddbdc0b3f0583fda9148d7cdac0b438a45e2932884698df31e549091",
+  "en": "Lacus!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608270",
+  "sha256": "6c52b1dc858c683dc0c9aea2ae2f6316a334c7045c3fde155d7795f7ea51c10c",
+  "en": "Look! There!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608310",
+  "sha256": "03443b8611bf20e9fce174f2243587419889e579ebbff7584f26d1fc4b930967",
+  "en": "Power… It's pouring into me!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296083d0",
+  "sha256": "5d902b67b6c287cf4d9f88a258887123ee86148530a4534c1c97d5aaa1c4895b",
+  "en": "It's coming… The power of Mutron!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296084d0",
+  "sha256": "deadf60fc2c1c0624f0676d2ca54651624089a32482186d9c840dc50f63825a1",
+  "en": "Raaaaaaaaaaaaagh!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296085c0",
+  "sha256": "e88891f0ba88b62d308b75d5835d7ccef885c7ba78ed8d135f37d04f1cfd4925",
+  "en": "Magnificent! Simply magnificent! Hah! Hahahahahaha!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608790",
+  "sha256": "576e6b8dc2e72838cf2a8a0c78373e52899f2710a0f02e4f6c4b52284b888465",
+  "en": "Debug mode… Dialogue off…?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608890",
+  "sha256": "dda1b7da5d2ec9cfd78f8aa6fa93d1d65e2484bd52aa26aa9c12ed1a7b018a18",
+  "en": "We're in debug mode, so this dialogue is a placeholder!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608aa0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608ae0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608b00",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608b50",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608b90",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608bc0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608bf0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608c20",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608c40",
+  "sha256": "92a43e9d24a5ea2580637c7d9cbffda32de87cf00e404340bb1e686801087371",
+  "en": "Milia 639",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608cb0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608d00",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608d50",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608d90",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608e00",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608e50",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608e90",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608ec0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608ef0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608f40",
+  "sha256": "85e3fe23bf80e2b7af62d0621b93c9edce281047a6fb4ea4650d7265d6d78ede",
+  "en": "Mu",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608f70",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608fb0",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29608ff0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609030",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609070",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296090c0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296090e0",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609110",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609140",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609180",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296091c0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609220",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609270",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296092a0",
+  "sha256": "f986fb3e22f6b5c1f2ca348caaf5d56012341217e4258737f6a93fa4a0e0dee4",
+  "en": "Minmay",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:296092f0",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609330",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:29609360",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae040",
+  "sha256": "adc287bb6cc08851749aa6b1602fd47df5581f9610d01af4a86af826c1b539a5",
+  "en": "Lt. Murasame.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae0c0",
+  "sha256": "4062c7a5ca2a1b3705f76de5fa4a0ca642c6fd4e15570cef321312d0e5ff6376",
+  "en": "Hey, Lt. Murasame!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae180",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae1b0",
+  "sha256": "71fb1e68125aca1dc37ab2b9e0eb631e023f32e46a91a32279ca875d61ff5da7",
+  "en": "Can't you hear me? Hey, Lt. Murasame!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae310",
+  "sha256": "bdd9365bd64e6b0a0232113e827cbacd6a83c06752ef75cb459f52c201e55cbe",
+  "en": "Oh, sorry, Colonel.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae3c0",
+  "sha256": "427ee7d56415d7073b3a176ac897787a59dcd140df34408d201ded22f4730d1f",
+  "en": "Neo, is this girl any use to us?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae4e0",
+  "sha256": "83226909643430dd963624fdfa15ecbeb8db09dab59ca384b68dc4e2db24fa29",
+  "en": "Yeah, why do we have to team up with some weirdo anyway?",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae730",
+  "sha256": "62412b55c5ca9d39471fe7b6fef9471b9ac3e9d9e89d5284c17e0bac170b5dfd",
+  "en": "Look at that big, slow hunk of junk she's flying…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae8a0",
+  "sha256": "52973f819ef3b968f85a6bc090a5849e8a58e034c587b948a26bca4633c15224",
+  "en": "What can I say? It's the job.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baae9a0",
+  "sha256": "a35aa75fdc8f9b6ade6a008cf58baf849ae592d2570c3c369c693340bd61a061",
+  "en": "Besides, we're collecting data on her machine as part of this operation.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaeb70",
+  "sha256": "10fd0ddbe7ba2cb4294543c777b9acb202873ec91244b6b0097b84f0cd7b35db",
+  "en": "They're going to use it on the new units they're developing for you.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaed20",
+  "sha256": "95187d02bf31bb098ab7ec2490c3629b20b2f3cab4732e9287b24875b6d689f7",
+  "en": "New models? Sweet!",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaedc0",
+  "sha256": "515dc5dec2255394c1fd6173a1b291540c15508b22750235d15de191c00ddb14",
+  "en": "Neo, the enemy this time… I heard there are Federation machines too, besides ZAFT…",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaef80",
+  "sha256": "5a1fbbe53021c6d1f9e469e1cdce671ac6672fbc5933134ef34bbe45728e5b0b",
+  "en": "That's right, Stella. This one might not be much fun.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf150",
+  "sha256": "8d9d18f10ee7a4c3ea53aa701eaa7987deb5a8c82d10bda5230d2611540f2a34",
+  "en": "What, are we hunting spies or something? Eh, whatever. Nothing to do with me.",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf320",
+  "sha256": "cc81e82d1d4a87d61f3215a558d9c70a6cae3d5b6f499e4617cf3d18a5fa9e38",
+  "en": "(So these are the Extended from the Lodonia Lab…)",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf4d0",
+  "sha256": "00adfcc876563610c01f1a01f008c8f0ea0494bdfca985c7d33fded3b71b1684",
+  "en": "(I heard they were enhanced humans, like me…)",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf660",
+  "sha256": "6971a628dd3d0bb5817160035d6da3a612da7c397bdff25123727b87e347b9ca",
+  "en": "Voice",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf680",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf6c0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf6f0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf750",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "status": "unindexed"
+ },
+ {
+  "id": "03:2baaf790",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcc760",
+  "sha256": "435252eb943097e5f94e34ebd1141fbad864c066deb9ffb6346459cfd4785fff",
+  "en": "This unit's special attack isn't finished. This is a placeholder.",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcca50",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcca80",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccab0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccae0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccb10",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccb40",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccb60",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccba0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccbd0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccbf0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccc30",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccc80",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcccd0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccd20",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccd60",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccd90",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccdd0",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcce10",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcce50",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcce90",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcced0",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccf00",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccf40",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccf70",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccfc0",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bccff0",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd050",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd090",
+  "sha256": "85e3fe23bf80e2b7af62d0621b93c9edce281047a6fb4ea4650d7265d6d78ede",
+  "en": "Mu",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd0c0",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd0f0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd110",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd170",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd1c0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd1f0",
+  "sha256": "92a43e9d24a5ea2580637c7d9cbffda32de87cf00e404340bb1e686801087371",
+  "en": "Milia 639",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd260",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd290",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd2c0",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd2f0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd320",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd350",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd380",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd3a0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd3f0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd430",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd460",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd490",
+  "sha256": "0504a96bdf6771b36a699e4ef1bb5d1b5b668146963bac9600843cf4f09263cc",
+  "en": "Koji and Shizuru",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd4f0",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd560",
+  "sha256": "2c8e564953bf2a0293cd80cfcbb68dce4d29bee9d9295ed81ac5d9a2cd1d69ed",
+  "en": "Great Dark General",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd5c0",
+  "sha256": "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730",
+  "en": "Dangel",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd610",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd680",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd6e0",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd720",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd760",
+  "sha256": "beaaf8b336b6c77572de82c922e516a7a05be804237bc2075bab6dffc857c365",
+  "en": "Yzak",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd7b0",
+  "sha256": "0c68657e5ccd1a660463122d445d452d05d2fccabf61d4fa24f411048a86aff3",
+  "en": "Dearka",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd810",
+  "sha256": "354ceaba097c25450c0773220c0c803c78378486425302217d43d4bef9a0217f",
+  "en": "Demon Emperor Barao",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd890",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd8e0",
+  "sha256": "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47",
+  "en": "Gekido Kyoretsu",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd930",
+  "sha256": "2688f78ca074faf4cd0b0758251ea95bfa93ecc77a04f3b44a11a6aeb6fed651",
+  "en": "Black Knight",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd970",
+  "sha256": "909a807de6e4341b1551b0750b70ddc8a1ea0f2d62b7871ad96c7751f9c8c7b3",
+  "en": "Bern",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd9b0",
+  "sha256": "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660",
+  "en": "Todd",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcd9f0",
+  "sha256": "a49a690c942e881bccfb1fc9d68341cbc9031ceab171a00c66e2c9ed56097019",
+  "en": "Musy",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcda50",
+  "sha256": "b973ef1796b30f4585c202571fc444207f2f0c0188da3756e03e7551cf1eb791",
+  "en": "Jeryl",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdaa0",
+  "sha256": "3f802748d7f4c49395c6051827db24ad7f5e909d0d6a63d0df872a91ef3ad639",
+  "en": "Allen",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdae0",
+  "sha256": "756e6ad35b308178918c4f25451c295578c8a00f2524109adcb769fad62cbd49",
+  "en": "Fey",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdb20",
+  "sha256": "e151f0c766b992a535b496b850451a98397d32625806f92b94889962e952809f",
+  "en": "Galamity",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdb80",
+  "sha256": "52a957cb5693511097f044e606a8b7988c2b49616d3cc1cfb6b717fa40cb6ffa",
+  "en": "Dar",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdbb0",
+  "sha256": "fe27690188b238144d92d8c414036bd36a4d379f4601220d3d9661e7fc2b0066",
+  "en": "Niette",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdc00",
+  "sha256": "e6b561a7892dfb3d534197d74d058f8e5f8b9894422f6349b52cea8a72c5aaa1",
+  "en": "Yazan",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdc40",
+  "sha256": "485d9b6d040c5822bea6278e685a39440fc6ff1a25fa8a1ecfc186e0f7b32cf2",
+  "en": "Buran",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdc80",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdcd0",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdd20",
+  "sha256": "76c31cfdbed1f22f6722daaa2a5072cf7827b2207a74f99ea5301e46dc7dffa9",
+  "en": "Mamoru",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:08bcdd40",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "status": "unindexed"
+ },
+ {
+  "id": "08:0b654240",
+  "sha256": "5779b94d8282da72add7b1c640a8d08b35c57f20aa64d7ddbe57420bcb7509ab",
+  "en": "This sequence isn't finished. This is a placeholder.",
+  "status": "unindexed"
+ }
+]

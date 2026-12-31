@@ -1,0 +1,331 @@
+[
+ {
+  "id": "03:279206f0",
+  "sha256": "414589f3ff3b902718a07235e0e45d08cf967dd90ea5d0b855f6828e7592dfb9",
+  "en": "You're going, Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279207b0",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27920800",
+  "sha256": "ec727a613ffabff69e24e4cb321dd63e6433fa8a43830fcd75b2086026346798",
+  "en": "Aren't you going to stop me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279208b0",
+  "sha256": "e2972c9294602804cb296e9fadb49b5e74a85289633ab9bfe1b7f8aa2e4dfd70",
+  "en": "No… I won't stop you anymore.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27920960",
+  "sha256": "b09a838b618d42504276b6fd7d6b3748a30ebf0b45c049b218d12ecbe6adc637",
+  "en": "I… I'm still in love with you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27920a80",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27920ac0",
+  "sha256": "2429172d778d67f6c7c5e8a093433bd083e7cf55c5751d4c88684668bf0e2a91",
+  "en": "I'm scared… So scared I can hardly stand it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27920c00",
+  "sha256": "ed9eaa870624f5a6ba2f5f779ff204e169b8e3f17d255d2252ec0639ff17b823",
+  "en": "But let me say to you what you told me so long ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27920d90",
+  "sha256": "e734635beec220d10fdf10a3be1cfb814d53b59445b5a4b850607a329593744b",
+  "en": "Wherever you go, however long it takes, I'll walk beside you, Keiji. I've made up my mind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27920f90",
+  "sha256": "8e49bab81c2c2fc38843f4f6b2d4dc28a7bb1f2ceb09c21d224e2412e570ecde",
+  "en": "Valentina…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921020",
+  "sha256": "e6f6b2b52e4114467e53f5f00ca11b9af24d39d7fed9799d214489093321e017",
+  "en": "How's the S type, Hikaru?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279210d0",
+  "sha256": "96a3f87ceff0055f5344719588ab4e6c98c4fbdc2412838fc534e472f8a31af2",
+  "en": "Where'd you get this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279211a0",
+  "sha256": "dccfbc687f4bc0df0a69a03f8bd013bf3ebb728e7c7897a95b3582add7e06d5a",
+  "en": "My spare parts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921250",
+  "sha256": "362da5f647b1ed28c7659b4b4c591e0e4f5deecba1153f4604ac52120bc2247c",
+  "en": "If we lose here, it's all over anyway. Might as well put 'em to use.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279214b0",
+  "sha256": "a23169bf05ee5a13464ca507d47bef31b7f0cb55a15a1dbdccaaf6d34c266a48",
+  "en": "Heh. Watch out, Hikaru. In a commander's bird, you're the first one they'll target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921690",
+  "sha256": "7daf2b38ac50a78b3d4b9fa285366e365a0e8600635280f6f7a11024265315e2",
+  "en": "Like they'll notice in this mess. Besides, we've got some pretty flashy super robots out there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279218a0",
+  "sha256": "4925cbd22c3a67a0e2ff56f86c12ad90525a9359af8cbc9e24793e68b928946d",
+  "en": "Our only chance is to punch through at a single point. We've got to do it, Commander.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921a70",
+  "sha256": "dbc2d26dc09f9885a122c1c448db2a3c41510b791e9737f15daabc9c8c2c3bcc",
+  "en": "Yeah. Nobody turn tail on me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921b70",
+  "sha256": "4ac9a4f8262bf4d38e84f18962da09f780fe67c101346e4e5cc413156e306459",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921bb0",
+  "sha256": "e2f4ce5b4f1a24f9bf3b497b5df6cc75b8a312d6550e55fc46d23b00f3c55933",
+  "en": "What's this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921c10",
+  "sha256": "377ba8f9c4c8aac9d643fd75459866ee429e7e956976bd75d2a34c1fac28420e",
+  "en": "It's Minmay's song…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921cb0",
+  "sha256": "d406fc3e207e4f2182e9748450af8fa13342cfa6c9b2820ec2470a030e7c68b4",
+  "en": "Strange… I feel as if I heard this song long ago. Why?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921eb0",
+  "sha256": "457ec02cf53d9b45e508938a7143dc2e610dbdb8258480374da3e6c562d358c1",
+  "en": "I understand now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27921f40",
+  "sha256": "df55033d6eb9b05818c170b720f7a207b021613fb195223e950caff61c8068b1",
+  "en": "The culture of our genetic donors is awakening within us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922150",
+  "sha256": "a300712a2c53f323108b839088f40724b1a24b29af85c5c044096e83d885f146",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279221a0",
+  "sha256": "2c39a1ac11d69880de56ab48245f859be9bf6403ce5982a84ff4190182a99419",
+  "en": "Across five hundred thousand cycles…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922270",
+  "sha256": "b7d40c996f8508afa135fa698c743256fea8130295d69ffa5b2afaac98620725",
+  "en": "Culture is coming back to us too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922350",
+  "sha256": "10d26f9a69fa0cba833e1e925f41e8a2a42cf12cfb997cc36fa8263312bbc790",
+  "en": "Hm? They've stopped firing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922420",
+  "sha256": "ea04d85e31f0e5b462157ed31abe74ffba2f8ad3f1f9938d35c99ab846d1de03",
+  "en": "Incoming transmission on a Zentradi channel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922520",
+  "sha256": "4091a11bb1e8758a1161ed6988c99e40a24b7c50a7c39e43dcff5092f435a88f",
+  "en": "7018 Adoclas Fleet to Macross. We'll cover you from here on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922730",
+  "sha256": "04524e49f476317a865c16bba046d5ad0c1da6c7a62a1d263758c5c0532fe415",
+  "en": "Cover us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922780",
+  "sha256": "1bafdd17bb380bd9f438294d1924017c40527a7bf0f53a2bf7729089f69fd08b",
+  "en": "We can't let the legacy of the Protoculture die.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922920",
+  "sha256": "13893b4722b89b4abccc8f49c83a0cbbc19dae34d577f037f9cd7ad31b4da8dd",
+  "en": "To all who hear the song of Lynn Minmay!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922aa0",
+  "sha256": "5afa0d9cdc1079a667958833b357f27f57ab8812a52c336b82a74d3a245d393a",
+  "en": "We have but one enemy! Defeat Golg Boddole Zer and reclaim our culture!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922d20",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922d90",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922dd0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922e30",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922e50",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922e80",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922ed0",
+  "sha256": "92a43e9d24a5ea2580637c7d9cbffda32de87cf00e404340bb1e686801087371",
+  "en": "Milia 639",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922f40",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27922f90",
+  "sha256": "f98847c5cec404a509292f50e5c2a0b060620c644c8dd2d097f13b01450e55c0",
+  "en": "Britai 7018",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27923020",
+  "sha256": "aee77ca391e0360e1923a98e34cdeebf5256e850640491d7212b60cc7d08dbdd",
+  "en": "Exsedol 4970",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:279230c0",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27923130",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27923160",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ }
+]

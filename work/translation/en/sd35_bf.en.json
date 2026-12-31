@@ -1,0 +1,212 @@
+[
+ {
+  "id": "03:2446b3a0",
+  "sha256": "f08791950727664edd6cda844965f0e555048f7dd5e77c532ab06bb35f1de532",
+  "en": "We'll split our forces here. The Archangel will…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446b510",
+  "sha256": "72e7a3dd0c24b558069d38cd8fd9d74582fb8e28ccc6857a2338b5fdda61131a",
+  "en": "Yes. We'll head straight for the space above Daedalus Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446b650",
+  "sha256": "5a6c95ecb182bfce245566ecad0a86ff8490da2ab8cbdcaf6d330aaf16f4f950",
+  "en": "Above it? Aren't we going inside to destroy it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446b7d0",
+  "sha256": "68a649a383de694558f939ddcba00344bca7eb0517381a454b6d473d26117ecb",
+  "en": "The underground route we used last time is sealed and fortified.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446b9c0",
+  "sha256": "2c4d046d1d4efc324db2d18ac8871903aa9564657283b1f5553f44dc1485d38a",
+  "en": "In other words, there's no back way into the base this time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446bba0",
+  "sha256": "b0a43aef3600880dc8263280774a608bb2f3a47d08272b37a3f5e67af51d9cfe",
+  "en": "Huh? Then what are we supposed to do?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446bcb0",
+  "sha256": "a80734b952ee7306fce4733a8bb57234b595125ce4f6b22875249d76cac43701",
+  "en": "The firing port.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446bd20",
+  "sha256": "136de97bf87a775073534d6434e022851da31eb676ff59525ea879518f7c9043",
+  "en": "Yes. Obviously, to fire Requiem, they need to open the shutters on the lunar surface.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446bfe0",
+  "sha256": "c49f2bcb59313bd1fbce5d2134ba01b91555b1a7588366c4760c86edfeab389e",
+  "en": "Even if the port opens just a crack, Requiem's core is directly underneath…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446c1e0",
+  "sha256": "0458095faeeae0cf3a42412fc51dfb604c521f0cdc1cc41ed08c319ad33f51d2",
+  "en": "We'll have several dozen seconds between the shutters opening and the shot. Enough time to get inside and destroy the core.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446c480",
+  "sha256": "9ed520a60f09552984448454d8f70af6c2c0b7c660fc63dd1e01a7de38dc2554",
+  "en": "I get it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446c4f0",
+  "sha256": "76a7065b7ae1c02e6da9506d1f4263f1364ec3ec03631d81ef97fd5a2d000e5d",
+  "en": "If we control the space overhead, they won't dare open the shutters… which means they can't fire Requiem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446c830",
+  "sha256": "6f171e6e6f8adfd35f435235d632cc0fa25044e2486a3be136f724ee442a52e5",
+  "en": "But they're bound to have plenty of troops stationed there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446c9d0",
+  "sha256": "d4faf0e4a7eb3fbe5803a4333ed45a6e4943e9f449eb60a8b4c90fbf23023885",
+  "en": "And if they use GENESIS to clear the area above the port, it's all over.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446cbd0",
+  "sha256": "7c85d49ed636bf59ab8530bf502900b9ac6e7002dcfeb5244debb5e9f4d59b3d",
+  "en": "That's precisely why we're splitting up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446ccd0",
+  "sha256": "90502ca53d8476eaf9aed90d01cafa49c2b81e770fa5bd09afbe37f7bc8dcd6d",
+  "en": "The second team, aboard the Eternal…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446cdc0",
+  "sha256": "af7d979a1ff6dec2d5354c674f50366e0898ae614975b6f65182b9071339ff92",
+  "en": "Will double as a decoy. Is that right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446cf10",
+  "sha256": "458ac7fc25f664f8b3acb2725320ae4e28817e9379ffe6ad1cd476b5194508a6",
+  "en": "Draw Messiah's fire while finding a way to destroy the relay station…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d150",
+  "sha256": "27da24eec6b3ff5c044f485d761baffed8530579f6c6dbb9ead1a7251db1ac5d",
+  "en": "Yes. It'll be dangerous…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d260",
+  "sha256": "466324a102fffe0def000a80717bd878a93ed32baeba4975b3e2479f8fafc08d",
+  "en": "So be it. If that's what it takes to open the way, we'll do it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d420",
+  "sha256": "5c17af35cc748f8e2eea9297b04834632eb1f1f72e823175591daf8d504a004a",
+  "en": "This time we must fight. As people alive here and now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d5f0",
+  "sha256": "e0281547ee33356a4d7306f42f281e940476fdc3d2ace130f6131145876addab",
+  "en": "We must fight what would destroy us… the lifeless world the Chairman offers us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d7b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d820",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d870",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d8b0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d8e0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d920",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d950",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2446d980",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ }
+]

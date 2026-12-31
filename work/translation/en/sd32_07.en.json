@@ -1,0 +1,604 @@
+[
+ {
+  "id": "03:205e9580",
+  "sha256": "bf6be5005e3b2ec5980b0702b4abfc45cb8b57cb6e6f457b3c0bd400e1c0475d",
+  "en": "Why?! They lifted the Menage Zero order yesterday, didn't they?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205e9780",
+  "sha256": "db2c6bdd9797769a04cac47e7b897e4ad3c205243b29bb7ba7f001b294706831",
+  "en": "A-Force has been cleared! Why can't I go back to them?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205e99d0",
+  "sha256": "64efca4ed70279812ab59639af55b5253f6bb4dbe585873a387a377a5b039e39",
+  "en": "Because your duty is here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205e9b20",
+  "sha256": "4916c55888383c91b54f7e1fc1d8c0790f81c99489296a112e29c468fa02ea50",
+  "en": "What's the point of staying here when the MU never even show up?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205e9d00",
+  "sha256": "4f4a74b592e75631f33c636a808d40af99cd643c2519344427e43e7df0272d4c",
+  "en": "There are bigger things happening right now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205e9e20",
+  "sha256": "3f8a69d4f991509885148e08297317fa4d1ac3661cc3e4d391e715f7e8b43dc0",
+  "en": "Can you guarantee they won't show up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205e9fc0",
+  "sha256": "808608241ecc7c288f73b17004099eb238a20d0d44873ea6b441d993eb0c29c9",
+  "en": "Well…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea020",
+  "sha256": "13fad54ba20b5e6651153cb16b2113b03d46fdd62b68e58afff15e8591360409",
+  "en": "Can you say for certain that helping A-Force is more important than our mission here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea250",
+  "sha256": "758cde11427bc5df074fe967568a8517c423e373ea22d360cb7bcf5d35e00d33",
+  "en": "I… What I'm saying is…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea310",
+  "sha256": "42ecc56892fe1819a11290f25de0ad0a42245877b01ac79c87f804a9500f8a12",
+  "en": "My, my. Unbelievable.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea400",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "Huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea430",
+  "sha256": "8f6050cded66e07e4335bb26732a91a369e1061eaf8d80a267172a4f9f223313",
+  "en": "You want to go back to that pack of thugs? Just the sort of thinking I'd expect from a reject.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea690",
+  "sha256": "2e2f9233788ae8e7354e9a248787647429376770bd87c09252cf12d18c1454ca",
+  "en": "What's that supposed to mean?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea750",
+  "sha256": "60d2be7076233c9888aea849310a3a301edb13162ae11ce99f2effba1e56b231",
+  "en": "Cleared or otherwise, the fact remains that you people caused enormous damage.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ea9d0",
+  "sha256": "254efdbcc1a5f2df2e59a72407ff7cf80fc369f64669d02b4d7617ca111292ad",
+  "en": "And lifting the Menage Zero order won't bring back the cities that vanished.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eaca0",
+  "sha256": "72330152b03aa8e25b6c2aa686f4e5281a0d8a2da0bb3f6731052a574de508ad",
+  "en": "I know that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ead80",
+  "sha256": "967e851f40bf7648421429c30dad756b6b43531ef8c977456616f2744f843c33",
+  "en": "Then surely you can grasp the rest. How much TERRA stands to lose by associating with them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eb0c0",
+  "sha256": "46c9faa0ca6d7651f6d8053fdfafe09f280d6fe1cbe29a6edfab63e1646c35ca",
+  "en": "Is TERRA's reputation more important than the crisis we're facing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eb2f0",
+  "sha256": "180fef85f0d0a6a4f6faa2a6175574cfcb15ca9f3c0b6c0097f3ca7c6ae21827",
+  "en": "Crisis? Heh. Since you're a little slow, let me spell it out for you again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eb4a0",
+  "sha256": "c5ebafc30458cf4eae3eecf4848933e3ee6cc515ad2631be358027a29cf4ee90",
+  "en": "We have nothing to fear from aliens who turned tail so quickly. That missing new super robot can stay missing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eb760",
+  "sha256": "5949e24ab350574601654d90966d72b337c8334c3bf2d333ee58685e9b606b79",
+  "en": "And the less said about skirmishes on those wretched colonies, the better.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eb940",
+  "sha256": "44538f041c461f22b7ee6b01c1f7fd1274b2007b707bee6e424175aa29eb0ec4",
+  "en": "There is only one true threat. Our enemy, the blue-blooded Mulians. Nothing else.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ebc60",
+  "sha256": "38090bd2bef8923687deebc2b6ca9e5f8c2ee8de6d280b8f53166ed681358589",
+  "en": "Ghh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ebcb0",
+  "sha256": "29ec345c4d90c46ce9b921f9701ec9d50440841783c5dd30ca2c441b9a620880",
+  "en": "That White Snake is a real piece of work, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ebdf0",
+  "sha256": "1a7d1372bc128434f064bd2749b984f6b058a469ce7b410c7437c298e50f80c0",
+  "en": "White Snake?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ebe50",
+  "sha256": "e3bf1489562f34488bd51bea86aa66f8353c69e2e8e3e5088a6ff027535f6a7a",
+  "en": "His nickname. Fits him perfectly, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ebf50",
+  "sha256": "618ef950cf841998c92298a07eb9c072d59c6bfd4e24c1dcf22e37fff783f9bc",
+  "en": "And what's with Commander Kunugi? Well, knowing him, I'm sure he has something up his sleeve.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ec200",
+  "sha256": "9c1c385b5f80fe691b5967d1bdbd2074138fc0167bd61b00c69b47bfc946519b",
+  "en": "I'm glad you're not letting it get to you, though. You seem a lot happier these days, Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ec460",
+  "sha256": "1a06a2068a405b056e4aeb7a8db62555d61fcc3f6eec0f526a90c00825515a4b",
+  "en": "You think so?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ec4a0",
+  "sha256": "c644459f5b5ea90d3661ec510e0f6d1aa1c6619aba18db2a88e6bc4e8ddb78cf",
+  "en": "You bounce back quicker, I guess. Is it thanks to A-Force?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ec680",
+  "sha256": "31755c5ef0cc46fe5c7dfb62eb53979fcc228fa61bd3812f882874840cb3bed0",
+  "en": "Yeah… That's part of it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ec760",
+  "sha256": "a214a1f7426ad6a20aa69d51d2d8baea7f3164f96399b37c76addf64d56468a6",
+  "en": "Keiji, Akira, Hyoma… so many others, too. They're all such kind people, and so strong inside.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ec9e0",
+  "sha256": "1b615d5975a3dbc6bd7bad7825e323c09ee872016496a8a0a0151a6411b9cbfe",
+  "en": "But mostly… I think it's thanks to you and Haruka, Megumi.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ecb80",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "…Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ecbc0",
+  "sha256": "f3e6a990e6b39eae1e475969cf2b615f9624bcf2db40372cd687dc76801734ff",
+  "en": "D-Don't make me say it twice.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ecc80",
+  "sha256": "5f94e5d12a9bea8002076b33d20d5b2a7dff9739474087abdfe73f611d8a2ddf",
+  "en": "I'm gonna go see Elvy. Maybe there's word from A-Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ecf70",
+  "sha256": "1c1f2e06f5b4677254d675ad7c5dd3de551d7b41c418eb09dd7091d4a5809a4d",
+  "en": "Oh, okay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ecfd0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed020",
+  "sha256": "bd6c10279d84dcb9ac5e23e7b12b9ff1d8e73a61deb08c3a00368353a8cbab7c",
+  "en": "Thanks to us, huh? If you're gonna blush like that, don't say such embarrassing things…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed200",
+  "sha256": "f51bd207d4dbbd7013afe3143d7a46b9d7526afb837c72b0b9994b5c63491dbc",
+  "en": "Maybe I'll splurge a little on dinner tonight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed330",
+  "sha256": "f79248178555e4d200a3249c48eef4e667b0f2008139961740a6870fcd805b51",
+  "en": "Hey, Maj. Yakumo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed3c0",
+  "sha256": "5628ee6e0c80a0867e6ce1ca212fea2f60ff516787ac051d42d7ac3d8fb07145",
+  "en": "Have you seen Ayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed4c0",
+  "sha256": "a9fca2b59b2e4f175bfac411a5f8e56bc171a7003fa27a80fd269502e5024c01",
+  "en": "No…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed500",
+  "sha256": "b22539a83c5f303bd86fd33e8a338f00417acc077faf6855b70c42c2b1c6f085",
+  "en": "But I heard something. Is there really a plan for a direct assault on Tokyo Jupiter?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed710",
+  "sha256": "ebf59775b1ffe479367bf1a22721a879faedfbdb7b6bdcc4d47f9e96a84c28ed",
+  "en": "If it's true, we can finally settle this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ed8a0",
+  "sha256": "66aac6e2d0f1144bda699344ca6c92db90eaf15be4bf74c69a0fc3abcb53d34d",
+  "en": "We've made a lot of progress tuning the Vermillion in our battles with A-Force.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205edac0",
+  "sha256": "212f0186a9c91b76895358c8388effe78b254a05108ae8d6eb7b267a8b059fbd",
+  "en": "With Kamina and my Vermillion as they are now, there's no way we'll lose to the MU Dolems!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205edce0",
+  "sha256": "78ee764ebcca6ce0a40478828e8952fd7f453b4f5070bf5e688a32d059ff4d25",
+  "en": "I wonder if we even need to invade… As for the Vermillion…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205edf00",
+  "sha256": "d4de2fed8f7997b88ff7f3efda3c70492ade8f857105783ba99ac704d1d448d6",
+  "en": "What's that supposed to mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205edfa0",
+  "sha256": "c832601ea908a7e41018325776880060b09a6ced058e37f790bee9c65a1281ec",
+  "en": "Nothing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205edff0",
+  "sha256": "180b9e0aefa015de81f6ac16f35a9cd84c58d94680e49a73c722cc53fe721ce4",
+  "en": "It's just… frankly, TERRA has no need for that thing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ee210",
+  "sha256": "b47adb27cae43f02117527b173dc58fa6f41835c0c5733607ecc606e1732a1d3",
+  "en": "What did you say?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ee280",
+  "sha256": "b72aeef1a26d50e27121a976e23d463ab2254c3908862ce786a9b8982ade2526",
+  "en": "Well, we don't, do we? TERRA isn't an army.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ee3f0",
+  "sha256": "938752b70c616c262caed50bd26a4faf52fbd490238869996c866f8c708e2119",
+  "en": "Don't give me that! What are you, then? A civilian, Major?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ee5f0",
+  "sha256": "b8b80ea011032234728d48776d0f8e40aba2b20858225c3557be0125bcbeacc6",
+  "en": "Our mission is strictly defensive! Launching an invasion ourselves is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ee7b0",
+  "sha256": "705b1a632c09136799fab0539ec582645e85e8ac7b4b50b1b42b56cefd30ea49",
+  "en": "Then what was Operation Overlord if it wasn't an invasion?! You people planned it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ee9e0",
+  "sha256": "7fbf407dd7fcff8068be909d2634ceffa2c4df835a3d27bb680be25a3daf7f5f",
+  "en": "I opposed it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eea90",
+  "sha256": "ee68cf1e206216de56976118f5e38b5bfd551442dd1695106dbbc4175c1cfbe1",
+  "en": "Opposed it?! You stood by and let my friends die!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eec30",
+  "sha256": "06be406033594f261f303436bbada2ee0bf748a32ce8e594d823ac16283d4c04",
+  "en": "You know what they call people like you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eed80",
+  "sha256": "3ecfa9db5ecf308a6e1aa1ab7f42ec85b1906ac569be9fbaf2281b87898e0c93",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eede0",
+  "sha256": "07f692e5677fe1b621ac0437f59fb1f0b2a749f2beaff071f3ba430f5a502d23",
+  "en": "Hypocrites!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eeea0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205eeed0",
+  "sha256": "60264239b8f14df8ed31e7a6a47d73c98b73ce37ca40441c861ad5ac77efa9c2",
+  "en": "Then how many people do you think died in Tokyo because of the missiles you fired?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef140",
+  "sha256": "8969d9bd30c66ed6506f5a3601ca4e216ff933c8f705134114684dc1f62a8d15",
+  "en": "People? They were Mulians!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef220",
+  "sha256": "d985d9dc8fa257079ac337e8e01fb017329d3858a16e43de2fa525844cab555a",
+  "en": "What's the difference between Mulians and people?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef340",
+  "sha256": "3eab60e8023e42c1824dace08b38dbcb377402ec0a5f1fd102effecac1ec99a1",
+  "en": "Of course there's a difference!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef410",
+  "sha256": "33a1196de3954d81ad4b9c1e006ff9ae50cadb1ed0f93756efbd2bf647fe1fe4",
+  "en": "Between you and Ayato too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef4e0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef510",
+  "sha256": "50b18c207fc160dc7a3f6e60d7782d74308ea8181538d07299ed9ab41ecc6945",
+  "en": "Oh… no, I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef580",
+  "sha256": "c2d587445faa603f448e94e2243c5525e3abd09f1ac3b5b5ce5c0c6cc0af1d01",
+  "en": "What did you just say?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef630",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef680",
+  "sha256": "6622f95e9ec0759d4658cbb1b44a8a293ced058522c93c9ac6e2cee0aafc8bc0",
+  "en": "Hey! Did Kamina test positive for MU phase? Are you saying he's a Mulian?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef8c0",
+  "sha256": "20b5cde2836a0f27024d84e4dd057a8c18316144baeb6f580bf9b8a95cf009d5",
+  "en": "Answer me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205ef940",
+  "sha256": "825a948b1acd95380e959baf8f3274701c3857640343fcec3627b2802efeabb0",
+  "en": "Please… forget what I just said.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efa20",
+  "sha256": "a4d0167567109e633304f1d2a081b7a5db873d281d144d44521e3b68334f0fe2",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efa50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efaa0",
+  "sha256": "54b3c211cd4839f2f51dccddfdd54409eb7d4ad8995c50233fcfd2f2d1514fa8",
+  "en": "Kamina!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efaf0",
+  "sha256": "e1f3660f6ad1604a57eb91c15701005dae77d94f433341de31e78c8ef9bc7039",
+  "en": "Oh… Sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efb90",
+  "sha256": "98ae422194d7337a80ee939425cffd84e6fa253c04b6a5bc4b4db0e9e58448d4",
+  "en": "Ayato! Ayato, wait!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efc60",
+  "sha256": "80c41e980fdbb821a92c25207507231f76f4042eea721feb646003038a2eef59",
+  "en": "So… it's true…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efd40",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efd70",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efda0",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efdd0",
+  "sha256": "da1fc279b5e2a811b81cecf9df0d572f16afbfe56e48ff7b6e3e7f6ce07313f0",
+  "en": "Megumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efdf0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205efe40",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

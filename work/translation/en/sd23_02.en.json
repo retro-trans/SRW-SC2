@@ -1,0 +1,387 @@
+[
+ {
+  "id": "03:17246b10",
+  "sha256": "494ff1f115f11d29d26bd8a80f3452a4d8c6f0341335dba543d80b1d680171ef",
+  "en": "Sorry to trouble you, Lady Elle. Everyone took more damage than we expected.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17246da0",
+  "sha256": "db4cc5b4c101965d68c6e93a728f9d2303012f85a4150a10035783699fad9f72",
+  "en": "Please, I'm glad you turned to us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17246ed0",
+  "sha256": "6fdd61b8c49dcb631aeacebc5cf98d3ae907a6bcb04a61004f7c15bd76c26c02",
+  "en": "Besides, you're a Holy Warrior. It lifts the soldiers' spirits to serve alongside you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:172470d0",
+  "sha256": "b21342c9dafa00cc6461d750a0030d690a89c5416fd48225ca983a42c2ce5d73",
+  "en": "Show, we've finished resupplying. With what we got at the Fortress of Science and Mutropolis, we should be set for a while.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17247420",
+  "sha256": "bf6b7199f913b2b62d8227f6a4eda91a5a7889f117209f197202d835c2576ece",
+  "en": "Thanks, Marvel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:172474e0",
+  "sha256": "beb596245b5894caa9e6fb0300ebe0a4545999cf0df4419e71870bc707bd967b",
+  "en": "Still, how long will this war go on?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17247650",
+  "sha256": "6bbdf5850157f1137d7095290b8b183321f0140be54137c36237a33908372f81",
+  "en": "Losing A3's support hurts. We can't keep fighting a war of attrition forever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:172478a0",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "No…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:172478f0",
+  "sha256": "75c160c9391a33b499492a98efb650b2ca4184fc9e2d912939a25913471cb268",
+  "en": "That's just it. I don't know. I haven't heard a word since yesterday…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17247b10",
+  "sha256": "5c41d2512b1b01ea1a5447714e583f70ba20fa3de6f95ce2b266268b6521bbed",
+  "en": "I see. Sorry to trouble you, Michiru. Let us know if you hear anything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17247d50",
+  "sha256": "56a522e774b13c2214ebcf397ab2f15135c08b1f597f7a2d66901bf84bc24c72",
+  "en": "Of course I will.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17247df0",
+  "sha256": "94206d14cd04536dd34e16e8698ee2a2f19f5b173df83b246974dcf7c0419ade",
+  "en": "Any luck, Hayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17247e90",
+  "sha256": "a366d17e0ce2bbd77f1dda257bbc2d07d37b78e4fc252a195f533136519f5ad1",
+  "en": "Nothing. This isn't like Dr. Saotome at all. How about you, Hyoma?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248120",
+  "sha256": "e87c5021f4f9597352cb7b996f7385371641456d905829b5ea0b553b09b6f810",
+  "en": "Same here. I can't reach the old man. What the heck's going on?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248390",
+  "sha256": "6abecf9686a268476e46743ec92f81ba8f94aa0b0a5eb0115bf7ef1e906a9ab4",
+  "en": "No word from the director or Professor Yumi either…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248440",
+  "sha256": "de6faf16678244246d5459135ae4b342b39efdb5f8dda5fbfd6cb280b9748750",
+  "en": "They went to the Central Bureau to prove our innocence. And now not one of them's come back…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248780",
+  "sha256": "d638c04d424fe6151d21c15dde383f1a9d21fc8a05315127ba9e7ea0b3b38f44",
+  "en": "I hope the talks with the Bureau are just taking longer than expected…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248970",
+  "sha256": "95615a3bdfbb853e21a952d41f83b1bba48e6afb52372b42fb14756508da95b5",
+  "en": "I doubt it. Dr. Saotome wouldn't go that long without calling Michiru.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248c20",
+  "sha256": "e4ffc4415dacbb8488e7913e46dd4f0741940f81981430e9398f6303f4733d85",
+  "en": "Damn it, what could've happened…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248ce0",
+  "sha256": "7046df91b36ea0e486339d1ee3600d0b7bb77a8c5ca78790ae926d87da64d5d5",
+  "en": "A Federation high-speed transport?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248d90",
+  "sha256": "d2a66274d49d5df1aae2d4a739c359b4709b1fb1bd3b8b4592026c2721545ef7",
+  "en": "Yes, a mobile suit carrier. It's headed straight for that sunken tower.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17248fe0",
+  "sha256": "92f224e4ee9a0a3f8d2d214d6f1224ebf4a2fc640505064df8d55cb2ae8ba02b",
+  "en": "But that tower… Those ruins sank all the way to the ocean floor. What's the point of going there now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17249260",
+  "sha256": "de1cbf018797da57471210bddfc6bda9977e85430256ad4fc069c1789754d706",
+  "en": "Easy enough with a unit that can dive that deep. Didn't the Federation steal an underwater combat suit from ZAFT?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:172495e0",
+  "sha256": "a9d62292aec5b1b17391489ebd076e1b8104adea195136caf57067adb8717fc0",
+  "en": "The Abyss… That's it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17249690",
+  "sha256": "5dc23f32853a7515c7e344bc23b95558e61d81deddcce1ff0187af778b367d50",
+  "en": "Just like the incident on Mayan Island two years ago that Major Focker and Lt. Kudo told us about.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:172498a0",
+  "sha256": "4c7b22e6d388331ba23b8fa86da98f8bff83dd39630de0b1c54cf8423246e27d",
+  "en": "The Federation never wastes a second when there's OverTechnology to be had…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17249ac0",
+  "sha256": "7a86f05c9122be9aedd083b21722fd93b4abb600debee32ce8111e75073efb4b",
+  "en": "That tower really did look like the ruins of a city built by an advanced civilization.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17249cd0",
+  "sha256": "4878b9c7e0a4950bcee4bd38509c71ff10d8acfc6474b1efcd8b148013c8563b",
+  "en": "There's a good chance some of their technology is still down there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17249f00",
+  "sha256": "50cdd7ce5db093e878e400743f0c20c46ef3f55c81e1018c57f9319904706e99",
+  "en": "We can't let them get there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17249fc0",
+  "sha256": "74e7f326affd1801cec1300f34b5725c49ddcfa7d71a7aa3a3dc4f84bf19da00",
+  "en": "We have no way of knowing yet if there's anything dangerous down there. But if there is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724a290",
+  "sha256": "0757a44197a695d00172148f8fe8377229924133593cdf5bbfdf34cfc62c9a91",
+  "en": "And if the Federation, the way it is now, gets its hands on it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724a420",
+  "sha256": "f8771f0395d35521f737153825e036d53220c1246de262107f60fc57a3dbe35a",
+  "en": "Yeah. That'd be bad.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724a500",
+  "sha256": "69c5fae3722a38e444c034488b71338d6e825f4890f4f0fc54ccf942c3d09f1f",
+  "en": "Even before that, I've got a feeling humanity shouldn't touch that city's technology yet. Just a hunch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724a7f0",
+  "sha256": "d87125bd9297a2f217e0aa6b01498f55458f97bb8e7e758ac4be9fde4f1b0a6a",
+  "en": "True… Think of what we've done since we got our hands on fire, then nuclear power…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724aa70",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724aac0",
+  "sha256": "ecaca088719107228b13109ecc98535654f871e61dedb776a13a0c5a0b133061",
+  "en": "Anyway, let's talk it over with the Audhumla. Put me through, please.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724acf0",
+  "sha256": "56eaa9e3b99a791e7685fd48382d1909458ac4cec956750573cd24ab4f13555f",
+  "en": "Hmm? One moment. I'm picking up a signal closing in from behind…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724af10",
+  "sha256": "13873c8be300868f91762767caa648818b8fda7d887c26d5c48765b52b7af2a5",
+  "en": "Enemy contact?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724af60",
+  "sha256": "174c7b977103cc926da4a4fe922a7c1971931467e6a5009c9dd2ce05fc8c50f5",
+  "en": "No, it's… Skull Squadron requesting clearance to land!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b0d0",
+  "sha256": "d8fbb962b36c777a8f95f18138f221ea19853d1ae54e6b33d3a0059ad75cebea",
+  "en": "They made it back safely! Thank goodness!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b280",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b2c0",
+  "sha256": "b233479a383bf6019eebd08af02ffabffd4f674e0c05a16befa5ca21fa245cb8",
+  "en": "Elle",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b2f0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b340",
+  "sha256": "9fb1a498fc0ef904cba08a2e62525a612a77bc04b2bb732a832845d61e24eb81",
+  "en": "Michiru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b380",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b3b0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b3e0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b410",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b440",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b470",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b4c0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b510",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b550",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b5a0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1724b5d0",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

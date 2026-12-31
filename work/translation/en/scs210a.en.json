@@ -1,0 +1,23 @@
+[
+ {
+  "id": "03:004eb4b0",
+  "sha256": "1d19c81d833f4c1da51172b5423c104a7d0afd6aea5b0f7d03901707e825c1d9",
+  "en": "Would you like to practice the new controls in a tutorial before starting the main game?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004eb800",
+  "sha256": "3b342f8e5ca084ac4a8e12febcc6fd24eff845d8ada801892e44209c9cb18e2f",
+  "en": "Yes",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004eb830",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": true,
+  "status": "reviewed"
+ }
+]

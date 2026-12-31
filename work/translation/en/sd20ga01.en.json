@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:0418eea0",
+  "sha256": "165d19e7411d1250a6e9ce41567c7278c648c0e936d62e58394cd7099a058507",
+  "en": "Wait, Koji! Everything depends on how fast we take them down. We'd better stick together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0418f160",
+  "sha256": "8c687d89ba87eac96c20461ad9a6ab39e686c52f613bd94cd13ee4a0d3b6a9e7",
+  "en": "Hang on, Tetsuya! We gotta take 'em down fast or the whole plan falls apart. Let's stick together!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0418f480",
+  "sha256": "cb02fbfee6268fbabab162b0460ffe60fb1719fec19d9942e553135a3983a8aa",
+  "en": "There they are, Koji! Over there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0418f580",
+  "sha256": "3f6bc9d719bd67c438c13ea4db1d7db6f31fd135619d2ebfc8b9b91bb637c68b",
+  "en": "This way, Tetsuya! Found 'em!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0418f6b0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0418f6e0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

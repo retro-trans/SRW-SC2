@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:00a04ca0",
+  "sha256": "856ba98c8df8f5dead13d410d348864884df8ae088d28f856baab52d21337f02",
+  "en": "Koji Kabuto here! How's the transport?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a04dd0",
+  "sha256": "e24b60701ee9dfc3cfb8f63eb23f9c635a49211bc24d041b2060e01bcdf28eb5",
+  "en": "As bad as it gets. The transport ran aground on the reef, just as we feared! The enemy's almost on top of it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05080",
+  "sha256": "b27ddd361ec2127674b1aca7458aad6f1df899e710e50d7ec99b8c1466889a91",
+  "en": "The air defense squadron… They're all gone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05130",
+  "sha256": "f264024cc94ef77e7e85c4702d8db9e4a176caf3044664bf90d22263abc7d269",
+  "en": "Damn it! They didn't even buy us any time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05280",
+  "sha256": "fcfee6c63a4a6938d09601c5a08d967770a881cae9ed95de2d8a53e8beee0a65",
+  "en": "Just like Koji said. What chance did a few fighters have against Mechanical Beasts…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05450",
+  "sha256": "91fb9b8ce8d86b882147cd88a32a80e6c10161cee5ffd8dfcd8ba6a2ebb7a98f",
+  "en": "Shut up! Even a fighter can do the job if you fly it right. Those guys weren't up to it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05660",
+  "sha256": "7187efbec436a8eb0aac72570b6d0caf8cc066fec7db8739bf46d341c38b6317",
+  "en": "What matters is what we do now! Anybody got a plan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a057e0",
+  "sha256": "de7c10f19c12f4b389997eaeb09725201ee532943cab2681fb185f70d58e43bf",
+  "en": "We'll need to make a small adjustment. First we have to draw the Mechanical Beasts away from the transport…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05ab0",
+  "sha256": "99ab4df20388aa7fa10c881b29e19f0e626cb6f742d79fec6a8a945e46454c96",
+  "en": "All right, heard that, Keiji?! We charge in, get their attention and lead 'em away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05d00",
+  "sha256": "738982279d684cdc355a1148b7a9d565a02dde97cabb6e2674fc2218c6245886",
+  "en": "Yes, sir! Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05da0",
+  "sha256": "2796d6994d2e4c00c27a264f8787e343a36ea6753b46e8ca976190a1d93dc3de",
+  "en": "Lieutenant, cover Keiji for me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a05eb0",
+  "sha256": "8a3f7476e9d4e42cbc3ef84b1f7ea8f14d533c4ddf190956aa917735da65926f",
+  "en": "I know my job! You watch yourself out there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06070",
+  "sha256": "db824f33ab17c775b758bbdd89802d0d0d4013ba3fe9b9cd163a330cfd77de3e",
+  "en": "There you have it, Koji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06120",
+  "sha256": "3445b7110bc6eabbad7c244c660c1eb90cf14ceab94354d69d0d29131faa8032",
+  "en": "Sorry, guys. My machine's sure put you through a lot of trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a062b0",
+  "sha256": "917056fd3508889f914b1185f4ba5f2632d196c03f5ad9a1ad42a394e3710550",
+  "en": "Forget it. Just make it up to us once you've docked that Pilder. I'm expecting big things!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06590",
+  "sha256": "0d17bc91ad4d7c0e0748c8291b616041a5bc0d6b81be2489e96983da758f80f1",
+  "en": "Yeah, leave it to me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06650",
+  "sha256": "7eff0589cf5c264e8cea3b3856c538ed8da460f815d50138bd40232531949898",
+  "en": "Marking the transport's position!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06740",
+  "sha256": "1cecdcc3e037ab58e6f41efadd77bbb8f9599c3a2fb925d3f2fbddd342ba1d2a",
+  "en": "All right! Let's do this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06840",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06870",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a068e0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06900",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06930",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00a06970",
+  "sha256": "1c3c33fcb9adefb63d817f4c4bfe7480985d7ce983763cc0099f5ef0784fa47f",
+  "en": "Shinobu Fujiwara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:00787020",
+  "sha256": "3cc8085d7a88273ffcb75e4750040749941e2c96cb4a0b23e60b9bad6339a52c",
+  "en": "Welcome to Tutorial 5! Learn to control aircraft and other units with High-Speed Flight mode manually.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00787400",
+  "sha256": "41bbabf270b9eed9a0057287af7f69e629d0de1dd8dc620af92315d1679310ab",
+  "en": "Transforming",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007874c0",
+  "sha256": "be7c769164557157bec2337a3b283c488ffb15f428e03b41b82f9829b90e1caf",
+  "en": "Manual Control",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00787540",
+  "sha256": "1537503286027170e83ec487cbace3634e0ac80b5581382fca59118a39140940",
+  "en": "End Tutorial",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00787630",
+  "sha256": "9fb8d33b108a65fc5b8f6055941343f908acb34cdbd0e8e892e7e4a065837030",
+  "en": "End the High-Speed Flight tutorial?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007877b0",
+  "sha256": "3b342f8e5ca084ac4a8e12febcc6fd24eff845d8ada801892e44209c9cb18e2f",
+  "en": "Yes",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007877e0",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00787820",
+  "sha256": "368137c1eb6bb036e44c6b127df07d06ef769fe5528eff6f21408d89a74634b5",
+  "en": "You haven't finished Transforming yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00787aa0",
+  "sha256": "40963ae222729b01df3ef212525e4ee03139e59957fce93b3743a687ab9147f7",
+  "en": "You haven't finished Manual Control yet. Practice this lesson first?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00787ce0",
+  "sha256": "926652f5d639021fbc8c5bcdc8f1d66b803f53c3b202620ce0e35556fab45bca",
+  "en": "Yes, start this lesson",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00787dc0",
+  "sha256": "16421959ffda5cd5bae1d048256ff8b83b09fb67a70a81cdc3f445d60f8952e3",
+  "en": "No, go in order",
+  "name": false,
+  "status": "reviewed"
+ }
+]

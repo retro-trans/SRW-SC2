@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:03773a10",
+  "sha256": "92ca13a9864acf9fa682936bbf7ab36ec52059238c80ff247a21b3b3adac9f06",
+  "en": "You're finished today, Show!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03773b00",
+  "sha256": "e5b8aee568b0e2c1758c7c203e359e56dabd6765ef6d71b41bb430bed6c804ef",
+  "en": "So you did survive, Todd!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03773bf0",
+  "sha256": "6f4fef02f1a4b51e4409f17fde550655a730a80907fde9a9ce607e7c52f66575",
+  "en": "You put me through hell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03773d30",
+  "sha256": "447b047e53a5496a17955db263772346ceb510070a6eb99165aba821ad9eb43e",
+  "en": "Back to hell…? I'm going right back to hell again?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03773e80",
+  "sha256": "76c2059244a33c588e582835415a839549f8c5ab141b9b72b2e1980a78696f3f",
+  "en": "Jeryl…! Is that you, Jeryl Coochibie?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03773fa0",
+  "sha256": "e1f1b59f004da310313e1ab0e3f517c75c1b1d987e42b7036813d46bc3ef5b82",
+  "en": "Show Zama! Today's the day!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037740e0",
+  "sha256": "a630d32163d3e3698cceeb46e671ee3536f08e44acc2d543e28db511abee7f6d",
+  "en": "Such power! More than Dunbine's got… I can't fight back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03774270",
+  "sha256": "ecfd568902a44caf47ac3b902802ae168110a16055c0f8350ae0748f6ac2865d",
+  "en": "There's only room for one leading lady here, and that's me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037743a0",
+  "sha256": "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660",
+  "en": "Todd",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:037743e0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03774420",
+  "sha256": "b973ef1796b30f4585c202571fc444207f2f0c0188da3756e03e7551cf1eb791",
+  "en": "Jeryl",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03774470",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

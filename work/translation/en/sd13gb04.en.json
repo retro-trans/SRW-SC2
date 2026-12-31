@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:028e0460",
+  "sha256": "d07ac25f37f8d10c05a4efa18ba1f6321d95a6bd369ac5ef1b862b6046888b6a",
+  "en": "Captain! They did it! Engines four and seven are back online! Output rising!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028e0640",
+  "sha256": "bfe669b6c09e246ca0fbd959b5ebbca7e1445652d110ce75b775aaa893b9f919",
+  "en": "All hands, brace for impact! We're punching straight through! Full speed ahead!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028e07e0",
+  "sha256": "83fd99b48cfd3f8317876adc088e082440cfd6a0e2a9be91dc4392b1492464fb",
+  "en": "The Minerva's clear of the combat zone. She's leaving A3 waters…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028e09b0",
+  "sha256": "401e5cb146e325fb5cc4293d344ce2e5da0b08b3daaf1459235b06206b58ffe6",
+  "en": "It looks like the Federation forces are pulling out too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028e0b60",
+  "sha256": "b45b76c7fb44da70ae1381172590b837958ca248cb7c5db87260f678a293692c",
+  "en": "Arthur",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028e0bb0",
+  "sha256": "2a96771edc090f52493084aac751d4c1e8b560136a01d740062e8e79bcc28905",
+  "en": "Talia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:028e0bf0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

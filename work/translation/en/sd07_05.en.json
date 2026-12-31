@@ -1,0 +1,184 @@
+[
+ {
+  "id": "03:0c855270",
+  "sha256": "4fed792baacc90123f1a4fc839180d53874fc113ec333856c702580eaa2d22d5",
+  "en": "Message from A3's command craft! They've driven off the Demon Empire! Everyone's safe and heading home.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8554f0",
+  "sha256": "257ed5a6d2fefa025e91c4e02be0c438a3abdd917d3d2579e7ff695b6cc9d2b1",
+  "en": "Looks like we pulled through. Thank you for your help, Sally.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8556e0",
+  "sha256": "5996b00bb46b42ea7c977ac3880a8fc67c27e36ab0d5c54363c9f0b7419db9a2",
+  "en": "We only provided support. Akira won that battle in Raideen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c855950",
+  "sha256": "c9f20eed23a4f885c770cac39320f0fdea6db1981bfcf8989a0184c35c694826",
+  "en": "The Demon Empire may be on the march again, but as long as we have Akira and Raideen, we can't lose.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c855c30",
+  "sha256": "f79fbab99508be157c131e432434f1acca46edc7dbbecdbaa2271ca70e51f514",
+  "en": "Oh, right… They'll be away for a while helping A3…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c855e60",
+  "sha256": "521081d31dff5a3d4b3133c6f82ce9c7fd87095928d30bab91b4b4e07e7da545",
+  "en": "That complicates things. Now, where did I put those plans to upgrade the defenses at Mutropolis…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c856080",
+  "sha256": "ecdc60e09d517ee1447a82e7c01c4b4aa4299043fa6fca1c0aaa16721b3f8f97",
+  "en": "About the disappearance of the Super Robots… You said it began with a TERRA operation against the MU?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8562e0",
+  "sha256": "31f567aa35e628e74b35a42e5b927207aa188fe3d2d047b320578b533d6fd98c",
+  "en": "Yes, but we don't know if the operation was the direct cause.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8564d0",
+  "sha256": "5b499ec8f00a52a080658ea86b724056dd42bdab2c44798d99f6f56457ed016b",
+  "en": "We'd investigate, but they vanished without a trace…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8566b0",
+  "sha256": "9d1db5cd6694ed405e59b157e6871097e10a33d09584d0d8ae886764326166ab",
+  "en": "There are two things we know for certain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8567b0",
+  "sha256": "978c4486b5f2ec1cc81b64227bf0ed98d9bbadc70d688d5b5d65dffbfb2c3a30",
+  "en": "First, TERRA acquired a giant we believe to be a MU weapon.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c856a30",
+  "sha256": "728659c45330119385802349a98366dad7c3244abadfc03d7b76a1c8a2235496",
+  "en": "And second…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c856ac0",
+  "sha256": "e7ad538f76e3bd0d8eab8f5116abe4cab9eefdeeb6ce15f51eaaa4c904c58c9a",
+  "en": "The MU emerged from behind the absolute barrier for the first time in fifteen years… Correct?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c856d10",
+  "sha256": "60565b55890216166b229c2f7f34beee6e78b312719ae2a5532edb988f21bdde",
+  "en": "Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c856d50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c856da0",
+  "sha256": "8dda6e01cc2ed288f2077a286265621b640e55e587b899d46b09de7a0189ce6d",
+  "en": "Though the MU have since withdrawn behind the barrier and gone silent again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c857000",
+  "sha256": "826bf235862edbc87638b060a4dd2a8e43f56cf9c2316270ddcdd00d4a47703e",
+  "en": "The MU and the Empire of Mu… It gets confusing when the names sound exactly alike.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c857210",
+  "sha256": "b0cc3f130df1f10ae8696e6d92923a73276200e7089052458952ec74ce0ffbe6",
+  "en": "The same name… And fifteen years…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c857330",
+  "sha256": "685afb9a8edd540d882c562aae403f8f634cf6ebda9175703c74f48190e63f7a",
+  "en": "Is something wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8573e0",
+  "sha256": "1dcab30e01c6523d0b532b747268c5aeb55829f5f0d5711ccaf4ececb41d3da5",
+  "en": "Yes. There's something I need to tell you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c857530",
+  "sha256": "ba09a48cd3786ed07d471392194fa65d65d905d814069d5cd6dcd0d9d627c011",
+  "en": "But could you wait until Akira and the others return?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8576c0",
+  "sha256": "ec467416a3936b1a106dc41e9e189792d5adff00df3aea3dca2473d957845039",
+  "en": "Sarumaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8576f0",
+  "sha256": "3eaba9526a1b48dad02e614bf99e9c86cc9bc24804c60efc4227bae5b99f4240",
+  "en": "Dir. Higashiyama",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c857740",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c857780",
+  "sha256": "b6cb7dcad4abebd22d17c35f7da49a1afce7d46920668079650e074ab58ee2af",
+  "en": "Dr. Hibiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c8577e0",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ }
+]

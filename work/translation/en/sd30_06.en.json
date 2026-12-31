@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:1eed53b0",
+  "sha256": "2fa2f6fcb06ef00552d59bb810b7ff3f06ea783d3ddb45baa415f16c9051395f",
+  "en": "Sara… Are you awake?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5480",
+  "sha256": "fcadf69f34519411eb6899d08ee7afddf6b77007a0b4519eaf493e7ae54b7e17",
+  "en": "Sh…in…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed54f0",
+  "sha256": "fcdc29937c98a5b5e48a8b19c8929f0f3506636d275221a2ebeaf4eb422ac6e3",
+  "en": "Shin? Is this… a dream?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed55c0",
+  "sha256": "8ee6bb8e501c86039ecae69b5ba25da85b644dc978cce4ef2b3f170b2b711b78",
+  "en": "It's no dream. It's me, Shin Kudo…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed56d0",
+  "sha256": "450640d47e59e4b855494e7fe843615a899d9a471b14ab73c0003f25ea4f0019",
+  "en": "Shin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5720",
+  "sha256": "41b60e4bc811228b79695433a5f4df83ddfe6d4f283b7cb3fdee22ef1370baac",
+  "en": "Sara!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5790",
+  "sha256": "b14fd5e76c182823905417de6880660cc8ba946d020923d02c7b7727dfd7f659",
+  "en": "Mao! Is that you?! Mao!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5890",
+  "sha256": "f88b4951062c6a45450ad0560c1b3b4fa7a36a1cf05c641047c85a494dbf9f57",
+  "en": "Oh… Mao! Shin!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5960",
+  "sha256": "c4d62c9c8196c336043dcae5032140005d3293b6e26fcf0112939a5e70bfea35",
+  "en": "We're in the way. Let's get out of here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5a60",
+  "sha256": "f78b927246c901fd4a113c1fa6281650949c23133842ecbdc522533fe73588c7",
+  "en": "Yeah. Questions about the Bird Human can wait, right, Char?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5c50",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5ca0",
+  "sha256": "bf45908d2ed3b4496ca5a7b0aaecaaa8790e4231e44229c44f574e4d1016ba0d",
+  "en": "So, Sara… How does it feel to wake up after two years?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5df0",
+  "sha256": "49f7a8d132ea4c10e717800c6782875060d9f7afa22add193924e5d6c1025b05",
+  "en": "Two years…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5e40",
+  "sha256": "c59e988cd0920596e4a0cdcc30904fdcb0fa8ed0f56a23eeb98955f1b2bd246d",
+  "en": "Yeah… It's a long story…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5f30",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5f80",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5fb0",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed5fe0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed6020",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1eed6060",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ }
+]

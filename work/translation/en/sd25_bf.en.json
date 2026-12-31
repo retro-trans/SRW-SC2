@@ -1,0 +1,191 @@
+[
+ {
+  "id": "03:19f99cd0",
+  "sha256": "0fbe57e3759ea797d6b6d593d28d9706a483edcd8f852be6a805f3f226798721",
+  "en": "The Will Wipps has left South Ataria Island and is advancing on our position.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f99f40",
+  "sha256": "ced3d091720c88f02e935e569539dedf92bd07a63393ae7a4d7b581f3baeecba",
+  "en": "So they're ready for a fight too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f99ff0",
+  "sha256": "1b29888aebd4440956fe15714642a8fb906494bfebfec64415f61d08f07095cb",
+  "en": "Yes. Our task is to defeat Drake, but it'll all hinge on how well we can protect the Gran Garan from his Aura Battlers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9a380",
+  "sha256": "2c3e1a255fc812fddc96f5fa3a7baa56375cb2ccd8f528da44fd3151103d20a1",
+  "en": "The other team will go around Drake's forces and break straight through to A3 HQ.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9a560",
+  "sha256": "4b08458a5559b526e44904d372b95f8fc005ffecc0c98a7dad6727043272315f",
+  "en": "We expect several Ascalons on South Ataria Island. Neither team has an easy mission ahead…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9a860",
+  "sha256": "1de60d309dc56b9c5453cbc850882943f1e92fee0a50c649c801508436e70998",
+  "en": "But I know… I know you can do it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9a9b0",
+  "sha256": "73fc2de6fd93be8f7bc0450661706e5ef631026e1f4998c98e5942830929de4b",
+  "en": "You can count on us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9aa70",
+  "sha256": "04b815dd6eee4e83fb61c8a72baf3abe366ac34d25c7a07a00c0f30834afd31b",
+  "en": "W-Wait a minute!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9ab50",
+  "sha256": "cd4779b8687f073d7a5eaadab74db59dd58210dfff3d7f4b24a76259c5b54cf6",
+  "en": "Someone's in my Rouge!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9ac50",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9ac80",
+  "sha256": "d9dff945706d624c1683b429112a97b5e135dffc8b8df74870b23855f6d70d7d",
+  "en": "Yeah, it's me. Thought I'd borrow it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9add0",
+  "sha256": "f20e9ca3c91510d0ca7ff5027aa0ee79dad99d773ac0d7ea363221c1a4258345",
+  "en": "You…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9ae30",
+  "sha256": "9452aa7cdb3ee4905869de49c4097aec0e0ad1c225deefb83626ba46d29d886b",
+  "en": "You're not trying to escape, are you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9af00",
+  "sha256": "df7c96fbbff1ab5c8dd5836c4f27e21923dc36729eac606a596394095ecc7cff",
+  "en": "I know you don't trust me. I used to do their dirty work, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b0e0",
+  "sha256": "bd6277f253551b1e8de65c063550baca73e54505c950481c25574170d347c971",
+  "en": "But I can't stand those guys either. Even a spare pilot's better than none, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b300",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b350",
+  "sha256": "75eec44a274667a36b11efb2100733e8ef57afec68e756c5fb2412c2871edd92",
+  "en": "Well, I guess asking you to trust me is a bit much…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b490",
+  "sha256": "8743c666f875d18e026040ef8b6050f4afbde9dd17bb9c99dd84456b70f6e455",
+  "en": "But don't worry. You're gonna win. After all, I'm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b620",
+  "sha256": "f40e34ea0252c424f258e78efa3f5d2858bda2760b4ca657540d513ee676319e",
+  "en": "The man who makes the impossible possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b730",
+  "sha256": "893bdc5b7f4a2a65e39b70a4e0448fa67599cb392a7034fce44671707d1cab60",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b770",
+  "sha256": "38090bd2bef8923687deebc2b6ca9e5f8c2ee8de6d280b8f53166ed681358589",
+  "en": "Ghh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b7e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b850",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b890",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b8d0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b910",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19f9b940",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ }
+]

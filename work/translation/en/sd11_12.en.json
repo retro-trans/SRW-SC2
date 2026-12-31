@@ -1,0 +1,226 @@
+[
+ {
+  "id": "03:109ea520",
+  "sha256": "dab2a00d012e0551d6082b1e40433a18402c00d373ee601e1c1f1ee744e634ef",
+  "en": "That takes care of the radar link. How's your end, Misa?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ea6d0",
+  "sha256": "eab14c4ea1c207ccc5cd17164eefc5a4db78f7ec1bcbff9efd27c5ec4eae8c78",
+  "en": "Sensitivity's at about sixty percent. It still needs work… How about you, Lieutenant Leanica?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ea950",
+  "sha256": "d98d9b3fd99ae0d45eda2fafe2cd3aa43c694822838bf6462a8929185f2cfc76",
+  "en": "We're linked to Tactical Command and the command craft. I think we can make this work.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eaba0",
+  "sha256": "0607daf4a0d73641207f772019ff6e9088ab1b73f44a7c90f28242a7e1b84ea9",
+  "en": "I'm sorry to put you to all this trouble, Captain Global.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eace0",
+  "sha256": "c79a9ae63eddfa7ebdf8ce353376cfbb2608f5e3e4125de19f40dd831826e20d",
+  "en": "It can't be helped. Even A3 can't afford to go blind…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eaf80",
+  "sha256": "e34e256c9678640d6969b933b2cbef73737f834f17374f43f7f210357e43f229",
+  "en": "We're fortunate the Macross radar was operational.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eb1a0",
+  "sha256": "3949a63f7c4b9f6d5e38df22d7e205763f8d2b9121e5b026f597419e1ecc232e",
+  "en": "It can't take over all of Cosmo Base's functions, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eb3b0",
+  "sha256": "e192cf70e6169c962ee3cb9fab11edd65a48061935e118de92a89c5f20942dd7",
+  "en": "And two ARMD carriers can't possibly cover it all…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eb540",
+  "sha256": "4918d21705a4b98ea3ec04d3a3a39b68f2f46f9fd720ce8d9877e05a69a27109",
+  "en": "If only we'd figured out how to use this ship's original alien radar…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eb730",
+  "sha256": "1f302f5153f875084f13b28b3a5f463cce22e226cea79bf11e8708a6cc8fcc18",
+  "en": "On another matter, Dr. Hazuki, Dr. Aoi… About the Moon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eb8b0",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eb900",
+  "sha256": "4046135d391f3bce3b19d91973eb6eed1b6e4f89cdd576c1759cc85d76c05f29",
+  "en": "They got us good this time. The Titans… No, the Earth Federation Forces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ebb90",
+  "sha256": "c960f891277135833e1485c044f5da9f70806a318404f927f411817dda5b6f77",
+  "en": "So their real target was on the Moon all along…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ebd80",
+  "sha256": "29f97a8d50274f0dffa5d3803b119938410916de6382c9a5bccbdd97ca65c073",
+  "en": "They went after Cosmo Base to blind A3 just as the invasion began…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ebf60",
+  "sha256": "a31d041fcf4f35a91111fb84fb8ca2894991a80a3a38c9d84247ded7eaedacd4",
+  "en": "The Mimetic Beasts beat them to it, but the result's the same.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ec1b0",
+  "sha256": "4e3fe02f38508436b85cf5dc15dbdc11578e200eb763f813f3b25df7372fb1b2",
+  "en": "A3's lunar outpost… The shipyard where they built the second Macross-class ship, Megaroad-01…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ec3b0",
+  "sha256": "506e95b942482f457bad11e94062f2733c45a983abfc22edf984d74999fe979a",
+  "en": "To think it fell into Federation hands, of all people…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ec530",
+  "sha256": "0f665e5dd6538c58ec41bb286c038936664925bd0e098878679463384876310e",
+  "en": "We'd only just finished the ship, but the main reactor had already been delivered. That's probably what they wanted.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ec840",
+  "sha256": "a9b532b529087519b2e6765d16d8fce9421ca4d6b4953d7b554f6bad399a80af",
+  "en": "So A3 has lost both its surveillance network and its foothold in space in one stroke.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109eca60",
+  "sha256": "8dde034ab176732c261d0f37b8b18aa7d7dd1ab6492d8f9eb9e7158d7592f447",
+  "en": "What's going to happen to us now…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ecb70",
+  "sha256": "a62c6a106b48383850918974e4ba73f7872a607889c76587f83ab7f2e77a75e3",
+  "en": "You can't talk like that, Lieutenant Leanica. When a commander shows fear, it hurts the pilots' morale.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ece40",
+  "sha256": "0da987777f42c28eca65e28e624795bbc580bf4cfda42ff5d8adc567952e0ac4",
+  "en": "Oh, yes, ma'am! I'll be more careful!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ecf40",
+  "sha256": "7f6a12ae1b8b810aab032b1cb75545756eca409e96646b458c84b6ded1cca5d0",
+  "en": "Still, the Federation keeps getting stronger. I hear even Orb's joined them. We're running out of room to maneuver.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed2a0",
+  "sha256": "8ebef79852d1599eaa505d2bc5c18ae80d0b92f0ca061a5e688033e2ec7aa5f5",
+  "en": "It'd help if we could get TERRA on our side.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed4d0",
+  "sha256": "6e28c146e6d73b3ec1eeb846e046b2a799618734eaa6e7642f293f3211c271a9",
+  "en": "TERRA? After what happened…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed630",
+  "sha256": "387ad951a281daa7a1bdd262166582f29b905734886fdbfe254bb16cdd473578",
+  "en": "TERRA…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed6d0",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed740",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed770",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed7e0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed830",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:109ed890",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ }
+]

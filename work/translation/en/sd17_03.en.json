@@ -1,0 +1,30 @@
+[
+ {
+  "id": "03:13e6ac80",
+  "sha256": "0c1ed644e40c3455cb84da5bd2bc6d9393a6f24e46f33396760c699b8c36a895",
+  "en": "Heh heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e6acd0",
+  "sha256": "07c9f5f910a7ef37bf7970c8eedd8fc37f45caa4eb97c9a311b0cdfe7c2f0a52",
+  "en": "Come on out, Cyber Beast Force… Come and face me, A3!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e6aec0",
+  "sha256": "bf5c1a0c416215102da22495d4d30e99ba4917e4c411a73517467a744b07a2fb",
+  "en": "The moment you stand in Guzard's way, your era will come to an end… Heh heh heh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e6b190",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ }
+]

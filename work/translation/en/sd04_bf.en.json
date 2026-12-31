@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:0abc1760",
+  "sha256": "dfdd2a8713750a31f5085ea9567ae2661b3b1b1c26768b40c177db0f61536aeb",
+  "en": "Mazinger Z was on its way to join us in Japan. It's changing course for the Fortress of Science.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0abc1ac0",
+  "sha256": "dec827095e1c9ad13b53a8b643c5f4a0516bce5923d9fc3a35dfcec42f8340c1",
+  "en": "Heh, Koji's coming? Now that's reassuring!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0abc1bf0",
+  "sha256": "df9785d5c674027f81bb77e16b4651ce05709ec8c076e5526333afabf35681ce",
+  "en": "So we'll split up, and one team will meet up with Koji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0abc1d40",
+  "sha256": "708e6cd088688de810da17a96ae9972b05cc045a114c226a355f5a4ff09da1ca",
+  "en": "We've got old Goh here, plus something called G Gunner.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0abc1f50",
+  "sha256": "536411a4e7f8087228c6905b3c29d7574a8b52939feba48ff369c6efbf76cd38",
+  "en": "What do you think? Two over there, one here? I'll leave it to you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0abc2160",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0abc21d0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0abc2200",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:11146f60",
+  "sha256": "e60b974eb6238419b3c8f6fbff20a7b397c772558a140c3fdb95b46a2f602d8c",
+  "en": "God damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11146ff0",
+  "sha256": "ca31883b8d36fe4f74877885de992d2ad0f68a2ab29828ca1810eca701e6a413",
+  "en": "Easy, Shinobu. We have to leave this to the AEUG. They'll find a way…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111472a0",
+  "sha256": "87c36832348a205f023ffbb30b0b2de1f9f4bfb87cc357af12420eabf4202eff",
+  "en": "So we just sit back and watch innocent people get caught in the crossfire and die?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11147490",
+  "sha256": "04c1c69d99533b157826cc2bfad479bb759279322384ecaa512eb25d24a25995",
+  "en": "That bastard in the shades is right! This is insane!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111476d0",
+  "sha256": "6d861febe1c4bbeffab66f24189834cae21ef737569517e07e8bf7739b0f0136",
+  "en": "Agreed. I'm going out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111477a0",
+  "sha256": "0e5bf7547d3155905651ebdd1b0e9a2b775f1fbe99547c60dff7999663c5207a",
+  "en": "You can't, Wufei! We haven't accepted the AEUG's proposal yet…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111479b0",
+  "sha256": "4e957f2b8ed69bc782a4596460a238833dd56a627e7db828254340c7da9e095d",
+  "en": "Correct. That's why you can't act. But I was never one of A3's people.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11147be0",
+  "sha256": "0d78258b6b78d6ebd9fbcd7bbb78a7773763ce7cc40f2d54c23218ea3ac9bc32",
+  "en": "What?! But you're…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11147c90",
+  "sha256": "84b7a857c392886e013c451efed8971cfa67e8da93893dc0509ecf5df1b21dad",
+  "en": "Even Lady Une has no personal data on me. There's no paperwork anywhere that identifies me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11147f60",
+  "sha256": "eb34b890e88a2ab6a58b79c52bdac4c84fd1ce0ca8994f8d8b4c2e56e21cae0d",
+  "en": "My work with the Preventers was based on a verbal agreement.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148140",
+  "sha256": "d56b10784178b6a614619c09509a7792ff8e25397a9e21b402b73d22d541d135",
+  "en": "That's right. As far as the records go, none of us ever existed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111482e0",
+  "sha256": "c90cfa4d24a8ed5c522e5137207286024606aaa646f1ac521b9c07ca9507324b",
+  "en": "We can't let A3's regular forces get their hands dirty. Leave this to us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148580",
+  "sha256": "290962bc9dd98ef2a3a3da470ad5d726c9c7c8aaf98224cd962e251e89d7595b",
+  "en": "If it comes to it, you can cut us loose…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148720",
+  "sha256": "e8c78fd454ed3773943466f320be6938bdd307ded9fd05c8da4112a47d681ec0",
+  "en": "You…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148770",
+  "sha256": "cfe3fd22ea095ec2ab749c732a217d2e6b992b6e6498f57b763412153c6cb4f3",
+  "en": "You three mean to take all the blame yourselves?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148900",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148920",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148950",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148980",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111489d0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148a10",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11148a50",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

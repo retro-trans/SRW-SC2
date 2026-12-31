@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:21f7c300",
+  "sha256": "34709494cb42ea705bb026bf9673a2c405b2788bf2783fccfcd7a6f77d618140",
+  "en": "The Insania virus, eh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f7c3d0",
+  "sha256": "ee06c92d6d2dd925d42f533098afba45e0b51131fa7f91a8e2a73a5b2068f23f",
+  "en": "I'm normally wary of unforeseen factors, but this outbreak works in our favor…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f7c5f0",
+  "sha256": "54f812c497a8d72bcbb7d9e36c502c58816526f82cf14393bd41014d12dbe664",
+  "en": "It seems the time has come, Scirocco. Shall we begin before the giants return?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f7c830",
+  "sha256": "9768663d373b34d043356a5afa5e814312b90173dbd3ef7e79d8ecbf81f8dd78",
+  "en": "Yes… Let's put our plan into motion…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21f7c940",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ }
+]

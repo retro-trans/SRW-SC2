@@ -1,0 +1,338 @@
+[
+ {
+  "id": "03:14a5efb0",
+  "sha256": "00aaac08d13405bc1255645a5802d01c258355c3e185375e9cff3b8b4fbc634e",
+  "en": "Heine Westenfluss, special forces. Good to meet you, Athrun.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5f190",
+  "sha256": "482e6b105fc02f6f97468a420ac3f7a301b15ff4cbecbe9f039dd4df9cbc3f45",
+  "en": "Likewise. Athrun Zala.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5f2b0",
+  "sha256": "14c64bd19bbf0803a1c6e800848a60a3d773439ba9d0a0e8bc6d7538a4a94944",
+  "en": "I know. You're famous.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5f360",
+  "sha256": "d9215959cbabc41eac998802c49df33187854e4069b24336239fed013781d030",
+  "en": "Still, this ship's a little short on people, but you've got plenty of firepower. Wonder why the chairman wanted me aboard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5f6b0",
+  "sha256": "2bbe3d2021025c8b7668958b59bb4fe3e38e759ee7cbb0c7cefbbc914af2c631",
+  "en": "I can't say what the chairman had in mind…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5f7a0",
+  "sha256": "8f137e214ebf420c6e13089afb37cf403607172e665a90c0325cb7e6f3be93de",
+  "en": "Well, whatever. Out in the field, all we can do is keep moving. Things look different depending on where you're standing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5fa50",
+  "sha256": "b1a1f1c113a1169b8575f72b159b3d2e2d341cca630e69f1578e31d81bef3279",
+  "en": "Anyway, good to be here. The chairman's got high hopes for the Minerva. Let's live up to them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5fc80",
+  "sha256": "d005bdfd21a4e2d557a60b2d7f2d1ac55f14efc8a30578ced3ed8d5b59d7814d",
+  "en": "Yes, sir. Glad to have you with us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5fd70",
+  "sha256": "39dc64d3e7df17815e3b9e9ac96529131924b1e9d5fe1181cac085a4b283f642",
+  "en": "Rey Za Burrel, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5fe60",
+  "sha256": "478fa7daf80a0192918608ca551b9d7a98feb976bd85af08ae6400f391d88ceb",
+  "en": "Shinn Asuka.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5ff00",
+  "sha256": "73cf2aecaed9b9e93268922fc765f8599dafc137328e9a0664ab6473cd7f1dec",
+  "en": "Lunamaria Hawke.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a5ffd0",
+  "sha256": "8e95f3ff5ba38f0ab238141b339dea6a9ba0a0fb5cf2309fdb73a8b6457905b1",
+  "en": "Heine Westenfluss. Good to meet you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a60110",
+  "sha256": "2804baa3827065656b763f9fcfc6e387293e22d41b263bef0b7824205c322415",
+  "en": "Commander Zala, what's our mission?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a601f0",
+  "sha256": "cfd1758115e9d4e38a8191db5de254635c2aa8dec215a997ab70ff5ef7ca35d0",
+  "en": "Commander Westenfluss has seniority, Shinn.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a60340",
+  "sha256": "ba9cf2709ae991c0153b7b1eefc0589af17f2a6ff38abaf40871e730f49a408b",
+  "en": "Just Heine. No need to be so formal. That's how we do things in ZAFT, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a60590",
+  "sha256": "7df35bfda96dc54ed0b6027e42b55c13bcce6a722296058195ac573420d62ff2",
+  "en": "Hey, wait. They call you Commander?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a606e0",
+  "sha256": "7461a77043235b801b0f926764e43a6a81a2d0f174ff6e974fe292335ee42ee4",
+  "en": "Oh, well… Yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a607a0",
+  "sha256": "6c57645326d60ac93a18a5c809131ef50d481cf062fec7d6edbceef4a5ea30db",
+  "en": "He's in command during combat, so that's what we call him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a60950",
+  "sha256": "7cda2e3947ab38790bc11a3f637da67468137c7dd39908382f4739dc59189559",
+  "en": "Well… Hmm. You know, putting up a wall like that and making him feel left out isn't very nice, is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a60c50",
+  "sha256": "0b5e5e8d8c036c1dce2299b7f3db33f84f9f192c053ac1c8daa6f261a2d31ac4",
+  "en": "Once we're out there, we're all ZAFT mobile suit pilots, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a60e70",
+  "sha256": "fb717a997a0c1eb7f9f91a45aeba5e15d4c5d5d9af518901ec72ab757e7958f6",
+  "en": "FAITH, red coat, green coat… We're not like those Federation idiots who can't fight unless they bunch up and follow orders, are we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a611c0",
+  "sha256": "2e099914bf3e9bf5644ef1a2af952c3f5941229377e5b2be18a75fdff97c8e1e",
+  "en": "Well, no, sir…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61250",
+  "sha256": "b943f983b3e2d6efddd7d62dbd265881d02368a4f0d5da30c489110493586160",
+  "en": "So we can all treat each other the same. Or what, are you picking on him because he left and came back?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a614d0",
+  "sha256": "334a8e8a90f2361bec5b1ae10fd0435f7158d1df9684dea300bc1b0b4e335009",
+  "en": "No, nothing like that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61580",
+  "sha256": "f60f6739e524da1de955049a1dac930f7a962c3e9ae185c16e6d1eb5599e3a34",
+  "en": "Then quit calling him Commander, okay? And you, Athrun. Why didn't you just tell them to call you by your name?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61830",
+  "sha256": "b2071a0b892820ebedbc70271c206882e7bc239d6c158a5c8dbdf40613e6af30",
+  "en": "Sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a618b0",
+  "sha256": "2b5368cf191a948810c6f1985c87f9e243c4598a75e27a541b17f423e3f86cbd",
+  "en": "And stop apologizing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61960",
+  "sha256": "724399fc282f6083546a6da4eb4c037d91dd6e43c556e80c49bab9f1bf99215b",
+  "en": "Anyway, from today on, we're a team. Let's get in sync and take those A-Force guys down cleanly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61c60",
+  "sha256": "d0d7e54c1ff9def0dd8e530492894e5b0092fc6d0dc2ccfcc831937d0cb50dda",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61cb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61d00",
+  "sha256": "ad44552a05c2cf7fd5d6c59e25df41cf25480b2e8e168334767da19535dceecc",
+  "en": "Hey, weren't you on the Archangel during the last war?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a61f40",
+  "sha256": "d4234a9946aeb6d3193c97ea92291a3c9633c1dcd154f7bc87b845ae84b24c04",
+  "en": "She's a fine ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62010",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62060",
+  "sha256": "91803c3b2483820d75db21a201bd0d0a21c4108732daafed5a74ce5bd3f73067",
+  "en": "You don't want to fight her, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62180",
+  "sha256": "3b05ea67348422f86b658db728ecc8a31b2c0feb121a4b5f0186b7f93cae5c00",
+  "en": "No, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a621d0",
+  "sha256": "2fc819b2409f245cb18dfd823fda58572caa94540863775c598b2a9b7e58387a",
+  "en": "Then who would you like to fight?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a622e0",
+  "sha256": "d447a37ba546acba081e7091ce2f10eb9d382433cbdb5621789eda8de3a8696f",
+  "en": "Huh? Well, I wouldn't say I want to fight anyone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62430",
+  "sha256": "00e0b77874185db6060a099d4cb19052bbf2dae76a95a0504cfc2d08eaeddb61",
+  "en": "Yeah, thought so. Me neither.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a624f0",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "Huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62530",
+  "sha256": "dd7f55c355cba5a8c10cbf983452b304443e085d3a083bb7e69c4f6559fa3a39",
+  "en": "That's how it is, right? Make your peace with it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62640",
+  "sha256": "d8fee93cc68bbebd944a1768103c98f2fd30e4265ee8a0c6927a5242dde0f44a",
+  "en": "We're at war, and we're soldiers. If you can't do that… you'll die.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62800",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62850",
+  "sha256": "3b05ea67348422f86b658db728ecc8a31b2c0feb121a4b5f0186b7f93cae5c00",
+  "en": "Right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a628c0",
+  "sha256": "db71a196d9584aa5392ee5716ff0e8d32b3b24ecac955196f7ed79d141eb02c6",
+  "en": "Heine",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62900",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62950",
+  "sha256": "7f9968e53e5b84b9cfe201595819b2fb063d9b172a9c5a0a7af0cb89fa43e2c4",
+  "en": "Rey",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a62980",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:14a629b0",
+  "sha256": "f8646b6d7f860f3e318a41563145edacf05e11004bb4f18edd67f96fc3546dfa",
+  "en": "Lunamaria",
+  "name": true,
+  "status": "reviewed"
+ }
+]

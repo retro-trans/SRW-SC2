@@ -1,0 +1,170 @@
+[
+ {
+  "id": "03:210aac80",
+  "sha256": "812cc66d238753249eca14689dac3d177322e132d20973d158292baae7a5d5d7",
+  "en": "Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210aace0",
+  "sha256": "16ca05abf96c032b826b4ed761e71f6dde8db4e4929f6ee93de4a1428998987b",
+  "en": "Where the hell did Ayato go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210aae40",
+  "sha256": "f1aabf3275fa2e9483d58653d1a37a898cc04d6f301a3e0a940b7b8c8feac334",
+  "en": "He's nowhere near the RahXephon. Let's widen the search.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab080",
+  "sha256": "2d4b2c64b5b8db4f56548c9a0e579c200debf132b02dd2035e0be32dd1d64e12",
+  "en": "Man, he's in real trouble if they drag him back to Nirai Kanai now, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab280",
+  "sha256": "253d5453d7f8bbb428c4be1a43be337d90594d6d72b1a239962ed9f5b32a3743",
+  "en": "We'd better hurry or those TERRA guys'll get him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab420",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab470",
+  "sha256": "9a4e06f50ceba6308639ed713d92eaa4c3a9426acd35de3d03cbf2fedb30fe27",
+  "en": "Oh, sorry. I didn't mean anything by it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab610",
+  "sha256": "0fa952a4f530f0b2899f6de7eed7392321bf8f528e32aec3723c9efb9b09df2e",
+  "en": "No… It's fine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab6c0",
+  "sha256": "3cf1af69f9c358dcd6d6bb5c3c0080a22866984cf7cdce2dc4c2887b50c11afc",
+  "en": "(Kamina… You came back…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab7b0",
+  "sha256": "84d773791bc4d06362d20e6c22b680dbd6da71701d2e8f29b99d62e0c56445e5",
+  "en": "(I can believe you're on our side, can't I?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ab960",
+  "sha256": "86f46d1d49caccc8b1a367b5b6bd33d34811307cfaa53af0d3db526167ae8a22",
+  "en": "(Then I'll get stronger. Much, much stronger!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210abb40",
+  "sha256": "86d2e8b3ab217675329b3ab60f40b6f271e786c8072126b240cb406d3894a272",
+  "en": "(So you never have to suffer again, caught between humans and Mulians…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210abd80",
+  "sha256": "c11437b24216bacb3efaa667f0595c307f10c4e65c8e607856755d7b18d8b0b3",
+  "en": "(So you never have to fight again…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210abec0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210abf10",
+  "sha256": "b27e1063816c5691f0e3dfcc6de4c657bc406126b050caf1ac3db35c0375e0c2",
+  "en": "Where… Where are you, Ayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac080",
+  "sha256": "7e088526a0fe03179b2ca5a56df14a35f0991ecd9be2219b20e8a0531f5e7be3",
+  "en": "Haruka! There's a call for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac1c0",
+  "sha256": "dff4bf274414f5c88c886f19945b7db6c80d32539eaadaac1910caa76a8b1cc2",
+  "en": "For me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac200",
+  "sha256": "df518530d242b57c918ee981f2c4f00d82ddda138555285eae7a446cd1935a65",
+  "en": "Yes, from Dr. Kisaragi at TERRA. On a secure channel, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac3c0",
+  "sha256": "a7fb686c7d7f13cf995b119a5cebec28d2085cee5cbe781bac9e5906a827906e",
+  "en": "From Itsuki?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac450",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac470",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac4a0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac4d0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:210ac520",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:0feba6e0",
+  "sha256": "60b4ff059a6868660f59b2b5fcab9522f21420e1152c80af8ad313768b68332f",
+  "en": "Dr. Hazuki, Commander Une! What was that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0feba810",
+  "sha256": "ae42204382229ac3db35769b6aa18dda160894e2e55b9aaba5d1432bd0acc126",
+  "en": "A friendly craft crashed on the east coast.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0feba940",
+  "sha256": "4528484d110d83053b4ea36a0c70674108498063e0b9207e502cffa2d27024ca",
+  "en": "Looks like it botched the landing approach… It didn't respond to instructions from the tower, either.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febab60",
+  "sha256": "b7b5e0d2f62fb2f58b4e623c537dd7e60217e0824634f56c96f85e353b59a1ad",
+  "en": "That's strange, all right. What kind of craft? Is the pilot okay?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febadd0",
+  "sha256": "3ebe6037df1a0dfab52f1a575f03cdd8103ce65aba874f8dc7d46aa54ccb36af",
+  "en": "Judging by its ID signal, it's the Cosmo Diver from our orbital station, Cosmo Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febb120",
+  "sha256": "b41aa168eb38a32d141403ae7f5e893f95fff2132df1d1cc404f8c0ea659ef3f",
+  "en": "As for the pilot's condition… We don't even know who's aboard yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febb3a0",
+  "sha256": "bc830f6d2df4bb56d48d1c28c1a7c4d57693bf65e694248ad623103fa8d7af3c",
+  "en": "You don't know who the pilot is? Can't you just ask Cosmo Base?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febb600",
+  "sha256": "c172fb0903a9a974ef87c042363ae15879db09b2a7117efb3edd66c7455475f7",
+  "en": "That's the thing… For reasons unknown, we've lost contact with Cosmo Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febb870",
+  "sha256": "4a31e31d872c3532a4cd1a9c7b61483066b7bd707e276233291bcd42b887acd2",
+  "en": "What did you say?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febb930",
+  "sha256": "d17a7fdad7997426feb14b1a87ccc117820cd6c6f46d9116af19c04dcd81dcf9",
+  "en": "Bluegar here! Akira and Tetsuya are with us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febba60",
+  "sha256": "0850fba9580ce14e562a73812718319ba84a9ef9475953a76244fc1ae7006ced",
+  "en": "Just reached the crash site. Good thing we were out on patrol.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febbbf0",
+  "sha256": "859afd805567e75673af0c3d8ece1880f8659f3ec35d273832ef66b8de5207d4",
+  "en": "There doesn't seem to be any danger of an explosion. Akira and Tetsuya are down there checking… Sending video now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febbf20",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febbf50",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febbfa0",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febc010",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febc040",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febc070",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0febc0b0",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ }
+]

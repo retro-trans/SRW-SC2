@@ -1,0 +1,394 @@
+[
+ {
+  "id": "03:1848ece0",
+  "sha256": "40bd9b0e998a3111008b04a6a069edb59333a07a26b0272f9d04fdef244322fe",
+  "en": "The Gea Garing's withdrawn. No sign of the Ascalons either. We held them off.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848ef70",
+  "sha256": "3c9bce5fe2d65ad5719b7507c9c107f7a11bede4090603fbe82264b954ff3c61",
+  "en": "Show, Marvel, please rendezvous with the Gran Garan and escort her to safe airspace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848f260",
+  "sha256": "1ed7331a14e8384d58ff5e9ece42adfd11e5bd4bab08681fd1e3b965426bc8c9",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848f2f0",
+  "sha256": "75bd128cc9ba8fa1cdcdc69863b70c07c2684e409f261917060ff0f37c05b772",
+  "en": "Let's hurry, Show.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848f3b0",
+  "sha256": "10d8819f863e97d559db07849021db6d568ba0174d09a096623c18b2cd6debbc",
+  "en": "We should still have some time before the Federation and ZAFT reinforcements arrive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848f600",
+  "sha256": "882379cd760678003043f813bd8a03addac6dd406d57d8f4fddf110674139d0a",
+  "en": "Everyone else, help put out the fires and rescue civilians.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848f7e0",
+  "sha256": "d6d1f13ee754d561e10300d56edf6f08eee389aa9e0624e9366db45899cfdbf8",
+  "en": "You got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848f880",
+  "sha256": "001eb10cebbee1a3625c7e87c0068d61c059b5c284a2fd7e1814e89017ec861a",
+  "en": "A few of you, head west! The fires are worse over there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848fa70",
+  "sha256": "5b5223ed65abe8fbe1ce832878a3ea1faaf8e38a594f647066bf30c0075311e6",
+  "en": "I'll go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848fae0",
+  "sha256": "f80bfd65b7c135db4aecc0d4096fed0d8eac87786befde6b48f4cab354b6a334",
+  "en": "We'll take the east, then. Let's go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848fc00",
+  "sha256": "46bc23f97cd05b8a7c517d41ca7380d5ad2dae3eaa8d447c5ea3f28486addb66",
+  "en": "What's this? Lt. Leanica, I've got something coming in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848fe00",
+  "sha256": "ee3373440e7bcbd842ff986fd05f9736adbaf08cb7df061d846ebf2cb0d49bb3",
+  "en": "I see it too. One mobile suit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1848ffb0",
+  "sha256": "19894f1c5ab0b0ae8bfb441a09750cfd1acf233a57783ac1d09e84ddfbc3adaf",
+  "en": "Just one…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490030",
+  "sha256": "b6461b13e34ec7bf035e960bfe101f87b9f6af358119232cc6b3abd7013cd347",
+  "en": "What's it up to?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184900d0",
+  "sha256": "1a6af84610685e8a66ebb51dbc44b8c3b4663f2e8b5994c8366e8cdb18a53f92",
+  "en": "Forget it! We're short on time! Rescues come first!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490250",
+  "sha256": "841c98ea4868226ce7c3592ace82ff3404915952e59fef7af658a410892d9726",
+  "en": "The heat signature matches ZAFT's Impulse.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490470",
+  "sha256": "283888c96fbf0c9126d079d42cf093af2a7838e1f89cdd585d7472d9e59f004d",
+  "en": "I'll check it out! Everyone else, keep up the rescue work!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184905d0",
+  "sha256": "36ffbb8a56fb74fe03ecbe52dcf6606b7791d23f55508e82bc99feaf7dedc873",
+  "en": "The Impulse… What's it doing here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184906c0",
+  "sha256": "8ea88c198dbc1d10f123e4bf108c861c0f8be5f188c7ff60fe080422f659ea70",
+  "en": "There you are! I found you, Freedom!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184907d0",
+  "sha256": "f1d488f644e0ef5a9f6dd367cb7e2e80d5b9c209695f6a0af1659e133440a289",
+  "en": "Please, stop! We're done fighting! We're just trying to rescue people!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490a30",
+  "sha256": "cc5f3525a8c6a964454895da0a2b5d59a38b6a910bc9bc881d0ae046c2ebbf1d",
+  "en": "How dare you talk like you're some kind of hero?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490af0",
+  "sha256": "93ea3915cc44ba902478d08db1bda79ec785cd9a902c66906b1008be4d640583",
+  "en": "Haaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490b80",
+  "sha256": "9a941d3d4180d57813e26ecd122ac71b2d72678ac703d99ce694e66c10087626",
+  "en": "Ugh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490bc0",
+  "sha256": "7ff1da03f664cd852754beb749ec0f9a2948bd1172a5eb172f6e9c2c36595a9e",
+  "en": "You leave me no choice… I'm sorry, but I'll have to fight back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490ce0",
+  "sha256": "da0d907fb9f1402d52acb8501a55dbd53e76b031ba05f1daccdbcd8b2a4071d0",
+  "en": "You think you can always\nget away with that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490e30",
+  "sha256": "2957539fef84525953a6c3542e446a14dc2f89d4b9ce846e1a071f17d09cd993",
+  "en": "Huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490e70",
+  "sha256": "cd89b5d59c932d8b6d972412b72d393611242a9299c7b97bcdec11169ba0178b",
+  "en": "Shinn, stop! Turn back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18490f70",
+  "sha256": "ba758fe7e180d6b3528b0a597761db5202a1044612770f794ce987fad15eafa2",
+  "en": "You stay out of this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491030",
+  "sha256": "289eeba2bbb6d44ce501f22ac35ce5767206735fb21f8fb8c164a702e6660abd",
+  "en": "H-Hey, Shizuru! Kira's getting pushed back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184911d0",
+  "sha256": "2f16591afe96e4b4adb27ca1a99e230200e42d5a4bae99e1a170167e900ff15d",
+  "en": "Kira?! By one mobile suit?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184912c0",
+  "sha256": "cf313072b1224629ad280ff6dec84496d06c8cd641a9143a1ccc4043791aa888",
+  "en": "You killed Stella! I tried to stop you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491440",
+  "sha256": "4c3aa930b4b14ec0f933197594a4f4739ce253dd553f2a9099aee3997d64c259",
+  "en": "I'm taking you down! Right here! Today!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184915b0",
+  "sha256": "c3f5d1c768af2d672153d86e18a3a39404b6e6832c8e739e92a881dcd0094b9f",
+  "en": "How…?! What's this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491670",
+  "sha256": "f2db21cb747479470ff80e180222c8a268c7eb74909217952195d696cd6e8f22",
+  "en": "Raaaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491740",
+  "sha256": "0c155f4be073c48ec41b151111570a17936cbbca8d2ddcbfb55d506484355185",
+  "en": "Gah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491790",
+  "sha256": "3f2f1ac55f5064792d20e89478e7dcd5a307644569bd0e061c20270744407634",
+  "en": "Kira?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184917f0",
+  "sha256": "f8f89b558da938fcd6a3bb34e4512342d2af242dce388882b7c4e8803e408fe2",
+  "en": "No… It can't be! Kira! Kira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:184918e0",
+  "sha256": "5555b6f7043964c0ee54d2588cfe51eda0d3fe5308e1e5302b29836c09230b45",
+  "en": "Heh… Hahaha! I did it, Stella! Finally, I… Ahahahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491b00",
+  "sha256": "45f24833981db49fd28a402bbc63ed0cc3257f09a21e27304997bae0d1e717e5",
+  "en": "No… Kiraaaa!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491bf0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491c60",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491ca0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491cf0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491d20",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491d50",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491d70",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491d90",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491dc0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491df0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491e20",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491e50",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491e80",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491ed0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491f00",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491f30",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18491f80",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ }
+]

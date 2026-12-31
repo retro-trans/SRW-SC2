@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:20fe80e0",
+  "sha256": "a076c57dbb67deac909438484722f7596e8092a69d4cfec7860ddb09c9a3eeb2",
+  "en": "Is the shaking getting worse?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe81c0",
+  "sha256": "7e49575f6eae0fd97b8f461d9e1dac33bff877002b4da002baaaddf2d522a863",
+  "en": "Preventer Water to Audhumla!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe8310",
+  "sha256": "da678fb04c24a859ad2e3544ec02875a429f55e5d42c6f8041b405b2dff1b80d",
+  "en": "Major Po! Where are you?! Are you safe?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe8470",
+  "sha256": "ee43dd8265e7fe9d8bf42b9864bd229e841d2c301126972ff6b1f35099d2d0de",
+  "en": "In the mountains about fifteen kilometers outside the city. We've got Professor Soga!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe8660",
+  "sha256": "f8cdb0c4c135aa834a19a4474216e92ccf93c4c7a23429ffe923ec0bb7abc5ba",
+  "en": "More importantly, what's going on out there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe87b0",
+  "sha256": "e9f2ec8cb16eba5979b3ac2c208711b9b20d997d7f8e5fd902ac9a1c0b1cd48b",
+  "en": "A Mimetic Beast invasion! They're appearing in huge numbers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe88f0",
+  "sha256": "46810552bccef069ffda786a5f3857f3c1664794efd20555ffff24e522931c5f",
+  "en": "What did you say?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe89a0",
+  "sha256": "2abe849b390470eebe596f8deed5ef53490ab64a8abdeed56e391fec1ee41670",
+  "en": "Evacuation began twenty minutes ago! A-Force is on the way! The Mimetic Beasts will reach the city in…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe8cb0",
+  "sha256": "95e1efb187e95c797a2eb059e0bb0024572605c463f642f0f80708c5c22cef08",
+  "en": "About thirty minutes! They're right in front of us! Noin! Professor! Get in the car!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe8f00",
+  "sha256": "de833bd560a73e77a85e37dcdff57ef96d8d001f7c8eb2f8666bd83752973ebe",
+  "en": "Sally! Look at that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe8ff0",
+  "sha256": "acf9e8b144cd0954ec2c83f47f08a1efc4c3a495b702985f0167fd96ed759c4e",
+  "en": "What… is that? There's nothing like that Mimetic Beast in our records!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe9190",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe91d0",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20fe9210",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

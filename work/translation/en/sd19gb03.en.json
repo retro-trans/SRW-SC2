@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:03fc9630",
+  "sha256": "039a0595db721a37e5af81652f86fdaf0649f7c78ad368927007b47b3f932983",
+  "en": "Curse you, Mazinger Z! I'll finish you myself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fc9800",
+  "sha256": "619386a22d9c3240b25cb7a9a6f575dcca4b590c95cc81399d0f913eba2b0e63",
+  "en": "What the…?! Duke Gorgon's out here in person?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fc99a0",
+  "sha256": "99a34b0809125e05ca0ad87697cc61d9ef7c800e71dad46765037129442259a3",
+  "en": "G-Gwaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fc9a50",
+  "sha256": "7d94c5c8ed780c4ccfa18d57ac618f8ba9a2ca96adc6100c49ee3f06cb81d710",
+  "en": "I must win…! Win here and become commander…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fc9bd0",
+  "sha256": "b60039386ab6c7cfb42f41228c62a199ef9198527146a21a51f217a4d15ae11e",
+  "en": "My lifelong dream… At last… I'll be named commander…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fc9d90",
+  "sha256": "7215607a9e4cf575ea622cfbb76dfa0a7322f000c4f07d8a557639a26fcda8de",
+  "en": "At last… I can set out… for a new… battle…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fc9f60",
+  "sha256": "8cde1933566588d0d09971d2c8760010fee17a9311485ea5d5a9d92790c2b8d6",
+  "en": "So long, Duke Gorgon. You put up a hell of a fight. Say hi to Dr. Hell for me down there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fca230",
+  "sha256": "f25e2fd93ed798cad0715be3b3e02be3e723acfef982c93cbffbba1778cf10a4",
+  "en": "All Mechanical Beast signals have vanished!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fca310",
+  "sha256": "c840eca781d03d1207528d91d9355e8b9787b95bc700d53026f6b67e16c157c7",
+  "en": "We've stopped the invasion. More fighting will only mean more casualties! Ignore the Federation forces and withdraw!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fca6a0",
+  "sha256": "fd273f1794a36ff9da752da241ae14e797f0c70aa2f08bdc155ef4f280398af7",
+  "en": "All right! You got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fca760",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fca7d0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03fca800",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,436 @@
+[
+ {
+  "id": "03:216cb940",
+  "sha256": "f1149e3e27f46e7f18229fbda7a9d9518826dc30af68e6207af26307da03015d",
+  "en": "What did you say?! What… did you just say?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cba40",
+  "sha256": "804ca66b3cc21df84ff85b9926a461c12366c721bb134747895d41b109ee3da6",
+  "en": "You're stepping down as Godannar's pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cbb30",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cbb60",
+  "sha256": "95abf6e6778a2c06338b782a7ace688917adf632b0e6a7747221618a8e0aa10e",
+  "en": "This doesn't just concern Saruwatari. It applies to all of you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cbd10",
+  "sha256": "a490a5921cc65e374c7e7c5d4b7705e6a69ba6ca42601a6fd0052a9f41e3c656",
+  "en": "Until further notice, all male pilots are grounded.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cbf10",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cbf40",
+  "sha256": "f05d85837854d442375cf6d241e863d3993bec9221c399a0f45d812da8d0f3da",
+  "en": "What's that supposed to mean?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cc010",
+  "sha256": "ff0205fe6ab5f0569c553bd5c20b51e3af53d6e6eba1bb4302f308c0fdedf312",
+  "en": "Hold on. If the doctor's telling us this, he must have a reason. Let's hear him out first.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cc310",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cc360",
+  "sha256": "03478815b38ce5f7ea62e5b3af4ee9ee00403671ba5a0a87d42d790296d0aa58",
+  "en": "Today we confirmed the existence of a new virus. The Insania virus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cc550",
+  "sha256": "cf84d8975a1c5c67f7fe6843abe632fd162348e124ad13eb996be8e651df001f",
+  "en": "An RNA virus twenty nanometers across, transmitted to humans by Mimetic Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cc7b0",
+  "sha256": "90e9229801bd8f5b59e1c0b149d229ef22a5e59a888bed594c1d4b94a14b1d94",
+  "en": "We believe it's been around since before the War of the Giants five years ago. Probably since the Mimetic Beasts first appeared.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ccaf0",
+  "sha256": "73f063d12dce49923b7ba604114996c50a813f41889f6d77984cfdcd25c0b3d7",
+  "en": "It's activated by adrenaline and noradrenaline released in the brain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ccd30",
+  "sha256": "1480e9711a887e3bf53647a47fc9e31d279b22cdc85772bf271b24b595b1754c",
+  "en": "H-Hold on! What's all this about, all of a sudden?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cced0",
+  "sha256": "f12628127b7c4a19e841f1ef9a5677b6588169580829d95744e10be642a3e142",
+  "en": "Calm down and listen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ccf70",
+  "sha256": "5b3cb218014ea34f3bdff7af66512f72e9e815e021943e5e4a18ad6def90bf2f",
+  "en": "Most people infected with the Insania virus suffer no ill effects. Except… under very specific circumstances…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cd270",
+  "sha256": "884ef0ed2585287cada014ba7af6f941784c26059444db097911ecd34e987f2c",
+  "en": "What circumstances?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cd310",
+  "sha256": "a208088e09e8b9b9ff5a8415d7852577309c54430ff4afbafb4cbfc91504c82f",
+  "en": "When the infected person is male and experiences an extraordinarily powerful urge to fight…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cd580",
+  "sha256": "d50000bc1097c2c904f86648549c6b5ac0e0fe0efeaad48fa876bc4d9d2da0db",
+  "en": "That primal instinct activates the Insania virus, robbing the host of all reason.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cd840",
+  "sha256": "2c8981cb0cf297e10ac5957ee7e7285ee4ec9dfff52be2390f891f764372a180",
+  "en": "In other words, the pilot goes berserk.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cd950",
+  "sha256": "c0528f5a418d518fd97fc041cc521e2a5ec393fbabef522d4c3b1562233a0e2c",
+  "en": "Berserk?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cd9d0",
+  "sha256": "31275cc0dff67fa7e0d49abbf8807d4182d7e3ed46462d04623f7087be9d6343",
+  "en": "Yes… We've named the condition Rabid Syndrome.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cdb20",
+  "sha256": "3ca18bb77ff4f478d0dc5af4d4c31884422977a1e72e40579e330f435f06958b",
+  "en": "Now imagine the infected man's at the controls of a powerful robot. How dangerous does that make him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cde00",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cde30",
+  "sha256": "a20879614eda964bc182e50f4b36a12ab5e5a4dc9dca62a4afc8f097a141f19c",
+  "en": "I'll put it bluntly. Goh, all of you… Every one of you is infected.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ce080",
+  "sha256": "2ad638975dd68cf5fdb010c58a1fd6d4b498dd5f3bec2c9834bd25a809da4d8e",
+  "en": "That means there's a very real chance you'll go berserk too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ce290",
+  "sha256": "9c309e2929ac1151876021218fae425e5cdf41f063ec74eb05a83771d720398b",
+  "en": "No way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ce2f0",
+  "sha256": "73b90a851c456f34c4933a44e88944962518a6af3df0ed2bf2444f5dd81dd81d",
+  "en": "If that's how it works, we're not the only ones at risk!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ce480",
+  "sha256": "06103c9d731ef55e368fffa234c6716949b9044b3bf1eaec2436f2cf35f7bdd5",
+  "en": "Couldn't anyone who's had contact with a Mimetic Beast be infected?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ce620",
+  "sha256": "e97d6e5101e238a7a7ad0d04b0641a5867cf999025df3dff3502944c5677f634",
+  "en": "That's right. In fact, I've got it myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ce790",
+  "sha256": "74a5e78377b333ba069f77f9a64d975830be85ea80b4e3647e9ed8913f522bbf",
+  "en": "Mom?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ce800",
+  "sha256": "7f11e9f016851e2d63e67d6835316fb99d7bf5e33c49c5bef72cb3c44f80230b",
+  "en": "It took us so long to detect the virus because it mimics nerve cells so well and symptoms are extremely rare.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ceaf0",
+  "sha256": "da8e20de39180db2449b44c4d1e98e1dec295116948f858721f766c50ca1367c",
+  "en": "We're still tallying the figures, but it's safe to say over ninety percent of humanity is already infected.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ced70",
+  "sha256": "6772f46028fb2c39c2a60af264165d546ad79148cfc2a407937f0291fbe3ce41",
+  "en": "At this point, quarantine would be pointless.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216ceed0",
+  "sha256": "07f9ea479b932d3d4ca7a47fd92486d24c43454ddc26878f8272695a68f46e0f",
+  "en": "Heh. Joke's on us. Turns out they won the war five years ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cf0c0",
+  "sha256": "6e6311d714bee96da37b9e734e33b6c98e7bc7b970555914d09dab281a211a3f",
+  "en": "Impossible…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cf120",
+  "sha256": "2bf017c108dc071ab413e82fee7e0d64746974e4e1ddc32421ae60f1df3aa783",
+  "en": "You in particular have had more contact with Mimetic Beasts than almost anyone alive. Your viral load is off the charts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cf460",
+  "sha256": "3f895ed985c5e6cce2c195e3242b401d5f1fd8a8b33568e5e8559e18e192ae23",
+  "en": "And since you're a man, if you keep fighting…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cf5c0",
+  "sha256": "8ae76b2e26c85446a9512a68a65598f561f17d3c0bed1cca4a7c26292f88f632",
+  "en": "Are you telling me to retire?! All of us?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cf730",
+  "sha256": "139ed5d01843cb2d9d64dcf3fa32deac7f4fbc06205433dfd9ac42f6b5df0112",
+  "en": "Think of it as leave. An extended one. Once we find a treatment, you can fly again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cf930",
+  "sha256": "540d9715cb431890e2ab376002087ad24136c57bf4ce438c037f33c55a9e2fa2",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cf990",
+  "sha256": "2440ed18b952a9908ef265327435df169edf9abe434069cff2c78bbd9bee6557",
+  "en": "Wait a minute, Dr. Aoi. We've had this virus for ages, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cfc50",
+  "sha256": "fd74790c3eda28f26ad24fd12f709c633f847f6a1b51fcc00d23a6d849be8341",
+  "en": "And we've been fighting just fine all this time. Doesn't that mean we're in the clear?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216cfea0",
+  "sha256": "1aa977db88e78c048282c2adf96544d9f6c09201a0a1537219d77e06c445b330",
+  "en": "You've been fine so far. Can you guarantee you won't show symptoms next time?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d00e0",
+  "sha256": "8e173fb66595eb7796a436dea7de78ba6765f41353ad4d5202d1e695b1f95e5a",
+  "en": "Well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0140",
+  "sha256": "178c5aacc3512dc9d33c10599339071d4a04d1b8c898903feba926b66db8cc0a",
+  "en": "In these recent battles, A-Force has been proving itself the strongest fighting force on Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0380",
+  "sha256": "23de8c175fac7e120b8fa7b584bdb2f8be5454c045a3e2f3d5eeeea89420a832",
+  "en": "If A-Force goes berserk in combat… who's going to stop you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0550",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0580",
+  "sha256": "d2546d86ffb541909cebb26ccf1eeb22a002e5766b4d1754dffb368387e87da2",
+  "en": "You see what I'm getting at?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0660",
+  "sha256": "cbf913148b7bc2918f77dfb03fdc41a315aa29f577ab2a4d7ec9d4a0b5b2640b",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d06b0",
+  "sha256": "9cfe01f6f39052a6c139209f5cc72f25914d3c3e8caeeaa6cd14d1bb45314486",
+  "en": "(Goh…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0740",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0770",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d07a0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d07f0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0820",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0840",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0870",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d08b0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d08d0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0900",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:216d0940",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

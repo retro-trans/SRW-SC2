@@ -1,0 +1,268 @@
+[
+ {
+  "id": "03:20396740",
+  "sha256": "450cebe8d664e4f5fcba7bbadd29a37c01dea363583be85f8a5741fd1c75a74a",
+  "en": "What's the rush? We'll be back on South Ataria Island in half a day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203969c0",
+  "sha256": "f79b9783eae808e4b75bff08d0e046c468198c1afa102362ce7bc6f9a1f0dc94",
+  "en": "Yeah. Why not stop and put your feet up at HQ for a bit?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20396c00",
+  "sha256": "fad4d16ef7d653135a157765e5deb03ad50782d0ea5eb6159ddda2856bf45522",
+  "en": "Can't be helped. TERRA's called us back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20396e50",
+  "sha256": "6faf6f1e309ed5e09917a8f252335f2a61e4570454c8115e1d0e537da06dd52d",
+  "en": "Besides, the RahXephon doesn't seem to be regenerating fast enough anymore.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397050",
+  "sha256": "4bd9f9bee13ca748e1bdcd03f4b20a3c40d5a4288bb99a5926aea57c8ff036e9",
+  "en": "The only thing we can do is take it back to Neriah Temple at headquarters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397290",
+  "sha256": "c3593c84a2c4a0163b5af188e249167fd18329eca7532e86ec4c7f87e13829cb",
+  "en": "Man, it's cramped in here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397390",
+  "sha256": "958bea59fe40e50aa2c525b9a106e8af89c358c60ff2bd90a102475f9a763a59",
+  "en": "Be grateful you can hitch a ride in the maintenance block.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203975a0",
+  "sha256": "83023347583395b608c0b5b3d91eb5603eecbc0761534c27bd8d637472f75a0d",
+  "en": "Only Kamina can ride in the RahXephon, and we don't have a shuttle to spare. We can't afford to be picky.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397870",
+  "sha256": "bd2c6573a226f424efb974eb2423071c5aa0c644c253f143d2a7f14e2580736e",
+  "en": "I was just saying.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397910",
+  "sha256": "1121d5bef3fec67ccfffdb682a2ea82d260c92de01781dbd7ff663e5cbe9325a",
+  "en": "It'll be a little lonely around here without you all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397a80",
+  "sha256": "ae3236c8226a751c2572b239e3c2823240ceafbd339a1002edc2831f527a6d52",
+  "en": "We'll fight side by side again someday. We're still working with A3, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397ce0",
+  "sha256": "856f2fcdd5199a7ded94ec3c097142c30cc29c5d70a3a56719ca1f475a74ddae",
+  "en": "More importantly, things seem to be going well for you, Lt. Leanica.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397e60",
+  "sha256": "8f18170a34dea7b41874a21c4e7490c55cb6da6318685a07c0b49afa34f96f02",
+  "en": "Pardon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397ea0",
+  "sha256": "8f30fa6682feafee5d61dbe011122ebdfb4827beeea5ab7501c2c4e41fc88462",
+  "en": "It's written all over your face.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397f50",
+  "sha256": "c1e7d4b4bb68b977f12c3ac9be08443d06399b42ea726d91a7a9be08e6a4b7ca",
+  "en": "Oh… um… yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20397fd0",
+  "sha256": "c965e2d74ae6c692e4540d0f8593ded57da100d62eeb34cf9654be9fc9ab2021",
+  "en": "What are you talking about, Haruka?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398080",
+  "sha256": "51e4e750ab9757952a7b247e7951c10609b1bc7028681431a6c820b165763ab5",
+  "en": "Nothing. Just between us girls.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398170",
+  "sha256": "ac95c2a0d37fb49123bc1fae2702b1a94a05040bf4d1c4b1d814c5d83b73448c",
+  "en": "Y-Yes! Just between us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398280",
+  "sha256": "e5e7d0172d6822363c9c1d1a73c65e0718260fc054aaf9891b5b659310fbe8ad",
+  "en": "Well… okay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398320",
+  "sha256": "a28f5f85f52a1b02643c5a3791f0333074e68e7a5b7eb8294775c5d06273eca9",
+  "en": "Shall we get going, then?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398420",
+  "sha256": "bbdb2a0018c680939d755f26bc2be1180fa6ffc127375d7d2fc38330c0ff1851",
+  "en": "All right, I'll take point. Course locked for Nirai Kanai. Go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203985f0",
+  "sha256": "d20d03fa8a18cce25aae47750e9950ac3e1da108eb303d289baa7ae8ba076b18",
+  "en": "There they go…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398690",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203986e0",
+  "sha256": "1eb7ec0c89263070b6b4c055b3982a79a2fe0578c6b873984233b6871c476a30",
+  "en": "What's wrong, Akira? You look awfully down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398860",
+  "sha256": "1c2c4063d4eb96007df27abb5853dcd6b061987887b738e4a3c85e4c5134f7a1",
+  "en": "It's just… I hate seeing our numbers dwindle, whatever the reason.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398aa0",
+  "sha256": "060ea346b71ea203aba8f9935f3275230ccd19a0abda30bbc616b8cd566a5317",
+  "en": "Before Lts. Ichijo and Jenius took off, I never dreamed things would turn out like that…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398d30",
+  "sha256": "9d33abc51688a2f9e4f223723fe667e82a5101cedd0166ae7cd85be3e7c69576",
+  "en": "Even so, I'd say we've done pretty well. Right, Focker?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20398f80",
+  "sha256": "5ce2a82aeafd08e2d538d6aabfe92c34ddd8fd65326936be11efa79fa4bc95b5",
+  "en": "Yeah. Only two losses after all that fighting… Unheard of in any regular outfit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203991d0",
+  "sha256": "62599c91a535227004526e2373f47e2a2f82b62a6e447a5e9479956182093baa",
+  "en": "Don't worry, Akira. Look at Kudo and Sara.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203993f0",
+  "sha256": "3947686683206ed9ac9d3afa30fc2933cc5de6ee8100e97c68276458758a8358",
+  "en": "Hikaru and Max are alive out there. That's what I believe…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203995d0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20399610",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20399630",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20399660",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20399680",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:203996d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20399740",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20399780",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

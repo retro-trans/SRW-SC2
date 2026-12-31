@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:00928c70",
+  "sha256": "a6daca8fdd0fbeffb7d0a7638d4bee980935d831228910373aca230c97196073",
+  "en": "D-Did I… get him? Me…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00928d40",
+  "sha256": "6884eabcb6b811ef15e4b5c565377a90f05039f6d1addeff77b8c02df892a137",
+  "en": "Keiji's pretty good! We might just pull this off, Shinobu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00928f10",
+  "sha256": "dd3ad99129a3ffa94ce9f45694277bddc380ece5bb97d414ea08a33d75b81f4d",
+  "en": "You bet! I know what Keiji can do!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00929060",
+  "sha256": "2bf70fbfe902a92573da75f08a2a8e358b3c9600201aa4197ccacc8a9c8ca33c",
+  "en": "They don't call him the Scarface Kid for nothing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009291f0",
+  "sha256": "a6246237ca42eba8696730cfe19c1a785c43f3a166f61efcacefa66ffb133434",
+  "en": "Really…? That scrawny little kid?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00929330",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00929370",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009293a0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:009293c0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

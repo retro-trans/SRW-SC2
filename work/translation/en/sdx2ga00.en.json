@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:07d44950",
+  "sha256": "ac4566a3ce73cd20d7bce43e0dae2701495ed72d6dd2203cbabde2e071ae623b",
+  "en": "We've been out in the wilderness over a month now. Is it hard on you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d44ae0",
+  "sha256": "3d26d7d518c6921bb0dd17ca5321cf8b082561d5272bf00ab850cc9e8e8d4d36",
+  "en": "I'd be lying if I said it wasn't. But running back to let someone else take care of me would hurt even more…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d44d00",
+  "sha256": "0eb2febc7719005d80a84efd653f30cacb2be5b6c1a0c37ff0e60fac69eab789",
+  "en": "I'll do anything to get stronger. I swore I would.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d44ee0",
+  "sha256": "344c80e126991915fd76278fd825f0543d2f6192df3cb9dec055458e8d03e8a7",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d44f40",
+  "sha256": "ef5c2df3a2c47f56f0858b8932e79e099d0d27c75d995767fa85b3b262cf363b",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d44f80",
+  "sha256": "708f8a54181a7b56aeb584d14082ecc06f69766136630f4e88e0683bfda81cab",
+  "en": "Is it them, Ken?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d45010",
+  "sha256": "0345c7b7fae170a2b9810d829539a448fdb18d0fe33e3990ac3ac899b9e31efb",
+  "en": "Yeah, they're close. How's your machine?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d45130",
+  "sha256": "1f48aff4d7b64b7a5f5c7549fd194919ec665fd94e06003f9568f78f185494e1",
+  "en": "In top shape. I keep up with the maintenance, just like you taught me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d452f0",
+  "sha256": "71b56122468cb02069635732760d5c4d30f2144a8573f626872a63f72ba787a6",
+  "en": "Then let's go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d45390",
+  "sha256": "86de6a532ed5a9c1bd51a1ce00ebee743f4a33ea623d79bc7876b4fdb4d56ce6",
+  "en": "Ken! Look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d45420",
+  "sha256": "ab2288617e188532c9ca52b652f6c5582a37acd51fb0ef84e00e0a316068a19c",
+  "en": "A nesting ground!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d454d0",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07d454f0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ }
+]

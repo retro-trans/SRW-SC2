@@ -1,0 +1,314 @@
+{
+ "01:000c3560": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "8b5b7258cd57039fa5ad83c8e6783d4bad99153db243405ca85a4e0ad9ebeea7"
+ },
+ "01:000c35b0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "e2518f0db27d1a6a9dee4da6bcc82fe15480d32e159d06fb580ad7d099e40719"
+ },
+ "01:000c3600": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f3841c273de186ec73b16bbdf003fdc3fdc76fe534625df634f47f0cc1a65baa"
+ },
+ "01:000c3650": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "e9e81016dca1a987a6377ddc2ac9df6e3fd700a5ae7a42ed8c2c9fb503083af3"
+ },
+ "01:000c36a0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "8e6571960c9d88219d84b82c9b4b200e903a93511de18a03f14165521cff894e"
+ },
+ "01:000c36f0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "0fcd17747027a198aa6bf80b401b9bc1cf44c5be349d01aaafcf153c1ab9ee50"
+ },
+ "01:000c3ac0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "bb72bcb45ecd28b2772be9e102c95b9902e9465aed55c714b439dc119e5caa7e"
+ },
+ "01:000c3bc0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "74800e040368ecaa5856f6794d5e970a55c1a4895428de9077f4dc3f287e5bd6"
+ },
+ "02:001678b0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "dfcf71214c913f828bd7ae3022e27f6d31a6eb623520f9e0532c5194e9f4f5d0"
+ },
+ "02:00167910": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "c6392ba6a1c2c7b20be9df6af7237eb1ad9147d5cdbedbc95fa090ce312951d0"
+ },
+ "02:00167940": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "c6392ba6a1c2c7b20be9df6af7237eb1ad9147d5cdbedbc95fa090ce312951d0"
+ },
+ "02:00167970": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "944f75b1f9e38e14abb67509f216291460102dfa9fb26a008371ee2b98cd625c"
+ },
+ "02:00167990": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "944f75b1f9e38e14abb67509f216291460102dfa9fb26a008371ee2b98cd625c"
+ },
+ "02:001679b0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "944f75b1f9e38e14abb67509f216291460102dfa9fb26a008371ee2b98cd625c"
+ },
+ "02:001679d0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "dfcf71214c913f828bd7ae3022e27f6d31a6eb623520f9e0532c5194e9f4f5d0"
+ },
+ "02:00167a30": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "0ded202c3842fee3219fe1a500d33119d20d72d8af0145465ed56a55d9da4566"
+ },
+ "02:00167a80": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "2b0892e7149e6846c4ec6df8b7d19a246ecccd6032522118353fcf1343b9e3be"
+ },
+ "02:0016e320": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "dd4dc4b171ca621ab7f4f4a034bfef83f4170e8d05c3ee7e8452cbade4d8de49"
+ },
+ "02:0016e440": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "31bf84f0feb45e87e78214a7e3d78e7ce486a5e0205294dc845526fd305e5ddd"
+ },
+ "02:0016e510": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "388b55ac3d9d0868006f235105b022dee1175d5e168761a09572b512df88e3ed"
+ },
+ "02:0016e530": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "a23a12871d962becc0468181a442274a50cd4075691f3c5fdf2ce4ebd9389b7d"
+ },
+ "02:0016e6d0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f2b14b671b95b4354a15648d55b588af9179f7be5dbe656a26dd242fec0788d8"
+ },
+ "02:0016e8a0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "304ca2b3a63323e8227605606ec96e74d5cab512953958f2b5a8071d8a2fdb83"
+ },
+ "02:0016e9a0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "d743f2987e5cd6c2105b4ae75db6c14e512b8d7947b87ece93e8a16c5c9b64a3"
+ },
+ "02:0016eab0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "71c02440df2f503755f717f50885ad70940389e0e81168f333c0ddde48494010"
+ },
+ "02:0016ed10": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "9b68ec0e8868763d879c667a39ad3c340c5f45d0332caa3400e59ed4103bdbca"
+ },
+ "02:0016eeb0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "66a8a2699bdd29edf89356826fb51f8c62436de686d824d316a857eea13f59e5"
+ },
+ "02:0016f130": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "51d42cdd4ad69c5d3cc17b442e270153088c0007d11f1b2767dc6f875591d35a"
+ },
+ "02:0016f3d0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "4fe07fdb251efeb7e0a88bab7200f222cbd65c4f8168c7cf5b5e0075d25faf94"
+ },
+ "02:0016f520": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "6d1a0abee6e1325e31a519678194f9dba04aa7b13446dc01e5466136c77241f0"
+ },
+ "02:0016f640": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "eedf176e61580cd5802d268c665ad84b66386e5cd5f3e6f35f7d658a3e4f2a23"
+ },
+ "02:0016f880": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "8e6571960c9d88219d84b82c9b4b200e903a93511de18a03f14165521cff894e"
+ },
+ "02:0016f9d0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "b9ffa3f9f89769e386588a309670368fd49807804a404a3f3226d0f1f50fd92e"
+ },
+ "02:0016fde0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "72b77ae643bb50f61a60eb6d228838e83b61c6e02df432fccab84b29e26bfad6"
+ },
+ "02:0016fee0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "12fe7e944f918233ee9b7dc5276e8c6f684f5afc0546191d0f119b272b082e82"
+ },
+ "02:00170200": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "aa12d9153b8596b283ff39676dc9e9519b02a35aaac31fb1b94e3433cc238d78"
+ },
+ "02:00170590": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "06e9b9cdc58e1d6411787a7558e085281e73b7939dc37b17c8e9b05c330c0320"
+ },
+ "02:00170d30": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "12b81aad3958fc9f427a0df7ff25c2738b913abdad9c8475bdca9584fe84368e"
+ },
+ "02:00170e30": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "98165b43814dc2c82765f810d2c6533f374fb6a7d1e047e80c7a881912ebda14"
+ },
+ "02:00171470": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "5c338e4dc10c04ac7005c6b4dcb6a0b442c26e2ef7d9938d74d490a07845c9bd"
+ },
+ "02:00171920": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "4eba9aef9474bee50acc6ffa693f2051c2b371c22ecdf69fdce72a161bd726c8"
+ },
+ "02:00171d40": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "53908666a2108ef671df52947f8701c6a79e0d4bd7cf21d0530a70771001c7e4"
+ },
+ "02:00171f10": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "6fe00410221363fa1742bea3bf576fd01dfb54887bce83f1279adf65af97e79e"
+ },
+ "02:001720c0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "e58de1017a37f2ff9a31913d0f98a6f195d979cdda7dec2911d09106eeda4057"
+ },
+ "02:001724d0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "53cb13769111d244b3f030fa244dfd0e56e501ae7225de5c8b2538691876522b"
+ },
+ "02:001725e0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "25845d93486237c5301a63d7b65c31e5cc0e53ef7db510a7322f970650f7431c"
+ },
+ "02:001729d0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "4d65d2f51772011cc8ede6d521b29b81d8f36ef80751410a39c8c1821afe933d"
+ },
+ "02:001729f0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "5586344d36e6aed52a19aa7ce9e5d827b36d3b84e1cb1afcfe619885f3e26902"
+ },
+ "02:00172ba0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "4309dfa5dc7f48ce86a6a57c0899264b9134120894dba92f6c93ce244076094b"
+ },
+ "02:00172e80": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f4ee49d05c5528eaede7d3f743749539d0cd4b5265f64e5d358b24711aa76115"
+ },
+ "02:001730b0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f52616bffa79418e517d7714fd623092989b59627ae04ee7a9d77e8fe3a182bf"
+ },
+ "02:001733d0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f7ab072817153e1254f5881a6e599cb8e4f2c76ae239eeec468dfa309166b16d"
+ },
+ "02:001735b0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "3fac11d0e4acab41eb2561103e3f30690564f297b39e12852b608f1a05579b56"
+ },
+ "02:001736a0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "5444d2f1798e799d0e149bfa95e60b8e4c475389716ac2c826dbfeac92050d62"
+ },
+ "02:00173730": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "ed0875f0222c1a780911bb03b1fea1b679a81b958fa8ace4542991d1c49027b5"
+ },
+ "02:001737b0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "70f62b1a5e47d723dbe80bb6c162729ba94e42d3015a77027c2577e5ea156a51"
+ },
+ "02:00173d20": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "47b56e9a675dc2168834412e0dde70432836c0eb5bc69d193c906496ce2f0c8d"
+ },
+ "02:00173e60": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "8e487f919ee5860ef78055de77e693e359bd4b96e331c57e8f253de6824c9494"
+ },
+ "02:00173fb0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "907f23f030c45477844ad7d7f9b6ea0829a9eeb5af4ca5b9adfc5984e70e7a6a"
+ },
+ "02:00174160": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "708707ccea55e332ff2cd0d0b7c2312148be47e53e7e52a596e028274e517802"
+ },
+ "02:00174290": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "ee28a0dfa8689353c0bcbf91e857a771fc16c897c4c7c3ac37d1ab053d92e0cb"
+ },
+ "02:00174350": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "90f1830baf9110cff6ff4a9fda369e22d380acea4d26dfa8b36648f99045a6d3"
+ },
+ "02:00174560": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "7dcecf761d89edec8693f24fea446154248d225cbc38ae89a9e4375a4c6b9e4d"
+ },
+ "02:00174680": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "68e4f426ef8386b4f2e16829096bd0ab1c85f2abdc0f886ddfe78991f1ae911e"
+ },
+ "02:00174900": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "edc33bec5a841817896ce8fda28c8ada92d4c16abad08a06f5ac38921f392f7c"
+ },
+ "02:00174a30": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "7a0af46c5d1b30fe2bd529ab120b18c2080fe99fe9d513dd5a3633236c9f1e38"
+ },
+ "02:00174ae0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "628be19d917209a271a15134e92466389f2be420b6b78e915b379acb09659d21"
+ },
+ "02:00336a80": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "fb30930ae7b01aad3d57c14a02790c7c49df1fcd3987fe805821fc9275770f72"
+ },
+ "02:00336aa0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "bb0bc326e6b21b372603cb51db4f9bc1019423f7462e771c5480e6bc88761bf8"
+ },
+ "02:00336ac0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "1fcb9becd95b28308c41569401820bce19d1ad5f84ebed4643990e386c5efa6d"
+ },
+ "02:00336ae0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "7ab9b1dfb5c2d37f29c63f8df2a90b3c867cc2c60a5268ea926553ef3289371b"
+ },
+ "02:0033a9b0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f8eacf5782d1051a9f42518b78b118a1c43c655fed6154df02914c4d286c8df5"
+ },
+ "02:008213a0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f8eacf5782d1051a9f42518b78b118a1c43c655fed6154df02914c4d286c8df5"
+ },
+ "02:00a4fbf0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "f8eacf5782d1051a9f42518b78b118a1c43c655fed6154df02914c4d286c8df5"
+ },
+ "02:00b6c1c0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "fb30930ae7b01aad3d57c14a02790c7c49df1fcd3987fe805821fc9275770f72"
+ },
+ "02:00b6c1e0": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "bb0bc326e6b21b372603cb51db4f9bc1019423f7462e771c5480e6bc88761bf8"
+ },
+ "02:00b6c200": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "1fcb9becd95b28308c41569401820bce19d1ad5f84ebed4643990e386c5efa6d"
+ },
+ "02:00b6c220": {
+  "reason": "Unchanged numeric value, icon or placeholder",
+  "sha256": "7ab9b1dfb5c2d37f29c63f8df2a90b3c867cc2c60a5268ea926553ef3289371b"
+ }
+}

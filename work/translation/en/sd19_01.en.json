@@ -1,0 +1,520 @@
+[
+ {
+  "id": "03:1500e330",
+  "sha256": "43aa120b1cbe3728d6f2fbe0e311729ff3107f18f4a89ff4ac81a5682908ac73",
+  "en": "Mira…? Mira collapsed?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500e420",
+  "sha256": "acb3dc23997b48c955a9f50db48edb30359d5f73e62569d93e5302e4a25f9b53",
+  "en": "Yes, all of a sudden, in the simulator room… We managed to get her here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500e6a0",
+  "sha256": "400181ace02259990e16185c7e371e8547f0c4b577780a74836b23c83b9a034c",
+  "en": "I see… Thanks, Hikaru, Kakizaki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500e7d0",
+  "sha256": "eb6ac181274a4955f092fe3bf390c417feae02e263e73625e837a5fee175c0e0",
+  "en": "Hey, any man who'd leave a lady lying on the floor isn't much of a man.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500ea00",
+  "sha256": "9d200d08b1b98feeda8fcf21ef81e3e82c9fb5899dc8ee38be88c51910259544",
+  "en": "So, Captain Hayato, how's Mira doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500eb00",
+  "sha256": "57bb1cf5e839f91024b75cc0dc21fff6eb51219b3951afe86b33cce8b93d4010",
+  "en": "The medics think a sudden drop in blood sugar may have sent her into temporary shock.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500ee10",
+  "sha256": "76afe61cf17c14ef55f952e8a175130cd0d27976871e9459cc1d3ed3bfb338e5",
+  "en": "If only Dr. Aoi were here… Hell, I'd settle for any decent doctor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500f070",
+  "sha256": "a4e2972c94ce999749ee1bb6dbf0adee0fc00ea0eed3480b50a7dcd86da2aac7",
+  "en": "It's Mira's first time back in the cockpit in five years. Of course it's taking a toll on her. Thank goodness it didn't happen in combat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500f390",
+  "sha256": "29ad305036620925cfdf23c03cd109f46e326539b6387986134c8e380030691c",
+  "en": "Goh, it's too dangerous to send Mira out for a while. For her sake and the team's.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500f650",
+  "sha256": "afc8e8a89ca7a1364a69bd099e21f39f0c40f6420316cf8246f41f9633e18a4c",
+  "en": "Right! Shizuru and I'll fill in for you, no problem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500f810",
+  "sha256": "e655230883ee8b27006e6a1b5e80b87ba3aea32c1e717086c1a82ab6984743e8",
+  "en": "But Koji, the G-Gunner's built for long range. We can't take Dannar's place entirely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500fa30",
+  "sha256": "8fda501284fc9407e26c65a53d9beaacfe785966d352d7d4ada96be695a20d59",
+  "en": "Well, sure, but… Man, if only Anna were here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500fc30",
+  "sha256": "f0f82f9950422487656b72365b986d25130cba73073a1410ff2e2726de4d6a8d",
+  "en": "Enough, Koji. She let her personal feelings come first, walked out on her responsibilities and ran away…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500fe70",
+  "sha256": "49a8cdeb6573c2ffb6fa240978a857e72b2b639cca6c748b5a4f89a52f01faa4",
+  "en": "Uh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500feb0",
+  "sha256": "6c5fdbb4e7353e1c583ab27ce11d0298b1021a90ce7d06735d76c679aabf9360",
+  "en": "You're awake, Mira.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1500ff70",
+  "sha256": "d49e052fe6a28fa776df0d6f6017482b9ff1d3af72fdacc53c8b995d9f767ef5",
+  "en": "Where am I…? I-I'm sorry! Have the Mycenaeans… started their invasion?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15010130",
+  "sha256": "83c01fa85201e845c0829bef7ad756191fe2bc1f9ec3290c5df7af64068fc668",
+  "en": "Relax, they haven't started yet. Just get some rest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15010300",
+  "sha256": "5f757d44423b00722169fc981fdb8be563b35fb2e2ae901b746814a8602cef17",
+  "en": "Um… We're sorry. We're the ones who asked Mira to join us in the simulator.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15010550",
+  "sha256": "de78a859bd89661fd5d700f3ba4c9250e4e480fb1b1922e529e7367722522ca9",
+  "en": "Yeah, we're really sorry. We knew she was still recovering, but we were short a few people, so…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15010880",
+  "sha256": "b2b0aacdfd492bf9ea3eb0a259859b7cd35deb06d6acff4cd65d5d43fc07801f",
+  "en": "Hey, what's the big idea?! Show a little consideration, will you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15010a80",
+  "sha256": "d9039478065d42fb8a63974da5f7ff3468f3bd7f2ea9c6a94a83027316cf158a",
+  "en": "It's all right, Koji. I really do need the rehab.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15010c80",
+  "sha256": "bbaf955f1d31703244192d5b7408720e852d9bc9fd8d4cecb2d9f1a29a87fbfc",
+  "en": "What did they mean by being short a few people, Mira?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15010df0",
+  "sha256": "900b2b1db141f8ab0837f8cc89dc4c929a2aa306529e1a5882a4cbacb1ace56a",
+  "en": "We were sparring with Lieutenant Tachibana. He's reviewing all the data Tsurugi and Kabuto have gathered fighting the Mycenaeans…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15011120",
+  "sha256": "95ac2837a6e1cc682cd6131125679dd265ab97a871e6999068dd976a8bd6105f",
+  "en": "You know, that guy's amazing. He always looks like he's off in his own little world, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15011340",
+  "sha256": "f0b4544f7ff38771ead6355c46759f7bd9fe56fff6332a864135050d476800a3",
+  "en": "I hear every time he gets back from a mission, he goes straight to analyzing the combat data. Doesn't even take a break.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15011630",
+  "sha256": "6eb219575ada642413f38aec078a01b7bc2a66f35af5a4d2825799e4c8a4386d",
+  "en": "I can't decide if he's dedicated or just a training nut…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15011780",
+  "sha256": "70e020da142a5bd5de85bac0a2a14f273fbcf6d07adc86a6f481fe0bf6746135",
+  "en": "Lieutenant Fujiwara did tell me he works a lot harder than you'd think.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15011990",
+  "sha256": "852a141bbc0124cbe9ba36d66e50de06cadd4f2a30d72877e1a60e2c2a3d9a7a",
+  "en": "Even so, there's something almost desperate about the way Lieutenant Tachibana's been training lately…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15011bd0",
+  "sha256": "6f845b4cb36dec8810aa2132a76fb2977795ddb5872db89ecb3d24ab31ca92fb",
+  "en": "Wasn't he the ace at A3's academy? Didn't you know that side of him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15011ec0",
+  "sha256": "7f963ab5fb9a6dd674b4943cc8df764c64b853c96b6f3aa6a3154de690a0dd94",
+  "en": "Oh, we didn't go to the academy. Max and I were drafted from civilian life, and the commander picked Hikaru up somewhere…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15012230",
+  "sha256": "67154e009fff1fdd4c4f3b3daf7e2bd9e6c29850a20af18a666e51cf9bc89bee",
+  "en": "Somewhere?! Give me a little credit! I was a pilot on my dad's racing team for years.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150124d0",
+  "sha256": "1c03412047d2f8209e8264b57ca5a90ee25458a37a61c5cfee5e22306b5aa31d",
+  "en": "Well, anyway…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15012560",
+  "sha256": "0480e7a6664816c67b79caa0f334f61d46a7df740365c8ca7291751437e49040",
+  "en": "We only got our commissions because they were so short of people in all the confusion when the super robots disappeared.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150128d0",
+  "sha256": "5cc9b96a94e282d60f30733781511376facdaca895b7bd81d0291ce1f9ffab3b",
+  "en": "Without the academy, normally we'd be corporals at best by now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15012ae0",
+  "sha256": "3388da0d4fc8d14a1dd891046dbe85208816c368a72dc40a673c54c06ef81f4c",
+  "en": "So you came up through the ranks on raw talent…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15012c00",
+  "sha256": "7413ec0934053532cfbbc1089b1206e387cacce18ea85a9e0988e048a8a3b143",
+  "en": "If you'd gone to the academy, do you think one of you would've been the ace instead of Lieutenant Tachibana?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15012f20",
+  "sha256": "aab6f10e13ae34d95e8992578022d29234cc27f6253da0ab0433704a058757f2",
+  "en": "That genius of yours, for instance…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013000",
+  "sha256": "21a889ddcf00fbe54234c705cfe1fcf4dc33706dad710087df0c0b7a01ec9259",
+  "en": "Well, I mean, sure…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150130d0",
+  "sha256": "0c68ebdfdf79b4c092b6ce4750a0e3dfe7aebfb97288a748b9966c409bf46868",
+  "en": "Max probably has more natural talent, but Lieutenant Tachibana's a hell of a pilot too. Why do you ask?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013400",
+  "sha256": "b2c9861856b5549b19b7b07b8ef5eb884dc04075c6fbbb1eaf812fb937ab5f3e",
+  "en": "It's a question of aptitude.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013480",
+  "sha256": "9ddb5ddaf5b01e2a4f76c78b849d485cb34a196bec409076208ec8a2cc0e5f0c",
+  "en": "I wonder if all that hard work is what made Lieutenant Tachibana an ace, gave him his top-class flying skills… made him who he is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013800",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013830",
+  "sha256": "820dc2b25d9222993939d2e6db78b456d84b3815b3424fb89b2ad73c41e2b23f",
+  "en": "The other pilots here all have some natural gift for it, to one degree or another.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013b70",
+  "sha256": "9ad0cd2c37ef50a62ae01f9a459beb7c65e532d0ba0f4b3bb6907d3b9b468373",
+  "en": "Me, Koji, Shizuru, Mira… Same goes for you guys, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013d30",
+  "sha256": "7e000053d4544736d15dd27782a0edabe16ad104a188a035574e45bdee9302b0",
+  "en": "Talent…? Hmm, I don't know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15013e50",
+  "sha256": "77b0b4b3e590911c614863fce2d54523303e50f42c0b1cf3dfc72a217d2f0231",
+  "en": "Oh, this guy gets by on guts alone. Skill doesn't come into it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15014030",
+  "sha256": "83688def517519bc92ed4565d4b54da7f2f86d03e724011c9ea0e8919d602d65",
+  "en": "That's right! Guts come first!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15014100",
+  "sha256": "b86a394c6e795ada9547b16f32fb61b02989919a225506537434705c83736730",
+  "en": "Hey, what are you making me say, Hikaru?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15014200",
+  "sha256": "2e61e23c9e5affe6fd68f57c3de120f7e21e0695039b9a08ff8b1521f645ec2f",
+  "en": "But you're both here because Major Focker saw what you could do. You can't deny you've got talent, can you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15014520",
+  "sha256": "a4dc525ed8b879a0b2f64235c50105634fd35d440ae20adba9f2445c11088445",
+  "en": "But Lieutenant Tachibana…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150145f0",
+  "sha256": "116483fc227956d7f005e06b7d395cffb8a47ec3a78755909cb6d84799b39cf4",
+  "en": "Yes, Lieutenant Tachibana's different. That much was clear when I trained with him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150147f0",
+  "sha256": "845cd5320ff948db7f4ff3a6f090c6a640391a47009f5fd2a468313d170db4cb",
+  "en": "He can't rely on his instincts, so he puts a lot of weight on analyzing enemy data…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150149e0",
+  "sha256": "ede37ae3ed1ba4040577b23eb745f11145845c4f6df589e6b0bea4d61c4df822",
+  "en": "He drills himself over and over, honing his piloting skills and his responses to enemy moves…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15014b80",
+  "sha256": "70449637ef632f680895027c57800d0ded98cf104e8bded780b5ee3b60727ee9",
+  "en": "He's probably… the most ordinary person on this team.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15014cc0",
+  "sha256": "6970520afb4fb3d0c880d1e71fd5eb0872ed9d6dfbbc20bca2ce15c94994cf8c",
+  "en": "Huh? Mira, isn't that going a little too far…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15014ec0",
+  "sha256": "78cfa4a8513352ba5c3d4f3e9543f544f14622dc99858ffde98ce62780a7d1bc",
+  "en": "Don't get me wrong. I'm not putting him down. Quite the opposite…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150150c0",
+  "sha256": "8e3c8f8a92e68a363f1fab837e635e19f92a320e7fa7d4e990c3f9ab242b68cc",
+  "en": "You're saying Lieutenant Tachibana's earned his place here by making up for what he lacks in natural talent with extraordinary effort.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015440",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015490",
+  "sha256": "43c9d533a1db36827959b85b59998d33e9e7081e55b2a20f7d988e386aa79cda",
+  "en": "Hard work, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150154f0",
+  "sha256": "902a22541e7974c1d25c096d3cdf6e652c1064c7bffb7d08504ef12dbe60385e",
+  "en": "Hey, Hikaru…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015570",
+  "sha256": "973dcdc54579f3d8b65f845826260d23a60a5914976aa4275320bb5df479cc2d",
+  "en": "Yeah, I know. We've got two hours till our next recon shift. Let's go give Lieutenant Tachibana a little more of our time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015880",
+  "sha256": "6dfad14cddf3351c25a97dba977b2127a3af4101c7fab779be5f203b410ad2dc",
+  "en": "We'll be going, then!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015980",
+  "sha256": "1d7a5dc019745520b0274769364381b584ac49103d601972bba03170ceadf2bc",
+  "en": "I can't just lie here either…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015a90",
+  "sha256": "89117eca2f0ed8b8f844a320aa70fd25b53870995d776121675276492937366a",
+  "en": "Don't get up yet, Mira. Resting's your only job right now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015c00",
+  "sha256": "5901b9c7cd18dfd9345160fa934ae13758a8d72e1b20dabfd2b8989ceaf26209",
+  "en": "But… the Mycenaeans could invade at any moment…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015d60",
+  "sha256": "12f92c53587e660a466c0e87806e01957787cdc675d48d79a4ffdb6696949c23",
+  "en": "Goh's right, Mira. You need to rest now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15015ed0",
+  "sha256": "85e54bb0579c3024d1c8ce0499924a79858cfbc22cf0431e1512ad70d6c8511e",
+  "en": "Leave the rest to us… We'll find a way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15016060",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15016090",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150160b0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:150160e0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15016120",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15016150",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:15016180",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

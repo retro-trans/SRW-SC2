@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:035f0c10",
+  "sha256": "d917c21db847c3a79aa9c4075935549b211e83c7742e6bb5b30e98d31cd84efb",
+  "en": "What kind of armor is that?! Even after all those hits, nothing's gotten through!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f0df0",
+  "sha256": "511b5f3a40439278c65ed16f9e5c137a3a4451f361ad4d77dfcdcb0d99fb15a5",
+  "en": "The damage\u2026 It's healing! It can regenerate too?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f0f80",
+  "sha256": "1cd10a8d99d3ab750bb2995e62aea23ac28c06dfd1adb830abcadd61d26fc228",
+  "en": "Dad! Run! Can you hear me?! Dad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1120",
+  "sha256": "535a63465e864c82115c28edec984e180f8afd567fe6d200815f598b8140d002",
+  "en": "It's here\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1180",
+  "sha256": "021b09c12ad0f065e1e31146816a36708694adb93299ef81e9f7df03f4e9a627",
+  "en": "Masato\u2026 Someday you'll understand how your father felt\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f13c0",
+  "sha256": "33f4ca23e04c140451568ef4ad02d41b1967a4cc75142a717d33ad39dced3ffc",
+  "en": "Stooooop!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1450",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "\u2026!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1480",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "\u2026?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f14b0",
+  "sha256": "989b36914a4cb22988d8a79ca8f8382395064d71566b61dfa2ccf48642a5b2da",
+  "en": "Daaaaaaaad!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1590",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1600",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1630",
+  "sha256": "a80b55862b7f5ef6ff2089b025cafed6c675b0f2305944e4622aee7d583da295",
+  "en": "Masato's Dad",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f1680",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:035f16a0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

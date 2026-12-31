@@ -1,0 +1,653 @@
+[
+ {
+  "id": "03:200bcf80",
+  "sha256": "dc3df4f9fac05d0aa3aa3f59700db777cc1ee3ce40fe2dbb5456329ccdf2124f",
+  "en": "(Sara, Chizuru, Anna… I'll get you all for this! I can't believe you did this to me!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd250",
+  "sha256": "b086b2d9db4e8ea97bbe0d9a0a121ab430f5aa90adbc4a5a54d1c4faecc2c0a6",
+  "en": "(If I had to share a room, wouldn't Sara's have been the obvious choice?!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd3f0",
+  "sha256": "ba354ccac548f1e4d0ec8ea4a736ea1a433f95106c467bec4408837b42de720c",
+  "en": "(Oh, no… Here come the nerves…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd530",
+  "sha256": "f7c2938d78b0269e4b3fd1fef001b1cb48f375238fc02457794d0fd3e3a49f09",
+  "en": "Um… Lt. Leanica?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd5e0",
+  "sha256": "ecf7fde89e1069f5b6c4e3a0eecf122d9519d86bc6e7703a1d2c4ac6ecda9290",
+  "en": "Y-Y-Yes?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd670",
+  "sha256": "9e6cc59c04f7ea2d3411d56880fc8516f8e9148bcc8acc229ebf36b1cc855e1e",
+  "en": "You're still mad, aren't you? About me disobeying orders and launching without permission…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd7f0",
+  "sha256": "c6c95c39fee17608e52ecfac705911e3a3ce7dce53a367159401da8f63db8d2b",
+  "en": "I'm ready to face disciplinary action, ma'am.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd8f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd940",
+  "sha256": "f1733fea439d91be7051ab3cd4c53283495e52a08c393156ed4203fa37989b3f",
+  "en": "Pfft!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bd990",
+  "sha256": "5569bab7667824800a310ea1e44bf227387584d60fabdbfcfa2ef37b35a9e1d1",
+  "en": "Huh? Did I say something funny?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bdab0",
+  "sha256": "7887cf987c82ec870bbc906f61a46df86b215f0c04c5eafbc2163e75f13844ac",
+  "en": "No… I'm sorry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bdb70",
+  "sha256": "fcbb3d5baaed09cce31fe15475adf35f0b372dbbb9c1a8e510fe9a75132a29dd",
+  "en": "It's just… you're so completely yourself. I suddenly feel like an idiot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bddc0",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bddf0",
+  "sha256": "7d53b920e277133479d8b7fe63c6445391283a95845d39beca6f13f371275d80",
+  "en": "Oh, I don't have the energy to be angry anymore.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bdf00",
+  "sha256": "8aa5203a3b6bbc8161f1a7ae0c14b2629544566dbc051e36b6d98227cc1f04c9",
+  "en": "You're feeling better, then?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200be020",
+  "sha256": "d38a596589a46b32b5e3c5f7e8c7f306a53185f2a0b7b689268ee60db3dff0b3",
+  "en": "Yeah, for now. They want me to stay in bed a while longer, just in case…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200be250",
+  "sha256": "56c9f556b5bf6c57d1195af3f85cd6043f78465950c4a7bc9a58cd2729660ac4",
+  "en": "Thank goodness… That's what matters most.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200be350",
+  "sha256": "fd0267c115a429960f45676d89676f1c4eac0e1076cdd446fbe50f594305cee1",
+  "en": "How about you, Lieutenant? Are you all right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200be470",
+  "sha256": "07bc3cf34eba57d64c6b8d45299c08f3d7bf1282cb720e0ec8610cfcbff43dd8",
+  "en": "I'm just tired. A couple of IV bags and I'll be fine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200be680",
+  "sha256": "ebea1c7796f7e850266a1caa0c3411ed040d2164ba31fd2e15364bf05a1b5d2c",
+  "en": "I've been losing sleep over a certain reckless patient…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200be7f0",
+  "sha256": "ac24d827cddce1f309b49fff30bf290cd8f68152fed74028c13bf4c48cfc3fae",
+  "en": "Oh… You are still mad, aren't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200be8e0",
+  "sha256": "dd09e9725e4cbcdbf5a1596c5b9f187e51687966c1f1e2bfb1a77b92e13a2ad6",
+  "en": "Mostly I just have a lot of questions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bea70",
+  "sha256": "4784e1d2e6c76f8f83bf50e4ef810fa2ce6de8cdc28cad57521736f25bb087f0",
+  "en": "Why are you so eager to fight? Why are you so busy saving everyone else that you never give a thought to your own health?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bedf0",
+  "sha256": "1aa3ba314cec51baebd6706815b859f182f745e1225039df6b1a72038a4f7f03",
+  "en": "Why did you… choose this path?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bef70",
+  "sha256": "f53ee000340a52ebe08212a011d74c6f59c214fea982ef4c2beda2f50206e0f9",
+  "en": "This path?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200befd0",
+  "sha256": "2e818e4d25f997b64133c73c4b2ef7f6d0c45a5005fa33d6b0710fbd2d7c9b94",
+  "en": "Joining A3. Fighting.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf0c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf110",
+  "sha256": "75068c8cf1e81caaebe42bc06575aa2d1cad57b45aed0a75b1b3fd2dab7b43dc",
+  "en": "Lieutenant, do you ever wonder if you might have had a different life?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf380",
+  "sha256": "04dc7e2aab372bc9c107adb3d0c923d839ea1de66f7f08b5255f3bf7b537d82a",
+  "en": "A different life?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf3f0",
+  "sha256": "348f302edfd15711a28a90103d806d1a180f8e9c139d938bdb76b50b0ea1bb22",
+  "en": "I do. All the time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf4a0",
+  "sha256": "26ed4d8c9a224da0a12d8be155472b737b2123bfc908d24e970f3684269e7cef",
+  "en": "If the war had never happened, what kind of future would I have had?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf690",
+  "sha256": "0238e80180efdf04685644ee6bae4f22766b1db9c61ca3335d67da44ddc7a357",
+  "en": "What path would that other me have taken?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf800",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bf850",
+  "sha256": "ccd27a3c31f93753502e6e49d00997157b49ba397e0fed44efd2546c89d9654d",
+  "en": "Whatever path you took, I bet you'd still work hard, take crazy risks, be polite to a fault and be just a little slow on the uptake.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bfb90",
+  "sha256": "e10f0c42b23d12e4599572e34d4cfc6e68270434cdafdb2eacfe01a2b18228d2",
+  "en": "Probably… Ha ha.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bfc30",
+  "sha256": "4ede4eb1b511980621314ab25532c1c2621eb787980a2d8bced0fb13ff34c2dc",
+  "en": "But sometimes I think… people who are truly happy with their lives probably don't have daydreams like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bff30",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200bff80",
+  "sha256": "6e48f455c101d504a7f9c1a56576591ce8de0b3c70b6a6788b8c4121662aae62",
+  "en": "Are you saying… you're unhappy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c00b0",
+  "sha256": "824600a79177170bb96eeac872206305188d51ea1989c01d4a3afb4a40c33623",
+  "en": "I don't know. There are times when I feel happy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0210",
+  "sha256": "c91d1447ddd7a7f57a1f1c224920d2c43900dcdce03a13f1d9d223ebaf90a510",
+  "en": "But deep down, the part of me that keeps me going is always wishing for a different life.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0450",
+  "sha256": "860e17ba539bbf0d9b2c4f5fb3beed017e240323298d9217b9c25de51b326c79",
+  "en": "Does that mean you regret the life you've lived?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0590",
+  "sha256": "f695b303df6b0232c02d8ab24ca6de33ff7de8edd687ea6888739d520ca1873f",
+  "en": "No. Regret is when you could've avoided what happened by making a different choice, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0820",
+  "sha256": "27b15b3670369abd833d9de5ad68c5920fbf822723e5f0d865a56edfe7bf4dd2",
+  "en": "War's different. No matter what my parents or I did, the city would burn. The bombs would fall.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0a90",
+  "sha256": "5af48e09692e10809491d6e4b51e364d9f69680ee706878798f74ed9ea17fa0a",
+  "en": "Whatever I did that day, there was no escaping the death raining down on us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0c90",
+  "sha256": "a875e7d952cea6aad54d716c9ea05be69d5858f5d7f3af3441502b5998a6d937",
+  "en": "You felt powerless?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0cf0",
+  "sha256": "55a5f57aff999f3d3b86b585dbfc448e21a98955b6ec9eaa712788b0a71d8ffd",
+  "en": "…Yeah.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c0d40",
+  "sha256": "4c80d74beb7848568b27133119c3233592a8ca07ed79c6772a8970df823f7068",
+  "en": "What if the war had never happened? You spend the rest of your life asking yourself that, knowing it was completely out of your hands.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c1080",
+  "sha256": "29960aba414fff90c51e2bedac6424cc5c9518ca1913420f835da518d75c5af2",
+  "en": "I don't want anyone else to have to live like that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c11e0",
+  "sha256": "194535457d6a7241cc19659dcd3df5745728da9a8ec969f478bc07e3085eb604",
+  "en": "So that's why you…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c1290",
+  "sha256": "12817b67b131b72a9b448d4c7ed66bc189068698e740f2263b139377113b5701",
+  "en": "Yeah. That's why I chose this path.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c1390",
+  "sha256": "635fcf648b4257af188dde2031be0f0afed0500c16c3b7b560fc7b7a339a8ba8",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c13e0",
+  "sha256": "20899862e55748e2966a555e09456fd5009823f58a5f66a261f026a6d425c159",
+  "en": "Now I understand how you became an ace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c15a0",
+  "sha256": "6d786ab522535c763a45050ea3241676334d459a8f6c14d991af7c4f3dfcccdc",
+  "en": "The Scarface Kid. Forty-two mock battles at the academy, forty-two wins…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c1790",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c17c0",
+  "sha256": "8b10271c76fac22f0f80dd85fd77f0aa971bbb3562c6479bae9e2944dd4ad30a",
+  "en": "You weren't trying to rack up the most kills. You weren't after high marks at the academy or a promotion…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c1a80",
+  "sha256": "f0fdbaa3de763641649915ff2ab729f3f664833dbfe61d419aa7db4350030376",
+  "en": "You had your sights set on a goal far beyond what the rest of us could see.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c1d40",
+  "sha256": "8a65efccfa27182f274af06c46225d621712f626c7c565addc4a2d4b81357d59",
+  "en": "A far-off goal… Ha ha. I wouldn't put it quite that grandly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c1ee0",
+  "sha256": "13decd8319330b777c48ea28ea909e90d56a7ebe365d2ddb82f3521b2a879364",
+  "en": "The Scarface Kid, huh? That name takes me back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c20d0",
+  "sha256": "d43562916a81e700ab979d3de7266425da6df58fa6fbf14e827231d98419dd7c",
+  "en": "I told you once, didn't I? How much I used to hate that nickname.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2280",
+  "sha256": "32241d7364c197f852f3897a3aadd54bde060b5aa40686ed5c64f36c5e6c6159",
+  "en": "It brought it all back. The scar… my family… how powerless I felt in the war…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2470",
+  "sha256": "e52bc10073239c2992712bb3b987b97882fce39a67888dc945ca5ad205e4931c",
+  "en": "I'm sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2500",
+  "sha256": "e7d960dc7a9e708610bd0cc610000b40081f5b48756f4770d0b59ccd8d9bb288",
+  "en": "You don't have to apologize, Lieutenant. It doesn't bother me anymore. Besides, it wasn't your fault.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c27d0",
+  "sha256": "46a3fc23ec723c858342d9df08e02eab0fecb87fdfe726edc06fd08eb0ecdfd9",
+  "en": "No… I do owe you an apology.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2880",
+  "sha256": "9d7f75d736f458261fa79363b57468f6cf7d8ec39ba483b8cd1786e800cd2165",
+  "en": "Because… I'm the one who gave you that name.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2a30",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "…What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2a70",
+  "sha256": "467c615742168634443e114732cd5bcdd33380621be8ee37f38fa6fedd42ef93",
+  "en": "Back at the academy… I had a crush on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2bb0",
+  "sha256": "a650a5aa329929381c864786049b7d505d1cf49435c47868a5cc2401f90f48b5",
+  "en": "On m-me? You did, Lieutenant?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2c50",
+  "sha256": "05bcf5e472a8672be4e3b7d2ae3ee7b04ac50f0df13620caa4f7a5845b1c75f4",
+  "en": "W-Well, I was a teenage girl, you know!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2de0",
+  "sha256": "06c1360303b1e225152539ace1daeb25b99aee2a0000aee5153e02a98513c11d",
+  "en": "Is it so strange to have a little crush on the ace of your class?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c2fa0",
+  "sha256": "1fd041eae2abde0806865135b20611278ae06b025d971d054849a7846f6edc08",
+  "en": "Uh, well, I… I wouldn't really know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c3120",
+  "sha256": "98a732dbcd085372d181f9183b2ee61a12cbe6f789391f4b03857d2e3dd7faa2",
+  "en": "Still… I was so thoughtless. It never even occurred to me that name might hurt you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c33b0",
+  "sha256": "5e9ccfcae1f890c2628dc35dc2592fe817074c1e6532c769e27e991cce6f7cf6",
+  "en": "It's all right. I mean it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c34c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c3510",
+  "sha256": "3c47badda0ba3a21359ba868cfa45ef45a5c687f69a9f0f2eb3f9630811a55be",
+  "en": "I wanted a job with A3 because I thought I'd find my ideal future there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c3780",
+  "sha256": "6cddc28ca13095377a383551eb31f3bf2e70559daccdd3bd46cb53c69f369fd2",
+  "en": "I thought fighting aliens and other nonhuman threats gave us a noble cause. One we lacked when we fought each other.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c3a50",
+  "sha256": "8f709a6a3d4483559c994617c76d04f3deff2b4f195b0cf76ff24004bbd553de",
+  "en": "I'd make a name for myself in A3 and eventually get an important post. That's what I wanted.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c3cb0",
+  "sha256": "838562ac51e2c61700b70169a22df7bf0858ebee348fd029fb283c4357c0df56",
+  "en": "Sounds admirable to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c3d80",
+  "sha256": "138a57ac125318b9f302510c791d7fa8530cb51a156d81d9ca984aa818bb0a55",
+  "en": "No, it wasn't. Performance reviews, rank, promotions, a noble cause… All I saw was the surface.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4000",
+  "sha256": "fe83f97f29221879f2a2f36b6c89afeac16b772b83ee18ebe5ac749edd04cb36",
+  "en": "I never had a reason of my own to fight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c41b0",
+  "sha256": "16a64dd265dfa45025f3c73d8e94e9e39cef4c604b473a8edf3c50f3adb4e08d",
+  "en": "Maybe that's what drew me to you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c42f0",
+  "sha256": "53c90a4b649d1e8d2c6fd6dd05a1fb4089d666381e4a0959a4a7c9d657370b02",
+  "en": "You were walking straight down a path I couldn't even see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4510",
+  "sha256": "0c198c6ba566cb17342e606510a00f7a57c06ffae7724a00e81c3bead6e23ea6",
+  "en": "Lieutenant…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4560",
+  "sha256": "fa302e350e11b7cbe177859730fd79df8ce4a6a3e952e997b8d209e8c2870814",
+  "en": "I'm glad we got to talk like this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4680",
+  "sha256": "6c37a753172a7deefc2bcc2f0b1384256c37415be3622509f8d6fba8fef6a010",
+  "en": "I feel like I can finally see you. Like I've finally caught up to you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4900",
+  "sha256": "e0e213d46bfc17167eb8c9ca9d8fac800d2b0a04f8fdc83c121d63f8abaa4c2a",
+  "en": "Heh heh. It's nice to meet you, Keiji. I'm Valentina Leanica.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4ae0",
+  "sha256": "9eb4099a7c0321b6d63f3d115898b85e710ab6f46d4e9276fa45e8097a52b67c",
+  "en": "Wh-What's gotten into you, Lieutenant? We've known each other for ages!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4c10",
+  "sha256": "f2f09b891e32ff8ca07612539ff589912afd20f07773b972f7d31ea3e80eb062",
+  "en": "I'm introducing myself as me. Off duty. As that classmate of yours who barely spoke a word to you back at the academy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4f10",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c4f60",
+  "sha256": "46277f7d9834e4063ee03bf580acaa2dfc44a955b17234afc8e89304db2a2493",
+  "en": "Well, um… in that case, let me start over too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c5070",
+  "sha256": "e653920165fde8da587411875836540baa128cad647b2e85284c06e1ec83ece9",
+  "en": "I'm Keiji… Keiji Tachibana. Nice to meet you, Valentina… ma'am.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c5260",
+  "sha256": "40b204c46f89fe747d78bf54fc72d66c2c883f1ba0566cee05adc4faa5734679",
+  "en": "Heh heh. Nice to meet you too, Scarface Kid…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c53d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:200c5440",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:047d6f50",
+  "sha256": "7472e7cbad5535872256223fa69244f74ffa4d41209de90324c575ce990c3e43",
+  "en": "Ugh! I barely escaped in time! But now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:047d70d0",
+  "sha256": "261537bd153a095db524689e13a4bc403b29195ebf935b594498b2eeadfa5c96",
+  "en": "I can always build another Mecha Gante. But what am I to tell Lord Barao?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:047d7310",
+  "sha256": "46d71180e2b2c388959f61590598bf60af60951b94a3dbba50566aea53d8ad45",
+  "en": "Gekido… Oh, Gekido! I'll avenge you, even if it costs me my life!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:047d74c0",
+  "sha256": "6435fdb85342f146f3ef8624bf9026129d673da69d07b260730bf729aed6a788",
+  "en": "Star of Ra Mu… Grant your strength to the good among us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:047d7600",
+  "sha256": "68a450f9bd2ec2e1e12e0b6281dea43889afc0c27431d809e001729035e52123",
+  "en": "Release Mutron, the symbol of Mu's civilization, from beneath God Face Rock. Let its power save our people.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:047d7850",
+  "sha256": "b02c3311ba4f48475b6e7449d42d7575815df82e57c664dc9f745b43732be443",
+  "en": "Now I can save Akira. I can hold my boy in my arms again… Thank you, Star of Ra Mu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:047d7b80",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:047d7bd0",
+  "sha256": "f60aaa791a6de2ed43e380e87b38aab3d4c675416f64df13dae9869946defa17",
+  "en": "Lemuria",
+  "name": true,
+  "status": "reviewed"
+ }
+]

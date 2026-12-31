@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:16e47750",
+  "sha256": "6039229ddb9e0d759bc34a7ec38a1da3a2c8dce281b2406f4dc7568e478e70ee",
+  "en": "You're going into space?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e477d0",
+  "sha256": "9d4906e21fe420a216f59679c3f31f7d304189579eb31d2876c2f3c10a8b5681",
+  "en": "Yes. This is something only I can do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e47940",
+  "sha256": "ec73f9ccd74dbd71c2db8b8e24dccab80b7b620a2f7de3ab330113e87295ec34",
+  "en": "But it's dangerous!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e479c0",
+  "sha256": "220ff9c93987af10d72af853f6fc90baab4c694a251fd4c97655b4af77f1b44f",
+  "en": "Kira… Now that we're cut off from A3, someone must be A-Force's eyes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e47c10",
+  "sha256": "8e7a4015811f43f21d499834e9ddb7c93882d5abbcb513cfdd1605b2dccb922b",
+  "en": "Just as the AEUG and Karaba were for us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e47d80",
+  "sha256": "76d11977c075b19744ae93f9dc23faf4091e96b16cd9bb5d20225de901377539",
+  "en": "It was hardly anything to brag about.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e47e80",
+  "sha256": "abe4335139040ce4366229faebe31f7331c35687de45b73d71ef01d1c4ef315b",
+  "en": "We were desperate for A3's strength, for your help in taking down the Titans.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48150",
+  "sha256": "e6d321c097550f733fd098456408838d462c207f3a0bb420ae53bbd0c15e6a86",
+  "en": "And look at us now. Things just keep getting worse…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48380",
+  "sha256": "a9d3f3edcd761d4a1ee54999a05272f1c3b7dd745778055ce5b5e40611550656",
+  "en": "I, for one, have neither regrets nor cause for despair.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e484d0",
+  "sha256": "25451c5289e4fb0bb0ab4da53de5dd7252ece39f539a0b37ded9132539108605",
+  "en": "We in A-Force will be a ray of hope against the malice that blankets this world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48740",
+  "sha256": "d4a8d022e1860396861834e1dade462c357a512f0dcf0a66189bab80a5d6947f",
+  "en": "You have that much power. And if I may say so, we of the AEUG do too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48950",
+  "sha256": "ce67855b649a590dfa4416ca07f85048922b70eac6599180faac6998aaec90c8",
+  "en": "But all that power will go to waste without the intelligence to tell us where we stand.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48b60",
+  "sha256": "5a421966a49dd7733d5ddd328d19f488ffdd39f84342d9eabfe6a6b0e31817dc",
+  "en": "Working with the Argama in orbit, the Eternal can be those eyes for us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48d70",
+  "sha256": "c005d4dd3c2d9c720f3e943445ceef76dc77cd0e2164ac5da32478245e1880e3",
+  "en": "Relax, Kira. I'm going up with Lacus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48f10",
+  "sha256": "196c0febd709c4e5384206991e82cfb2ab32ef1cd73e23349ad3ca6c8c1bc558",
+  "en": "Mr. Waltfeld…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e48ff0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e49020",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e49060",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e490a0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e490f0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e49140",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ }
+]

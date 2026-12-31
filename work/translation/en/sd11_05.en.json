@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:1006d870",
+  "sha256": "345b6e6cd346dc4fc734974872e61fb3eb7ea6e7d184f2bc02da577b9ed9779f",
+  "en": "Where's the cockpit hatch switch…? Here we go. This must be it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006da30",
+  "sha256": "111ea63ffd2bc8d90ef570184ac9016e0535347f8b4b7c9eb7691d8b3b324956",
+  "en": "…?! T-Tetsuya! Look at this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006db20",
+  "sha256": "7ab03e0dedfb146823c88304a678600810e839b08ef241533a57624dab9427e8",
+  "en": "What the hell's going on here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006dbf0",
+  "sha256": "7d93864b86a49f70f30c3cd7c82953b84e17b004adf7f411b997c1eb330a54c6",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006dc50",
+  "sha256": "f005bc7b6d229c730fbe0e50a4c544b227dfb3cdfc1add4882528adf14ed17d9",
+  "en": "About the pilot… There's just one kid in here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006de70",
+  "sha256": "a2713d425dc220b08406e57d934169d9c6b0feb224ddfcda8b74a58bb820ff25",
+  "en": "A kid…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006dec0",
+  "sha256": "66bc515b815cb39a63415f58272be2b2520b75a7a30d86a6773ab751a4f192cc",
+  "en": "Yes, a girl. I'd say she's… about twelve.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e070",
+  "sha256": "df681730945807c905bf79e0e946e5e8ba8956a39859cf431d06086926ff07fe",
+  "en": "Ugh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e0d0",
+  "sha256": "99bc82ece3a1f5c3b334c2e0fcb2d672d5fb2b609b6a2fb1fbf714b0887c34e8",
+  "en": "I think she's conscious! Hey, hang in there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e240",
+  "sha256": "750099438e5ed42f808df1b940b3c5d9f5efc1b833d4c66d66737331a01521f8",
+  "en": "D… Dad… Mi… metic… Beast…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e3e0",
+  "sha256": "7e26a0da1e0f5cb4b367920850a4983a9951099ba67ce5cd0a02cdf1586f9eb5",
+  "en": "Huh? Your dad…? A Mimetic Beast…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e4d0",
+  "sha256": "e29141c9291c8c30fa73b4fb906f28b4e400a4128da772f754f1e4478d55836c",
+  "en": "Akira, what she needs right now is a doctor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e5f0",
+  "sha256": "15b0595afef83dcf739fc9127120100caf9bec38d5be08a97ee36861ac7e25dc",
+  "en": "Right! Mister, we'll recover the machine! Take her back to headquarters for us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e8b0",
+  "sha256": "abff64edf6f68e80124b1380f61a54068ea46eb42f3f6eca41cc9e7a801ec4fc",
+  "en": "You got it! On my way!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e990",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e9c0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006e9e0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006ea30",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1006ea60",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

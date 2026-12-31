@@ -1,0 +1,436 @@
+[
+ {
+  "id": "03:20d8bf40",
+  "sha256": "239a601805a3a6bd91dad54bb266b93b68471285bbc49244e05e84dc87255b9d",
+  "en": "How'd it go, Sally?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8bff0",
+  "sha256": "236051976e11605f2e4572546554f10de4ec567a2cea723504d5c9bda787ad7f",
+  "en": "Nothing. Any luck on your end?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8c120",
+  "sha256": "b195c016160c06893e7eda6f43fc123cd33f60849450a159f90c72aff17791e4",
+  "en": "Where do I start?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8c1c0",
+  "sha256": "bc15b335a4dc1bdc996a8d0fbdd442b52874a2dcf2bc35b8676524811dd66f14",
+  "en": "Like the other coastal towns, this place was hit by the tsunami when the Macross crashed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8c440",
+  "sha256": "fc19543223e5bcb2b39807ffb39066e73362a10191d03e716cb13c13a340520a",
+  "en": "The fighting over the Macross wiped out most of the old records. Most people here moved in after the war…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8c780",
+  "sha256": "dda03158de228f872358e4fab061dc48896b01c3553e68814a60435c8ac5059e",
+  "en": "So asking around won't get us far either…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8c8c0",
+  "sha256": "8db012ddd8bfc50b0b0958e82ca9bd3c38be3a1fb26bbb7fccacca8067293641",
+  "en": "You never did find Professor Soga's childhood home, then?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8ca40",
+  "sha256": "d3a22e741709df1f3a5f164aeb38b475d53285568d21766566ca6081e1986aa6",
+  "en": "I found the site, at least. There's a supermarket there now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8cc30",
+  "sha256": "41f75c77585f07997f94b5cd4fdda816b3b757bd5d01e9f46a8ad66fc58cb3f7",
+  "en": "What about you? The old Soga Laboratory… The building's still there, isn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8cde0",
+  "sha256": "3a9e0dba2948fc6ad79c66f5c5433ca16bbc3499b69e23a39b40699149f5ea88",
+  "en": "Yes, but they moved out years ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8cf10",
+  "sha256": "4e8e6fd5d12b8c5979feb652246cd6b649ac9765488f1108de11163c385ad08b",
+  "en": "And for all they called it a lab, it was just a corner of a run-down warehouse they rented.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d0c0",
+  "sha256": "0c2398b5ae196aea33a8243dae4dc74a1d6e6e36b058134dc59d8ba06beb527f",
+  "en": "Hardly a place where you could build a fleet of giant robots in secret.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d290",
+  "sha256": "e04e866c2e3871e20a3531b70dd3b0cfdaa5acd14982c1511ccaeab28857104f",
+  "en": "A dead end…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d310",
+  "sha256": "fc20880ab6e8183f7d0696d6c23f16ea72f4248696aad9f851cc9687f3d66f4f",
+  "en": "Maybe not. Let's ask our friend over there. The one listening in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d580",
+  "sha256": "5bdd989cb896b5c78b0666e31a6492100edd631e9e5bc190e68c377ccb5680b8",
+  "en": "What?! We've been followed?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d660",
+  "sha256": "229b73fea138c7c3048f65ce7b8ebcce606c4995517cbe98bff45a862377750c",
+  "en": "Well, well. You caught me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d810",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d840",
+  "sha256": "15f7f0e34d28b3d6b2a6b2e76de5d2be5ef1f037cd3adb3e97968e266910b1d5",
+  "en": "Now, who might you be? Why are you following us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8d990",
+  "sha256": "1a769ba6324ae33fa7511683b554822cf3b6d019cb2dcc19a12b2350ddb76339",
+  "en": "Well, foreigners like you tend to stand out in this town.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8db80",
+  "sha256": "fb7d22955e0cbb51f5ac99cd83738879389753fbcb7be2a03a7ea6be435d4548",
+  "en": "I saw you two sniffing around, so I tagged along in hopes of picking up a story.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8de40",
+  "sha256": "e5d2e7924dc16425f1adb423ee1894f6b6df939fb35003ed4db9fa4f27016e02",
+  "en": "A story?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8de90",
+  "sha256": "4a50f12b72a580f86d1d0133a70298c1e46f750867c597afd8a9fdbdd07b41bf",
+  "en": "Oh, where are my manners? Here's my card.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8dfd0",
+  "sha256": "8012296562f6d431c34e245f1ca7c046422242cea13220defb88d7bf1e8e4c10",
+  "en": "Amato News? You're a reporter?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8e0b0",
+  "sha256": "5c35ba441801cf43c3d7cf4540b4b2d26903a087e041455c0ce8ecf3d71b1f12",
+  "en": "Well, I thought you might be after the same quarry I was…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8e360",
+  "sha256": "07df9fa2287c954d4ab51209018b9fe1d1772bc0478aaf585718b52b1d85fdbe",
+  "en": "I was hoping to steal a scoop out from under your noses, but it seems I was wrong.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8e5a0",
+  "sha256": "66dc0ccf3cecd4b3737f17f109d61cf6aae83cc1a08db1c23361f74eac8e5983",
+  "en": "We've wasted each other's time. Don't worry, I won't put this in the paper.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8e7e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8e830",
+  "sha256": "8d05a00b477172090c54cb9b58ecacca2b58e3d972b96d336fcb1205ac34c8cc",
+  "en": "Oh, one more thing. Since fate brought us together, let me share a rumor I heard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8eac0",
+  "sha256": "6b4e36dcdb252b5fc7ac2fd4a2de98a414f84a3c6c4c5615c9eb807827a21613",
+  "en": "Before the war, there were plans for a huge underground power station in the mountains near here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8ed30",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8ed60",
+  "sha256": "b1b7100c34f8dc1b328508ef63f3cc4f972093c90ce8acef65987f22c48d5d98",
+  "en": "A cave-in put an end to the project. Then the war came, and everyone forgot about that enormous cavern…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f010",
+  "sha256": "1119ed6fdc45cdb9bb8aa4a53fc45049298af2e0c878778361b97178038ae60d",
+  "en": "Might be worth a look, don't you think? Captain Lucrezia Noin, Major Sally Po?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f280",
+  "sha256": "2d2e3453614113a45d12f4449f65923e6fba67c5b9ec79a0ebd4d174e3f25ef0",
+  "en": "What?! Who are you, really?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f350",
+  "sha256": "2e2b4ed0c300a0ee607744c84e81c35db9b608e366f2f8d266bfaeea75d76ac3",
+  "en": "Me? Just a bloodhound.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f430",
+  "sha256": "c6cf2cc424ce20caecade9282b864dc50f721975d6dcf61f275c1041ee79a249",
+  "en": "Well, I'd best get back on the trail of my own quarry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f5b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f600",
+  "sha256": "89d9824a1809f0fca35824f1998e9b06b3d0d60f0b92b796e3903474bc9968d8",
+  "en": "He really throws you off balance. Shouldn't we have detained him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f7a0",
+  "sha256": "eb017f1f47f43bc0d1d8843bb67659a20dba295debb7be5a47ed786cd3ecf894",
+  "en": "Well, we got a lead out of it. No idea what he's after, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8f970",
+  "sha256": "9d1ea0cecfc51c99a01935232c61363d877765fda1babc1e4f81bb862645b0cb",
+  "en": "You believe him? He could've made the whole thing up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8fb00",
+  "sha256": "898a4479b9e87a972e9d242cd8329c728bc68ec884fc76ed9eff1f0d80edfbd5",
+  "en": "It's better than a dead end. Let's check it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8fcc0",
+  "sha256": "eb06c8f9ee6c435783776f616552ee5995a324a07cde79dfad11caf26f944ee0",
+  "en": "I can tell Kamina's running from someone. But that's because someone needs him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d8ffd0",
+  "sha256": "e7c97eb42e0163a5ffad25dee36bd1d60f9936f5410c1ae3daa93640b016cafc",
+  "en": "There's someone in this world who wants him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90130",
+  "sha256": "d7709013694b87dce06d501c7cc3de1f2f868a7b847058945581f745b30905cc",
+  "en": "What does that make me? I have no one… I'm so scared I can hardly stand it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d903e0",
+  "sha256": "a12b951b131a622c6f9ffe6e048fd4ad8f4afb0c5693834837de7cfb2d813c26",
+  "en": "Is that a diary?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90470",
+  "sha256": "15d9fbd1f13c17d16a302427b5e43f0dd10f9c257f77fd5dbc4acb4f27314724",
+  "en": "Huh? Y-Yeah.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d904f0",
+  "sha256": "98989d53e1c614fd37c0311589caf4b69c5a3ce4b94ed908e7c890574876a351",
+  "en": "Oh, don't worry. I won't peek.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d905f0",
+  "sha256": "775d4892d73edb5f8a634848e09b3a011f22c59e1764a1b0a9541f67a637b8f4",
+  "en": "You're more diligent than I thought, Asahina. It's hard to keep a diary going, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90810",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90860",
+  "sha256": "f65b5923e97c669a95128cb559dce75677e3db2d7382af094a73a856c90495dc",
+  "en": "Tired?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d908e0",
+  "sha256": "040f41f6a2a03d08c618b3e838178c80841a0cc95d69ecf8e5812b84ad806265",
+  "en": "No, I'm okay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90980",
+  "sha256": "db31f98700b2d05519cdea226ad901e5a09a210e15d90d1c75ff46af3f97ce65",
+  "en": "Hey, the view's not half bad. You can see the ocean really well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90b20",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90b70",
+  "sha256": "22ba215465b1874464aa36afca6866cbfcda12e6677e7972ffb9c83ae53d7beb",
+  "en": "Eek!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90bc0",
+  "sha256": "d3c4b12b232f23a30804f0b63bc299f70f300288370465545c25b37fcbcd4e95",
+  "en": "Asahina? What's wrong? Are you feeling sick?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90d20",
+  "sha256": "ae2e8ba4353102a8532bbda89dac380d41b7ab158ccf52026cbb8493d6e05d41",
+  "en": "It's nothing… Really, it's nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d90e30",
+  "sha256": "33c7ffb992c0e8c226de44ab067f5afa69f03804042d195981ad6e595dcc2b67",
+  "en": "Just a little dizzy. I must be hungry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d91020",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d91060",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d910a0",
+  "sha256": "8095b4535ccf5d52abe74e7ebe68424e765c0b632d5efc4da98aa275846a4cc0",
+  "en": "Futagami",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d910d0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d91100",
+  "sha256": "9cadf34bfc044a1eabd4b8beaf29ef1f02072538867bd65c9c4f43ab8701057a",
+  "en": "Asahina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20d91140",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:159c9dc0",
+  "sha256": "5b70487af7036c43b67651ceb28bb267b5e2cd8418be48f2dd1e031a8068c8b6",
+  "en": "A quantum condensation field? A dimensional corridor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159c9ec0",
+  "sha256": "74f807e48adfd0466b1f7cbc5d029205bcb9f0fb1ac3eac1902e0c7e801190c4",
+  "en": "Yes. There was a massive burst, then the signal vanished almost immediately.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159ca090",
+  "sha256": "02ae418c1184d5094972243de84ced2d9f19ca96c61f096a37471e3cf5adaf2e",
+  "en": "It came from a cavern deep beneath Bardos Island in the Mediterranean.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159ca210",
+  "sha256": "3a82cab6a59f574d2fd43f289c3776d9d65d4ffc8d19190bd13c073fde99668c",
+  "en": "So this is what Lady Maya meant. The Mycenaean Empire crossed the barrier of space and time to reach this world, just as the MU did…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159ca500",
+  "sha256": "95932a51af423625c5964c7807e6690dd42edab59bb43cf19f85dd8e624eb5ef",
+  "en": "Yes. They too come from a world where time has slowed to a crawl.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159ca630",
+  "sha256": "3bd802e17c44722d94558a7b8353163f31763a99be51847e36500ca2523db957",
+  "en": "Lady Maya!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159ca690",
+  "sha256": "249d107a7ce41bea3f37368f823989a29d269810e7a7dc6820d1050cdd28276b",
+  "en": "And they seek the same thing we do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159ca760",
+  "sha256": "e93d6a6cb56b7946c9f43ef05370680c1bd8af94a71c19b97db4b2c139327d6f",
+  "en": "The only world where time never slows, where time itself will never die… This world, Ground Zero.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159caa50",
+  "sha256": "95a87ccda6786b8d776993bd8dc1ff0bdd1ab0e45c68242c1d64c56e58f088ea",
+  "en": "Then we should seal their corridor for good while we have the chance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159cac30",
+  "sha256": "4da41b11aa766b9aef2cca419b5c9ad542c7459209f689e913623c5a4298dd2c",
+  "en": "We can't afford any more interference from other parallel worlds!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159cada0",
+  "sha256": "8520db2109d76c7c39be33a78e1db110325e207e7fb36d1226c740bc648ca5c4",
+  "en": "Lady Maya, permission to deploy the Dolems!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159caee0",
+  "sha256": "b70b4eec56daf2a3f4f822c7a32f77814752f8eba9329711257245c26d4d71b3",
+  "en": "That won't be necessary.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159caf50",
+  "sha256": "de44a7f4a1a6696ae3ab7c5a4a59cf0b3ebc01bb721127bec871abdc57b13d8d",
+  "en": "B-But Lady Maya…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159cb000",
+  "sha256": "8d087e941eb3264a49ea0502e8bfc85809cfd610669467368acd57b0e71ef72e",
+  "en": "There's no need, Kuki. They no longer have enough time to form another corridor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159cb2c0",
+  "sha256": "812109326489e3efd6c32b219c46401832ea529dae15fedbd0aa8824a5166433",
+  "en": "Kuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159cb2f0",
+  "sha256": "c9db04d581b6ffa8a211702ac41f05d0f7212a1512910c60375de119c76a9a38",
+  "en": "Miwa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:159cb320",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

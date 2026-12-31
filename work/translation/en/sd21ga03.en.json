@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:046ccba0",
+  "sha256": "25c7be31949f264553a7a9dd9dae20df6f553223207c24ac30e85b7f940414b2",
+  "en": "Commander! Are we abandoning the Macross?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cccd0",
+  "sha256": "44762214a4374b0fd9203a756e5dbe0f735f6cf2697ff0b7cdeb65d25577b482",
+  "en": "The captain and everyone are still aboard! Minmay! Even Claudia!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046ccef0",
+  "sha256": "d24eb17c1e7529548f11eec4e98b83f6fc0478d2bffa863f0fc09a5c41573548",
+  "en": "Shut up, Hikaru!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046ccf70",
+  "sha256": "8fe2d4e9c46e0e491d7c58d08d9545047de6d7b91da369b2005a54baf0dd12b9",
+  "en": "They want to capture the Macross. The captain's going to surrender to buy us time. Don't you dare waste it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cd280",
+  "sha256": "5da1102ec6c8dade467fe34805d6493238ab300b6eb8e5fb4e1953c84caecff7",
+  "en": "All units, clear this airspace! Don't you let them shoot you down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cd420",
+  "sha256": "1a340f43b4d0eb40eb4ed13113ffe822f33a08e94350f8502d9e219b10e6af38",
+  "en": "Nemesis 02 to 07A. A squadron of variable fighters is disengaging. Request permission to intercept.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cd6a0",
+  "sha256": "5dac7c045c13b085375720ce95bf59710dac08d391f3dcd44543506d42edc820",
+  "en": "07A to all units. No need for pursuit. Let them go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cd820",
+  "sha256": "12071c75c161cfcde2a0a8c773e3fae1353441f091e6cadc27a2c7f8eb47166e",
+  "en": "Let's save our little game with them for another day…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cda40",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cda60",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cdac0",
+  "sha256": "cf3be7fcb6e2b01b3b7512be0d6fea011d713131d5181dc684ba26facabcd517",
+  "en": "Nemesis Pilot",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:046cdb20",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

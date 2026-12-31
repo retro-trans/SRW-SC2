@@ -1,0 +1,233 @@
+[
+ {
+  "id": "03:160cdbe0",
+  "sha256": "e2ae8e579abeea6edceae452753946dae7cb830a607ad32e13bc44904b3bb632",
+  "en": "Hey, what's the holdup? Patch us through already, Professor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cdd90",
+  "sha256": "93d33dad1f17986d28c02444da0f37a463bd869695ce765d5e25e64002bbff84",
+  "en": "Give me a minute! I'm not running a relay station here, you know! Honestly…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce010",
+  "sha256": "302fbccbb7b3bab536c029864db5b95e7f76523b36394183a82688af3399d96a",
+  "en": "Let's see… The doctor's frequency goes here, and the Audhumla's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce1a0",
+  "sha256": "7677f90947e8a9b8239e78075bd851da60abf840bbcbef589313425f9e2cdad2",
+  "en": "There! Sorry to keep you waiting. You should be able to talk directly now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce370",
+  "sha256": "a2c8c67fcc6a36bb64181570a1d902e0e0d23a733b3115281cbce6cf9721366e",
+  "en": "Akira, Jinguji…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce400",
+  "sha256": "ccaae4a9773a0654c680f825c0688b77806be4de828e2f731bb1dc5d677a0582",
+  "en": "Dad!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce460",
+  "sha256": "f70cf0a80e276347f7975d4c9676452ed709a91cab55084c7ce4dacaf04575b7",
+  "en": "Doctor! Thank goodness you're safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce520",
+  "sha256": "28a3c90ac8c4114719cfe3b7f2606104f042f537d8b8d0efb7c3ee54e05228d7",
+  "en": "How have you two been?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce5f0",
+  "sha256": "2d4c107346c5f59c0aa7ff43a1f9dfb3c36986006d43a34dc4ced5850d840314",
+  "en": "I know how hard things have been for you. I'm sorry I couldn't do anything to help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ce890",
+  "sha256": "ecdddf5f94f1909a38f8cb2fe4af5660639ad511d37679734116b24341568528",
+  "en": "It's all right, Dad. I'm just glad you're safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cea20",
+  "sha256": "5e833a3c73a616b4eedcbea5f0c4b0c26d43782ac9b4e166633a7aa3f6218d5f",
+  "en": "You can thank Sally for coming along. We ran into anti-government guerrillas a few times, and she talked them down each time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160ced80",
+  "sha256": "aea4c3108855b232f99701e2ea6256844391f5d0214147098478744ebbdf9297",
+  "en": "A few have even joined our expedition.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cef40",
+  "sha256": "7e0d0ad7b4f8787ada5f64e64516000832246348a82929b90335766494fd4550",
+  "en": "It's been a while, Dr. Hibiki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cf030",
+  "sha256": "66d2a236eb14864b240b32fb029256eebefe0d1409ad8770b69b13e8a7a52c62",
+  "en": "You look well too, Mari. Higashiyama's been terribly worried about you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cf210",
+  "sha256": "8b3fcfa8466611b46f01a3a9286fcb03ae4174808c9f6fd6fda38b2d72518782",
+  "en": "You bet! Every time something happens to A-Force, he paces around the command room going, \"Is Mari all right? Is Mari all right?\"",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cf550",
+  "sha256": "a58aa3ad9bea73894d17345ff736ea61415c0e7bb6095812fb9a921659afdb57",
+  "en": "If you love your kids, you've got to let them spread their wings! Tell him that for me, Sarumaru.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cf770",
+  "sha256": "5e128bc0db1ec043ee269abb51bb7afa020e2b12b44299ed6fd318ceb52cc56d",
+  "en": "Enough about my foster father. Doctor, if you're calling us, does that mean you've found Akira's mother?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cfa80",
+  "sha256": "35b8c562f5c64224cc2484f3cccd9b681e47f1e582d1914278bf5155d09f0b7d",
+  "en": "Yes, I believe so.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cfb30",
+  "sha256": "8665baf7157d165728d07329ea51fa3febd7870015503351525fbaae09a74f84",
+  "en": "Deep in Tibet, we discovered an ancient ship from the Empire of Mu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cfcf0",
+  "sha256": "efcd299ffc4014079de93683ceae8b4cd3e1ea50791063b832b31a3610b20458",
+  "en": "An ancient ship?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cfd80",
+  "sha256": "3de1f09a258285b7b21c8c2853039e8d05ce0051bc826872b31620a82efe6515",
+  "en": "Sorry to interrupt. This is Shitow of TERRA.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160cff20",
+  "sha256": "67cc7f3e9d778e6d611ff2d92bf040f10e29c1157a4335fcfac154d2eab9230e",
+  "en": "Ah, Captain Haruka Shitow. I hope Akira and the others haven't given you too much trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0130",
+  "sha256": "e2e3f1dd65e9f828b48da2646b2bda4cf7deb7c0a1d0774343607598ffd19305",
+  "en": "I'm the one who's in their debt. Now, about that ship… You think it's an ancient artifact?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d03f0",
+  "sha256": "a96f57476980abf9ce3a79e5629ec87e0b7f32de5bc74868cc0f279b406b08ed",
+  "en": "Yes. Like Raideen, it's probably a relic of Mu with tremendous power.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d05c0",
+  "sha256": "1b1a8962297c676fb63242b086130810c4c42904d0c25736ea893c6f2a5d245b",
+  "en": "The ship rose into the air and vanished before our eyes. I suspect it runs on Mutron, just like Raideen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0910",
+  "sha256": "50a6b920ec4019b83797ef8b5a8e92a85d101ec7f3906590f203f1f0adb2432d",
+  "en": "I believe it's heading for Japan with Reiko… with Lemuria aboard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0b00",
+  "sha256": "740b98cb1be9f9481fef84b304ea0ab6bcaf0c330a79e9973aba9b89c7f812ad",
+  "en": "What?! It's coming here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0c00",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0c40",
+  "sha256": "ec467416a3936b1a106dc41e9e189792d5adff00df3aea3dca2473d957845039",
+  "en": "Sarumaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0c70",
+  "sha256": "b6cb7dcad4abebd22d17c35f7da49a1afce7d46920668079650e074ab58ee2af",
+  "en": "Dr. Hibiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0cd0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0cf0",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:160d0d20",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:1b3ad000",
+  "sha256": "d240b2c9265d46242aaf66176456cd40223c5c6789d59ba429c02d63085d692c",
+  "en": "Ten seconds to fold. Nine… Eight… Seven…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b3ad130",
+  "sha256": "562e69313a534e26fdcfcce824e7feec0fbc3101f203beff6a45940af92a1622",
+  "en": "Six… Five… Four… Three… Two… One…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b3ad200",
+  "sha256": "9d39c8995a8db809b8baf03dac4e9af464e609740638a1d4c0a5428268a1470e",
+  "en": "Engage fold!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b3ad2a0",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b3ad310",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1b3ad340",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ }
+]

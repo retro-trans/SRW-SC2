@@ -1,0 +1,814 @@
+[
+ {
+  "id": "03:09acca00",
+  "sha256": "50e137303439c95a5055989ff0380d9f1cd268156455019b0009aea72a5f825c",
+  "en": "Damn it… Of all the places to get shot down for the first time…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09accb80",
+  "sha256": "af0af8067f1ee29f77bf13bddf8a6930e5467abf806f7efb7e3f0c658e3c5c7f",
+  "en": "Never mind me. What about Fujiwara and the others…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09accc60",
+  "sha256": "21e0c1dca86108f6737151196f2fdcab9d3b693069969bd600aa7dbd7d3c31ca",
+  "en": "Huh? Whoa! Whoa! Whoa!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09accd50",
+  "sha256": "b34fc88c78b1eb61d1d7689e425e2eb048c9b22817a2260ea70d2be720d87fcd",
+  "en": "That's… the machine from earlier! D-did Fujiwara and the others get it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09accef0",
+  "sha256": "02eece8afa9c66924cfeddb6c0a2a8e4db23fd6d8ba23d45233eea82e250fcea",
+  "en": "…! The pilot's still in there?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09accfc0",
+  "sha256": "5ffc6553e26ee141f81e91bcb0a3e7ec10442508650e4e7d5534c15463cf41f0",
+  "en": "Don't move! Surrender!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acd090",
+  "sha256": "1fbead570df5f6fd816135a6e6b5b24415ce12a114a29a06ba235281fbea2cce",
+  "en": "Ow, ow, ow… Hey, Sara! Where'd that thing go?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acd200",
+  "sha256": "431ecea4a829e67689776dea12aa21b473d0cfda0b85882044e6bee947b88b1a",
+  "en": "Beats me! I had my hands full keeping us level in that crash landing! Ask the girl upstairs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acd530",
+  "sha256": "cc67161ebea7563f0349ba6b6d092763bbca905559d5c07310cbfbed8eebf6f9",
+  "en": "I'm asking you because I can't reach the command craft!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acd6c0",
+  "sha256": "e1c9ffa2c16504c0913a6b2076ff20ad6e5d3d65ef98744e9a1829a4c7a084d9",
+  "en": "Radio interference, maybe? Either way, I can't tell from here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acd870",
+  "sha256": "7e16c80af82d79ef90298377d62b0925acbb4562e18a13e78f55ee944198c8b7",
+  "en": "Damn it… What am I supposed to do? Check every last plume of smoke?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acdae0",
+  "sha256": "15b43094a8a08536ebc71cdd8ac6f4a771bd4458db4335fbd84d35ae468026de",
+  "en": "That'd take some doing… Why don't we try hailing them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acdc80",
+  "sha256": "6c4cfabab3a198757c6695c29f59c07c718191839b09cf22c95bfeb87eef03b1",
+  "en": "Hailing them is what got us into this mess!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acdda0",
+  "sha256": "8810280f7ce403f52c548f587493a1cb1a98854b805a2049a692d37dae331b1e",
+  "en": "They flew into our airspace out of nowhere. No ID code. We hailed them and they opened fire! Remember?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ace060",
+  "sha256": "8eda82217010a64d584e7cd8bd3faf578270402d40914f85188fe5658a76de4e",
+  "en": "Actually, I'm with Ryo on this one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ace150",
+  "sha256": "c21bb3cbf3811e0f0f612c11d6245ca81728351780452423f8491cf1ec63a5db",
+  "en": "They ignored us once. Who says they'll do it twice? Getting shot down ought to take the fight out of them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ace4a0",
+  "sha256": "44e5abc1d07f65e5060d09266f7b836c4711de18cb59c8a83097fe7e8d0b72f6",
+  "en": "Yeah… I guess so.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ace540",
+  "sha256": "17e1e8640c5460bcc289ed48c792f0acdaee03b7d32492dc941d2c7ad5d90b2f",
+  "en": "Let's see… How's it go…? Oh, right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ace640",
+  "sha256": "500fdb7cc2eb05ae8eccd6e8652f21ed8aba0002f127358650759a23f997088b",
+  "en": "Unidentified aircraft in our airspace, I repeat! You're completely surrounded! Surrender peacefully!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ace8d0",
+  "sha256": "6a568238fa81d4aa0c7c095d3ee064e7aef2bf747e2a1aea913e3cddd6153c9a",
+  "en": "Ha! You sound like a cop on TV.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ace9c0",
+  "sha256": "42df6b2e5e7df6b1260f230b6d6a36657aad7415314db89de264279c1ea54bed",
+  "en": "Give it a rest, Sara! As long as they get the message, who cares?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acebb0",
+  "sha256": "1be39b7853528c0a3716638e2c8ea60fa921aa90e8f644fbdfd9f590e0b12c5e",
+  "en": "Just answer me this time, damn it! No idea who you are or who you're with, but you can hear me, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acee00",
+  "sha256": "27fb5532dd174d7002630a6777b40629c1391b0ae6b91dccfb13aa808a3b5f4c",
+  "en": "…I can hear you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09aceea0",
+  "sha256": "caa8533fd5e7447eef1ef29e56fca86d0da6ec3b752e09ecbcdbcf7f031ee004",
+  "en": "Well, you finally answered! Awfully polite, too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf080",
+  "sha256": "d3f5370ff6c21cfe087946342e9fe3d2749d983f0a2fe638eb175abaa122b513",
+  "en": "Hey, just who the hell are you? And what the hell is that thing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf200",
+  "sha256": "f667435412ac54dfb5739f484de75bfc42977b3e3bce1170aa9a2706b6528f9e",
+  "en": "It's me, sir! Tachibana!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf360",
+  "sha256": "b908815ddc73cb3544dcef74b879e0694db693efc6ad10b9422a169aee2e0eea",
+  "en": "Keiji? Is that you, Keiji?! You're all right?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf4d0",
+  "sha256": "738030bf5af85891d0370777d80ac64844c33612349a7becb745a9ed555c7c2d",
+  "en": "Yes, sir. Somehow… My plane's a write-off, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf640",
+  "sha256": "d918807a12aae58bebf6ee163ab88c709dc15a06fb33ba19a4f5797e2ba7cfd6",
+  "en": "You've got the devil's own luck, kid.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf700",
+  "sha256": "968e20770e116edb3216fb633550dbed26df4bfe79de8de08f9ad04cdd4130ec",
+  "en": "I'm glad you're okay, but… why are YOU answering?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf8d0",
+  "sha256": "038e2b5f1bfad6d19aaff2150f0e1a454cdb804eada95bea2439b9b1266355c2",
+  "en": "Oh, yeah. Good question…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acf990",
+  "sha256": "1d2952f746af68d9b5d391671172856ad83fea8131484489418bfc55ef675032",
+  "en": "It crashed where you landed. You got up the nerve to approach it and secured it. That about right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acfca0",
+  "sha256": "29ebf32d12899dd942ef15893f53e71cae223a6c453058eb8a001754a7b6d265",
+  "en": "That's exactly what happened.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acfd90",
+  "sha256": "956fdea7f1567b62ed0986c0f73d2b2ea2b37bcbb46623ac23d1d6a62983ae2c",
+  "en": "Hang on a second. What happened to the enemy pilot?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09acff40",
+  "sha256": "cdc224a4afcb8148c7ebc0e93db1b9f7c85249fe2268ba1db5df5ebf8bc87f40",
+  "en": "Well… It looked like the pilot was trying to crawl out of the cockpit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0120",
+  "sha256": "d1ecd394d6280d19a1cadd0608e0f17502f5a8bbbfbb3250e559c16e83c70aac",
+  "en": "But by then… the pilot was dead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0200",
+  "sha256": "8d2bd49dd41a8f37d18a1a9e1884dd03237f52a576197e68f64dfabbc216b61f",
+  "en": "Huh. I see. So that's what happened.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0320",
+  "sha256": "354103f93395fa832fc5eabee98e2d33e701df226168923dc54aa33e73187a38",
+  "en": "Heh… Tough luck for the poor bastard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0430",
+  "sha256": "027f883ed09b5878e6e25761d6c6a6a11972949708d3311bf1b48039de58924d",
+  "en": "No, sir. That's just it… I don't think it was that simple…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0550",
+  "sha256": "a71757957c152dcf0d3490d24d060133204d49f9a837c2ccc34580828b7ad182",
+  "en": "What is it? Spit it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0650",
+  "sha256": "947e0126e8ea5d3ed803593fd27119ddd6a7b408848dcee50037f65c3a19ea9a",
+  "en": "I can't say for sure, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0770",
+  "sha256": "7d76e3911acf80a7b12444ddbfa96037ae608310361e496fc15650c4b4184b95",
+  "en": "It doesn't look like the enemy pilot died from any external injury.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad09c0",
+  "sha256": "70a99fb215b26dd97894125466ecfe7aa656852a459ed6fb25a92fcd3c666c1f",
+  "en": "What do you mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0a40",
+  "sha256": "e15b5dca6f436af4ec2565dd72fb65e27bd553625b88b8cd2db13960075efec3",
+  "en": "Apart from what looks like a flight unit on its back, the machine has no visible damage.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0cc0",
+  "sha256": "9084e5b4f1684c06f43aa28237552205a5de355d0fa9c88cc76420f46b458642",
+  "en": "The cockpit's practically untouched. It doesn't look like a shot got through and hit just the pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad0f40",
+  "sha256": "a6eb131cfaa4efd87b8815d0dd6eaaf45bd5509163fb0d1e4fbbd440ccdff899",
+  "en": "Of course, the pilot might have taken a bad knock in the crash…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad1190",
+  "sha256": "73e62957fb49ff866855c2d0aeb62cb2c32c96e25ae37d0874dae3089ab93502",
+  "en": "But the machine withstood that impact unscathed. Why would only the cockpit have poor shock protection…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad14e0",
+  "sha256": "48b8086b9693a0b29705af7f368eba6d196d6e8c523eb87162adb68f75ab0b64",
+  "en": "And yet the pilot's dead… It makes no sense.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad16c0",
+  "sha256": "1798ab65186b6460a6ef6ef5a9135dc585100878eba244ee6d230f1b951bc013",
+  "en": "Yeah… I'm stumped.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad1760",
+  "sha256": "9149e21af41b7e7a398ab920e5ac7d55b00bc036a1efd51005f56b5d8d964c79",
+  "en": "Well, if even Ryo can't figure it out, what chance does that brain of yours have…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad1900",
+  "sha256": "15faac479cca5d46a3a30ced199423e13033b3a8ed7afe55ce62b7a3990ecc37",
+  "en": "Shut up! Hey, I see it now. That's the one, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad1a90",
+  "sha256": "3c1ecbe5649beaab056856329b92551805a7359662a5aae45ce65830b4a275b3",
+  "en": "Tachibana, you said the dead pilot looked like they were trying to crawl out of the cockpit?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad1d40",
+  "sha256": "3919f31370bf94bc89aacd73ce65a2b4cb1c22526c2700d042c72922ea0e0473",
+  "en": "So the pilot survived the crash for a while. What condition is the body in?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad1ee0",
+  "sha256": "69f509a2f3489759c7450d0efd1b24aaacfee61321de23c3d477dd146b388e5a",
+  "en": "Well, like I said, I can't see any injuries anywhere. It's just…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2130",
+  "sha256": "7a96df57915a183a0973663cab1065d20f795001ae13d82ed471ffb3c6d732a1",
+  "en": "The face is all twisted up… I think the pilot must have died in terrible pain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad23a0",
+  "sha256": "012a6c2a1d5d8ab9de083b07461728d76e1019cf61ca315a18dc53f479a6e7c4",
+  "en": "Pain…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2430",
+  "sha256": "67b1b55e1a7ec4e661fbe95789547c3ffcc3cadb30d049034142df3faa73f4d9",
+  "en": "That's how it looks to me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad24f0",
+  "sha256": "f8ba81ce2095f8eeed69f979e5c1858234247e840b063cf97a5ae67e3217ad19",
+  "en": "Hey… We're finally getting a signal!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad25d0",
+  "sha256": "32ace34fc00036308ddce8fc2eec7fd6e21f64dccd12125b667039ddd92baa59",
+  "en": "Fujiwara here. What's up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2690",
+  "sha256": "4904fb8495fbad1231506d09c129a5bf47df2dea4ce0dfb19a3583248542ff99",
+  "en": "Thank goodness! I finally got through!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2790",
+  "sha256": "bc105c27f7e9a1df55c45b145d3f4c3b4934e6e20d472e1eded00fe3a97942a2",
+  "en": "Unidentified mobile suits are closing on you! Two platoons of Hizacks, painted green!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2a30",
+  "sha256": "7bf7c74bbd444d3ad558fcf9198d1e897abe1910df580c7d2a54b9103e6ddf1d",
+  "en": "Wh-what?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2ab0",
+  "sha256": "63b84e37c99e52c1c74210fbe0221e8b659fad3f1b4dc53c99ebd4a79aeb61e9",
+  "en": "Green means the Titans, right? What do you mean, unidentified?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2cb0",
+  "sha256": "17770f9aefd29b3095f62a2641a480036964b86504e04ac0f34a2ec18ae76ddb",
+  "en": "They're not responding, and they're not transmitting ID codes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad2e60",
+  "sha256": "c3e09e2fa93de5d9ec5f5948a7660d15b9eec01efb5ace85dac3f2486da28d1f",
+  "en": "It's easy to repaint a mobile suit. We can't confirm their affiliation yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad3070",
+  "sha256": "9e364593319f5d0309484279cce5cccd0d0c41020fdcf5ec8a881f099529d445",
+  "en": "So we don't know why they're entering A3 territory or what they're after.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad3250",
+  "sha256": "027b666ea013ce01eb5316296f38f62d0897e71a3fd92ddfd72cb0114b16e49b",
+  "en": "No ID, no motive… Still, it's hard to believe there's no connection to that thing from earlier.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad3510",
+  "sha256": "9865ca888d0da573b6958ab2f24473428062a39ed83b086dbf50074448cdc0a2",
+  "en": "If they really are Titans, there's no love lost between them and our own A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad36f0",
+  "sha256": "2486ab9a36cd3b6289cbc8840c21b8d0a8515948dc779b013b9a3b8ff5554930",
+  "en": "They may have caught wind of the battle and come to hit us in the confusion.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad3930",
+  "sha256": "fe90c623e43b459e03c6b2a2271d5b842e640feb586899bca97fff3c4b3e4e37",
+  "en": "More likely, that machine Tachibana picked up belongs to them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad3b80",
+  "sha256": "dcf8b4230185c3a96bbd1346feeceec90f126531f740659738c0e96fab3927d6",
+  "en": "Hah! We don't have time to stand around guessing! All we need to know is we've got company again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad3e40",
+  "sha256": "f0d534bc4243c4204bcdc380d9f1363d8e4e7daa2c53034637053ff97838d7f8",
+  "en": "A3 HQ has scrambled a Valkyrie squadron. A transport is also en route to retrieve the captured unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4150",
+  "sha256": "25a390e8ec35af5e642c27c2c3bd5581666bd71905e0cabc4b34f338fd89ac30",
+  "en": "HQ orders you to treat the approaching units as hostile as long as they fail to respond.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4380",
+  "sha256": "d4a215d269e9969e84c72d872d7b45ad7f73d45463e40a3cbc3fa94453c35cd1",
+  "en": "There's one problem… Our forces are at least 20 minutes away. Enemy ETA is about five minutes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4680",
+  "sha256": "e136a9dae60f9f7dee99485f3801c3355c1466b6abee82da9e7206971426ecf3",
+  "en": "Twenty minutes against five… They'll never make it in time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad47d0",
+  "sha256": "db4cd4013a52ff88c2203f7ed5ba9f3e40c6d791855281065f78e36606d10f0f",
+  "en": "Shinobu's right. We're out of time for guesswork. We'll have to hold them off ourselves!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4a70",
+  "sha256": "7b682c2eb04d53fd886fec6d230c5757fd0676b6c3055e386c2a1c2fa82cf95c",
+  "en": "Damn it… That leaves us no choice!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4b50",
+  "sha256": "7ffa17d55283aca0abe8b6fd9cd6549ffb7a08d658589c12ee8811a989a0b3eb",
+  "en": "Hey, Keiji! You said that thing hardly took a scratch, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4d40",
+  "sha256": "6c6dc159aa779d38993f4f5c4f08a7261ebba9ba794fc2fe124e16b4c7d705c7",
+  "en": "Huh…? Oh, yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4dc0",
+  "sha256": "24d7e9aee01c272a02d8fe144a3b2fbf87a36c31e4ac8835ea1b7f2258abad4b",
+  "en": "Try the controls. See if you can get it moving.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4f10",
+  "sha256": "734e7fc2fa2efe371e05e714b0504a125365f46eb7c238c4215bbe3032dd6731",
+  "en": "Shinobu, what on earth are you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad4fe0",
+  "sha256": "1a78f50eb56de970401a6e2ee72e0b647e7b5810f5955a1376dd08cee5592be1",
+  "en": "Just shut up, Sara! How's it looking, Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad5130",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…………",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad5180",
+  "sha256": "a8d282d16dce95cd8031fb6ddd0c05fd2549e793768ab7c42b05839acfb09451",
+  "en": "Keiji here. The engine's still running, and all the instruments are working normally.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad53c0",
+  "sha256": "939341a9d5a0d1a0e2a580fcf4b92c44ea46bce9b0bf741025627a8209423519",
+  "en": "I think I can get it moving, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad54a0",
+  "sha256": "fca3c8cc6e43a0dfc8db3bab74f72da861145e23972f91904c62cd839a33e58c",
+  "en": "That's great!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad5520",
+  "sha256": "a0935c70f827f94fd4b317329b02cf842a018d4daa633297b7a2b714d0b0fd1e",
+  "en": "All right, listen up, Keiji. I'm appointing you temporary pilot of that captured unit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad57e0",
+  "sha256": "15674bc70f530abbe95c2e90ae1c037d9d10bd51906fefc22fd90c90152f7640",
+  "en": "…What?! Y-you mean…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad58c0",
+  "sha256": "a862af4cf2d49cd7c222168ace751495f33659a7b2eaea5e49416ceece2165f1",
+  "en": "You're gonna pilot that thing! When they get here, hide somewhere safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad5ae0",
+  "sha256": "9a03d48812de30e9203f3e7827ea04e1860ba8bd9b3d9c99517a170a8af94ed2",
+  "en": "That's impossible, sir! I've never piloted a humanoid machine…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad5cb0",
+  "sha256": "7cbbc6964225c92f954355149895b4869df1ea1e9e95051d7a073ed1f58a8d5d",
+  "en": "And what am I supposed to do with the pilot's body?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad5e40",
+  "sha256": "8f99de3cbecc007e8ecc2b4e6508a32232bec1e900a648fc52598459913e4a7a",
+  "en": "Just move it out of the way! Put it off to one side! I'll get a monk or a priest when we get back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad60b0",
+  "sha256": "56344eb6dab95cacc3a3617ea19433516d08292f099ee08f1baacbd6e0774166",
+  "en": "Wait a minute…! Boarding a captured unit… I… I can't authorize that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6300",
+  "sha256": "b7ac9ddfadabab459a1828cb3afa91c9ea7c5045f50be5bf695473240d0d8782",
+  "en": "Shut up! Control, stay out of this! This is our call out here! Ours!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad64b0",
+  "sha256": "39d65e0a49c0e878b2ab5ca4f777a3f737b7382f609d411044cee25599b0e530",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6500",
+  "sha256": "a1bb9065d761cffa55a3b8c71efa5c1c7c35834f414c5412022ddfcb8d7d2679",
+  "en": "Shinobu, she's right! You can't ask a kid who just got shot down to pull a stunt like that…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6750",
+  "sha256": "1baf998b5daca183c2b393c6173944d30800f70f2db180fe9c5c49d99fcdd7ff",
+  "en": "I told you to shut up too, Sara!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6870",
+  "sha256": "d8fee36a454f73be055409fc3b85548fddc0a9f8546c7502e5f31ee830f8b6ab",
+  "en": "Do it, Keiji! All you have to do is keep dodging. We'll handle the rest!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6ab0",
+  "sha256": "d123987df9d745db3e6b20b8d01f361c78dfbe2ffc149e83a82b4d4124c36edc",
+  "en": "But I've never even seen this machine before, let alone flown it! My chances are practically zero!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6d00",
+  "sha256": "64be609c38bc6fe5403274c523b40d7c1ec17bdf75a5266bdfc22d87d7f30f12",
+  "en": "If you don't try, they're exactly zero!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6dd0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6e00",
+  "sha256": "5e12c964963027de32f962c5bb38bb6f44359dbda5705f0c0f952716eb09ac1d",
+  "en": "Shinobu has a point.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad6ed0",
+  "sha256": "ea812b84b5b971568e665b83955394cab2a003c1f899911723bef7e62bb39fa0",
+  "en": "The flight units on Dancouga and that machine are both shot. We can't even get off this island.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad71a0",
+  "sha256": "fc93b08dcc6e723577f4ac0aaccdd75cbaa3060675e811fb9b5541d4690a9fbe",
+  "en": "Right. Besides…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7250",
+  "sha256": "28feb403b4f27bd03dde644239e178efa50381ca93cf5df397daca4b57338bef",
+  "en": "Wouldn't it sting to lose our prize before we even get a chance to look it over?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad74d0",
+  "sha256": "4777871b82cebc6baba816c4692a811598c04093b655065c242d90f55d79588b",
+  "en": "You guys…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7560",
+  "sha256": "c0be031165c55aa43609efee385692d85f303987f7416e0b3bd66385edad378b",
+  "en": "Keiji! We need action, not arguments! Just get that thing moving!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7790",
+  "sha256": "788c20d1ea0ac5d4aa708124baee08760a34d2074479cb1f4434c8fef38871c9",
+  "en": "Get in there and you'll figure it out! If you can't, you've got no business being a pilot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7a00",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…………",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7a50",
+  "sha256": "cdc04dfc74da870a917f2eaa17a2a6cd229b9d02a8ea2fc0ddfc8b7eb9ce6ddf",
+  "en": "…Y-yes, sir! I'll try!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7b90",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7bd0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7bf0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7c20",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7c50",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:09ad7c70",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

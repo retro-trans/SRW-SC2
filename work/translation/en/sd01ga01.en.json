@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:008adbe0",
+  "sha256": "a0ad383cf35cb442e68f0f1bf508abb4af6194af119565be55c8c916dbb5a2ab",
+  "en": "Easy for him to say. Where am I supposed to hide out here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008add40",
+  "sha256": "eca49d44024c70716d264fb1c22aa7db9bfdb8e9f6ab129bc9ad625be0ad2042",
+  "en": "Another MS team just dropped from the Jabbers! They're closing in on Lt. Tachibana from the north!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008adf80",
+  "sha256": "cd5a8eb0e5d7b9852cc72a6b2343b356cb8fc133c1fb2b56675549de871b2184",
+  "en": "Shinobu, we've got trouble!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ae000",
+  "sha256": "22e17c0bceec99db17236ce8764196a2c7da03aafd1549099d1488f3e7d19523",
+  "en": "Damn! Just as I thought. They're after that thing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ae1a0",
+  "sha256": "fb4b4b306b8e31c472a0335791c8d5a01d62b95f630b983074bb76e8eeff5893",
+  "en": "You know what to do, Keiji! Protect it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ae2e0",
+  "sha256": "aa97e189c498b15b573dff231909420aa089bed8df30934f1f7fd61b561d6d8f",
+  "en": "Y-Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ae370",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ae3b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ae420",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008ae450",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

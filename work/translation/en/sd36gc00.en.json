@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:0763a6b0",
+  "sha256": "3ea1f8d0d62e6a7b71957ac0428aab37fdf45bd50814d2d9aeda08aafe3fec85",
+  "en": "I gave you orders to withdraw too. Why did you come back?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763a850",
+  "sha256": "ad340926da66ecc79ab8e9fe5f6c9494415ba1335b46da0783257d4d59683963",
+  "en": "Why? To protect you, Commander.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763a980",
+  "sha256": "db7013db3b60f572afa68addbd29537718d1a514c1800e5ec3c86b8bc338f2c1",
+  "en": "No need. Turn back. That's an order.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763aab0",
+  "sha256": "f9ae708f3b3440b9f14cf3dddac8d48f3cb04b78def6b267528b40e29b7e84b5",
+  "en": "Then I'm staying of my own accord.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763ab90",
+  "sha256": "fede5526e836d954c1081d1b2ba7e41b9f15d87597d9f5e1ccf542591283856b",
+  "en": "You're not in command anymore, are you? I don't have to take orders from you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763ade0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763ae30",
+  "sha256": "9dcc8633fd30b70f81121951bf1f58c9de9c18a8f16d235501ec32ecc9412a90",
+  "en": "Heh… Heh heh heh. For all you've changed, deep down you're still the same.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b030",
+  "sha256": "291004a8200b617d37ad052c231e5223b68ed3d0b09d7e06b4fc7f70767efbf1",
+  "en": "I didn't know you could laugh, Commander.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b160",
+  "sha256": "11879035ab15e7305f3b45aa66a3be8099ce599275ddb4c1a7726fa2ba6a7c0b",
+  "en": "Of course I can.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b1e0",
+  "sha256": "821cbca6855527a8fc04af6fc669be89a40ea59d870bcddcff2cf015aecba86a",
+  "en": "All right, Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b290",
+  "sha256": "0a595f8cdf0035bbc7ef779285e55d7c8439f2ed3e2f22933f4172faf51df44c",
+  "en": "If we make it through this… let's have dinner together sometime.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b420",
+  "sha256": "d0d7e54c1ff9def0dd8e530492894e5b0092fc6d0dc2ccfcc831937d0cb50dda",
+  "en": "I'd like that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b470",
+  "sha256": "283157327390aa4bd2ff79e39eb7c6dd4117cee8297a94c64081e1eae5a81978",
+  "en": "Looks like the enemy vanguard's here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b5b0",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0763b5e0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

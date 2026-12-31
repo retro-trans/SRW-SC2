@@ -1,0 +1,28 @@
+*.iso
+*.ram
+*.p2s
+*.ps2
+*.xdelta
+*.elf
+*.bin
+*.pss
+__pycache__/
+incoming/
+work/source/
+work/output/
+work/emulator/
+work/playtests/
+work/ui/
+work/translation/**
+!work/translation/en/
+!work/translation/en/*.en.json
+.env
+.env.*
+# Internal working notes
+AGENTS.md
+BASE_RULES.md
+debug_tools_guide.md
+docs/social-preview.png
+# Replaced by Source Sans 3 in 0.1.55
+tools/fonts/Barlow*
+tools/fonts/OFL.txt

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:2469d580",
+  "sha256": "4b959067e034609fe5b678f17c4ac08679654e91a7cc15f9666caa705b5211a2",
+  "en": "JB3 at Fuji, ready to activate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469d670",
+  "sha256": "2844eb5bc1d2532bb77ce5625b917a1cfc99ba151fe39266829706e12cd1abec",
+  "en": "JB1, final adjustments to activation position!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469d760",
+  "sha256": "93069da64250984837b9009b16af349b39ee81f5ffc86aadc702c63f9adaed98",
+  "en": "JB6 at Cape Inubo, ready!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469d830",
+  "sha256": "dbd840986c85c14ff92d03731608343f7900bd18345e04a78a0f156920e1b0cb",
+  "en": "JB4 at Honjo, ready to activate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469d920",
+  "sha256": "92bd438e30ca9eb456da895e3d7a4c0721e2b8c5257cfb26d7d77e1da94cfa7e",
+  "en": "JB2 on Oshima, ready to go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469da50",
+  "sha256": "93222c172dbb02b37197c4a000b6ead808cf240457b85bfa0d3714fbf6b76598",
+  "en": "JB5 at Kasama also ready to activate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469db80",
+  "sha256": "22fdcc1cc0d2176b6c97fedab19418e5680007734afdaafb4b3ab93656d05f62",
+  "en": "Status of the Prop Satellite formation?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469dc70",
+  "sha256": "f594309f2f11e35ca342788cf3006eff9019e00c6cc3bf6f0a73744991f027e0",
+  "en": "Holding steady in the designated airspace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469dd50",
+  "sha256": "20d96b50daae113a669c0ed90671e2b458ab53360222b76a9ea6cef594361075",
+  "en": "All systems in position. All green. Awaiting your order, Commander.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469dfb0",
+  "sha256": "7e1113d5919f71ad34081a815855fead340a5adb8a9def52a262433545c18de6",
+  "en": "Very well…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469e000",
+  "sha256": "4f8ff3d55affd0a6a07bd3610721f2e146ecbf445081919403cec6211394f4c1",
+  "en": "Commence Operation Downfall!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469e0f0",
+  "sha256": "68535b9592c615d5303ea495866282df6f24ddd6f6e8bd391dfd17f4c3534462",
+  "en": "Comms",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469e120",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2469e150",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

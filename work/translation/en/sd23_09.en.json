@@ -1,0 +1,359 @@
+[
+ {
+  "id": "03:179d95b0",
+  "sha256": "b5bd622844434a2bcbad3113e0e863b50702995e35e88df94f458c514a13dc8f",
+  "en": "Dr. Saotome! You're safe!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179d9680",
+  "sha256": "0190e5c06748b23180d81ed8cf5e0035296c4fa266c8ee80e92dde5bba2dc0e7",
+  "en": "Ah, you're back too! I heard all about it. Well done.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179d9850",
+  "sha256": "12455cdb66048f0557810dc3e8e0380bba6e4ef5447b62abab1a1a5676cbf0cc",
+  "en": "Sorry we couldn't come to your rescue. Oh, did you call Michiru?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179d9ab0",
+  "sha256": "372c04696a8ef44b2ddf51c852b5917d48fa71d9b0e827eb2acfe9ea3801fccd",
+  "en": "First thing I did. She was furious! It'll take a while to get back in her good graces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179d9d20",
+  "sha256": "f6e69a57ab0d317df0db992cf6ebe18e642991877ff4c2691d2d075783eabe52",
+  "en": "Hmm? What's this? Don't you keep any booze on board?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179d9ee0",
+  "sha256": "77ac1d37d30d9f5f4f836ec1781f44c5ff6e50d1b8c172ccf3fd6ec6076b3703",
+  "en": "I've got a private stash. Shall I bring you some?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179da060",
+  "sha256": "2ac036e31b8e5103c1a42b8f6659677df218af7355b7b2b0fd0b7ab50915c323",
+  "en": "Oh, you'd be doing me a favor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179da110",
+  "sha256": "dae16b484b9ab708002ac48ab1932d2d6980fbee27cddbf9229a953524b78270",
+  "en": "Come on, old man… We went to all that trouble to rescue you. At least try to look respectable!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179da390",
+  "sha256": "7bc72c4d9107772e4cecdeeea1035780f687be6fc648255b1a2c52ea454ad84c",
+  "en": "Look at the other scientists! You're embarrassing us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179da550",
+  "sha256": "3cc52096d5c8b098d44365e2dc0617902c27e1184739b5597215e63b58ca3861",
+  "en": "It's been four whole days since my last drink! Surely I can have just a little?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179da6f0",
+  "sha256": "8961892e529d54b9cd2b188e85be3333479b407fcb8d25f15214625005a557b9",
+  "en": "Anyway, what were you kids thinking? That goes for everyone in A-Force!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179da8d0",
+  "sha256": "d6b015245cdf93eb6f5aa465ff50a552940313f5425b64f35f0a47c5af3c419c",
+  "en": "Risking your necks coming back to Japan when you're wanted fugitives!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dab70",
+  "sha256": "7330a499a549fd866e7932f0e01cb1b9ce18e87844275c2114ad1a101f87081c",
+  "en": "What, you thought we'd stay away if you told us to?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dad30",
+  "sha256": "eab6c5258340f005fceb8d12517a8c9e68215888cc13afe056d38db797cbc5e9",
+  "en": "That's right. We couldn't just leave you there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dae90",
+  "sha256": "55b0ba106e8a594b2df7085a6c4e0ef00065d5fe162420aa4bb0c166423d1939",
+  "en": "I'm sorry. We meant to help you, but we ended up holding you back. We let our guard down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179db150",
+  "sha256": "78658a93d8a69b050432788fcb2892e30fc62d8b3ead3a5c4452b64fb577d9a8",
+  "en": "Still, the way is clear now. It shouldn't be long before the Menage Zero order against A-Force is lifted.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179db430",
+  "sha256": "d792e32a95126c3701e6d3d3e9f1fc979fa613d852aab9a995211d666e39aa7f",
+  "en": "By the way, Lt. Tachibana, how's your machine handling? The Ame no Habakiri?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179db630",
+  "sha256": "037c2653a4f8ae33e03319c2b8c328628a7da1c22b38f431d3ed90574c6489b5",
+  "en": "Oh, it's much easier on me now. But… it's a little scary too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179db800",
+  "sha256": "01230f4476861d98a9a3966fa68d0298ff8e1fe8d050c27a43e748b41488c835",
+  "en": "Scary?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179db840",
+  "sha256": "24ea9179dc72fb25c831bed54f62c93e292685f98bed4224500c1e2e9bf3a9f2",
+  "en": "Oh, there's nothing wrong with it. It's just… I feel like there's no limit to the power I can draw from it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dbb70",
+  "sha256": "0384dca0c3137354398632f24ad51694197a57076ec76305f8e6ad984d9a08b4",
+  "en": "Oh, I'm sorry! I just realized I haven't even thanked you yet…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dbd40",
+  "sha256": "06c7f5cba864a6552180e1639e2a937e941a3e3833197e46ccf2545feb136b11",
+  "en": "Don't worry about it. You and Habakiri are indispensable to A-Force now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dbfe0",
+  "sha256": "f6f356a8ea62f5d20f8d808cd8a87707f623adee975409d6261436dfb28510e2",
+  "en": "Besides… it's a way for us to make amends.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dc190",
+  "sha256": "88903ae2276c44fc79fa7c46b9741c0c597946ee57a01c534d7db15a84ce103d",
+  "en": "Make amends?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dc230",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dc280",
+  "sha256": "c3d23be01cd88771e92d3bd4a4863e734ae460a5b4be5a0a228c17e5e47d713a",
+  "en": "We may bear some of the blame for Soga losing his way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dc520",
+  "sha256": "38d131ac593479b26a740d2a9afe18792d5dfdc251a82045d9b1f93d1a0c2155",
+  "en": "If only we'd been a little more understanding about his research, perhaps things wouldn't have come to this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dc7f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dc840",
+  "sha256": "d252b1207d2cb27604738540f2fc3545ac6df0eee6ba73f6fcddaf3fd6441bea",
+  "en": "Still… A parallel world with a different history from ours… And Muge Zorbados…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dcab0",
+  "sha256": "f1421ad269acef3215513a5c105542ec3a78a65b71c009dc1492b469714842d1",
+  "en": "That's a lot to take on faith all at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dccc0",
+  "sha256": "a0846d06563c4926248ed2efe6a86be896ccb0fd7eabe049db0e7f67b074f081",
+  "en": "But we've seen other invaders from other worlds, like the MU and the Mycenaean Empire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dcf00",
+  "sha256": "115b86ac7f9331af53938632661fb60a35e50c34afb9fad4a481e11405f7b9f9",
+  "en": "If they also came from parallel worlds, we certainly can't rule it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd210",
+  "sha256": "c47ed10e214c47e1a413f30f9f94826d13aafc6ad1a59ac0572e386b2519d8c2",
+  "en": "Anyway, we saw him with our own eyes. It must be true.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd3f0",
+  "sha256": "3a0473ae7ce0cdc55b02842d40f671681f230f15e49022348d19da0dbdf9ebaf",
+  "en": "A world with other versions of us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd4f0",
+  "sha256": "e8ad2a650588a554866d869962d2942fa2222f2d3e66c4235124d562649fcf74",
+  "en": "Do you think that world's torn apart by war too?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd620",
+  "sha256": "de8ded1bcb0798c95b3cb2331e651b498a78fc0d7394379474f2b276b8018bcb",
+  "en": "Or is there a world somewhere that's truly at peace?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd7f0",
+  "sha256": "31a580c4eef70d041226a33e83f1700c7cd9b30b3b843efdaff0b6684df8e582",
+  "en": "Who knows…? That's one question I can't answer…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd910",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd940",
+  "sha256": "754d0cf72e2b51283f0b31990ff5805799864337073751b45a8520da16791898",
+  "en": "Dr. Saotome",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd9a0",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dd9d0",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dda30",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179dda70",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddaa0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddad0",
+  "sha256": "6474dc69cfc874a02802bb49e6e7bda98e332818c69bfaca42aaa89a7a46e978",
+  "en": "Dr. Kabuto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddb10",
+  "sha256": "edf7292b5649db7138cd98816ba254d9697ea9ce497b90d4ec91fe01ac45076c",
+  "en": "Professor Yumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddb50",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddb90",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddbd0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddc20",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:179ddc40",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

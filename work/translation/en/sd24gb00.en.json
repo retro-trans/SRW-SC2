@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:04ea77e0",
+  "sha256": "65bd31be1328208e3d3729d61a09fe261411dd8ad7440bb6e41b4e5238ef0e02",
+  "en": "A-Force… Thank goodness you made it in time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea7930",
+  "sha256": "3e7b1be66aeb5c7b5e1c39b20c911501fdcff98b8220c3bfb46aee64b94efa4c",
+  "en": "Lady Ciela! I'm glad you're safe!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea79f0",
+  "sha256": "a003467b064e0a0f64c87ee0840dde399f31e2c6d4555d21fc651595ded7084a",
+  "en": "Lady Ciela, what's the Gran Garan's status?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea7b10",
+  "sha256": "5f0fbe85d94d3d9c9dbf09ee92f62a67da1bdc99c24b5b7143ca43e1353c755d",
+  "en": "After days of fighting, our forces have taken all the losses they can bear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea7cc0",
+  "sha256": "bdd6d20640d56675b8e9307a7b50fe3862ffc5db4e6632419eb646bfb4ee6527",
+  "en": "The soldiers are exhausted and we have scarcely any serviceable Aura Battlers left.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea7f30",
+  "sha256": "639dc00add639710ea115c9569771b91b5d3b97e579ab9ca5e89a101285eab1c",
+  "en": "I see… It's a wonder you've held out this long.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea80d0",
+  "sha256": "4ec214282a776ea85f9b2249dd25d3e57c16b3285178a79cd4c1e59d762a4ba1",
+  "en": "All thanks to the people. Without the support of the people of Europe, we could never have held on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea82d0",
+  "sha256": "dc64084c8fb06bee18580e57aac580d7e0d8a0a20c92edcef9cba9515bfba65a",
+  "en": "And yet I've dragged them into this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8440",
+  "sha256": "1d7fcf93f5b550ba94390793524395be081c12672bcb75121a551ffb35266ef7",
+  "en": "No! Don't blame yourself! The Federation and Bishott did this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea86a0",
+  "sha256": "413a5a116a37ba2b722ccf93cbf2a1ed3ffcf9f658125ce53912d3d1510f2b4f",
+  "en": "No time to talk, Show! Here comes Bishott's strike force!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea88d0",
+  "sha256": "4c718376fb2e620710246b484ca893bc134fd45666b76fb786158bf4b3e643d8",
+  "en": "Damn! Lady Ciela, please fall back! We'll hold them here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8ad0",
+  "sha256": "72ecd490ef8e9342bca57e58576e0a9672198c312f4e8457d413f51a33d40be1",
+  "en": "Dar, Niette! No mistakes this time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8c00",
+  "sha256": "553a64de5df79fb73a48caee2403985b0702c5d1fbabae5df1eaaee1e95678e9",
+  "en": "Right back at you, Captain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8ca0",
+  "sha256": "063bb563d00c1f390cd790e6554fa93c320f2958bce3eb8de519f5d2917892ea",
+  "en": "We'll show 'em why they should fear the Tripler!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8e00",
+  "sha256": "763823912715370ec9c442c23d0b055e4c972144975bc7685982ff851e060318",
+  "en": "He stepped on me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8eb0",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8ef0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8f40",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8f80",
+  "sha256": "e151f0c766b992a535b496b850451a98397d32625806f92b94889962e952809f",
+  "en": "Galamity",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea8fe0",
+  "sha256": "fe27690188b238144d92d8c414036bd36a4d379f4601220d3d9661e7fc2b0066",
+  "en": "Niette",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04ea9030",
+  "sha256": "52a957cb5693511097f044e606a8b7988c2b49616d3cc1cfb6b717fa40cb6ffa",
+  "en": "Dar",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:2801e020",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801e070",
+  "sha256": "01327ebe4afbd2cc46572ad9f42f13ecd21dd8acc52fc8adaf943039dcf05a61",
+  "en": "You're going, Sister…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801e110",
+  "sha256": "60ce9d851ca3111c29855e6938085c0a0347fa5c2afbf5996073818bc0b2a769",
+  "en": "The two RahXephons are mechanical gods wrought of time made flesh, wanderers of countless worlds…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801e3a0",
+  "sha256": "017e15b9b5b4292043fae3f49a185f798783f9d59e5fa57b94e55b06603ba7e2",
+  "en": "Tuners who bring stability and harmony to the world. Our song will make the world one…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801e5a0",
+  "sha256": "92e2b28f18a07eab0c4b81a4884e71309ab062536aab73481cbfe5794873e196",
+  "en": "Sister… Live on with Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801e680",
+  "sha256": "b20d2a9461516396526506ef335f7ca437590cba99ea5e899f3b3913c0922ca2",
+  "en": "Guide him… that child of yours and mine…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801e7c0",
+  "sha256": "c4981cbc1e280ff098068af8f77cb0a385eb553a34988b1832b83d998a15e553",
+  "en": "The time is ripe… The world fills with sound…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801e8f0",
+  "sha256": "82d077ff399f043c6eabd476934e198c12480dbe14d7a1d2a18d0ef303de34cc",
+  "en": "The hour of tuning is upon us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801ea00",
+  "sha256": "20c718fca15a50190ce14456396c1a4c29b6aac4cd0bca3ed9b99eb8f9612242",
+  "en": "With that… my role as conductor… is over…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801ebc0",
+  "sha256": "3cf1714e5c8190f08b05e5a2adc38f6297130cc8137699c62e13e83add65b4a3",
+  "en": "Quon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2801ebf0",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:01386fe0",
+  "sha256": "75e4f0e375381f6257d4a1aa7e901e6d1ca861a70b228727eee364c38da2adf2",
+  "en": "Wh-What the hell was that?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01387090",
+  "sha256": "70c088471663789f0ff1af8675b8ef82a758e4df6f537fe28c177651cbf2f38d",
+  "en": "The Minerva's positron cannon! Looks like they destroyed that giant fragment! The Minerva is descending!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01387350",
+  "sha256": "39c75367116b87bf9573f1f7615f201f2191e73be3ca11d9b62443334b1525b6",
+  "en": "Heh. That captain again…! We can't let her show us up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:013874f0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01387510",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

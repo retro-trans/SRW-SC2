@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:0b5aba50",
+  "sha256": "45b8ea90d7f0b2aa577243ab674633a05f565d954176f89f2af867b6d8417fe4",
+  "en": "We heard everything! The Cyber Beast Force will intercept the debris in orbit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5abc70",
+  "sha256": "3144c09643280c717083bfdfef03a2db64533fc81d7b017863d16b23e0473e88",
+  "en": "Huh? Why us, Shinobu?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5abd20",
+  "sha256": "49668aca3bab370ab6c2bb510430eae59f6acab634dfaac80bc178f9684a8777",
+  "en": "Use your head! What counts on a mission like this is firepower.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5abe90",
+  "sha256": "005342e6b85a1ba51c1d0172963023f1bbf888730246dc91582657d86adba595",
+  "en": "Firepower? Us? All we do is punch and kick.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5abf80",
+  "sha256": "1cfbd47f42e7ffe9b5266e6c16dc432c3e676d227c028bd42832da831b17f75b",
+  "en": "You think we can punch and kick our way through solid rock? We're going all out with Dancou Cannon Formation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5ac1b0",
+  "sha256": "22e0243b81b0f74498b8efd38f4828ce400a19885d821d2e093e52dd54ec0a3e",
+  "en": "Then we're heading for Junius Seven, right, Hayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5ac310",
+  "sha256": "e709d6f8674a4e881af4269c531da0af8fd17a0527c34955b2437003cea44ef1",
+  "en": "Yeah. Liger's power might come in handy breaking it up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5ac4c0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5ac4e0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5ac510",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b5ac540",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

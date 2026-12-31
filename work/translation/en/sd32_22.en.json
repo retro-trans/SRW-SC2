@@ -1,0 +1,184 @@
+[
+ {
+  "id": "03:20c9fdb0",
+  "sha256": "5cf5fe484619d8ee7e3373ade7b68faf736e563e3793f02c1141ba58869d6515",
+  "en": "Why'd you bring us here? Is Kamina here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20c9ff50",
+  "sha256": "ba50d75aa2cb1675e5045460b5003f9f93d61525d0e1e9da19c5a40ded30aafd",
+  "en": "No… Looks like I guessed wrong…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0060",
+  "sha256": "c8b3ab846f863f5bfb65dac11e51278f839c59d4db7b4131a0978ce487f57b88",
+  "en": "But this is it. My old middle school. So many memories here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0290",
+  "sha256": "8d67879e87b086de0f69a5950735a70cdfd06f15c3b7d01e287463d268f721b7",
+  "en": "We'd walk to school together, study together, grow flowers together…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0420",
+  "sha256": "d03f91bd1ff95a4d8f8367aec28f923997601ff048d6c914e1deec9a897b1ad6",
+  "en": "So that's it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca04e0",
+  "sha256": "79959557c9a6b66d9811a415e0c079ce4742687bfafc4748e6132555fb7d5efa",
+  "en": "I was in love with Kamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca05d0",
+  "sha256": "0c3d3e05742246a8aaab881abfce5f1dadea992e591a1eda3a26c09bbc119f5c",
+  "en": "Still are?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0620",
+  "sha256": "8c5dfefa9cb06aa60b9e2258ee917333d6a66093da86c30643d368f296bd46f8",
+  "en": "I'm just a big sister twelve years his senior. That's all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0790",
+  "sha256": "25e9f25deb5f888b5ba20a4dc5e02c28b086f1a42d0e76c1fc0450ac70a32ea5",
+  "en": "Oh, boy… You really roped me into this one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca08f0",
+  "sha256": "130c1691476d48e977c7659e36291016a25b3cc1ceda9c9f43c2b78dcb753f59",
+  "en": "Come on, let's go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0960",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca09a0",
+  "sha256": "9bae9f2e0968133a2661ddfa77718997008b7cf40bdcc162d81336634b08d1ad",
+  "en": "I'm in it now. That's what we came here for, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0b20",
+  "sha256": "51142ae0b37f385d78a07836d90d134ffb7cad720edd2d0922943d35cd5f424d",
+  "en": "Yeah.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0b70",
+  "sha256": "f160c2fee698cb6bc35d42d697d8969cbe08fc6f2f49dbb69800d85a7ab2ae7e",
+  "en": "Wait! That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0c00",
+  "sha256": "e8e007bf1b2ecd0a2c666f6314bbad5eeaeb5859e7b3d523be1cf562be085427",
+  "en": "(Where… Where am I supposed to go?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0d80",
+  "sha256": "17b2d842eef9059bb84b339753c32c063ac560427920559a66535512d5019415",
+  "en": "(Where…?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0df0",
+  "sha256": "862a07e2d0083c8860af388bae669ca3ee6e85261d7239ff06937c7dec673cb8",
+  "en": "That's the RahXephon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca0ec0",
+  "sha256": "8500b3abb06318fcadd4233afc80841edd06be45993efda0cbb0bc9970707091",
+  "en": "No! Ayato! He's… He's leaving!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca1030",
+  "sha256": "eb8bd9c5fae003b9a2093f649d78fe11bef9d88761b4c6a6ef1d1c1448bb7edd",
+  "en": "Shitow, we can't stay here! I'm calling the Vermillion by remote! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca1270",
+  "sha256": "f4a96982504a539ce37649d4ba818790de24a6da46d0a18292db28e6f5b372ea",
+  "en": "He's gone… Kamina's gone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca13b0",
+  "sha256": "6257675949f2927b7832b64298e7f53725b4a3640e274b4622301ac21d643560",
+  "en": "Shitow!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca13f0",
+  "sha256": "c77802f8b7fdb236aa3f00d52cbba2c0b3db7dc6158b6c13a43dd004b446a045",
+  "en": "He's gone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca1490",
+  "sha256": "7a907503e1cb446b42b1699a20694d18e8c368d25b346a4b6cfeb4098ed10285",
+  "en": "Pull yourself together, Haruka Shitow! If you fall apart, who's going to hold it together?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca1690",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca16e0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20ca1700",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

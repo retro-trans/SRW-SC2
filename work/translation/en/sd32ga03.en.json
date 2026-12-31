@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:0618f7b0",
+  "sha256": "3387d8c473ae179f0dab06999a5f9947e2013ab488d4438d789a70b11f2e7706",
+  "en": "Did that thing come to pick Kamina up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618f8c0",
+  "sha256": "dd39fb577209ba49653b806ca1ac28084470ae6fb90d94ce6597899e398811fe",
+  "en": "Is that it? Is it, Kamina?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618f9e0",
+  "sha256": "34d3eaeb4d22ef42471e3f3464740009e1be93e62ee88b6ff9b884c631430a41",
+  "en": "Damn it! So that's your answer, Kamina?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618fae0",
+  "sha256": "1d671dfbf16057ea8922360f83379f013a4a32e9c857e93cd21e82916f322e90",
+  "en": "Please… Don't make me do this anymore!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618fc00",
+  "sha256": "d78a32e4a6f43c193a0194b8f1ad30fb1dfeb1964400c9a5eaff6c27493743f9",
+  "en": "Just let me go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618fca0",
+  "sha256": "812cc66d238753249eca14689dac3d177322e132d20973d158292baae7a5d5d7",
+  "en": "Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618fd00",
+  "sha256": "585ea1ba749ab806b726ee3fa199684e4f16b9341bc80a8597edf66072ffe09f",
+  "en": "(That will distort Ollin's tone.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618fe20",
+  "sha256": "0ba4747bbe4ba597fce065110fc5d46641879c817ee03e574090b1fa74cb015c",
+  "en": "What?! Quon's voice again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618fef0",
+  "sha256": "7d20a92b3264e0dfcfc1b4d3be07145507f7edf2525ae6d655d2a0e7220c7af0",
+  "en": "(Go, Ollin.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0618ffb0",
+  "sha256": "fb93e7fed5dc9ca3288f3c6a1b32ec6173e74645f6eedd0311216cab69b68218",
+  "en": "But if I leave now, Haruka and the others…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061900c0",
+  "sha256": "caf52ce4b9e62ea7ee743c0f4fbc29fcedb0b1f201ec4d2bb640b2062b9f1cb6",
+  "en": "(They'll be all right. Go.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06190190",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06190200",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06190250",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06190280",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061902a0",
+  "sha256": "3cf1714e5c8190f08b05e5a2adc38f6297130cc8137699c62e13e83add65b4a3",
+  "en": "Quon",
+  "name": true,
+  "status": "reviewed"
+ }
+]

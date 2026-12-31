@@ -1,0 +1,387 @@
+[
+ {
+  "id": "03:1fc0e1e0",
+  "sha256": "f46866f51ca7b5ea5f87df46b9d52ffc661599ab3b6afd48a22bdffc819bbb00",
+  "en": "It's our fault. We volunteered to escort the recovery shuttle and let our guard down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0e410",
+  "sha256": "53f43454540ad967dfe4ab5af97f218558c4899afca86910e64c86677080870a",
+  "en": "Ours too. We failed as escorts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0e550",
+  "sha256": "29792897e334db1120c7fef6a6ab529363be5e1f1dd6dcc26c34e7a970906836",
+  "en": "We were only watching for the alien ship and the PLANTs.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0e740",
+  "sha256": "6c121a72d568f4765f5b9a12991a344b36e60622103683226b2fdeaab23c3666",
+  "en": "Never thought we'd be attacked from below…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0e8f0",
+  "sha256": "2e33a7295abf70a793e7563bc3499c7e9d8a1394c71c896779f381e2407a2fe6",
+  "en": "I can't believe I forgot. The Campbells are aliens too, and their science is more advanced than ours.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0ec00",
+  "sha256": "48baa8a1180117e02a697db47d119f2ad0757e186f968f688a74aa87f5b679bc",
+  "en": "I should've realized their Magma Beasts could operate in space…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0ee80",
+  "sha256": "5c2bcfc7d664229a40e41dcec65ff92a3abaeb8aeb5937f413c6b179fd5de75a",
+  "en": "This is pointless. Plenty of time for regrets later. What matters is what we do now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0f0f0",
+  "sha256": "0b308eebd2dab2daaabc50700692c62050eff936835150fa9dd50afd18b29acf",
+  "en": "True… So what happened to the containers?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0f290",
+  "sha256": "90b52f3561443935cf16c1836feffb72a973a0cb94a18341e7a6996854cdc822",
+  "en": "We only recovered three. The rest entered the atmosphere.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0f4b0",
+  "sha256": "e595396c0fb84b200286c55e30b2ce12984b9aebfc9f999b67906db875eb225f",
+  "en": "Heero went down ahead of us. He's trying to locate the impact sites now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0f6b0",
+  "sha256": "c6d926039d7d1577bdcc469225bb0b26f50d7e65ae6c9184fe0173675e1378d1",
+  "en": "It'd make things easier if they'd just burned up, contents and all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0f8e0",
+  "sha256": "da8c6f3e00540fd513c8300a64dcecbf7d4f1d2d30e52ae984681116f0c95ced",
+  "en": "Guess making them so tough backfired on us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0fa00",
+  "sha256": "468d93428c4cd0bf45ebcf5abfbe7ce0688617e739c49948c090e6edb64650f7",
+  "en": "The heat of reentry probably destroyed the outermost layer.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0fc20",
+  "sha256": "37c1c851627708d35e6cf7876eee45af2f79c8ef92171612d80d57ad902b8841",
+  "en": "But the sealed core is wrapped in heavy shock absorption and insulation. It almost certainly reached the ground.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc0ff30",
+  "sha256": "0c8d0e1d3bdcee89cf3f7ce5f762b29776f586084f8d7e4ff11e6b570016a9c9",
+  "en": "Even if it shattered on impact, we're talking about pieces of the Bird Human. We can't take any chances.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc101e0",
+  "sha256": "f8f81f634742c39985696161ea7ace999b52817eb8c4c68d27c2b12e319239fa",
+  "en": "What about damage on the ground?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc10390",
+  "sha256": "588fc6706608a64f7f3f7d77e9c3818607d775ba56725d302bb31c4fb7cf9759",
+  "en": "They came down in the middle of a desert. Nobody lives there. Even nomads steer clear. That's our one lucky break…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc10670",
+  "sha256": "cc971a4b1d26a3d0827b36ed5e6f287191e3382ae1a518149fff2601e6790dbe",
+  "en": "But of course, there's bad news too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc107a0",
+  "sha256": "ea667ebb539bf4a6a0b072522dee2a7d6610bd0ebd33ae169dd3f047c1ad3b88",
+  "en": "Heero just called. Looks like a Campbell flying fortress is closing in on the impact site.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc10af0",
+  "sha256": "2d2762f5c9e9b725edc0a40d408eca36fe6eb3a56e41588f29fc505b15196c8b",
+  "en": "The Campbells?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc10bb0",
+  "sha256": "79074cdc17f75ebf6e673fbb902c3bb2dfd78989e489d044ce312ef153e94823",
+  "en": "I'm afraid so. Lacus just got in touch with us too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc10dd0",
+  "sha256": "129d94d74a47620e81e193679fcee1c83cb02b3a405b60ab4da89e37997502ec",
+  "en": "The Eternal's ground surveillance radar picked up the same signal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc10fb0",
+  "sha256": "0e891d6285fe76395150c6e75b4851446982867e5b51959db08b92291f3fe957",
+  "en": "Their intentions are clear. The Campbells want the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc111b0",
+  "sha256": "75a4fdf8fb4e0243a36e3efc0c7a78a7a948641f24590ed2de127e0540f85091",
+  "en": "They want… the Bird Human?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc112b0",
+  "sha256": "35f0d9fbd519c9131b799805723189e1a176aa6e0e7906f1faeed92293e6a9c3",
+  "en": "They'll try to pick it up on the ground, containers and all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc11410",
+  "sha256": "a662a68d49504f9aa6569fc86a408687885e26b4cf3dc52b4e9308ddf1fcd3cb",
+  "en": "All we know for sure is that we can't let the Campbells have it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc116a0",
+  "sha256": "c5e38987f8c42242ab05a43506669485e3ff06552b580ddcb6dbd6dbe8adffba",
+  "en": "Whatever it takes, I need you to stop them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc11830",
+  "sha256": "8e0999f07299307c61fec45a4749e1381a74d24b5a78aad31a2e040e76815d58",
+  "en": "But we're out of time, Captain. We can't get enough ballutes ready for everyone on such short notice…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc11b10",
+  "sha256": "4ba08acbaed8e397349ae1d798066820c40d84a823f63af6390de02ca7abaf9d",
+  "en": "I know. The only alternative is to descend aboard the Argama, but that would leave the Macross exposed…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc11db0",
+  "sha256": "4a4056839ebaae9c84d37d0b0e2a218d1332ca9893f237d88de9a688047b0f0e",
+  "en": "Global here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc11e60",
+  "sha256": "95e6f28b9fbfaaaad6861de692ba0e62418f02f66231505876fcbd69c2cfa795",
+  "en": "I understand the situation. Don't worry about the Macross.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12050",
+  "sha256": "d400c30e48511a6062b6161b68ef1e0ecf7316535f3832782ff746860722354f",
+  "en": "We've made good progress over the last few days bringing our Destroids online.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12280",
+  "sha256": "88d278bc0269b33dad16d9ba7321008e56d04dfb0ab3fb53359db686cdcc47fa",
+  "en": "And the Eternal's on its way. So is the Archangel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc124d0",
+  "sha256": "df112658b1cbb728b813226e1da1ea1a56f89bba8c743a313424330c311e193e",
+  "en": "Just as the Argama leaves… Good grief. Looks like I'll miss that captain again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12720",
+  "sha256": "8779b5745c3cf166c0e17e604b26b8b41510dd8ee75b9a15325ce753d4f5ed83",
+  "en": "Leave us to it. Get ready for reentry as quickly as you can.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12950",
+  "sha256": "457ec02cf53d9b45e508938a7143dc2e610dbdb8258480374da3e6c562d358c1",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc129e0",
+  "sha256": "d2f14840b90ce2ca9e6979068559127ead3e3ac1c37f055d7e60063d11e427f8",
+  "en": "All right, mobile suits to the hangar! Secure the large units forward of the life modules and on the catapults!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12c80",
+  "sha256": "b78478d1e4e914275fb425009dc804edf20fe710d4b578d2d3aa93cc75e6b608",
+  "en": "All units outside, stay behind the ballute at all times!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12e90",
+  "sha256": "f7de14a1c18d0a2e0f5826ff1376edd1c5d37ec5c2bbf80c9417e3ecc3a1674f",
+  "en": "All hands, prepare for atmospheric reentry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12fa0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc12fd0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13010",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13040",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13070",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc130b0",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc130e0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13110",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13140",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13190",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc131c0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13200",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13230",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13260",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc13280",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fc132d0",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ }
+]

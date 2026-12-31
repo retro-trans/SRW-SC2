@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:1379e1d0",
+  "sha256": "c9216a151c797574e645b7d8967cd49897cafcaecf35149b372e6c48a901ccd5",
+  "en": "Byston Well… The place where souls return. It sounds like a fairy tale.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379e400",
+  "sha256": "8ce33d5392a2b0330a9aedab2f8e661fc458b464f262871d33ea16f0f3dd208f",
+  "en": "Yeah, but to most people, the idea that anyone lives inside Tokyo Jupiter sounds like a fairy tale too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379e6c0",
+  "sha256": "ab300934220e698cb24e32e571f8eac9b7cfd26434cad4426f3cd4a574c50d9c",
+  "en": "Hmm… Good point…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379e790",
+  "sha256": "eb87b90946701c372036ae7ac5ef14a1d1f0a54d551ca66f6a9d091a6de3073e",
+  "en": "Anyway, this army of Drake's sounds like real trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379e970",
+  "sha256": "585ec54c738973bcea1bc23fa5a856b28b60af8ff5c05de83dc6d1b23e16f9ca",
+  "en": "They're already clashing with local forces all over the world. There's even been damage in urban areas.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379ec30",
+  "sha256": "98dc567020b3f2b36133f287d859de77400bf09dc81db86b283bf7103395ac6a",
+  "en": "Damn it, like we didn't have enough trouble with the Federation and the PLANTs at war!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379edf0",
+  "sha256": "6fe6218ada9aaa4ef6a1257332adbea51b260a1c0d1f98a4e3a94ebf27bda87f",
+  "en": "We've got to find some way to stop the fighting or the damage will only get worse!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379f030",
+  "sha256": "665c45cffa2d71514d31122c08e3008bb05cd4ee084a0ff36f2143e228faa31a",
+  "en": "But what are we supposed to do? Storm their flagship?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379f270",
+  "sha256": "c277d5ee0ff946b33c3ee8d0a77ecc7dce0c0d24052e29def16cbe4b94ffcf7f",
+  "en": "That battleship, the Will Wipps, is in North America… right in the heart of the Atlantic Federation!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379f4f0",
+  "sha256": "ab92ddd51fc74894fe0f537c74a1ce1ab028ff11dbb29d2cc01c672f293cf10d",
+  "en": "Either way, we know too little. There's no point making a move yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379f6e0",
+  "sha256": "c41a0f0c090b050729774c9fe1e938b0164f1e7925086391b373d67a011de769",
+  "en": "That's it! Those two! If we could just find Show and Marvel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379f8b0",
+  "sha256": "ae4713fc288653b5b1ed93bc954f315b6fa716e42d36f465f0dfa8ee11735e9b",
+  "en": "I'm sure they'd help us, and they could tell us what's going on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379fad0",
+  "sha256": "8e92c4f3edc05ecf2d30604d797d07f9e2d96e2c0c1f2d2e5c13575ff65f9133",
+  "en": "Find them how? We'll never pick those two out of all those Aura Battlers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379fdc0",
+  "sha256": "42db290234b177d1bbeb043a2a1efc30e45556aa5e1c43b2e40c91f13d335163",
+  "en": "Have you forgotten? We fought alongside them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1379ff00",
+  "sha256": "d33f814e914fb5d9856fc42c5f1d16885cfb69757d626fd4671f9b2ca934e8a1",
+  "en": "Our machines should still have a record of Dunbine's energy signature. If we use that to narrow the search…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a0220",
+  "sha256": "e2fac087c27e86298d970a77107283983cde0eda5b7c896c42f68a3954d74d56",
+  "en": "Of course!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a02b0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a02e0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a0310",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a0390",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a03d0",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a0410",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a0460",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a04a0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:137a04d0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

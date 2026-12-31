@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:05268580",
+  "sha256": "77544dfda40932caf8aa781d673567da149ec0f33ae723d95cb0cf88066a9634",
+  "en": "Don't think defeating Drake alone will end this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052686f0",
+  "sha256": "1dfc387246e93c9e733fa435c26c73f3780dd3656e5a6690150d6a87ee24baf5",
+  "en": "The Black Knight?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05268760",
+  "sha256": "a3866c63556627d382dd2e49446f3c13489c7338c803007fd83cd317ce94c9d7",
+  "en": "It seems we're destined to meet on the battlefield, Show Zama!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05268920",
+  "sha256": "212a30c1d3e724691933598132c31ef754ec0cd55d43243776c1f285264eff08",
+  "en": "Hahaha! Clever trick! But my aura barrier's grown stronger too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05268b50",
+  "sha256": "ed784dad927dad03acabc521766c04c76db9c5fac2fd4c6e5290137c3255c5d2",
+  "en": "Show Zama! Marvel! Go down with Ciela!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05268cd0",
+  "sha256": "ec90fcb94b0fc2db720b6233104996d00cc5f44f1bcaf3b80a81b83ff43af9ab",
+  "en": "Damn you, Black Knight!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05268d40",
+  "sha256": "f52b76073ccfc8073faea1652c5d966e3124915c5842001e16e94a1ce37a22ae",
+  "en": "Don't!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05268dc0",
+  "sha256": "f634451cb833097bcd5e05b8daa12550b06866cb8acc9e336413ab39c72c7d8c",
+  "en": "If you go Hyper now, what did Elle give her life for?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05269060",
+  "sha256": "9e5aa8738efc5df4edc92971b84a7e08bf947760424382647ec53e26a39ee7ca",
+  "en": "Fight as you are! Stay true to yourself!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052691c0",
+  "sha256": "06d6f3e2464e72a7117e9488e56ab9d1a7438cd072aa289e4c1668eb842ea2ec",
+  "en": "But… But Lady Ciela! I… I…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05269310",
+  "sha256": "a468dadc453ce0462d236560dab0629cb851446ca90f6056ced4be586de6edeb",
+  "en": "Grrr! Again… Not again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05269440",
+  "sha256": "e14e4b1bebf0ba761c6513c14a1026df365afa6f6eaabc12f02173906b5d204b",
+  "en": "But I won't die here! I still…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05269590",
+  "sha256": "2688f78ca074faf4cd0b0758251ea95bfa93ecc77a04f3b44a11a6aeb6fed651",
+  "en": "Black Knight",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052695d0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05269610",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ }
+]

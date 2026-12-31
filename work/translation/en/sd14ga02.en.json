@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:02c3c8b0",
+  "sha256": "4d094658c0dbbf2ee72dc2374e0915ec3c0583662a2e415bd8897509d957349f",
+  "en": "Haruka Shitow! Here they come!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3c990",
+  "sha256": "9908d6facfb05aa51ffddf60e51d8b9cdee8bc3950a1c6290d7de15fdd29fcdb",
+  "en": "TERRA command craft to all units! Multiple D2 contacts confirmed! A D1's coming up behind them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3cbf0",
+  "sha256": "8f3dc313a96b2beedbfa9644df8da8cdb296616c75740f52820d147a2d9bc510",
+  "en": "Hey! You there! Stay off our channel! Keep your transmissions to your own units!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3ced0",
+  "sha256": "b23669f22810829784b435bcfeb8ccedcc8635218a9487187d0f2004ae49e088",
+  "en": "It's more efficient to notify everyone at once! Please cooperate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d0c0",
+  "sha256": "b3c9c5122079f5a3b82a51b07b5079947676415e0f75bf0c4c2f1c30e6e0985f",
+  "en": "Ghh! That's TERRA for you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d230",
+  "sha256": "2fd029a4a48b2fb34b64ad950afc08ddc0fa0d2ee27e08c719e63454b666aa74",
+  "en": "We really aren't popular, are we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d310",
+  "sha256": "e4a9f71c6f4506b32cd36ef7a11de3a9af329480f798f43b874ac55fcd397e12",
+  "en": "Well, I'm used to it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d410",
+  "sha256": "02e5d7884ccf64923b207e1b2d37359ad54ab62a26e35c92808a74828f81ccd7",
+  "en": "Wh-What are these things?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d4e0",
+  "sha256": "26cb924338302d333d5d3839ae276b01e777c159a9a6da2dfae51693813aad69",
+  "en": "Hmm…? They're not attacking us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d640",
+  "sha256": "67bfb7c637bf7037942016e5327d860b0c117dcf5e577e53838071302a2a2e50",
+  "en": "Hmph, very well… I've no idea what's going on, but as long as they stay out of my way, I couldn't care less!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d910",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d960",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d980",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02c3d9f0",
+  "sha256": "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47",
+  "en": "Gekido Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

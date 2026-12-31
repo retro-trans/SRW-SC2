@@ -1,0 +1,233 @@
+[
+ {
+  "id": "03:0fa58a50",
+  "sha256": "bd0bef224497815de26020f42aafc6a4cfdfae3e0f739491a77733b77588b232",
+  "en": "Are we… back?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa58af0",
+  "sha256": "5546f60fcc80f0001787f84e51893f794923110d3ba059ca7eb78e8f364c0c34",
+  "en": "Look… On the horizon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa58bb0",
+  "sha256": "f533e71fa3581267f2168762bb126e52d3e74c8d53d2dc330444b24a4317731e",
+  "en": "The sun… I forgot how big it looks at sunset…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa58d30",
+  "sha256": "f0e7420e8c91328277c0d5ce7dc901b3fee760de3190a5f272ee52402b39be24",
+  "en": "Got our coordinates, too! Talk about lucky… We're in A3 waters!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa58f50",
+  "sha256": "dfa08e872249607b79ea12e36455b268c2229dfe98d9b156ccf690033151a8b5",
+  "en": "Bet headquarters is in for a shock… Give the recovery team two hours to get here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa59180",
+  "sha256": "8f629e5500a2f1ecfb4f3f0d9ac7c1675a48aa627cb3dd1e0f18f870b7971d95",
+  "en": "Though from here we could probably make it back under our own power.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa59330",
+  "sha256": "deaa978773724323d527a03dede6bcc2005dbe527c672b9ccf5da00e78b2307d",
+  "en": "Let's wait. We're beat. Man, this air, this view… Feels like home.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa595d0",
+  "sha256": "e494ebeccb71f684dc3dfd8614969c9fea91ad58b7412294a58f59d80397b7cd",
+  "en": "Oh… Though…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa59630",
+  "sha256": "4ef78c3a51dc65f47c8b00a5e6c9deb356c96a888d34632e5e98486fab28f1ed",
+  "en": "What's wrong, Koji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa596d0",
+  "sha256": "bf58827f1adfe40554b78eebc50068662a31be860a11feb9f5a96a219bb1568f",
+  "en": "Nothing. Just thinking the air's a bit dirtier than in Byston Well. And now that I look, it's pretty bleak here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa599f0",
+  "sha256": "03b011fc9b42bded2c65928f7b93184dfb89e884d223777bb59fae9822400064",
+  "en": "Pollution, war… We live in a world of constant upheaval.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa59c20",
+  "sha256": "19df62fd2184c9b57e9c20b3fb9ee344f396c5c6ff609e289d6c89bc7143cb3d",
+  "en": "Byston Well… A resting place for souls between land and sea… It really was beautiful, wasn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa59ed0",
+  "sha256": "f9ea7dafe0d89843bcc407e9ddd849526c79acbad6756983e46571712cd37994",
+  "en": "Yeah… A truly beautiful world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa59fe0",
+  "sha256": "baaca5a81b89f2eb4b835cd09997d0c975c5fd49ebe424a5e593321b7381be02",
+  "en": "And now war's leaving its mark on Byston Well, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5a1f0",
+  "sha256": "a41297dcebeabdc0bcf81fde34cf99d21bb1f0db17ee513dcb590c44660c1025",
+  "en": "A war brought there by people from Upper Earth, just like us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5a330",
+  "sha256": "a56092b5e0fecaab3204ac743d4ce29162df168fa0d66949be8778ace51b6002",
+  "en": "A war we brought with us… That's sad…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5a4b0",
+  "sha256": "d06be42dd32db9072ed2f95ca2750d5ec81d46cbbf84314835822a7db6471df7",
+  "en": "How much longer do we have to keep fighting like this…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5a690",
+  "sha256": "6d9ab3ac7cdfc4f7dddce2a7ce2760cb8d7f8c62a3978aa78b834150fa36a78c",
+  "en": "Fighting to stop the fighting… And we don't even know when that fight will end.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5a910",
+  "sha256": "2dfe5d52a6f3edb532efc34b33aa9da145c8b8aac1e52956421496b25f86929c",
+  "en": "What are we even doing…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5aa50",
+  "sha256": "f0b66aa2f4363c29d671687f19f3d27ab50716f62dccc18f0bce966c95e1eb37",
+  "en": "Beats me… But there's one thing I know for sure.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5abb0",
+  "sha256": "f5f15e59cc7e70c4e69b9aa8e6a7d97cf3b18ae7d00fc23b491813a23883ab61",
+  "en": "We can't give up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5ad50",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5ad80",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5adb0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5ade0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5ae10",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5ae30",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5ae60",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5ae90",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5aed0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5af00",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5af20",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0fa5af60",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

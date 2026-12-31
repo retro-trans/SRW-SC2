@@ -1,0 +1,30 @@
+[
+ {
+  "id": "03:00817640",
+  "sha256": "1d85d2593ed8921470b90efc312ab412895b45236c7ccb2c28a13c8dac7e6166",
+  "en": "That covers combat in high-speed flight. Fight again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00817840",
+  "sha256": "7baaae43eefd8009d52ae29cc0b762ab5486fa461d26769846471352abc9b6e4",
+  "en": "Yes, fight again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00817930",
+  "sha256": "6666d7e752d34cc3dc71b1a30cd5c3f756371189b07401022e645b13149e6ca8",
+  "en": "No, thanks",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:008179f0",
+  "sha256": "f26b83e495b016b1f27df3e57dbf1af1689ba8b21f2ee9befd70ea1548a2c834",
+  "en": "Watch out! High-Speed Flight ends if you hit the ground or an obstacle, or reach the edge of the battlefield.",
+  "name": false,
+  "status": "reviewed"
+ }
+]

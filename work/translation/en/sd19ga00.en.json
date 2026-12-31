@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:03e0ce00",
+  "sha256": "57dd63994f5201c088a6c8965952623d9001d02e55597c465117befd1bdac0d8",
+  "en": "Lt. Leanica! How far has the enemy advanced?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0cf10",
+  "sha256": "1cfe201b13ff750bdfeb0ddeb8ee6d1e5cb334bc3ab998e2775a46f48ac825c5",
+  "en": "They're still approaching from the north. It looks like we beat them here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0d170",
+  "sha256": "c4fdd95599abfa31415766e2d9708c5c4b2c56a37637838597f101b202b6492c",
+  "en": "But they'll be here any minute!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0d350",
+  "sha256": "1ecdb147bb53ace861d2bfecd729b5b84b47a12aa89871aa78a88497051ced7f",
+  "en": "All right, make for the chemical plant at once! Form a defensive line on the north side!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0d5c0",
+  "sha256": "9bd14d76e98e1cfcf4a6eb1318a07d730277254b5b5aa60e683e5ea75543fa69",
+  "en": "Enemy sighted! Multiple Warrior Beasts approaching from the northeast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0d730",
+  "sha256": "e97c3c7ad322a1d223c8a1743da68ab2dd7d6d5c2536ffda759945e5dd9b3d05",
+  "en": "Looks like company's here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0d850",
+  "sha256": "c65293b2b5f3a01ddbcc27ae3b20f50921d886891b153ef0164fd2a12b446c91",
+  "en": "If that plant goes up, it'll contaminate the entire area. Protect it at all costs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0daf0",
+  "sha256": "24b7d7792807e0be8359f2b1b13abc94721b2cfa08f362d240a92c13708a7573",
+  "en": "Right! One of us should stay close to the plant and guard it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0dcf0",
+  "sha256": "79429b88e8af29ef5b67970cb12177e62effd57592440846a1f6d91619adcce3",
+  "en": "Everyone else, move to intercept!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0dde0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e0de10",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,4997 @@
+{
+ "01:000cd7d0": [
+  169336,
+  145152,
+  "Fire in place until ordered to move.|Low defense. No dodging or guarding.|\u25cb Set  \u25a1 Set and stay"
+ ],
+ "01:000cd1d0": [
+  169332,
+  155584,
+  "Rush into melee. Boost power and|some resistances. Defense drops.|\u25cb Set  \u25a1 Set and stay"
+ ],
+ "01:000d4420": [
+  169508,
+  158576,
+  "Left/Right Adjust frequency|\u25cb Confirm  \u25a1 Set and stay|L1/R1 Switch form display"
+ ],
+ "01:000ce4b0": [
+  169344,
+  157088,
+  "Pin foes by grappling or firing,|depending on the unit.|\u25cb Set  \u25a1 Set and stay"
+ ],
+ "01:000cdf40": [
+  169340,
+  139152,
+  "Hit enemies to draw their fire.|Less attack power.|\u25cb Set  \u25a1 Set and stay"
+ ],
+ "01:000d0c80": [
+  169416,
+  142960,
+  "Halve melee and ranged stats and|lower evasion of visible foes for 20s."
+ ],
+ "01:000d21d0": [
+  169460,
+  147104,
+  "For 15s, resist Break, Crit and Stun|at 99 and specials at 30."
+ ],
+ "01:000cbc60": [
+  169316,
+  148160,
+  "Guard an ally or pursue a foe|on allied radar.|\u25cb/\u25a1 Pick target"
+ ],
+ "01:000d1330": [
+  169432,
+  286128,
+  "Valor, Full Force, Direct Hit, Focus,|Accel and Gain for 30s."
+ ],
+ "01:000cfcc0": [
+  169376,
+  287104,
+  "Take 10 damage per hit for 15s.|Break and Special Res. +50."
+ ],
+ "01:000cf9e0": [
+  169372,
+  144096,
+  "Take 1/3 damage for 20s.|Break Res. +20, Special Res. +30."
+ ],
+ "01:000d3750": [
+  169496,
+  213200,
+  "D-pad/Left stick Move cursor|\u25cb Set target  \u25a1 Set and stay"
+ ],
+ "01:000d3f70": [
+  169504,
+  214112,
+  "Left/Right Set range (5 levels)|\u25cb Confirm  \u25a1 Set and stay"
+ ],
+ "01:000cee40": [
+  169352,
+  141088,
+  "Set attack use on a 5-step scale.|\u25cb Set  \u25a1 Set and stay"
+ ],
+ "01:000d2b80": [
+  169484,
+  215024,
+  "D-pad Slow  Left stick Fast|\u25cb Set route  \u25a1 Set waypoint"
+ ],
+ "01:000d2f30": [
+  169488,
+  215024,
+  "D-pad Slow  Left stick Fast|\u25cb Set route  \u25a1 Set waypoint"
+ ],
+ "01:000d32e0": [
+  169492,
+  215904,
+  "D-pad Slow  Left stick Fast|\u25cb Set route  \u25a1 Set and stay"
+ ],
+ "01:000d3b30": [
+  169500,
+  216784,
+  "D-pad/Left stick Pick escorts|\u25cb Confirm  \u25a1 Set and stay"
+ ],
+ "01:000cf420": [
+  169360,
+  149296,
+  "Break +30 for attacks with|1000 power or more for 20s."
+ ],
+ "01:000c9d40": [
+  160708,
+  150160,
+  "Deployment limit reached.|Withdraw a unit to swap it."
+ ],
+ "01:000cc4d0": [
+  169320,
+  151008,
+  "Call several allies to escort you.|\u25cb/\u25a1 Pick escorts"
+ ],
+ "01:000cc880": [
+  169324,
+  151824,
+  "Full power, less defense.|\u25cb/\u25a1 Set range (5 levels)"
+ ],
+ "01:000c8a50": [
+  160648,
+  152624,
+  "Required units and the last unit|cannot withdraw!"
+ ],
+ "01:000ca640": [
+  169280,
+  153408,
+  "Set a route or follow a unit.|\u25cb/\u25a1 Choose movement"
+ ],
+ "01:000ccd30": [
+  169328,
+  154192,
+  "Trade power for defense.|\u25cb/\u25a1 Set range (5 levels)"
+ ],
+ "01:000d2830": [
+  169476,
+  160736,
+  "Request support fire straight|ahead of the ship."
+ ],
+ "01:000c80f0": [
+  159928,
+  161504,
+  "Withdraw? This unit cannot|return to this map."
+ ],
+ "01:000d1fd0": [
+  169456,
+  162240,
+  "Enemy ranged stat -50 in radar range for 30s."
+ ],
+ "01:000cb890": [
+  169312,
+  162976,
+  "Ignore enemies along the route.|\u25cb/\u25a1 Set route"
+ ],
+ "01:000cb4c0": [
+  169308,
+  163696,
+  "Fight enemies along the route.|\u25cb/\u25a1 Set route"
+ ],
+ "01:000ceb00": [
+  169348,
+  164400,
+  "Move without fighting.|\u25cb Set  \u25a1 Set and stay"
+ ],
+ "01:000d0ab0": [
+  169412,
+  165104,
+  "Halve enemy defense in radar range for 15s."
+ ],
+ "01:000cb260": [
+  169304,
+  288048,
+  "Withdraw, deploy or set options.|\u25cb/\u25a1 Choose"
+ ],
+ "01:000d16b0": [
+  169440,
+  159936,
+  "All allies in radar range regain 50% HP."
+ ],
+ "01:000d1ba0": [
+  169448,
+  165808,
+  "All allies in radar range regain 50% EN."
+ ],
+ "01:000cac40": [
+  169292,
+  166464,
+  "Use a Spirit Command.|\u25cb/\u25a1 Choose spirit"
+ ],
+ "01:000d4b10": [
+  169516,
+  167088,
+  "Combine with a partner|within 10 units."
+ ],
+ "01:000d08e0": [
+  169408,
+  167712,
+  "Cancel enemy specials in radar range."
+ ],
+ "01:000d18f0": [
+  169444,
+  168320,
+  "Refill EN and waive EN costs for 15s."
+ ],
+ "01:000cffe0": [
+  169380,
+  252528,
+  "Ignore hits under 5% max HP for 30s."
+ ],
+ "01:000d1de0": [
+  169452,
+  253120,
+  "Restore 50 SP to the selected pilot."
+ ],
+ "01:000d0770": [
+  169404,
+  253712,
+  "Allies in radar range regain 10 SP."
+ ],
+ "01:000c9780": [
+  160692,
+  138400,
+  "No target in special attack range!"
+ ],
+ "01:000d05f0": [
+  169400,
+  217664,
+  "Allies in radar range gain 5 Will."
+ ],
+ "01:000c9880": [
+  160696,
+  254288,
+  "Need Godannar TDM|with Go Okusaer!"
+ ],
+ "01:000ca960": [
+  169284,
+  154976,
+  "Set tactics.|\u25cb/\u25a1 Choose tactic"
+ ],
+ "01:000d1520": [
+  169436,
+  254832,
+  "Fully heal the selected unit."
+ ],
+ "01:000c9100": [
+  160664,
+  142336,
+  "No ship can provide support!"
+ ],
+ "01:000c9b60": [
+  160704,
+  255312,
+  "Rearm aboard an allied ship!"
+ ],
+ "01:000c8f00": [
+  160660,
+  255776,
+  "No partner within 10 units!"
+ ],
+ "01:000cae70": [
+  169296,
+  256224,
+  "Use an item.|\u25cb/\u25a1 Choose item"
+ ],
+ "01:000cb060": [
+  169300,
+  256672,
+  "Change form.|\u25cb/\u25a1 Choose form"
+ ],
+ "01:000cf840": [
+  169368,
+  257120,
+  "Hit and evade +30% for 20s."
+ ],
+ "01:000d24a0": [
+  169464,
+  257568,
+  "Withdraw the selected unit."
+ ],
+ "01:000c9390": [
+  160676,
+  258016,
+  "No form changes available!"
+ ],
+ "01:000d01a0": [
+  169384,
+  258448,
+  "Dodge all attacks for 15s."
+ ],
+ "01:000c9fc0": [
+  160712,
+  258880,
+  "No units can deploy here!"
+ ],
+ "01:000ca100": [
+  160716,
+  259296,
+  "No support attacks left!"
+ ],
+ "01:000d1050": [
+  169424,
+  259696,
+  "Give nearby allies Gain."
+ ],
+ "01:000c8ca0": [
+  160652,
+  260096,
+  "No reinforcements left!"
+ ],
+ "01:000c8de0": [
+  160656,
+  260480,
+  "This unit cannot rearm!"
+ ],
+ "01:000c9a70": [
+  160700,
+  260864,
+  "Blade Gainer is absent!"
+ ],
+ "01:000ca1f0": [
+  160720,
+  261248,
+  "Cannot transform here!"
+ ],
+ "01:000d49b0": [
+  169512,
+  261616,
+  "Choose a form or unit."
+ ],
+ "01:000c8770": [
+  160636,
+  140288,
+  "Requirements not met!"
+ ],
+ "01:000cab90": [
+  169288,
+  146656,
+  "Use a special attack."
+ ],
+ "01:000d4e60": [
+  169520,
+  168928,
+  "Split into two units."
+ ],
+ "01:000df290": [
+  251676,
+  261984,
+  "Quatre Raberba Winner"
+ ],
+ "01:000e46e0": [
+  269124,
+  262336,
+  "Mega Bazooka Launcher"
+ ],
+ "01:000c6cf0": [
+  149280,
+  262688,
+  "Split to Core Gunner"
+ ],
+ "01:000c5f20": [
+  149196,
+  263024,
+  "Aura Battler Ground"
+ ],
+ "01:000c6d90": [
+  149284,
+  263344,
+  "Mobile Armor Ground"
+ ],
+ "01:000c7490": [
+  155564,
+  263664,
+  "Energy Blast (Temp)"
+ ],
+ "01:000c8670": [
+  160632,
+  263984,
+  "No units to follow!"
+ ],
+ "01:000c9200": [
+  160668,
+  264304,
+  "No special attacks!"
+ ],
+ "01:000c92b0": [
+  160672,
+  264624,
+  "No Spirit Commands!"
+ ],
+ "01:000cf2f0": [
+  169356,
+  264944,
+  "Power +30% for 20s."
+ ],
+ "01:000d02f0": [
+  169388,
+  265264,
+  "Speed +200 for 30s."
+ ],
+ "01:000d0f10": [
+  169420,
+  265584,
+  "Double EXP for 30s."
+ ],
+ "01:000d1200": [
+  169428,
+  265904,
+  "No EN cost for 20s."
+ ],
+ "01:000d5800": [
+  213048,
+  266224,
+  " Special Range +20%"
+ ],
+ "01:000d58b0": [
+  213052,
+  266544,
+  " Special Power +10%"
+ ],
+ "01:000d61d0": [
+  213176,
+  266864,
+  "\u203bSpecial Range +20%"
+ ],
+ "01:000d6280": [
+  213180,
+  267184,
+  "\u203bSpecial Power +10%"
+ ],
+ "01:000e0af0": [
+  252072,
+  267504,
+  "Demon Emperor Barao"
+ ],
+ "01:000e1cd0": [
+  252408,
+  267824,
+  "ZAFT Special Forces"
+ ],
+ "01:000e24d0": [
+  252476,
+  268144,
+  "Fed. Veteran (SEED)"
+ ],
+ "01:000e2de0": [
+  268968,
+  268464,
+  "Twin Buster Rifle R"
+ ],
+ "01:000e3ab0": [
+  269060,
+  269376,
+  "Dancouhou Formation"
+ ],
+ "01:000e4360": [
+  269104,
+  269696,
+  "Amfortas Plasma Gun"
+ ],
+ "01:000e4600": [
+  269120,
+  270016,
+  "Hyper Mega Launcher"
+ ],
+ "01:000e4fc0": [
+  269176,
+  270336,
+  "Sword Mode (Gainer)"
+ ],
+ "01:000e5190": [
+  269184,
+  270336,
+  "Sword Mode (Gainer)"
+ ],
+ "01:000e5f80": [
+  269284,
+  270656,
+  "Guided Beam Turrets"
+ ],
+ "01:000c3c80": [
+  142308,
+  270976,
+  "Route (Move First)"
+ ],
+ "01:000c6440": [
+  149224,
+  271280,
+  "Mobile Suit Ground"
+ ],
+ "01:000c6c30": [
+  149276,
+  271584,
+  "Positron Reflector"
+ ],
+ "01:000ca3f0": [
+  160728,
+  271888,
+  "Spirit not needed!"
+ ],
+ "01:000d2640": [
+  169468,
+  272192,
+  "Deploy a new ally."
+ ],
+ "01:000df640": [
+  251704,
+  272496,
+  "Cagalli Yula Athha"
+ ],
+ "01:000e05d0": [
+  252004,
+  272800,
+  "Great Dark General"
+ ],
+ "01:000e1a50": [
+  252264,
+  273104,
+  "Shuichiro Yukimura"
+ ],
+ "01:000e1b20": [
+  252268,
+  273104,
+  "Shuichiro Yukimura"
+ ],
+ "01:000e1db0": [
+  252416,
+  273408,
+  "Federation Veteran"
+ ],
+ "01:000e3860": [
+  269040,
+  273712,
+  "Daisetsuzan Oroshi"
+ ],
+ "01:000e48f0": [
+  269136,
+  274016,
+  "Triple Scatter Gun"
+ ],
+ "01:000c5610": [
+  148152,
+  274320,
+  "Barrier Generator"
+ ],
+ "01:000ca2f0": [
+  160724,
+  274608,
+  "Unavailable here!"
+ ],
+ "01:000cf680": [
+  169364,
+  274896,
+  "Crit +50 for 20s."
+ ],
+ "01:000d2a80": [
+  169480,
+  275184,
+  "Set game options."
+ ],
+ "01:000d7ad0": [
+  218388,
+  275472,
+  "Blaze Phantom Rey"
+ ],
+ "01:000d99f0": [
+  218672,
+  275760,
+  "Regult Light Msl."
+ ],
+ "01:000d9af0": [
+  218676,
+  276048,
+  "Regult Heavy Msl."
+ ],
+ "01:000daec0": [
+  218836,
+  276336,
+  "Akatsuki Shiranui"
+ ],
+ "01:000db5f0": [
+  218884,
+  276624,
+  "VF-1A(S) Kakizaki"
+ ],
+ "01:000dbf90": [
+  218964,
+  276912,
+  "Queadluun-Rau Max"
+ ],
+ "01:000dd340": [
+  219116,
+  277200,
+  "Destroy MS Stella"
+ ],
+ "01:000dd450": [
+  219120,
+  277488,
+  "Destroy MA Stella"
+ ],
+ "01:000de5b0": [
+  219208,
+  277776,
+  "Blaze ZAKU Athrun"
+ ],
+ "01:000decc0": [
+  251632,
+  278064,
+  "Cyber Beast Force"
+ ],
+ "01:000df8e0": [
+  251724,
+  278352,
+  "Maximilian Jenius"
+ ],
+ "01:000e0450": [
+  251876,
+  278352,
+  "Maximilian Jenius"
+ ],
+ "01:000e1210": [
+  252132,
+  278640,
+  "Paptimus Scirocco"
+ ],
+ "01:000e1730": [
+  252172,
+  278928,
+  "Heine Westenfluss"
+ ],
+ "01:000e18b0": [
+  252188,
+  279216,
+  "Mulian Allegretto"
+ ],
+ "01:000e1980": [
+  252192,
+  279504,
+  "Mulian Fortissimo"
+ ],
+ "01:000e2430": [
+  252472,
+  279792,
+  "Federation (SEED)"
+ ],
+ "01:000e2d00": [
+  268964,
+  280080,
+  "Twin Buster Rifle"
+ ],
+ "01:000e3410": [
+  269008,
+  280368,
+  "Double Aura Slash"
+ ],
+ "01:000e4030": [
+  269092,
+  280656,
+  "High-Energy Rifle"
+ ],
+ "01:000e4230": [
+  269100,
+  280944,
+  "Kerberos Beam Gun"
+ ],
+ "01:000e47c0": [
+  269128,
+  281232,
+  "Beam Rifle Charge"
+ ],
+ "01:000e4ad0": [
+  269148,
+  281520,
+  "Fire Soul Breaker"
+ ],
+ "01:000e4bb0": [
+  269152,
+  281520,
+  "Fire Soul Breaker"
+ ],
+ "01:000e6060": [
+  269288,
+  280656,
+  "High-Energy Rifle"
+ ],
+ "01:000e69c0": [
+  269344,
+  281808,
+  "Soryu Cross Slash"
+ ],
+ "01:000e6a40": [
+  269348,
+  282096,
+  "Celestial Radiant"
+ ],
+ "01:000e6c40": [
+  269360,
+  282384,
+  "Aufprall Dreizehn"
+ ],
+ "01:000e8e40": [
+  288900,
+  275472,
+  "Blaze Phantom Rey"
+ ],
+ "01:000ead60": [
+  289184,
+  275760,
+  "Regult Light Msl."
+ ],
+ "01:000eae60": [
+  289188,
+  276048,
+  "Regult Heavy Msl."
+ ],
+ "01:000ec230": [
+  289348,
+  276336,
+  "Akatsuki Shiranui"
+ ],
+ "01:000ec960": [
+  289396,
+  276624,
+  "VF-1A(S) Kakizaki"
+ ],
+ "01:000ed300": [
+  289476,
+  276912,
+  "Queadluun-Rau Max"
+ ],
+ "01:000ee6b0": [
+  289628,
+  277200,
+  "Destroy MS Stella"
+ ],
+ "01:000ee7c0": [
+  289632,
+  277488,
+  "Destroy MA Stella"
+ ],
+ "01:000ef920": [
+  289720,
+  277776,
+  "Blaze ZAKU Athrun"
+ ],
+ "01:000c6000": [
+  149200,
+  282672,
+  "Aura Battler Air"
+ ],
+ "01:000c6e70": [
+  149288,
+  282944,
+  "Mobile Armor Air"
+ ],
+ "01:000c94e0": [
+  160680,
+  283216,
+  "Item not needed!"
+ ],
+ "01:000c96e0": [
+  160688,
+  283488,
+  "Not enough Will!"
+ ],
+ "01:000d5620": [
+  213032,
+  283760,
+  " Fighting Spirit"
+ ],
+ "01:000d5ff0": [
+  213160,
+  284032,
+  "\u203bFighting Spirit"
+ ],
+ "01:000d68b0": [
+  218228,
+  284304,
+  "Wing Zero Custom"
+ ],
+ "01:000d69a0": [
+  218232,
+  284576,
+  "Deathscythe Hell"
+ ],
+ "01:000d6c70": [
+  218244,
+  284848,
+  "Heavyarms Custom"
+ ],
+ "01:000d6ee0": [
+  218292,
+  285120,
+  "VF-1S (S) Focker"
+ ],
+ "01:000d79b0": [
+  218384,
+  285392,
+  "Gunner ZAKU Luna"
+ ],
+ "01:000d9520": [
+  218620,
+  285664,
+  "Core Gunner Snp."
+ ],
+ "01:000d9850": [
+  218652,
+  219216,
+  "Hyper Leprechaun"
+ ],
+ "01:000d9e00": [
+  218696,
+  219488,
+  "Destroid Monster"
+ ],
+ "01:000da620": [
+  218776,
+  219760,
+  "Demon Emp. Barao"
+ ],
+ "01:000dacc0": [
+  218828,
+  220032,
+  "Infinite Justice"
+ ],
+ "01:000dade0": [
+  218832,
+  220304,
+  "Akatsuki Oowashi"
+ ],
+ "01:000db2d0": [
+  218868,
+  220576,
+  "VF-1A (S) Ichijo"
+ ],
+ "01:000db8d0": [
+  218900,
+  220848,
+  "VF-1S (S) Ichijo"
+ ],
+ "01:000dbcb0": [
+  218952,
+  221120,
+  "Serpent Beam Gun"
+ ],
+ "01:000dbe60": [
+  218960,
+  221392,
+  "Blade Gainer TDM"
+ ],
+ "01:000dcad0": [
+  219072,
+  285664,
+  "Core Gunner Snp."
+ ],
+ "01:000dcbe0": [
+  219076,
+  221392,
+  "Blade Gainer TDM"
+ ],
+ "01:000dcd90": [
+  219084,
+  221664,
+  "Vierres Galamity"
+ ],
+ "01:000dcf80": [
+  219096,
+  221936,
+  "Lg. Mutant Beast"
+ ],
+ "01:000dd120": [
+  219108,
+  222208,
+  "Gunner Z. Dearka"
+ ],
+ "01:000dd240": [
+  219112,
+  222480,
+  "GOUF Ign. Athrun"
+ ],
+ "01:000dd560": [
+  219124,
+  222752,
+  "Destroy MS Sting"
+ ],
+ "01:000dd680": [
+  219128,
+  223024,
+  "Destroy MA Sting"
+ ],
+ "01:000de070": [
+  219176,
+  223296,
+  "Leprechaun Allen"
+ ],
+ "01:000de130": [
+  219180,
+  223568,
+  "Leprechaun Jeryl"
+ ],
+ "01:000de4e0": [
+  219204,
+  223840,
+  "Inf. Ascalon 07A"
+ ],
+ "01:000dfbf0": [
+  251752,
+  224112,
+  "Shizuru Fujimura"
+ ],
+ "01:000e1450": [
+  252156,
+  224384,
+  "Shinon Mel Balam"
+ ],
+ "01:000e1d70": [
+  252412,
+  224656,
+  "Federation Pilot"
+ ],
+ "01:000e3080": [
+  268984,
+  224928,
+  "Full Open Attack"
+ ],
+ "01:000e3130": [
+  268988,
+  225200,
+  "HiMAT Full Burst"
+ ],
+ "01:000e3d10": [
+  269080,
+  225472,
+  "Orthros Beam Gun"
+ ],
+ "01:000e3f20": [
+  269088,
+  225744,
+  "Falx G7 Beam Axe"
+ ],
+ "01:000e4ed0": [
+  269172,
+  226016,
+  "Sword Mode (TDM)"
+ ],
+ "01:000e50a0": [
+  269180,
+  226016,
+  "Sword Mode (TDM)"
+ ],
+ "01:000e5c20": [
+  269268,
+  225200,
+  "HiMAT Full Burst"
+ ],
+ "01:000e5e60": [
+  269280,
+  226288,
+  "Type 73F Kai Gun"
+ ],
+ "01:000e6620": [
+  269324,
+  225472,
+  "Orthros Beam Gun"
+ ],
+ "01:000e6b20": [
+  269352,
+  226560,
+  "Celestial Buster"
+ ],
+ "01:000e73c0": [
+  286064,
+  226832,
+  "M: Special Range"
+ ],
+ "01:000e7c20": [
+  288740,
+  284304,
+  "Wing Zero Custom"
+ ],
+ "01:000e7d10": [
+  288744,
+  284576,
+  "Deathscythe Hell"
+ ],
+ "01:000e7fe0": [
+  288756,
+  284848,
+  "Heavyarms Custom"
+ ],
+ "01:000e8250": [
+  288804,
+  285120,
+  "VF-1S (S) Focker"
+ ],
+ "01:000e8d20": [
+  288896,
+  285392,
+  "Gunner ZAKU Luna"
+ ],
+ "01:000ea890": [
+  289132,
+  285664,
+  "Core Gunner Snp."
+ ],
+ "01:000eabc0": [
+  289164,
+  219216,
+  "Hyper Leprechaun"
+ ],
+ "01:000eb170": [
+  289208,
+  219488,
+  "Destroid Monster"
+ ],
+ "01:000eb990": [
+  289288,
+  219760,
+  "Demon Emp. Barao"
+ ],
+ "01:000ec030": [
+  289340,
+  220032,
+  "Infinite Justice"
+ ],
+ "01:000ec150": [
+  289344,
+  220304,
+  "Akatsuki Oowashi"
+ ],
+ "01:000ec640": [
+  289380,
+  220576,
+  "VF-1A (S) Ichijo"
+ ],
+ "01:000ecc40": [
+  289412,
+  220848,
+  "VF-1S (S) Ichijo"
+ ],
+ "01:000ed020": [
+  289464,
+  221120,
+  "Serpent Beam Gun"
+ ],
+ "01:000ed1d0": [
+  289472,
+  221392,
+  "Blade Gainer TDM"
+ ],
+ "01:000ede40": [
+  289584,
+  285664,
+  "Core Gunner Snp."
+ ],
+ "01:000edf50": [
+  289588,
+  221392,
+  "Blade Gainer TDM"
+ ],
+ "01:000ee100": [
+  289596,
+  221664,
+  "Vierres Galamity"
+ ],
+ "01:000ee2f0": [
+  289608,
+  221936,
+  "Lg. Mutant Beast"
+ ],
+ "01:000ee490": [
+  289620,
+  222208,
+  "Gunner Z. Dearka"
+ ],
+ "01:000ee5b0": [
+  289624,
+  222480,
+  "GOUF Ign. Athrun"
+ ],
+ "01:000ee8d0": [
+  289636,
+  222752,
+  "Destroy MS Sting"
+ ],
+ "01:000ee9f0": [
+  289640,
+  223024,
+  "Destroy MA Sting"
+ ],
+ "01:000ef3e0": [
+  289688,
+  223296,
+  "Leprechaun Allen"
+ ],
+ "01:000ef4a0": [
+  289692,
+  223568,
+  "Leprechaun Jeryl"
+ ],
+ "01:000ef850": [
+  289716,
+  223840,
+  "Inf. Ascalon 07A"
+ ],
+ "01:000c5b00": [
+  149172,
+  227104,
+  "Battroid Ground"
+ ],
+ "01:000c6320": [
+  149216,
+  227360,
+  "Getter Poseidon"
+ ],
+ "01:000c6510": [
+  149228,
+  227616,
+  "Mobile Suit Air"
+ ],
+ "01:000c6680": [
+  149236,
+  227872,
+  "Mobile Fortress"
+ ],
+ "01:000c7430": [
+  155560,
+  228128,
+  "Shelling (Temp)"
+ ],
+ "01:000c8500": [
+  160604,
+  228384,
+  "Cannot Withdraw"
+ ],
+ "01:000d0430": [
+  169392,
+  228640,
+  "Recover 50% HP."
+ ],
+ "01:000d5970": [
+  213056,
+  228896,
+  " Will+ (Damage)"
+ ],
+ "01:000d6340": [
+  213184,
+  229152,
+  "\u203bWill+ (Damage)"
+ ],
+ "01:000d6b80": [
+  218240,
+  229408,
+  "Sandrock Custom"
+ ],
+ "01:000d72d0": [
+  218320,
+  227360,
+  "Getter Poseidon"
+ ],
+ "01:000d7570": [
+  218348,
+  229664,
+  "Queadluun Milia"
+ ],
+ "01:000d7650": [
+  218352,
+  229920,
+  "Serpent Gatling"
+ ],
+ "01:000d84e0": [
+  218452,
+  230176,
+  "Great Dark Gen."
+ ],
+ "01:000d85b0": [
+  218464,
+  230432,
+  "Zeta Gundam HMR"
+ ],
+ "01:000d9740": [
+  218640,
+  230688,
+  "Zwarth (Knight)"
+ ],
+ "01:000db0e0": [
+  218856,
+  230944,
+  "GOUF Ign. Heine"
+ ],
+ "01:000dc0c0": [
+  218988,
+  231200,
+  "Ame no Habakiri"
+ ],
+ "01:000dd040": [
+  219100,
+  231456,
+  "Ancient Mu Ship"
+ ],
+ "01:000dda10": [
+  219144,
+  231712,
+  "Haribyun V6 (G)"
+ ],
+ "01:000deab0": [
+  251604,
+  231968,
+  "Tetsuya Tsurugi"
+ ],
+ "01:000dec00": [
+  251624,
+  232224,
+  "Chikara Jinguji"
+ ],
+ "01:000deec0": [
+  251648,
+  232480,
+  "Quattro Bajeena"
+ ],
+ "01:000df5a0": [
+  251700,
+  232736,
+  "Lunamaria Hawke"
+ ],
+ "01:000dfe20": [
+  251776,
+  232992,
+  "Keiji Tachibana"
+ ],
+ "01:000e07b0": [
+  252032,
+  233248,
+  "Stella Loussier"
+ ],
+ "01:000e0b70": [
+  252076,
+  233504,
+  "Gohrai Kyoretsu"
+ ],
+ "01:000e0bc0": [
+  252080,
+  233760,
+  "Gekido Kyoretsu"
+ ],
+ "01:000e0e00": [
+  252100,
+  234016,
+  "Jeryl Coochibie"
+ ],
+ "01:000e0fb0": [
+  252112,
+  234272,
+  "Galamity Mangun"
+ ],
+ "01:000e2020": [
+  252440,
+  234528,
+  "Bishott Veteran"
+ ],
+ "01:000e2840": [
+  252496,
+  234784,
+  "Mimetic Beast A"
+ ],
+ "01:000e2890": [
+  252500,
+  235040,
+  "Mimetic Beast B"
+ ],
+ "01:000e2c40": [
+  268960,
+  235296,
+  "Long Beam Saber"
+ ],
+ "01:000e32a0": [
+  268996,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e3c00": [
+  269072,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e3e40": [
+  269084,
+  235808,
+  "Firebee Missile"
+ ],
+ "01:000e4130": [
+  269096,
+  236064,
+  "Excalibur Sword"
+ ],
+ "01:000e5730": [
+  269220,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e57c0": [
+  269224,
+  236320,
+  "Reaction Cannon"
+ ],
+ "01:000e5da0": [
+  269276,
+  236576,
+  "Fatum-01 Strike"
+ ],
+ "01:000e6200": [
+  269296,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e6330": [
+  269304,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e6460": [
+  269312,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e6590": [
+  269320,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e6870": [
+  269336,
+  235552,
+  "Missile Barrage"
+ ],
+ "01:000e70d0": [
+  286044,
+  236832,
+  "M: Special Res."
+ ],
+ "01:000e7ef0": [
+  288752,
+  229408,
+  "Sandrock Custom"
+ ],
+ "01:000e8640": [
+  288832,
+  227360,
+  "Getter Poseidon"
+ ],
+ "01:000e88e0": [
+  288860,
+  229664,
+  "Queadluun Milia"
+ ],
+ "01:000e89c0": [
+  288864,
+  229920,
+  "Serpent Gatling"
+ ],
+ "01:000e9850": [
+  288964,
+  230176,
+  "Great Dark Gen."
+ ],
+ "01:000e9920": [
+  288976,
+  230432,
+  "Zeta Gundam HMR"
+ ],
+ "01:000eaab0": [
+  289152,
+  230688,
+  "Zwarth (Knight)"
+ ],
+ "01:000ec450": [
+  289368,
+  230944,
+  "GOUF Ign. Heine"
+ ],
+ "01:000ed430": [
+  289500,
+  231200,
+  "Ame no Habakiri"
+ ],
+ "01:000ee3b0": [
+  289612,
+  231456,
+  "Ancient Mu Ship"
+ ],
+ "01:000eed80": [
+  289656,
+  231712,
+  "Haribyun V6 (G)"
+ ],
+ "01:000c3c00": [
+  142304,
+  237088,
+  "Route (Engage)"
+ ],
+ "01:000c5730": [
+  149136,
+  237328,
+  "Auto Transform"
+ ],
+ "01:000c5c80": [
+  149180,
+  237568,
+  "GERWALK Ground"
+ ],
+ "01:000c85c0": [
+  160612,
+  237808,
+  "Cannot Combine"
+ ],
+ "01:000c8890": [
+  160640,
+  238048,
+  "Not enough SP!"
+ ],
+ "01:000c8990": [
+  160644,
+  238288,
+  "No items left!"
+ ],
+ "01:000c9610": [
+  160684,
+  238528,
+  "Not enough EN!"
+ ],
+ "01:000d51a0": [
+  212984,
+  238768,
+  " Cyber-Newtype"
+ ],
+ "01:000d53f0": [
+  213004,
+  239008,
+  " Wild Instinct"
+ ],
+ "01:000d5560": [
+  213024,
+  239248,
+  " Concentration"
+ ],
+ "01:000d5b70": [
+  213112,
+  239488,
+  "\u203bCyber-Newtype"
+ ],
+ "01:000d5dc0": [
+  213132,
+  239728,
+  "\u203bWild Instinct"
+ ],
+ "01:000d5f30": [
+  213152,
+  239968,
+  "\u203bConcentration"
+ ],
+ "01:000d6d70": [
+  218276,
+  240208,
+  "Freedom Gundam"
+ ],
+ "01:000d7110": [
+  218308,
+  240448,
+  "Great Mazinger"
+ ],
+ "01:000d74d0": [
+  218344,
+  240688,
+  "Nousjadeul-Ger"
+ ],
+ "01:000d7bd0": [
+  218392,
+  240928,
+  "Slash Ph. Yzak"
+ ],
+ "01:000d7f90": [
+  218408,
+  241168,
+  "Saviour Gundam"
+ ],
+ "01:000d8020": [
+  218412,
+  241408,
+  "Destiny Gundam"
+ ],
+ "01:000da1d0": [
+  218732,
+  241648,
+  "True RahXephon"
+ ],
+ "01:000dabd0": [
+  218824,
+  241888,
+  "Strike Freedom"
+ ],
+ "01:000db550": [
+  218880,
+  242128,
+  "VF-1A Kakizaki"
+ ],
+ "01:000db6c0": [
+  218888,
+  242368,
+  "VF-1A Standard"
+ ],
+ "01:000db760": [
+  218892,
+  242608,
+  "VF-1A (S) Std."
+ ],
+ "01:000db9a0": [
+  218912,
+  242848,
+  "Gunner ZAKU W."
+ ],
+ "01:000dd8b0": [
+  219136,
+  243088,
+  "Asshimar Buran"
+ ],
+ "01:000dd960": [
+  219140,
+  243328,
+  "Hambrabi Yazan"
+ ],
+ "01:000ddbc0": [
+  219152,
+  243568,
+  "Gilmora Gekido"
+ ],
+ "01:000ddd80": [
+  219160,
+  243808,
+  "Great I Dangel"
+ ],
+ "01:000ddfb0": [
+  219172,
+  244048,
+  "Leprechaun Fey"
+ ],
+ "01:000de340": [
+  219192,
+  244288,
+  "Vierres Niette"
+ ],
+ "01:000df3b0": [
+  251684,
+  244528,
+  "Zechs Merquise"
+ ],
+ "01:000df9b0": [
+  251728,
+  244768,
+  "Hayao Kakizaki"
+ ],
+ "01:000dfac0": [
+  251740,
+  245008,
+  "Goh Saruwatari"
+ ],
+ "01:000dff90": [
+  251844,
+  245248,
+  "Keiji at Limit"
+ ],
+ "01:000e0140": [
+  251852,
+  245488,
+  "Ayato Awakened"
+ ],
+ "01:000e1170": [
+  252128,
+  245728,
+  "Buran Blutarch"
+ ],
+ "01:000e1500": [
+  252160,
+  245968,
+  "Mulian Vibrato"
+ ],
+ "01:000e1800": [
+  252176,
+  246208,
+  "Special Forces"
+ ],
+ "01:000e2130": [
+  252448,
+  246448,
+  "Titans Veteran"
+ ],
+ "01:000e2640": [
+  252484,
+  246688,
+  "Magma Beast AI"
+ ],
+ "01:000e3200": [
+  268992,
+  246928,
+  "Gatling Attack"
+ ],
+ "01:000e3540": [
+  269016,
+  247168,
+  "Rust Hurricane"
+ ],
+ "01:000e4500": [
+  269112,
+  247408,
+  "DRAGOON System"
+ ],
+ "01:000e5270": [
+  269188,
+  247648,
+  "Double Tornado"
+ ],
+ "01:000e5690": [
+  269216,
+  246928,
+  "Gatling Attack"
+ ],
+ "01:000e5910": [
+  269240,
+  247888,
+  "Song of Tuning"
+ ],
+ "01:000e5960": [
+  269244,
+  248128,
+  "Missile Attack"
+ ],
+ "01:000e5b00": [
+  269260,
+  248368,
+  "Magma Dissolve"
+ ],
+ "01:000e6160": [
+  269292,
+  246928,
+  "Gatling Attack"
+ ],
+ "01:000e6290": [
+  269300,
+  246928,
+  "Gatling Attack"
+ ],
+ "01:000e63c0": [
+  269308,
+  246928,
+  "Gatling Attack"
+ ],
+ "01:000e64f0": [
+  269316,
+  246928,
+  "Gatling Attack"
+ ],
+ "01:000e7330": [
+  286060,
+  248608,
+  "M: Special ATK"
+ ],
+ "01:000e80e0": [
+  288788,
+  240208,
+  "Freedom Gundam"
+ ],
+ "01:000e8480": [
+  288820,
+  240448,
+  "Great Mazinger"
+ ],
+ "01:000e8840": [
+  288856,
+  240688,
+  "Nousjadeul-Ger"
+ ],
+ "01:000e8f40": [
+  288904,
+  240928,
+  "Slash Ph. Yzak"
+ ],
+ "01:000e9300": [
+  288920,
+  241168,
+  "Saviour Gundam"
+ ],
+ "01:000e9390": [
+  288924,
+  241408,
+  "Destiny Gundam"
+ ],
+ "01:000eb540": [
+  289244,
+  241648,
+  "True RahXephon"
+ ],
+ "01:000ebf40": [
+  289336,
+  241888,
+  "Strike Freedom"
+ ],
+ "01:000ec8c0": [
+  289392,
+  242128,
+  "VF-1A Kakizaki"
+ ],
+ "01:000eca30": [
+  289400,
+  242368,
+  "VF-1A Standard"
+ ],
+ "01:000ecad0": [
+  289404,
+  242608,
+  "VF-1A (S) Std."
+ ],
+ "01:000ecd10": [
+  289424,
+  242848,
+  "Gunner ZAKU W."
+ ],
+ "01:000eec20": [
+  289648,
+  243088,
+  "Asshimar Buran"
+ ],
+ "01:000eecd0": [
+  289652,
+  243328,
+  "Hambrabi Yazan"
+ ],
+ "01:000eef30": [
+  289664,
+  243568,
+  "Gilmora Gekido"
+ ],
+ "01:000ef0f0": [
+  289672,
+  243808,
+  "Great I Dangel"
+ ],
+ "01:000ef320": [
+  289684,
+  244048,
+  "Leprechaun Fey"
+ ],
+ "01:000ef6b0": [
+  289704,
+  244288,
+  "Vierres Niette"
+ ],
+ "01:000c61a0": [
+  149208,
+  142048,
+  "Getter Dragon"
+ ],
+ "01:000d5340": [
+  212996,
+  158304,
+  " Holy Warrior"
+ ],
+ "01:000d5500": [
+  213020,
+  248848,
+  " Unit Control"
+ ],
+ "01:000d5a20": [
+  213060,
+  249072,
+  " Aura Barrier"
+ ],
+ "01:000d5d10": [
+  213124,
+  249296,
+  "\u203bHoly Warrior"
+ ],
+ "01:000d5ed0": [
+  213148,
+  249520,
+  "\u203bUnit Control"
+ ],
+ "01:000d63f0": [
+  213188,
+  249744,
+  "\u203bAura Barrier"
+ ],
+ "01:000d6aa0": [
+  218236,
+  249968,
+  "Altron Custom"
+ ],
+ "01:000d71b0": [
+  218312,
+  142048,
+  "Getter Dragon"
+ ],
+ "01:000d78f0": [
+  218376,
+  250192,
+  "Tallgeese III"
+ ],
+ "01:000d7d00": [
+  218396,
+  250416,
+  "Force Impulse"
+ ],
+ "01:000d7de0": [
+  218400,
+  250640,
+  "Sword Impulse"
+ ],
+ "01:000d7eb0": [
+  218404,
+  250864,
+  "Blast Impulse"
+ ],
+ "01:000d8190": [
+  218420,
+  251088,
+  "Legend Gundam"
+ ],
+ "01:000d8900": [
+  218504,
+  251312,
+  "Psycho Gundam"
+ ],
+ "01:000d9440": [
+  218608,
+  289728,
+  "Small Mimetic"
+ ],
+ "01:000d94a0": [
+  218616,
+  289952,
+  "G-Zero Gunner"
+ ],
+ "01:000d9900": [
+  218656,
+  290176,
+  "Hyper Wryneck"
+ ],
+ "01:000d9c50": [
+  218684,
+  290400,
+  "Queadluun-Rau"
+ ],
+ "01:000d9d40": [
+  218692,
+  290624,
+  "VF-0A Assault"
+ ],
+ "01:000db460": [
+  218876,
+  290848,
+  "VF-1A (S) Max"
+ ],
+ "01:000dba50": [
+  218916,
+  291072,
+  "Blaze ZAKU W."
+ ],
+ "01:000dbb10": [
+  218920,
+  291296,
+  "Slash ZAKU W."
+ ],
+ "01:000dca50": [
+  219068,
+  289952,
+  "G-Zero Gunner"
+ ],
+ "01:000dcd10": [
+  219080,
+  291520,
+  "Boss Tentacle"
+ ],
+ "01:000dd0b0": [
+  219104,
+  291744,
+  "Fake Dancouga"
+ ],
+ "01:000dd7a0": [
+  219132,
+  291968,
+  "GINN HM2 Sato"
+ ],
+ "01:000ddb00": [
+  219148,
+  292192,
+  "Leizal Gekido"
+ ],
+ "01:000deb70": [
+  251616,
+  292416,
+  "Benkei Kuruma"
+ ],
+ "01:000ded80": [
+  251640,
+  292640,
+  "Marvel Frozen"
+ ],
+ "01:000dee30": [
+  251644,
+  292864,
+  "Kamille Bidan"
+ ],
+ "01:000df040": [
+  251660,
+  293088,
+  "Four Murasame"
+ ],
+ "01:000df780": [
+  251712,
+  293312,
+  "Rey Za Burrel"
+ ],
+ "01:000df810": [
+  251716,
+  293536,
+  "Hikaru Ichijo"
+ ],
+ "01:000dfb50": [
+  251748,
+  293760,
+  "Mira Ackerman"
+ ],
+ "01:000dfd60": [
+  251772,
+  293984,
+  "Elvy Hadhiyat"
+ ],
+ "01:000e09f0": [
+  252048,
+  294208,
+  "Dearka Elsman"
+ ],
+ "01:000e0c50": [
+  252088,
+  294432,
+  "Bern Bunnings"
+ ],
+ "01:000e0cf0": [
+  252092,
+  294656,
+  "Todd Guinness"
+ ],
+ "01:000e1350": [
+  252140,
+  293088,
+  "Four Murasame"
+ ],
+ "01:000e1f30": [
+  252432,
+  294880,
+  "Drake Veteran"
+ ],
+ "01:000e1fb0": [
+  252436,
+  295104,
+  "Bishott Pilot"
+ ],
+ "01:000e23d0": [
+  252468,
+  295328,
+  "Nemesis Pilot"
+ ],
+ "01:000e3650": [
+  269024,
+  295552,
+  "Thunder Break"
+ ],
+ "01:000e5310": [
+  269192,
+  295776,
+  "Strong Buster"
+ ],
+ "01:000e53b0": [
+  269196,
+  295776,
+  "Strong Buster"
+ ],
+ "01:000e5450": [
+  269200,
+  296000,
+  "G-Zero Buster"
+ ],
+ "01:000e54d0": [
+  269204,
+  296000,
+  "G-Zero Buster"
+ ],
+ "01:000e59d0": [
+  269248,
+  296224,
+  "Devil Pincers"
+ ],
+ "01:000e5b90": [
+  269264,
+  296448,
+  "Darkron Drill"
+ ],
+ "01:000e5cf0": [
+  269272,
+  296672,
+  "Super DRAGOON"
+ ],
+ "01:000e6900": [
+  269340,
+  296896,
+  "Sonic Slasher"
+ ],
+ "01:000e6f10": [
+  286032,
+  297120,
+  "M: Break Res."
+ ],
+ "01:000e7e10": [
+  288748,
+  249968,
+  "Altron Custom"
+ ],
+ "01:000e8520": [
+  288824,
+  142048,
+  "Getter Dragon"
+ ],
+ "01:000e8c60": [
+  288888,
+  250192,
+  "Tallgeese III"
+ ],
+ "01:000e9070": [
+  288908,
+  250416,
+  "Force Impulse"
+ ],
+ "01:000e9150": [
+  288912,
+  250640,
+  "Sword Impulse"
+ ],
+ "01:000e9220": [
+  288916,
+  250864,
+  "Blast Impulse"
+ ],
+ "01:000e9500": [
+  288932,
+  251088,
+  "Legend Gundam"
+ ],
+ "01:000e9c70": [
+  289016,
+  251312,
+  "Psycho Gundam"
+ ],
+ "01:000ea7b0": [
+  289120,
+  289728,
+  "Small Mimetic"
+ ],
+ "01:000ea810": [
+  289128,
+  289952,
+  "G-Zero Gunner"
+ ],
+ "01:000eac70": [
+  289168,
+  290176,
+  "Hyper Wryneck"
+ ],
+ "01:000eafc0": [
+  289196,
+  290400,
+  "Queadluun-Rau"
+ ],
+ "01:000eb0b0": [
+  289204,
+  290624,
+  "VF-0A Assault"
+ ],
+ "01:000ec7d0": [
+  289388,
+  290848,
+  "VF-1A (S) Max"
+ ],
+ "01:000ecdc0": [
+  289428,
+  291072,
+  "Blaze ZAKU W."
+ ],
+ "01:000ece80": [
+  289432,
+  291296,
+  "Slash ZAKU W."
+ ],
+ "01:000eddc0": [
+  289580,
+  289952,
+  "G-Zero Gunner"
+ ],
+ "01:000ee080": [
+  289592,
+  291520,
+  "Boss Tentacle"
+ ],
+ "01:000ee420": [
+  289616,
+  291744,
+  "Fake Dancouga"
+ ],
+ "01:000eeb10": [
+  289644,
+  291968,
+  "GINN HM2 Sato"
+ ],
+ "01:000eee70": [
+  289660,
+  292192,
+  "Leizal Gekido"
+ ],
+ "01:000c2de0": [
+  138376,
+  297344,
+  "Out of Range"
+ ],
+ "01:000c3280": [
+  139000,
+  297552,
+  "Search/Track"
+ ],
+ "01:000c38c0": [
+  139104,
+  297760,
+  "Avoid Combat"
+ ],
+ "01:000c3f90": [
+  142824,
+  297968,
+  "Avoid Combat"
+ ],
+ "01:000c4500": [
+  142932,
+  298176,
+  "Ground Hover"
+ ],
+ "01:000c5330": [
+  148132,
+  298384,
+  "Repair Kit P"
+ ],
+ "01:000c5bc0": [
+  149176,
+  298592,
+  "Battroid Air"
+ ],
+ "01:000c5e80": [
+  149192,
+  298800,
+  "Aura Battler"
+ ],
+ "01:000c60e0": [
+  149204,
+  299008,
+  "Wing Calibur"
+ ],
+ "01:000c6260": [
+  149212,
+  299216,
+  "Getter Liger"
+ ],
+ "01:000c65e0": [
+  149232,
+  299424,
+  "Mobile Armor"
+ ],
+ "01:000c6790": [
+  149244,
+  299632,
+  "Biped Ground"
+ ],
+ "01:000c6ac0": [
+  149268,
+  299840,
+  "Blade Gainer"
+ ],
+ "01:000d2790": [
+  169472,
+  300048,
+  "Change gear."
+ ],
+ "01:000d52a0": [
+  212992,
+  300256,
+  " Coordinator"
+ ],
+ "01:000d5c70": [
+  213120,
+  300464,
+  "\u203bCoordinator"
+ ],
+ "01:000d6e10": [
+  218288,
+  300672,
+  "VF-1S Focker"
+ ],
+ "01:000d7240": [
+  218316,
+  299216,
+  "Getter Liger"
+ ],
+ "01:000d7370": [
+  218324,
+  300880,
+  "Combattler V"
+ ],
+ "01:000d7850": [
+  218372,
+  301088,
+  "Genocider F9"
+ ],
+ "01:000d86b0": [
+  218472,
+  301296,
+  "Gundam Mk-II"
+ ],
+ "01:000d8aa0": [
+  218520,
+  301504,
+  "Abyss Gundam"
+ ],
+ "01:000d8ba0": [
+  218532,
+  301712,
+  "Chaos Gundam"
+ ],
+ "01:000d8d30": [
+  218544,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000d8e40": [
+  218548,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000d90a0": [
+  218564,
+  299840,
+  "Blade Gainer"
+ ],
+ "01:000d9370": [
+  218600,
+  302128,
+  "Mutant Beast"
+ ],
+ "01:000d9400": [
+  218604,
+  302336,
+  "Burrow Beast"
+ ],
+ "01:000dafa0": [
+  218840,
+  302544,
+  "Strike Rouge"
+ ],
+ "01:000db040": [
+  218852,
+  302752,
+  "GOUF Ignited"
+ ],
+ "01:000db230": [
+  218864,
+  302960,
+  "VF-1A Ichijo"
+ ],
+ "01:000db830": [
+  218896,
+  303168,
+  "VF-1S Ichijo"
+ ],
+ "01:000dbdb0": [
+  218956,
+  303376,
+  "VT-1 Ostrich"
+ ],
+ "01:000dc210": [
+  219004,
+  303584,
+  "Hover Pilder"
+ ],
+ "01:000dc500": [
+  219032,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000dc610": [
+  219036,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000dc870": [
+  219052,
+  299840,
+  "Blade Gainer"
+ ],
+ "01:000ddf10": [
+  219168,
+  303792,
+  "Vierres Todd"
+ ],
+ "01:000de200": [
+  219184,
+  304000,
+  "Wryneck Todd"
+ ],
+ "01:000deaf0": [
+  251608,
+  304208,
+  "Ryoma Nagare"
+ ],
+ "01:000debb0": [
+  251620,
+  304416,
+  "Akira Hibiki"
+ ],
+ "01:000df200": [
+  251672,
+  304624,
+  "Trowa Barton"
+ ],
+ "01:000dfc40": [
+  251756,
+  304832,
+  "Tetsuya Koji"
+ ],
+ "01:000dfd10": [
+  251768,
+  305040,
+  "Ayato Kamina"
+ ],
+ "01:000e0060": [
+  251848,
+  305248,
+  "Keiji Rookie"
+ ],
+ "01:000e01d0": [
+  251856,
+  305456,
+  "Goh and Anna"
+ ],
+ "01:000e0270": [
+  251860,
+  305664,
+  "Goh and Mira"
+ ],
+ "01:000e0310": [
+  251864,
+  304832,
+  "Tetsuya Koji"
+ ],
+ "01:000e06f0": [
+  252028,
+  305872,
+  "Sting Oakley"
+ ],
+ "01:000e0c10": [
+  252084,
+  306080,
+  "Black Knight"
+ ],
+ "01:000e15d0": [
+  252164,
+  305872,
+  "Sting Oakley"
+ ],
+ "01:000e20b0": [
+  252444,
+  306288,
+  "Titans Pilot"
+ ],
+ "01:000e2230": [
+  252456,
+  306496,
+  "Axis Veteran"
+ ],
+ "01:000e28e0": [
+  252504,
+  306704,
+  "Muge's Ghost"
+ ],
+ "01:000e38d0": [
+  269044,
+  306912,
+  "Grand Dasher"
+ ],
+ "01:000e3bb0": [
+  269068,
+  307120,
+  "Melee Flurry"
+ ],
+ "01:000e4c90": [
+  269156,
+  307328,
+  "Soul Breaker"
+ ],
+ "01:000e4d20": [
+  269160,
+  307328,
+  "Soul Breaker"
+ ],
+ "01:000e4db0": [
+  269164,
+  307536,
+  "Death Strash"
+ ],
+ "01:000e4e40": [
+  269168,
+  307536,
+  "Death Strash"
+ ],
+ "01:000e5860": [
+  269232,
+  307744,
+  "Bow of Light"
+ ],
+ "01:000e5a80": [
+  269256,
+  307952,
+  "Banger Drill"
+ ],
+ "01:000e6750": [
+  269328,
+  307536,
+  "Death Strash"
+ ],
+ "01:000e67e0": [
+  269332,
+  307536,
+  "Death Strash"
+ ],
+ "01:000e6be0": [
+  269356,
+  308160,
+  "Wave of Ruin"
+ ],
+ "01:000e6fa0": [
+  286036,
+  308368,
+  "M: Crit Res."
+ ],
+ "01:000e7050": [
+  286040,
+  308576,
+  "M: Stun Res."
+ ],
+ "01:000e7150": [
+  286048,
+  308784,
+  "M: Add Break"
+ ],
+ "01:000e7440": [
+  286068,
+  308992,
+  "M: Cost Down"
+ ],
+ "01:000e8180": [
+  288800,
+  300672,
+  "VF-1S Focker"
+ ],
+ "01:000e85b0": [
+  288828,
+  299216,
+  "Getter Liger"
+ ],
+ "01:000e86e0": [
+  288836,
+  300880,
+  "Combattler V"
+ ],
+ "01:000e8bc0": [
+  288884,
+  301088,
+  "Genocider F9"
+ ],
+ "01:000e9a20": [
+  288984,
+  301296,
+  "Gundam Mk-II"
+ ],
+ "01:000e9e10": [
+  289032,
+  301504,
+  "Abyss Gundam"
+ ],
+ "01:000e9f10": [
+  289044,
+  301712,
+  "Chaos Gundam"
+ ],
+ "01:000ea0a0": [
+  289056,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000ea1b0": [
+  289060,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000ea410": [
+  289076,
+  299840,
+  "Blade Gainer"
+ ],
+ "01:000ea6e0": [
+  289112,
+  302128,
+  "Mutant Beast"
+ ],
+ "01:000ea770": [
+  289116,
+  302336,
+  "Burrow Beast"
+ ],
+ "01:000ec310": [
+  289352,
+  302544,
+  "Strike Rouge"
+ ],
+ "01:000ec3b0": [
+  289364,
+  302752,
+  "GOUF Ignited"
+ ],
+ "01:000ec5a0": [
+  289376,
+  302960,
+  "VF-1A Ichijo"
+ ],
+ "01:000ecba0": [
+  289408,
+  303168,
+  "VF-1S Ichijo"
+ ],
+ "01:000ed120": [
+  289468,
+  303376,
+  "VT-1 Ostrich"
+ ],
+ "01:000ed580": [
+  289516,
+  303584,
+  "Hover Pilder"
+ ],
+ "01:000ed870": [
+  289544,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000ed980": [
+  289548,
+  301920,
+  "Godannar TDM"
+ ],
+ "01:000edbe0": [
+  289564,
+  299840,
+  "Blade Gainer"
+ ],
+ "01:000ef280": [
+  289680,
+  303792,
+  "Vierres Todd"
+ ],
+ "01:000ef570": [
+  289696,
+  304000,
+  "Wryneck Todd"
+ ],
+ "01:000c5450": [
+  148140,
+  309200,
+  "Fuel Tank P"
+ ],
+ "01:000c58c0": [
+  149156,
+  309392,
+  "Mobile Suit"
+ ],
+ "01:000c5d40": [
+  149184,
+  309584,
+  "GERWALK Air"
+ ],
+ "01:000c6980": [
+  149260,
+  309776,
+  "Neo Okusaer"
+ ],
+ "01:000c7b70": [
+  158528,
+  309968,
+  "Lost foe: "
+ ],
+ "01:000c8450": [
+  160596,
+  310160,
+  "Unavailable"
+ ],
+ "01:000c8560": [
+  160608,
+  310352,
+  "No Reserves"
+ ],
+ "01:000d6850": [
+  218224,
+  310544,
+  "Zeta Gundam"
+ ],
+ "01:000d77c0": [
+  218364,
+  310736,
+  "Stronger T4"
+ ],
+ "01:000d8300": [
+  218432,
+  310928,
+  "Haribyun V6"
+ ],
+ "01:000d8680": [
+  218468,
+  311120,
+  "Hyaku Shiki"
+ ],
+ "01:000d8b20": [
+  218524,
+  311312,
+  "Gaia Gundam"
+ ],
+ "01:000d9030": [
+  218560,
+  309776,
+  "Neo Okusaer"
+ ],
+ "01:000d91b0": [
+  218572,
+  311504,
+  "Cosmo Diver"
+ ],
+ "01:000d9290": [
+  218580,
+  311696,
+  "Core Gunner"
+ ],
+ "01:000d9bf0": [
+  218680,
+  311888,
+  "Fighter Pod"
+ ],
+ "01:000da5c0": [
+  218772,
+  312080,
+  "Mecha Gante"
+ ],
+ "01:000dc800": [
+  219048,
+  309776,
+  "Neo Okusaer"
+ ],
+ "01:000dc9e0": [
+  219064,
+  311696,
+  "Core Gunner"
+ ],
+ "01:000dce50": [
+  219088,
+  312272,
+  "Zwarth Musy"
+ ],
+ "01:000dde80": [
+  219164,
+  312464,
+  "Guzard Muge"
+ ],
+ "01:000de2b0": [
+  219188,
+  312656,
+  "Vierres Dar"
+ ],
+ "01:000de3f0": [
+  219196,
+  312848,
+  "Ascalon 07A"
+ ],
+ "01:000dea70": [
+  251600,
+  313040,
+  "Koji Kabuto"
+ ],
+ "01:000dec50": [
+  251628,
+  313232,
+  "Battle Team"
+ ],
+ "01:000df140": [
+  251668,
+  313424,
+  "Duo Maxwell"
+ ],
+ "01:000df370": [
+  251680,
+  313616,
+  "Chang Wufei"
+ ],
+ "01:000df440": [
+  251688,
+  313808,
+  "Kira Yamato"
+ ],
+ "01:000df4b0": [
+  251692,
+  314000,
+  "Athrun Zala"
+ ],
+ "01:000df530": [
+  251696,
+  314192,
+  "Shinn Asuka"
+ ],
+ "01:000df6f0": [
+  251708,
+  314384,
+  "Mu La Flaga"
+ ],
+ "01:000dff00": [
+  251840,
+  314576,
+  "Neo Roanoke"
+ ],
+ "01:000e0360": [
+  251868,
+  314768,
+  "Ken and Lou"
+ ],
+ "01:000e0560": [
+  252000,
+  314960,
+  "Duke Gorgon"
+ ],
+ "01:000e0680": [
+  252020,
+  315152,
+  "Warchimedes"
+ ],
+ "01:000e0840": [
+  252036,
+  315344,
+  "Auel Neider"
+ ],
+ "01:000e08c0": [
+  252040,
+  314576,
+  "Neo Roanoke"
+ ],
+ "01:000e0e90": [
+  252104,
+  315536,
+  "Allen Brady"
+ ],
+ "01:000e10e0": [
+  252124,
+  315728,
+  "Yazan Gable"
+ ],
+ "01:000e1690": [
+  252168,
+  315920,
+  "Shot Weapon"
+ ],
+ "01:000e1e60": [
+  252424,
+  316112,
+  "Orb Veteran"
+ ],
+ "01:000e1ed0": [
+  252428,
+  316304,
+  "Drake Pilot"
+ ],
+ "01:000e2ed0": [
+  268972,
+  316496,
+  "Beam Scythe"
+ ],
+ "01:000e2f60": [
+  268976,
+  316688,
+  "Dragon Fang"
+ ],
+ "01:000e2fe0": [
+  268980,
+  316880,
+  "Heat Shotel"
+ ],
+ "01:000e3390": [
+  269004,
+  317072,
+  "Aura Cannon"
+ ],
+ "01:000e34a0": [
+  269012,
+  317264,
+  "Breast Fire"
+ ],
+ "01:000e35d0": [
+  269020,
+  317456,
+  "Breast Burn"
+ ],
+ "01:000e36e0": [
+  269028,
+  317648,
+  "Shine Spark"
+ ],
+ "01:000e3770": [
+  269032,
+  317840,
+  "Getter Beam"
+ ],
+ "01:000e3c90": [
+  269076,
+  318032,
+  "Mega Cannon"
+ ],
+ "01:000e45b0": [
+  269116,
+  318224,
+  "Dark Vortex"
+ ],
+ "01:000e49a0": [
+  269140,
+  318416,
+  "Beam Pistol"
+ ],
+ "01:000e4a30": [
+  269144,
+  318608,
+  "Fin Funnels"
+ ],
+ "01:000e5550": [
+  269208,
+  318800,
+  "Sniper Shot"
+ ],
+ "01:000e55f0": [
+  269212,
+  318800,
+  "Sniper Shot"
+ ],
+ "01:000e6ea0": [
+  286028,
+  318992,
+  "M: EN Regen"
+ ],
+ "01:000e71e0": [
+  286052,
+  319184,
+  "M: Add Crit"
+ ],
+ "01:000e7bc0": [
+  288736,
+  310544,
+  "Zeta Gundam"
+ ],
+ "01:000e8b30": [
+  288876,
+  310736,
+  "Stronger T4"
+ ],
+ "01:000e9670": [
+  288944,
+  310928,
+  "Haribyun V6"
+ ],
+ "01:000e99f0": [
+  288980,
+  311120,
+  "Hyaku Shiki"
+ ],
+ "01:000e9e90": [
+  289036,
+  311312,
+  "Gaia Gundam"
+ ],
+ "01:000ea3a0": [
+  289072,
+  309776,
+  "Neo Okusaer"
+ ],
+ "01:000ea520": [
+  289084,
+  311504,
+  "Cosmo Diver"
+ ],
+ "01:000ea600": [
+  289092,
+  311696,
+  "Core Gunner"
+ ],
+ "01:000eaf60": [
+  289192,
+  311888,
+  "Fighter Pod"
+ ],
+ "01:000eb930": [
+  289284,
+  312080,
+  "Mecha Gante"
+ ],
+ "01:000edb70": [
+  289560,
+  309776,
+  "Neo Okusaer"
+ ],
+ "01:000edd50": [
+  289576,
+  311696,
+  "Core Gunner"
+ ],
+ "01:000ee1c0": [
+  289600,
+  312272,
+  "Zwarth Musy"
+ ],
+ "01:000ef1f0": [
+  289676,
+  312464,
+  "Guzard Muge"
+ ],
+ "01:000ef620": [
+  289700,
+  312656,
+  "Vierres Dar"
+ ],
+ "01:000ef760": [
+  289708,
+  312848,
+  "Ascalon 07A"
+ ],
+ "01:000c2e40": [
+  138380,
+  268784,
+  "No Attacks"
+ ],
+ "01:000c4d50": [
+  145128,
+  319376,
+  "Stun 5 sec"
+ ],
+ "01:000c4ed0": [
+  147012,
+  319552,
+  "Full Force"
+ ],
+ "01:000c4f00": [
+  147016,
+  319728,
+  "Direct Hit"
+ ],
+ "01:000c52c0": [
+  148128,
+  319904,
+  "Repair Kit"
+ ],
+ "01:000c5950": [
+  149160,
+  320080,
+  "Wave Rider"
+ ],
+ "01:000c63f0": [
+  149220,
+  320256,
+  "Underwater"
+ ],
+ "01:000c68e0": [
+  149256,
+  320432,
+  "Go Okusaer"
+ ],
+ "01:000c6b80": [
+  149272,
+  320608,
+  "Celeblader"
+ ],
+ "01:000c73c0": [
+  155556,
+  320784,
+  "Tannhauser"
+ ],
+ "01:000c7c30": [
+  158532,
+  320960,
+  "K.O: \uff25XP."
+ ],
+ "01:000c7fe0": [
+  158560,
+  321136,
+  "Lv. up:"
+ ],
+ "01:000c8620": [
+  160616,
+  321312,
+  "Not Needed"
+ ],
+ "01:000d54c0": [
+  213016,
+  321488,
+  " Potential"
+ ],
+ "01:000d5e90": [
+  213144,
+  321664,
+  "\u203bPotential"
+ ],
+ "01:000d70a0": [
+  218304,
+  321840,
+  "Mazinger Z"
+ ],
+ "01:000d80d0": [
+  218416,
+  169536,
+  "Destroy MS"
+ ],
+ "01:000d8290": [
+  218428,
+  169712,
+  "Doublas M2"
+ ],
+ "01:000d8540": [
+  218460,
+  321840,
+  "Mazinger Z"
+ ],
+ "01:000d8c20": [
+  218536,
+  169888,
+  "GINN HM II"
+ ],
+ "01:000d8fc0": [
+  218556,
+  320432,
+  "Go Okusaer"
+ ],
+ "01:000d9130": [
+  218568,
+  320608,
+  "Celeblader"
+ ],
+ "01:000d9300": [
+  218596,
+  170064,
+  "Mimetic 16"
+ ],
+ "01:000d96d0": [
+  218636,
+  170240,
+  "Leprechaun"
+ ],
+ "01:000d9f40": [
+  218708,
+  170416,
+  "Vermillion"
+ ],
+ "01:000da010": [
+  218716,
+  170592,
+  "Allegretto"
+ ],
+ "01:000da080": [
+  218720,
+  170768,
+  "Fortissimo"
+ ],
+ "01:000daae0": [
+  218812,
+  170944,
+  "Windam Neo"
+ ],
+ "01:000dc2a0": [
+  219012,
+  171120,
+  "Destroy MA"
+ ],
+ "01:000dc790": [
+  219044,
+  320432,
+  "Go Okusaer"
+ ],
+ "01:000dc900": [
+  219056,
+  320608,
+  "Celeblader"
+ ],
+ "01:000ddcb0": [
+  219156,
+  171296,
+  "Gil Dangel"
+ ],
+ "01:000deb30": [
+  251612,
+  171472,
+  "Hayato Jin"
+ ],
+ "01:000defd0": [
+  251656,
+  171648,
+  "Emma Sheen"
+ ],
+ "01:000df850": [
+  251720,
+  171824,
+  "Roy Focker"
+ ],
+ "01:000dfeb0": [
+  251780,
+  172000,
+  "True Ayato"
+ ],
+ "01:000e0950": [
+  252044,
+  172176,
+  "Yzak Joule"
+ ],
+ "01:000e0f20": [
+  252108,
+  172352,
+  "Fey Chenka"
+ ],
+ "01:000e12c0": [
+  252136,
+  172528,
+  "Haman Karn"
+ ],
+ "01:000e1bf0": [
+  252400,
+  172704,
+  "ZAFT Green"
+ ],
+ "01:000e21d0": [
+  252452,
+  172880,
+  "Axis Pilot"
+ ],
+ "01:000e2590": [
+  252480,
+  173056,
+  "Mycenae AI"
+ ],
+ "01:000e2940": [
+  252508,
+  173232,
+  "Unknown AI"
+ ],
+ "01:000e3330": [
+  269000,
+  173408,
+  "Aura Slash"
+ ],
+ "01:000e58a0": [
+  269236,
+  173584,
+  "Baus Gazar"
+ ],
+ "01:000e7290": [
+  286056,
+  173760,
+  "M: Power %"
+ ],
+ "01:000e8410": [
+  288816,
+  321840,
+  "Mazinger Z"
+ ],
+ "01:000e9440": [
+  288928,
+  169536,
+  "Destroy MS"
+ ],
+ "01:000e9600": [
+  288940,
+  169712,
+  "Doublas M2"
+ ],
+ "01:000e98b0": [
+  288972,
+  321840,
+  "Mazinger Z"
+ ],
+ "01:000e9f90": [
+  289048,
+  169888,
+  "GINN HM II"
+ ],
+ "01:000ea330": [
+  289068,
+  320432,
+  "Go Okusaer"
+ ],
+ "01:000ea4a0": [
+  289080,
+  320608,
+  "Celeblader"
+ ],
+ "01:000ea670": [
+  289108,
+  170064,
+  "Mimetic 16"
+ ],
+ "01:000eaa40": [
+  289148,
+  170240,
+  "Leprechaun"
+ ],
+ "01:000eb2b0": [
+  289220,
+  170416,
+  "Vermillion"
+ ],
+ "01:000eb380": [
+  289228,
+  170592,
+  "Allegretto"
+ ],
+ "01:000eb3f0": [
+  289232,
+  170768,
+  "Fortissimo"
+ ],
+ "01:000ebe50": [
+  289324,
+  170944,
+  "Windam Neo"
+ ],
+ "01:000ed610": [
+  289524,
+  171120,
+  "Destroy MA"
+ ],
+ "01:000edb00": [
+  289556,
+  320432,
+  "Go Okusaer"
+ ],
+ "01:000edc70": [
+  289568,
+  320608,
+  "Celeblader"
+ ],
+ "01:000ef020": [
+  289668,
+  171296,
+  "Gil Dangel"
+ ],
+ "01:000c3d50": [
+  142316,
+  173936,
+  "Follow Me"
+ ],
+ "01:000c4460": [
+  142928,
+  174096,
+  "Air Hover"
+ ],
+ "01:000c4b30": [
+  145104,
+  174256,
+  "One enemy"
+ ],
+ "01:000c4c50": [
+  145112,
+  174416,
+  "All units"
+ ],
+ "01:000c4dc0": [
+  145132,
+  174576,
+  "Armor -5%"
+ ],
+ "01:000c4fc0": [
+  147032,
+  174736,
+  "Laugh Off"
+ ],
+ "01:000c53b0": [
+  148136,
+  174896,
+  "Fuel Tank"
+ ],
+ "01:000c5580": [
+  148148,
+  175056,
+  "Chaff Pod"
+ ],
+ "01:000c6740": [
+  149240,
+  175216,
+  "Quadruped"
+ ],
+ "01:000c6820": [
+  149248,
+  175376,
+  "Biped Air"
+ ],
+ "01:000c6ff0": [
+  155476,
+  175536,
+  "Reinforce"
+ ],
+ "01:000c7340": [
+  155552,
+  175696,
+  "Lohengrin"
+ ],
+ "01:000c75a0": [
+  157008,
+  175856,
+  "Vibration"
+ ],
+ "01:000c7d50": [
+  158540,
+  176016,
+  "Hostile:"
+ ],
+ "01:000c7df0": [
+  158544,
+  176176,
+  "Retreat:"
+ ],
+ "01:000c83e0": [
+  160592,
+  176336,
+  "No Target"
+ ],
+ "01:000d0530": [
+  169396,
+  176496,
+  "Will +10."
+ ],
+ "01:000d5200": [
+  212988,
+  176656,
+  " Extended"
+ ],
+ "01:000d5670": [
+  213036,
+  176816,
+  " Break Up"
+ ],
+ "01:000d5bd0": [
+  213116,
+  176976,
+  "\u203bExtended"
+ ],
+ "01:000d6040": [
+  213164,
+  177136,
+  "\u203bBreak Up"
+ ],
+ "01:000d8230": [
+  218424,
+  177296,
+  "Garada K7"
+ ],
+ "01:000d8390": [
+  218436,
+  177456,
+  "Gratonios"
+ ],
+ "01:000d8480": [
+  218448,
+  177616,
+  "Buttleras"
+ ],
+ "01:000d89c0": [
+  218512,
+  177776,
+  "Rick Dias"
+ ],
+ "01:000d8a40": [
+  218516,
+  177936,
+  "Nu Gundam"
+ ],
+ "01:000d9ed0": [
+  218704,
+  178096,
+  "RahXephon"
+ ],
+ "01:000da0f0": [
+  218724,
+  178256,
+  "Obbligato"
+ ],
+ "01:000db1d0": [
+  218860,
+  178416,
+  "Zamza-Zah"
+ ],
+ "01:000db3a0": [
+  218872,
+  178576,
+  "VF-1A Max"
+ ],
+ "01:000dbc40": [
+  218948,
+  178736,
+  "Metronome"
+ ],
+ "01:000ded10": [
+  251636,
+  178896,
+  "Show Zama"
+ ],
+ "01:000def60": [
+  251652,
+  179056,
+  "Amuro Ray"
+ ],
+ "01:000df0d0": [
+  251664,
+  179216,
+  "Heero Yuy"
+ ],
+ "01:000dfa00": [
+  251732,
+  179376,
+  "Milia 639"
+ ],
+ "01:000dfa70": [
+  251736,
+  179536,
+  "Shin Kudo"
+ ],
+ "01:000e13e0": [
+  252152,
+  179376,
+  "Milia 639"
+ ],
+ "01:000e1e10": [
+  252420,
+  179696,
+  "Orb Pilot"
+ ],
+ "01:000e2340": [
+  252464,
+  179856,
+  "Meltrandi"
+ ],
+ "01:000e26f0": [
+  252488,
+  180016,
+  "Mulian AI"
+ ],
+ "01:000e29e0": [
+  252512,
+  180016,
+  "Mulian AI"
+ ],
+ "01:000e37f0": [
+  269036,
+  180176,
+  "Drill Arm"
+ ],
+ "01:000e3a40": [
+  269056,
+  180336,
+  "God Voice"
+ ],
+ "01:000e3b70": [
+  269064,
+  180496,
+  "Dancouken"
+ ],
+ "01:000e4490": [
+  269108,
+  180656,
+  "Arondight"
+ ],
+ "01:000e5a30": [
+  269252,
+  180816,
+  "Demon Ray"
+ ],
+ "01:000e75d0": [
+  286100,
+  180976,
+  "P: Ranged"
+ ],
+ "01:000e95a0": [
+  288936,
+  177296,
+  "Garada K7"
+ ],
+ "01:000e9700": [
+  288948,
+  177456,
+  "Gratonios"
+ ],
+ "01:000e97f0": [
+  288960,
+  177616,
+  "Buttleras"
+ ],
+ "01:000e9d30": [
+  289024,
+  177776,
+  "Rick Dias"
+ ],
+ "01:000e9db0": [
+  289028,
+  177936,
+  "Nu Gundam"
+ ],
+ "01:000eb240": [
+  289216,
+  178096,
+  "RahXephon"
+ ],
+ "01:000eb460": [
+  289236,
+  178256,
+  "Obbligato"
+ ],
+ "01:000ec540": [
+  289372,
+  178416,
+  "Zamza-Zah"
+ ],
+ "01:000ec710": [
+  289384,
+  178576,
+  "VF-1A Max"
+ ],
+ "01:000ecfb0": [
+  289460,
+  178736,
+  "Metronome"
+ ],
+ "01:000c3190": [
+  138984,
+  181136,
+  "Response"
+ ],
+ "01:000c4760": [
+  145028,
+  181280,
+  "EN Cost:"
+ ],
+ "01:000c4820": [
+  145036,
+  181424,
+  "Pierce %"
+ ],
+ "01:000c5180": [
+  147064,
+  181568,
+  "Pressure"
+ ],
+ "01:000c5a00": [
+  149164,
+  181712,
+  "Battroid"
+ ],
+ "01:000c68b0": [
+  149252,
+  181856,
+  "Separate"
+ ],
+ "01:000c6a20": [
+  149264,
+  182000,
+  "Godannar"
+ ],
+ "01:000c6fc0": [
+  155472,
+  182144,
+  "Withdraw"
+ ],
+ "01:000c7120": [
+  155492,
+  182288,
+  "Reserves"
+ ],
+ "01:000c76c0": [
+  157016,
+  182432,
+  "Vertical"
+ ],
+ "01:000d5120": [
+  212980,
+  182576,
+  " Newtype"
+ ],
+ "01:000d5480": [
+  213012,
+  182720,
+  " Defense"
+ ],
+ "01:000d56f0": [
+  213040,
+  182864,
+  " Crit Up"
+ ],
+ "01:000d5790": [
+  213044,
+  183008,
+  " Stun Up"
+ ],
+ "01:000d5af0": [
+  213108,
+  183152,
+  "\u203bNewtype"
+ ],
+ "01:000d5e50": [
+  213140,
+  183296,
+  "\u203bDefense"
+ ],
+ "01:000d60c0": [
+  213168,
+  183440,
+  "\u203bCrit Up"
+ ],
+ "01:000d6160": [
+  213172,
+  183584,
+  "\u203bStun Up"
+ ],
+ "01:000d7040": [
+  218300,
+  183728,
+  "Billbine"
+ ],
+ "01:000d7470": [
+  218332,
+  183872,
+  "Dancouga"
+ ],
+ "01:000d8400": [
+  218440,
+  184016,
+  "Hercules"
+ ],
+ "01:000d87a0": [
+  218488,
+  184160,
+  "Asshimar"
+ ],
+ "01:000d88a0": [
+  218500,
+  184304,
+  "Hambrabi"
+ ],
+ "01:000d8f50": [
+  218552,
+  182000,
+  "Godannar"
+ ],
+ "01:000d9230": [
+  218576,
+  184448,
+  "G Gunner"
+ ],
+ "01:000da310": [
+  218752,
+  184592,
+  "Kamagira"
+ ],
+ "01:000da940": [
+  218800,
+  184736,
+  "Great II"
+ ],
+ "01:000dab80": [
+  218816,
+  184880,
+  "Murasame"
+ ],
+ "01:000dbbe0": [
+  218944,
+  183872,
+  "Dancouga"
+ ],
+ "01:000dc080": [
+  218984,
+  185024,
+  "Habakiri"
+ ],
+ "01:000dc1d0": [
+  219000,
+  185024,
+  "Habakiri"
+ ],
+ "01:000dc360": [
+  219016,
+  185168,
+  "Rock (S)"
+ ],
+ "01:000dc3c0": [
+  219020,
+  185312,
+  "Rock (M)"
+ ],
+ "01:000dc420": [
+  219024,
+  185456,
+  "Rock (L)"
+ ],
+ "01:000dc720": [
+  219040,
+  182000,
+  "Godannar"
+ ],
+ "01:000dc980": [
+  219060,
+  184448,
+  "G Gunner"
+ ],
+ "01:000dcf20": [
+  219092,
+  185600,
+  "Spriggan"
+ ],
+ "01:000dfb10": [
+  251744,
+  185744,
+  "Anna Aoi"
+ ],
+ "01:000dfc90": [
+  251760,
+  185888,
+  "Lou Roux"
+ ],
+ "01:000e03f0": [
+  251872,
+  185888,
+  "Lou Roux"
+ ],
+ "01:000e0d70": [
+  252096,
+  186032,
+  "Musy Poe"
+ ],
+ "01:000e1c60": [
+  252404,
+  186176,
+  "ZAFT Red"
+ ],
+ "01:000e22b0": [
+  252460,
+  186320,
+  "Zentradi"
+ ],
+ "01:000e27b0": [
+  252492,
+  186464,
+  "Demon AI"
+ ],
+ "01:000e39d0": [
+  269052,
+  186608,
+  "God Bird"
+ ],
+ "01:000e6dd0": [
+  286020,
+  186752,
+  "M: Armor"
+ ],
+ "01:000e6e30": [
+  286024,
+  186896,
+  "M: Speed"
+ ],
+ "01:000e74f0": [
+  286072,
+  187040,
+  "M: Sight"
+ ],
+ "01:000e7560": [
+  286096,
+  187184,
+  "P: Melee"
+ ],
+ "01:000e7640": [
+  286104,
+  187328,
+  "P: Guard"
+ ],
+ "01:000e76c0": [
+  286108,
+  187472,
+  "P: Evade"
+ ],
+ "01:000e7730": [
+  286112,
+  187616,
+  "P: EXP %"
+ ],
+ "01:000e83b0": [
+  288812,
+  183728,
+  "Billbine"
+ ],
+ "01:000e87e0": [
+  288844,
+  183872,
+  "Dancouga"
+ ],
+ "01:000e9770": [
+  288952,
+  184016,
+  "Hercules"
+ ],
+ "01:000e9b10": [
+  289000,
+  184160,
+  "Asshimar"
+ ],
+ "01:000e9c10": [
+  289012,
+  184304,
+  "Hambrabi"
+ ],
+ "01:000ea2c0": [
+  289064,
+  182000,
+  "Godannar"
+ ],
+ "01:000ea5a0": [
+  289088,
+  184448,
+  "G Gunner"
+ ],
+ "01:000eb680": [
+  289264,
+  184592,
+  "Kamagira"
+ ],
+ "01:000ebcb0": [
+  289312,
+  184736,
+  "Great II"
+ ],
+ "01:000ebef0": [
+  289328,
+  184880,
+  "Murasame"
+ ],
+ "01:000ecf50": [
+  289456,
+  183872,
+  "Dancouga"
+ ],
+ "01:000ed3f0": [
+  289496,
+  185024,
+  "Habakiri"
+ ],
+ "01:000ed540": [
+  289512,
+  185024,
+  "Habakiri"
+ ],
+ "01:000ed6d0": [
+  289528,
+  185168,
+  "Rock (S)"
+ ],
+ "01:000ed730": [
+  289532,
+  185312,
+  "Rock (M)"
+ ],
+ "01:000ed790": [
+  289536,
+  185456,
+  "Rock (L)"
+ ],
+ "01:000eda90": [
+  289552,
+  182000,
+  "Godannar"
+ ],
+ "01:000edcf0": [
+  289572,
+  184448,
+  "G Gunner"
+ ],
+ "01:000ee290": [
+  289604,
+  185600,
+  "Spriggan"
+ ],
+ "01:000c2d20": [
+  138372,
+  187760,
+  "No Lock"
+ ],
+ "01:000c30e0": [
+  138976,
+  187888,
+  "Tactics"
+ ],
+ "01:000c3520": [
+  139040,
+  188016,
+  "Special"
+ ],
+ "01:000c3960": [
+  139120,
+  188144,
+  "(Point)"
+ ],
+ "01:000c41b0": [
+  142880,
+  188272,
+  "Defense"
+ ],
+ "01:000c4360": [
+  142896,
+  188016,
+  "Special"
+ ],
+ "01:000c49a0": [
+  145048,
+  188400,
+  "Target:"
+ ],
+ "01:000c49e0": [
+  145052,
+  188528,
+  "Effect:"
+ ],
+ "01:000c4bb0": [
+  145108,
+  188656,
+  "Enemies"
+ ],
+ "01:000c4f90": [
+  147028,
+  188784,
+  "Persist"
+ ],
+ "01:000c51b0": [
+  147068,
+  188912,
+  "Disrupt"
+ ],
+ "01:000c5500": [
+  148144,
+  189040,
+  "Ampoule"
+ ],
+ "01:000c5a80": [
+  149168,
+  189168,
+  "GERWALK"
+ ],
+ "01:000c5e00": [
+  149188,
+  189296,
+  "Fighter"
+ ],
+ "01:000c7070": [
+  155484,
+  189424,
+  "Support"
+ ],
+ "01:000c70c0": [
+  155488,
+  189552,
+  "Options"
+ ],
+ "01:000c71d0": [
+  155500,
+  189680,
+  "A Clear"
+ ],
+ "01:000c7220": [
+  155504,
+  189808,
+  "B Clear"
+ ],
+ "01:000c7270": [
+  155508,
+  189936,
+  "C Clear"
+ ],
+ "01:000c7740": [
+  157020,
+  190064,
+  "Compass"
+ ],
+ "01:000c77c0": [
+  157024,
+  190192,
+  "Show HP"
+ ],
+ "01:000c7e90": [
+  158548,
+  190320,
+  "Ally +"
+ ],
+ "01:000c7f60": [
+  158556,
+  190448,
+  "LowHP:"
+ ],
+ "01:000c80c0": [
+  159888,
+  190576,
+  "Confirm"
+ ],
+ "01:000d6fe0": [
+  218296,
+  190704,
+  "Dunbine"
+ ],
+ "01:000d7400": [
+  218328,
+  190832,
+  "Raideen"
+ ],
+ "01:000d7720": [
+  218356,
+  190960,
+  "Marasai"
+ ],
+ "01:000d8800": [
+  218492,
+  191088,
+  "Qubeley"
+ ],
+ "01:000d9680": [
+  218628,
+  191216,
+  "Vierres"
+ ],
+ "01:000d97f0": [
+  218644,
+  191344,
+  "Wryneck"
+ ],
+ "01:000da160": [
+  218728,
+  191472,
+  "Vibrato"
+ ],
+ "01:000da260": [
+  218744,
+  191600,
+  "Bluegar"
+ ],
+ "01:000da410": [
+  218760,
+  191728,
+  "Kokatsu"
+ ],
+ "01:000da510": [
+  218768,
+  191856,
+  "Gilmora"
+ ],
+ "01:000da8a0": [
+  218796,
+  191984,
+  "Great I"
+ ],
+ "01:000da9e0": [
+  218804,
+  192112,
+  "Darkron"
+ ],
+ "01:000dc110": [
+  218992,
+  192240,
+  "Ascalon"
+ ],
+ "01:000de480": [
+  219200,
+  192240,
+  "Ascalon"
+ ],
+ "01:000e1860": [
+  252184,
+  192368,
+  "Lemuria"
+ ],
+ "01:000e3960": [
+  269048,
+  192496,
+  "EM Spin"
+ ],
+ "01:000e4890": [
+  269132,
+  192624,
+  "Funnels"
+ ],
+ "01:000e8350": [
+  288808,
+  190704,
+  "Dunbine"
+ ],
+ "01:000e8770": [
+  288840,
+  190832,
+  "Raideen"
+ ],
+ "01:000e8a90": [
+  288868,
+  190960,
+  "Marasai"
+ ],
+ "01:000e9b70": [
+  289004,
+  191088,
+  "Qubeley"
+ ],
+ "01:000ea9f0": [
+  289140,
+  191216,
+  "Vierres"
+ ],
+ "01:000eab60": [
+  289156,
+  191344,
+  "Wryneck"
+ ],
+ "01:000eb4d0": [
+  289240,
+  191472,
+  "Vibrato"
+ ],
+ "01:000eb5d0": [
+  289256,
+  191600,
+  "Bluegar"
+ ],
+ "01:000eb780": [
+  289272,
+  191728,
+  "Kokatsu"
+ ],
+ "01:000eb880": [
+  289280,
+  191856,
+  "Gilmora"
+ ],
+ "01:000ebc10": [
+  289308,
+  191984,
+  "Great I"
+ ],
+ "01:000ebd50": [
+  289316,
+  192112,
+  "Darkron"
+ ],
+ "01:000ed480": [
+  289504,
+  192240,
+  "Ascalon"
+ ],
+ "01:000ef7f0": [
+  289712,
+  192240,
+  "Ascalon"
+ ],
+ "01:000c2ca0": [
+  138368,
+  192752,
+  "Low EN"
+ ],
+ "01:000c3030": [
+  138968,
+  192864,
+  "HP/Max"
+ ],
+ "01:000c32e0": [
+  139004,
+  192976,
+  "Ranged"
+ ],
+ "01:000c3340": [
+  139012,
+  193088,
+  "Upkeep"
+ ],
+ "01:000c3390": [
+  139016,
+  193200,
+  "Effect"
+ ],
+ "01:000c33f0": [
+  139024,
+  193312,
+  "Resist"
+ ],
+ "01:000c3720": [
+  139080,
+  193424,
+  "Attack"
+ ],
+ "01:000c3750": [
+  139084,
+  193536,
+  "Defend"
+ ],
+ "01:000c3780": [
+  139088,
+  193648,
+  "Charge"
+ ],
+ "01:000c3910": [
+  139108,
+  193760,
+  "Custom"
+ ],
+ "01:000c39a0": [
+  139124,
+  193872,
+  "(Near)"
+ ],
+ "01:000c3a20": [
+  139132,
+  193984,
+  "(Long)"
+ ],
+ "01:000c3d20": [
+  142312,
+  194096,
+  "Follow"
+ ],
+ "01:000c3e70": [
+  142800,
+  193424,
+  "Attack"
+ ],
+ "01:000c3ea0": [
+  142804,
+  193536,
+  "Defend"
+ ],
+ "01:000c3ed0": [
+  142808,
+  193648,
+  "Charge"
+ ],
+ "01:000c3fe0": [
+  142828,
+  193760,
+  "Custom"
+ ],
+ "01:000c4060": [
+  142844,
+  194208,
+  "Attack"
+ ],
+ "01:000c43c0": [
+  142920,
+  194320,
+  "Ground"
+ ],
+ "01:000c45a0": [
+  142936,
+  194432,
+  "Flight"
+ ],
+ "01:000c4700": [
+  145024,
+  194544,
+  "Power:"
+ ],
+ "01:000c47c0": [
+  145032,
+  194656,
+  "Range:"
+ ],
+ "01:000c4930": [
+  145044,
+  194768,
+  "Shape:"
+ ],
+ "01:000c4a50": [
+  145068,
+  194880,
+  "Sphere"
+ ],
+ "01:000c4aa0": [
+  145076,
+  194992,
+  "Column"
+ ],
+ "01:000c50a0": [
+  147048,
+  195104,
+  "Spirit"
+ ],
+ "01:000c5250": [
+  147080,
+  195216,
+  "Awaken"
+ ],
+ "01:000c5780": [
+  149140,
+  194320,
+  "Ground"
+ ],
+ "01:000c5870": [
+  149152,
+  194432,
+  "Flight"
+ ],
+ "01:000c7650": [
+  157012,
+  195328,
+  "Camera"
+ ],
+ "01:000c79c0": [
+  157052,
+  195440,
+  "Stereo"
+ ],
+ "01:000c7a60": [
+  157060,
+  195552,
+  "Normal"
+ ],
+ "01:000c7a80": [
+  157064,
+  195664,
+  "Invert"
+ ],
+ "01:000c7ce0": [
+  158536,
+  195776,
+  "Gone:"
+ ],
+ "01:000c84b0": [
+  160600,
+  195888,
+  "Low SP"
+ ],
+ "01:000d55b0": [
+  213028,
+  196000,
+  " SP Up"
+ ],
+ "01:000d5f80": [
+  213156,
+  196112,
+  "\u203bSP Up"
+ ],
+ "01:000d7960": [
+  218380,
+  196224,
+  "Guzard"
+ ],
+ "01:000d8740": [
+  218476,
+  196336,
+  "Hizack"
+ ],
+ "01:000d8860": [
+  218496,
+  196448,
+  "Gaza C"
+ ],
+ "01:000d9630": [
+  218624,
+  196560,
+  "Drumlo"
+ ],
+ "01:000d99a0": [
+  218668,
+  196672,
+  "Regult"
+ ],
+ "01:000da490": [
+  218764,
+  196784,
+  "Leizal"
+ ],
+ "01:000da6a0": [
+  218780,
+  196896,
+  "Banger"
+ ],
+ "01:000da720": [
+  218784,
+  197008,
+  "Magnum"
+ ],
+ "01:000daa80": [
+  218808,
+  197120,
+  "Windam"
+ ],
+ "01:000dc480": [
+  219028,
+  197232,
+  "Cutter"
+ ],
+ "01:000e0630": [
+  252016,
+  197344,
+  "Dangel"
+ ],
+ "01:000e1090": [
+  252120,
+  197456,
+  "Niette"
+ ],
+ "01:000e8cd0": [
+  288892,
+  196224,
+  "Guzard"
+ ],
+ "01:000e9ab0": [
+  288988,
+  196336,
+  "Hizack"
+ ],
+ "01:000e9bd0": [
+  289008,
+  196448,
+  "Gaza C"
+ ],
+ "01:000ea9a0": [
+  289136,
+  196560,
+  "Drumlo"
+ ],
+ "01:000ead10": [
+  289180,
+  196672,
+  "Regult"
+ ],
+ "01:000eb800": [
+  289276,
+  196784,
+  "Leizal"
+ ],
+ "01:000eba10": [
+  289292,
+  196896,
+  "Banger"
+ ],
+ "01:000eba90": [
+  289296,
+  197008,
+  "Magnum"
+ ],
+ "01:000ebdf0": [
+  289320,
+  197120,
+  "Windam"
+ ],
+ "01:000ed7f0": [
+  289540,
+  197232,
+  "Cutter"
+ ],
+ "01:000c2ff0": [
+  138964,
+  322016,
+  "Kills"
+ ],
+ "01:000c30a0": [
+  138972,
+  197568,
+  "Power"
+ ],
+ "01:000c3140": [
+  138980,
+  197664,
+  "Speed"
+ ],
+ "01:000c31e0": [
+  138988,
+  197760,
+  "Armor"
+ ],
+ "01:000c3210": [
+  138992,
+  197856,
+  "Melee"
+ ],
+ "01:000c3240": [
+  138996,
+  197952,
+  "Guard"
+ ],
+ "01:000c3310": [
+  139008,
+  198048,
+  "Evade"
+ ],
+ "01:000c33c0": [
+  139020,
+  198144,
+  "Owned"
+ ],
+ "01:000c3420": [
+  139028,
+  198240,
+  "Break"
+ ],
+ "01:000c37d0": [
+  139092,
+  198336,
+  "Snipe"
+ ],
+ "01:000c3820": [
+  139096,
+  198432,
+  "Decoy"
+ ],
+ "01:000c39e0": [
+  139128,
+  198528,
+  "(Mid)"
+ ],
+ "01:000c3a60": [
+  139136,
+  198624,
+  "(Far)"
+ ],
+ "01:000c3f00": [
+  142812,
+  198336,
+  "Snipe"
+ ],
+ "01:000c3f30": [
+  142816,
+  198432,
+  "Decoy"
+ ],
+ "01:000c40a0": [
+  142848,
+  197568,
+  "Power"
+ ],
+ "01:000c4200": [
+  142884,
+  198240,
+  "Break"
+ ],
+ "01:000c45f0": [
+  142940,
+  198720,
+  "Spare"
+ ],
+ "01:000c4620": [
+  142944,
+  198720,
+  "Spare"
+ ],
+ "01:000c4650": [
+  142948,
+  198720,
+  "Spare"
+ ],
+ "01:000c48c0": [
+  145040,
+  198816,
+  "Will:"
+ ],
+ "01:000c4ea0": [
+  147008,
+  198912,
+  "Valor"
+ ],
+ "01:000c4f30": [
+  147020,
+  199008,
+  "Focus"
+ ],
+ "01:000c4ff0": [
+  147036,
+  199104,
+  "Flash"
+ ],
+ "01:000c5040": [
+  147040,
+  199200,
+  "Accel"
+ ],
+ "01:000c50d0": [
+  147052,
+  199296,
+  "Rouse"
+ ],
+ "01:000c5150": [
+  147060,
+  199392,
+  "Daunt"
+ ],
+ "01:000c5220": [
+  147076,
+  199488,
+  "Cheer"
+ ],
+ "01:000c57d0": [
+  149144,
+  199584,
+  "Space"
+ ],
+ "01:000c7020": [
+  155480,
+  199680,
+  "Rearm"
+ ],
+ "01:000c7860": [
+  157028,
+  199776,
+  "Comms"
+ ],
+ "01:000c7900": [
+  157032,
+  199872,
+  "Sound"
+ ],
+ "01:000c7aa0": [
+  157068,
+  199968,
+  "Radar"
+ ],
+ "01:000c7af0": [
+  157072,
+  200064,
+  "Slide"
+ ],
+ "01:000d5390": [
+  213000,
+  200160,
+  " SEED"
+ ],
+ "01:000d5440": [
+  213008,
+  200256,
+  " Hero"
+ ],
+ "01:000d5d60": [
+  213128,
+  200352,
+  "\u203bSEED"
+ ],
+ "01:000d5e10": [
+  213136,
+  200448,
+  "\u203bHero"
+ ],
+ "01:000d8980": [
+  218508,
+  200544,
+  "The O"
+ ],
+ "01:000d9ce0": [
+  218688,
+  200640,
+  "VF-0A"
+ ],
+ "01:000d9fc0": [
+  218712,
+  200736,
+  "Dotem"
+ ],
+ "01:000da2c0": [
+  218748,
+  200832,
+  "Drome"
+ ],
+ "01:000da3a0": [
+  218756,
+  200928,
+  "Garda"
+ ],
+ "01:000da820": [
+  218792,
+  201024,
+  "Gadon"
+ ],
+ "01:000dc170": [
+  218996,
+  201120,
+  "Azoeb"
+ ],
+ "01:000e5820": [
+  269228,
+  201216,
+  "Voice"
+ ],
+ "01:000e9cf0": [
+  289020,
+  200544,
+  "The O"
+ ],
+ "01:000eb050": [
+  289200,
+  200640,
+  "VF-0A"
+ ],
+ "01:000eb330": [
+  289224,
+  200736,
+  "Dotem"
+ ],
+ "01:000eb630": [
+  289260,
+  200832,
+  "Drome"
+ ],
+ "01:000eb710": [
+  289268,
+  200928,
+  "Garda"
+ ],
+ "01:000ebb90": [
+  289304,
+  201024,
+  "Gadon"
+ ],
+ "01:000ed4e0": [
+  289508,
+  201120,
+  "Azoeb"
+ ],
+ "01:000c2f90": [
+  138960,
+  285936,
+  "Time"
+ ],
+ "01:000c3470": [
+  139032,
+  201312,
+  "Crit"
+ ],
+ "01:000c34e0": [
+  139036,
+  201392,
+  "Stun"
+ ],
+ "01:000c4270": [
+  142888,
+  201312,
+  "Crit"
+ ],
+ "01:000c4300": [
+  142892,
+  201392,
+  "Stun"
+ ],
+ "01:000c4a20": [
+  145064,
+  201472,
+  "Line"
+ ],
+ "01:000c4a70": [
+  145072,
+  201552,
+  "Cone"
+ ],
+ "01:000c4ad0": [
+  145080,
+  201632,
+  "Free"
+ ],
+ "01:000c4b00": [
+  145084,
+  201712,
+  "None"
+ ],
+ "01:000c4cf0": [
+  145116,
+  201792,
+  "Self"
+ ],
+ "01:000c4d20": [
+  145124,
+  201712,
+  "None"
+ ],
+ "01:000c4f60": [
+  147024,
+  201872,
+  "Wall"
+ ],
+ "01:000c5070": [
+  147044,
+  201952,
+  "Guts"
+ ],
+ "01:000c5100": [
+  147056,
+  202032,
+  "Bond"
+ ],
+ "01:000c51f0": [
+  147072,
+  202112,
+  "Gain"
+ ],
+ "01:000c5280": [
+  147084,
+  202192,
+  "Love"
+ ],
+ "01:000c71a0": [
+  155496,
+  202272,
+  "Wait"
+ ],
+ "01:000c7950": [
+  157044,
+  202352,
+  "Unit"
+ ],
+ "01:000c7980": [
+  157048,
+  202432,
+  "Auto"
+ ],
+ "01:000c7a10": [
+  157056,
+  202512,
+  "Mono"
+ ],
+ "01:000c7f10": [
+  158552,
+  202592,
+  "RT:"
+ ],
+ "01:000d50d0": [
+  212976,
+  202672,
+  " ---"
+ ],
+ "01:000d5aa0": [
+  213104,
+  202752,
+  "\u203b---"
+ ],
+ "01:000e0ab0": [
+  252068,
+  202832,
+  "Sato"
+ ],
+ "01:000c3870": [
+  139100,
+  159824,
+  "Pin"
+ ],
+ "01:000c3b10": [
+  141992,
+  251536,
+  "OFF"
+ ],
+ "01:000c3b50": [
+  141996,
+  202912,
+  "Yes"
+ ],
+ "01:000c3da0": [
+  142320,
+  202976,
+  "All"
+ ],
+ "01:000c3f50": [
+  142820,
+  159824,
+  "Pin"
+ ],
+ "01:000c4030": [
+  142840,
+  203040,
+  "Use"
+ ],
+ "01:000c40e0": [
+  142852,
+  203104,
+  "Typ"
+ ],
+ "01:000c4410": [
+  142924,
+  203168,
+  "Air"
+ ],
+ "01:000c5820": [
+  149148,
+  203168,
+  "Air"
+ ],
+ "01:000c72c0": [
+  155512,
+  203232,
+  "---"
+ ],
+ "01:000c7300": [
+  155516,
+  202912,
+  "Yes"
+ ],
+ "01:000d7770": [
+  218360,
+  203296,
+  "Leo"
+ ],
+ "01:000d8ce0": [
+  218540,
+  203360,
+  "ASH"
+ ],
+ "01:000da7b0": [
+  218788,
+  203424,
+  "Gil"
+ ],
+ "01:000dfcf0": [
+  251764,
+  203488,
+  "Ken"
+ ],
+ "01:000e0520": [
+  251996,
+  203552,
+  "???"
+ ],
+ "01:000e1060": [
+  252116,
+  203616,
+  "Dar"
+ ],
+ "01:000e8ae0": [
+  288872,
+  203296,
+  "Leo"
+ ],
+ "01:000ea050": [
+  289052,
+  203360,
+  "ASH"
+ ],
+ "01:000ebb20": [
+  289300,
+  203424,
+  "Gil"
+ ],
+ "01:000c3ae0": [
+  141988,
+  156960,
+  "ON"
+ ],
+ "01:000c3b80": [
+  142000,
+  203680,
+  "No"
+ ],
+ "01:000c4120": [
+  142856,
+  203728,
+  "EN"
+ ],
+ "01:000c7320": [
+  155520,
+  203680,
+  "No"
+ ],
+ "01:000c4150": [
+  142860,
+  148096,
+  "B"
+ ],
+ "01:000c4170": [
+  142864,
+  203776,
+  "C"
+ ],
+ "01:000c4190": [
+  142868,
+  203808,
+  "S"
+ ],
+ "01:000e6db0": [
+  286016,
+  203840,
+  "-"
+ ]
+}

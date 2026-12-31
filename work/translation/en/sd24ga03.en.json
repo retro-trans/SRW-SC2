@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:04dc4c00",
+  "sha256": "c71077b9171a7f82ec907962a3145cd8371f11d33161a9e206d32e0a45a1d5ad",
+  "en": "Haaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc4c90",
+  "sha256": "240419dde8f7a96964838f2be9d65df42934ea977a60353fb27e4e812106e52e",
+  "en": "(We have to fight. Otherwise the scary things will come…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc4df0",
+  "sha256": "961b84ff84274833bdaabb7c18e92e96fb39f6695ff3666f765b4b0570cea011",
+  "en": "Ah… Ah… Ugh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc4e70",
+  "sha256": "182f5b395b91114a3973ce9521888f158349ae09470cafb961cc9ef8ef34e87b",
+  "en": "(…the scary things will come and kill us.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc4f90",
+  "sha256": "2eefac52e030efc4a8653c74e48218e98adf1ccfec3b79f0321d0c002be8a772",
+  "en": "Ugh… No… I don't want to die… I'm scared…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc50e0",
+  "sha256": "726cccbd24bf3e22fda460602c1c3d4fa8a042fd2f34cc3fbf74ba7a41a309eb",
+  "en": "Damn it! The block word's backfiring now of all times!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5260",
+  "sha256": "d9a87029c04b92b4bf4e04319b355dc8b0d6e0eccbdd8cd823510510916f81e2",
+  "en": "No… Stop… Noooo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5330",
+  "sha256": "8bf711a5393348aa06fe8d4cf2e7de06001d3aa9c9fd6497cc7ea7374820791f",
+  "en": "Stop it, Stella! A-Force, cease fire!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc54d0",
+  "sha256": "d6431a1fcc07f530dca8ab5a9848b39ad30bb2595c58246dd09a7d273ddeadee",
+  "en": "You don't know anything! That's… That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5600",
+  "sha256": "f2ca2fa5f8a07789bde3c253fd7568ba02e94d666ebcc1feb0f6f9f12f104bf8",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5690",
+  "sha256": "f95e897157ce4ce495ca709dcdb23a55dbd7bea8dd0c81b3fbc0307a9257c931",
+  "en": "Stella! It's me! It's Shinn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5770",
+  "sha256": "f4afe27e53f8c42e11e88e9a24ba73a51a6d5e18a4cd618bebbbfca2ab1f30a1",
+  "en": "No! I can't die… No… I'm scared!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc58a0",
+  "sha256": "f754f6d74eb824976b454ef331ddfa029b50467c4c9d32c89c81afcc4a23420b",
+  "en": "Stella! It's all right, Stella! You're not going to die! I'll…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5a60",
+  "sha256": "baca0e31206f34cab222a73e59f1fb227b22c307d2ebc318ee9a48bc098e1bcc",
+  "en": "Huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5aa0",
+  "sha256": "419781cc715f22d3aa29b5c49d5f7493cc60ee83387b377c1b2c9dfdf6700607",
+  "en": "I'll protect you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5b40",
+  "sha256": "6880b39fbf2bd842b801111ab7ebfd223425ccb2764fd0df7b0684a28a69f5f1",
+  "en": "Ah… Ah… Shinn…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5bd0",
+  "sha256": "a38e9b36dcd868302ef54833cc561b11756852f516b0c87321fb6f1b6228b174",
+  "en": "Shinn… Shinn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5c60",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5ca0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04dc5cd0",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ }
+]

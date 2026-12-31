@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:00b8d700",
+  "sha256": "5b2ea6ad4b7a6812c811b1c3d2bec0ef4aaefa42ada4e711f855a1c97df8a810",
+  "en": "This visibility is awful… I can't see a thing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8d880",
+  "sha256": "a05e265151f826244afc72258644d6f69e513e86051b43d4bfe2d542d0d04ec6",
+  "en": "We can't see into the clouds from here either…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8d9d0",
+  "sha256": "6da34671c4d7536995d7a1c3094c2f478ed04f203e8a0be1f528e12b3325ad1c",
+  "en": "We still don't know their numbers or positions. Be careful!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8dba0",
+  "sha256": "107690fd4ca36ba420a10f40af76298767e718f0549f2dc5ae734e1d6102db0b",
+  "en": "They're headed for Nambara Connection, right? They've gotta be around here somewhere.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8de00",
+  "sha256": "5408e40003b6052e741ca5218f3fa7b17181b3f7fba8d2cb909c7096a0f49201",
+  "en": "Why don't we fire off a shot and see what comes out?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8df50",
+  "sha256": "f21f9ae2a387f0e2cb0331b92f717b2de2f08b4cc920092204db89eb56171ce8",
+  "en": "Hey, Shinobu! Don't underestimate the Campbell aliens!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e110",
+  "sha256": "9493c77e4bd2bcae11c149d2014e5b3bcc4d5c9ac7bbdfadc92741d616b41509",
+  "en": "He's right. Dirty tricks are their specialty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e280",
+  "sha256": "1762244f76224b3c617e8c5d6e54c2f29c99172796c7fea66f5f59e2807ab4ab",
+  "en": "They must know we're coming. They may be lying in wait to ambush us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e540",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e570",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e5e0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e600",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e630",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b8e660",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ }
+]

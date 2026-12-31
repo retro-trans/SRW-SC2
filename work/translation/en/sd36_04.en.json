@@ -1,0 +1,240 @@
+[
+ {
+  "id": "03:247244f0",
+  "sha256": "7d25d6a413dc3cd38936329db4acca7d40cdef5cc9f98b017a0a7316da42ab3e",
+  "en": "TERRA moved the operation up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24724610",
+  "sha256": "fb5a209a1ed738defc387fa007c29cc3dface799d08aba199fdd73a3777c0da0",
+  "en": "Yeah, that's what I hear. The lieutenant's checking with HQ now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24724800",
+  "sha256": "95d19fe556add299643ac2d28fd23fd32fd5220f795c572e467bc96ae715939a",
+  "en": "But we haven't even joined up with them yet! What are they thinking?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24724a00",
+  "sha256": "7007a653e80d8c162cbd7bf1e16319e2440948709419f96ae9c01dfc1ab667a9",
+  "en": "What's the rush to launch this operation now, anyway?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24724b90",
+  "sha256": "e1df4559b82c89d0b2193e721c7009205c142081f77df61fae38f5a544aae5a8",
+  "en": "Yeah. The MU are just sitting inside that absolute barrier. We haven't seen a single Dolem lately…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24724ec0",
+  "sha256": "c14b50aec9d7cc8b2de530809376cb40db311e4b17a1f701cd176e3b7f03ec1b",
+  "en": "The Mimetic Beasts are multiplying, and the giants could show up any day. Surely they're a bigger threat than the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247251e0",
+  "sha256": "d8e826e4b1a428caed04ec74afba0a8127b4e4dad1aef887c57af9b0307fc1a4",
+  "en": "Agreed. In fact, if we go charging in there, we could stir up a hornet's nest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24725430",
+  "sha256": "4c9b2814e30f825003a407ec0fbdf903b756b7f122f1be1fec011d9692a7a18a",
+  "en": "Still, if that's the Unity Government's policy, we have little choice…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247255d0",
+  "sha256": "e42ce478f143de29f52e0baddac923a2228591c8b04162dc101388ca771cadf1",
+  "en": "We're through! Headquarters on the line!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247256a0",
+  "sha256": "6e61fd89f71cb63629b0e4726d81b8ab820d4e1cff08fae8c60ab0877f117766",
+  "en": "Director Hazuki, what's going on here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24725830",
+  "sha256": "a886270737cdcbc9ecc26baf684674cbbf721d0a456599d628e27471c666ef4d",
+  "en": "You mean the start of Operation Downfall? We were just discussing that ourselves.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24725a40",
+  "sha256": "759d4376211d4bbb5aecf196f111ed8c5a10fb20e572da7c2f9b715150d67b50",
+  "en": "Did our recommendation to cancel fail to reach them? Or…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24725bb0",
+  "sha256": "ca33021d3726c2220cdda91ccf730ed09e7e4832de9801afe4034f36379a4663",
+  "en": "What? Cancel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24725c50",
+  "sha256": "9aa60bedb931655784f8c75eadf1b608c7a5de5e1697887d85c6c1835c26629f",
+  "en": "Yes. A3's scientists were asked to assess the likely effects of the operation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24725e60",
+  "sha256": "daa13caa6b2421a8a59526ab6ba6f48ce23dbf01c27e86f03eed44a48181e3b6",
+  "en": "On our recommendation, the Unity Government should have ordered TERRA to call it off a little while ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726180",
+  "sha256": "ed6497d23fad8e6c7d55f633e9e7dcbebc9e9d69065a2f636133b3bf257ea27e",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726210",
+  "sha256": "360da2daf8f273df4f84bd6b6cc1440d963f1e937dab56812074dec0a7c19f44",
+  "en": "And there's something else troubling me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726320",
+  "sha256": "044f88d1727912ebdfc25c4c824a713041d823ccb35a30d6adef6a0f4ddc6ba1",
+  "en": "Dr. Aoi just called. We have growing evidence of several enormous swarms of Mimetic Beasts deep in the waters off Japan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247266c0",
+  "sha256": "eee6349644edb88fce26fa257943287654d13354b0c2a3b950946f55c5805571",
+  "en": "Near Japan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726750",
+  "sha256": "8c3cd2a1957ad8e8f4d5e637a18ec565fb4d95cad4828ec06b0eec78a734717c",
+  "en": "You mean they could show up right in the middle of TERRA's operation?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726900",
+  "sha256": "8d07cbc3bbfe840a1b1cca0495f2a0b608bf34b12cd5921f56b6632a3511cb78",
+  "en": "Yes, we can't rule it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:247269e0",
+  "sha256": "b27050b2fbd8864343330667e29c63d906e693affa34e3acf79ffb665bbd2377",
+  "en": "In any case, proceed to the Lilia Litvyak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726bd0",
+  "sha256": "2d3588374a2abc1150b825f049e7f42c921fd6363853019d463c8eb530e2292f",
+  "en": "I'll take a high-speed craft and meet you there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726d60",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726d90",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726dc0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726df0",
+  "sha256": "85e3fe23bf80e2b7af62d0621b93c9edce281047a6fb4ea4650d7265d6d78ede",
+  "en": "Mu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726e20",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726e60",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726ed0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726f10",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726f60",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726f80",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24726fb0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ }
+]

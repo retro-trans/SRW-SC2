@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:20cd2630",
+  "sha256": "81ebe05fb38ddfa82b85fe4151c4fd7272fc012806fc0b927ff817146e1a775c",
+  "en": "Damn it! What the hell's going on?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd2760",
+  "sha256": "d8a1c4612bbbca46b4ad3483ae683831e3ada623f692589800507070349bc417",
+  "en": "I can't explain the tower, but in a way we saw this coming with the Campbells.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd29d0",
+  "sha256": "443137da0ef89246ad9550edc3710cbe8e27aa39d3f8b0ab33632a93671846c5",
+  "en": "Just like when they went after AFOS… They want the technology of an ancient civilization.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd2c80",
+  "sha256": "009c0f0f953d098ae43f730f0188c31409a250fd14cb6c57c8f7b9fbe4cb715d",
+  "en": "Damn it! I'm worried about Ayato, but we can't let this slide either!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd2e80",
+  "sha256": "dae5f30d7a7c0f6f8fc2d994272d359e0dd980c3ae75f34ff653aae67713cfb3",
+  "en": "You got it! Let's settle this here and now, Hyoma!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd2fa0",
+  "sha256": "35ec27909ffc287d79b7bc9271de6112036ce9778c0501bc461aba6b051d879f",
+  "en": "Good! That's the spirit!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3050",
+  "sha256": "aa94011c88eac70d8e04fc66dd336e61451c5b1a8fc3a8794273d90d6fcb0ffb",
+  "en": "Lt. Leanica, please concentrate on directing the Battle Team!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3260",
+  "sha256": "0f8c5ee699e6ea5ac3adef709c74e2ffe72d2d5fa25956be3a14890347da8399",
+  "en": "Going after Ayato is outside our regular duties. We'll manage on our own!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3450",
+  "sha256": "9c9387b11452e01b98ad156bbae22c526f6e3f141acd961c310135bda4fe743e",
+  "en": "If only Captain Shitow were here. We could split the work…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3630",
+  "sha256": "8f4ad88a0a4fb62a1b842cc810ec6c6578852dc9a3f0d253c008455e5bc12b7e",
+  "en": "Hey, can't you get in touch with Captain Shitow?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3790",
+  "sha256": "59f4a6059b530d6d1db79728c2903f9655fc8080fd24ad9a861ed34fa36f103b",
+  "en": "I've tried calling her… But with Haruka there, none of this should have happened in the first place!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3a90",
+  "sha256": "5fbb52e25d7567338708cf18f984e2e8e32358295cf48b75eb9459ba73c5f502",
+  "en": "Something must've happened to her too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3be0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3c10",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3c70",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3cb0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3ce0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3d20",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20cd3d50",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

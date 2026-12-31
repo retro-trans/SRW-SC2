@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:0504ed70",
+  "sha256": "092d64bf05228d9749c0071c37dc9f7db618a505c3198dccd69b8785629afe38",
+  "en": "Energy signatures approaching from above!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504ee80",
+  "sha256": "b53d8bbeb42626826147700f1d170057f0b277053d0647dc4caca921e3812371",
+  "en": "E-Enemy reinforcements?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504ef30",
+  "sha256": "1ad63768251766f7ec11f78fab79cbf9f1df5f05fba7b5c324a4ee866c4fccef",
+  "en": "No… This energy pattern matches the Macross. A reaction engine…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504f110",
+  "sha256": "df39429f83929cc50a889e3e10652d9aa2ef1cd241fc44757695c1618f032989",
+  "en": "Could it be… Alien Code Zero?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504f220",
+  "sha256": "4f549bd2d5e5fd71c42c47df35bdb25a365a677352d864f811b522b29bdd25b1",
+  "en": "Code Zero…? You mean…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504f2f0",
+  "sha256": "f28d0eb1de3a7699f204bb556380fe57251024287a17448c30bd440467b99128",
+  "en": "So they've finally come! Of all times for the day we've dreaded so long to arrive…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504f570",
+  "sha256": "dc3b352744a7fce2f035bfedf5b8a572262f34b28ea886fd64deb277c8759f53",
+  "en": "I see. The energy pattern matching the Macross was the very first alien identification code.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504f860",
+  "sha256": "d3abc9699965f2b369f39970d1211298a9a2f724a53fcc7988a2180cfb5980ec",
+  "en": "Ten years late, but here at last. The owners of this ship.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504f9f0",
+  "sha256": "6c7dd4e0d208f3a6437d7c4a729ba9d4f43e301cd44cfc5cd822009d74f8f073",
+  "en": "An army… of giant aliens!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504faa0",
+  "sha256": "93e15484453557e227543e015fd72948e41b02b660b091d9d5fe6168fe4a3d9d",
+  "en": "You… Yukimura, was it? Put an end to this.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504fc30",
+  "sha256": "375ea7a8ff6b361c83d3c5709a60e253a282cd8c30ce20ee414e2e283010e073",
+  "en": "Humanity has no time for this pointless infighting. We must hurry… We must organize our defenses!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0504ff60",
+  "sha256": "19342cfd5f01beec6f82d291f217222d60e53203d40a09b11759e699dcd9adbd",
+  "en": "Heh… That's your problem. It has nothing to do with me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05050120",
+  "sha256": "122aaa7a1f52bf2e36c07e7c3a26e35beec83841061c681993c2beb47228fad0",
+  "en": "Though I suppose I'll have to make a few changes to my plans…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:050502b0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05050320",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05050360",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:050503c0",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

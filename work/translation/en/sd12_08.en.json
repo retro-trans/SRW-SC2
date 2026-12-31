@@ -1,0 +1,247 @@
+[
+ {
+  "id": "03:1112dc90",
+  "sha256": "3cf41c0b97f3a271580969558c8c56f3b128015dd1da676647e042f21ba2d1ff",
+  "en": "Hey, I heard Kudo's awake!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112ddb0",
+  "sha256": "030026f5507808a2dfad4ebac3bd05d3a725f12a6d786c39412dd08a0906d5f2",
+  "en": "Please, Major.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112de40",
+  "sha256": "8f266b7961ab0e0dffb654401132955dfdc7b5f1596ca7599577d7568c105bdc",
+  "en": "He's been in a state close to hibernation in that medical capsule for a very long time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e040",
+  "sha256": "e3cfd467fe2ffb36ab4e6aec3db2fbdc5430a35bf0d60283f933882061af09ee",
+  "en": "Even with his cells active again, it'll take days for him to regain full function. Right now he needs rest…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e330",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e380",
+  "sha256": "ebb85829da3b049cce290477e76313bf5ea0885605fa13354d19291fd272ce63",
+  "en": "Where…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e3e0",
+  "sha256": "abb616189dd152711d932e9d8a928ac87e9238d6a67102fa2a55a971b7bad792",
+  "en": "The medical bay aboard the carrier Prometheus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e4e0",
+  "sha256": "16b5275a40c86c19c68cf991040e9a263e48fbb8e634535e08fd705e0b2cb4ca",
+  "en": "Hey, Kudo. Do you know who I am?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e5e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e630",
+  "sha256": "dead996b286786406c7b69c79e81b909b2ce9dcdd7f8c7c9afd9c5647281fbb6",
+  "en": "Major, please…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e6e0",
+  "sha256": "1e2b6a8d3b024391d47bf6481d8f02cd0a8a8c537ecb2f3c20d79416b9975035",
+  "en": "Sorry, Doc. Just give me a minute.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e800",
+  "sha256": "26ee3a3e6bd6036775d77d7bf26aeff0f81fb3bc8e34bdfa7ca7e99289b618c4",
+  "en": "Well…? Take another good look. Recognize this face, Shin?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112e9e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112ea30",
+  "sha256": "0b939bca61731d5c575fa68d8a6f1ec736eeaf8243fc00154a3d73526fdfc007",
+  "en": "His memory may be confused. We can't rule out brain damage. I must ask you to leave…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112ecf0",
+  "sha256": "c18427c37d09b899fb240200a785ec88ff58bc27fec0b0a7181996dc5dd092d4",
+  "en": "Come on, Kudo. Do you know me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112edc0",
+  "sha256": "c56088b0423f369ae6b86a2f41d929f38144e3550ce4092d49312cc3adc55dec",
+  "en": "No, sir… Never seen you… before…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112ef00",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112ef50",
+  "sha256": "a9a48aca1e5e3eeb52c3da6e6ed56e6accdf30f1152dc87774749eaef08185c7",
+  "en": "Oh… I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112efd0",
+  "sha256": "8f6ede6f18055dd51b853356a7bbe45c57f38dd0589ddeb6ae8d2148f048c1ed",
+  "en": "I've never seen… Captain Focker with hair that long…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f1a0",
+  "sha256": "20849663091104ea431f42d599da948f2699725b717a5b42183568553c0ff9ec",
+  "en": "…?! Kudo… You…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f260",
+  "sha256": "20aadc1906303a22425dae14740383534b4498bddcbb9fa15ef9f60282e2885d",
+  "en": "Captain…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f2a0",
+  "sha256": "075927d0df8fa42a6457f6b69f926cf5507da19b5f84a1f2564890e2b04da845",
+  "en": "Captain, what about Mayan Island…? Sara…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f3b0",
+  "sha256": "557b619b56fffab54b929740cebaebebedf6fcb5269b07ad99cb052632db4104",
+  "en": "I get it… That's where time stopped for you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f570",
+  "sha256": "a953464e0ce636462bffadc19ef8575692b3b77b60b5edb219483735479c5cdd",
+  "en": "How long…? How long was I…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f670",
+  "sha256": "014606b20a5fd7c946606c90da3c18dc7c1e0190e641094988f804e4cd40d221",
+  "en": "Two years…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f6d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f720",
+  "sha256": "0aac959314a43682f9064526ef1e5dc94276d1ca94dfb8281795f1ef37221055",
+  "en": "She's gone… isn't she…? Sara…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f810",
+  "sha256": "e7888b50b9b0fb1fc3cdb87ad05cc51bb36cb565262eed61f8d4dc721375ffa6",
+  "en": "Captain… I… I couldn't… I couldn't save Sara…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112f9a0",
+  "sha256": "93dd7ae42d504977c1ce4d19e9f3fe22e94c3adb2d4fcc368d39d1893a137aea",
+  "en": "That's enough. Don't talk. We've got all the time in the world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112fb00",
+  "sha256": "556608979ea84f6ecf19ee91ea7c6862a83ad0af9b2918c8076bbbfd962dc5cc",
+  "en": "Rest now. Just concentrate on getting better…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112fc10",
+  "sha256": "7aba291d8f764484064ba6fae15f251d4015fad67d54dbdf595473d74e429dbe",
+  "en": "I'll leave him in your hands, Doc.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112fcd0",
+  "sha256": "046959b8079f0906a739cc4d259a0201433de19ae4fa1305c26afeec652336e7",
+  "en": "Of course.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112fd30",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112fd90",
+  "sha256": "560931b2591f49137c716c9c8b8c1d511027b75c534901ddfa1588fb68b820d7",
+  "en": "Doctor",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1112fdc0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

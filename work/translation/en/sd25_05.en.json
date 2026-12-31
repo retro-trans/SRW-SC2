@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:18ea5ea0",
+  "sha256": "fb5de027ab86a6733ccfb060029ff2ba52efc967c9d6f4259af5ee4395d95c28",
+  "en": "Stop him! Get him off the air this instant! Why can't you do it?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea6080",
+  "sha256": "b8755d83f7ec7326d39eac8016172d74379202c5f611d23201ba4dbad7f20ee7",
+  "en": "The military-industrial complex that invents enemies and keeps the world at war… The merchants of death known as Logos!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea6360",
+  "sha256": "fbddf8dcab1e6d37faa3701f722b719aab1e7e25ed0e5ed96fe88fbf8ddd4b5b",
+  "en": "They are the true enemy of all of us who seek peace!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea64e0",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Damn him!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea6530",
+  "sha256": "553f6a3ff94d7b422239a06403eeea39ae05765dc22e35267d84649677546604",
+  "en": "What I wish for, with all my heart, is a peaceful world where war will never break out again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea6730",
+  "sha256": "99f26c27fa9294b1b645c3ec937ac93d3d58edd276934945626f294fe4d5a7c7",
+  "en": "I therefore declare that I will fight to destroy those who stand in the way of peace. The true enemy of the world, Logos!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea6a50",
+  "sha256": "e3dad864039288f08c57907644cf16b4506c96dd3aad9d996775251e00a31c97",
+  "en": "D-Damn you, Durandal!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea6b30",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:18ea6b90",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ }
+]

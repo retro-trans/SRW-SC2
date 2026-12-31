@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:12a0d7c0",
+  "sha256": "bd57aac830303e3d8e4bf751e66ba383cb25e986c9b8eda0940468c71d67b938",
+  "en": "Nobody… Nobody believes in me… Nobody will let me fight…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0d990",
+  "sha256": "ae77d6beab73b86c77d72f05d8b166e52b39c139a750ba534296af0892e3b5ec",
+  "en": "I want to fight… I want to avenge my father!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0db20",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0db50",
+  "sha256": "fe2bced9e2c24bdae01c045462c7d274b5506118b03de4ee2d6cff2e2a3431ec",
+  "en": "Who's there?! Is someone there?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0dc10",
+  "sha256": "bfd164070c3140075606f9243faceb39549c0566a66a61ab9037ac7376790b6e",
+  "en": "A robot?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0dc80",
+  "sha256": "b911498c88dbbe46069d9c3cb736a8ae83556c83e497cac9a41a5f231b078166",
+  "en": "…?! Someone's lying on the ground!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0dd30",
+  "sha256": "92ef13e8750fbdc46aad19b0f17e0322583da0dfcbeef914bffad96cccbfee2a",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0dd80",
+  "sha256": "df6053fb556550130201ae09276e3e056af6eb6a25606d278264a09fb1d85e63",
+  "en": "Don't move! I'm bandaging your wound. Good thing I brought my first aid kit…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0dfb0",
+  "sha256": "cca5021bdeb2095c5d1155d40ece353179756754f0fbd930f51ce325c519ec07",
+  "en": "Why are you helping me, girl?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e060",
+  "sha256": "c0c5af32adb756fb7c06cb8c9b0b3d8641f270c91368e399478b3f13c2bb4477",
+  "en": "I don't really know… Am I bothering you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e140",
+  "sha256": "9c384b9c4512b4ac93b957ae2a3375642ddbac8ac0b68b9b393cb9fe21741bf9",
+  "en": "Where's your family?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e1d0",
+  "sha256": "8642ac75cb4eae88b60b800befdcd6d9eb3952f2b9c9d817ca6e6815ea997113",
+  "en": "My father…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e250",
+  "sha256": "6482f8250bfb7d3d793837f0d7a9343bc9dd93de956ff82cfc883ed679ae5c73",
+  "en": "Then go back to your father. Stay away from me. This is no place for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e4a0",
+  "sha256": "579c75cda863f4844df9ff0ee1a40e181f7740d1ec552bb81bb38924fb92e2c8",
+  "en": "My father's in heaven…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e5a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e5f0",
+  "sha256": "28f002e90da841f851b2d0ff53f1e1c72e521d0082380fe0f9938162bfd72551",
+  "en": "He was killed. So now I'm all alone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e760",
+  "sha256": "359e200564a7996332c5354136e7788a24802610139a914304f3a94cb04b169e",
+  "en": "I see… I'm sorry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e800",
+  "sha256": "0dc6b4f57eed261e292b5ee0a839e110748a09f22d8ed212fd333b44ffcf1de3",
+  "en": "Let me see that other wound. I'll clean it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e920",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e980",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12a0e9b0",
+  "sha256": "d315018556d07d8ec59dc37af7340e017fc3afa6666681def8c94b40ab824039",
+  "en": "???",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:052aa3c0",
+  "sha256": "63233c9efb854984615c1fcd1a86dbecee8e6ca87ed556a7c1e7aeefe707e19d",
+  "en": "Drake… Do you see now what you've done?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aa520",
+  "sha256": "4dc5f36b8f9352ce7f6f5423dba277ccf4d0e9676c54fdc7d2600e4819a33910",
+  "en": "Ciela Lapana…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aa5d0",
+  "sha256": "3e3dcf0b3ce85189e602cbf151e49f1322d9d9d809e22d2cee7f3b9285b57f28",
+  "en": "So my luck has run out at last.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aa6c0",
+  "sha256": "378923d9b405c12469964c35e87bb9be940399ad949e9bc26c0be5c5ca6b09e0",
+  "en": "The realm of the stars… I would have liked to see it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aa820",
+  "sha256": "a45254be20864d2fdc8ab77e272f44480a34d1347e9867fead15f30c7ac828ce",
+  "en": "Is it over…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aa8a0",
+  "sha256": "d7e6e4f7a52c7b7e94e31c7b1214212df66e448dae9e2a94e9b02466951eea6e",
+  "en": "All right. Marvel and I can handle things here now. Everyone else, head for the island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aab40",
+  "sha256": "f48d60868ba14b37135446924f14c0780be623ef2d8e4d0fc5589edb73116e8b",
+  "en": "Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aac10",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aac50",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aaca0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:052aace0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

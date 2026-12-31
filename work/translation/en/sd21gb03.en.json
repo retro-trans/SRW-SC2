@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:04817000",
+  "sha256": "85e7413eb0b2454d3652da14e2448bc6a198d11f7341efff2184f7d16c8a77c0",
+  "en": "Mom!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04817060",
+  "sha256": "dd293f02adb0cb37fc463bfe97129b1301e29ce1500ae65eacd7dce5afc81666",
+  "en": "You're on that ship, aren't you?! Answer me, Mom!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04817210",
+  "sha256": "8f51de115fdc4deae333ece949d462d9b6b31e6661824c93f8eb696174cb3e73",
+  "en": "Akira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04817250",
+  "sha256": "84655fe50248287f9ef70a436969726614e2e587987346dcb8bb6f3c72986853",
+  "en": "Mom! That's Mom's voice!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04817330",
+  "sha256": "f419bc343bed6b4c154722907a31960e16c53290c52a622b78f8d82f1a201690",
+  "en": "I'll protect you, Mom! I promise!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04817470",
+  "sha256": "0332743e3fc69f95a505b3bb2fd829114b452526c64b80eb80ecc89c578fb7da",
+  "en": "Ah… No! Mooooom!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:048175a0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:048175c0",
+  "sha256": "f60aaa791a6de2ed43e380e87b38aab3d4c675416f64df13dae9869946defa17",
+  "en": "Lemuria",
+  "name": true,
+  "status": "reviewed"
+ }
+]

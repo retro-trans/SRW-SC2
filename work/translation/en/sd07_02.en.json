@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:0c554180",
+  "sha256": "3d276301cad90b8905fa36ba34f7bda2aded54e2cbd7abdb7547a5e8e690079e",
+  "en": "Lord Barao… Great Demon Emperor Barao…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c554270",
+  "sha256": "a26adc6c04672660f4881f8ae2b72716ba42558642422eaa2dfed7a3d273d0d0",
+  "en": "To save the Demon Empire in its hour of need… To usher in the Age of Demons… Lend us your power now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c554510",
+  "sha256": "da41a329a4cc325a9cf65e09887a09c293f71fa33f33f30bf7b480d998d9d71e",
+  "en": "I, Belostan, offer you the lives of all my servants gathered here… and my own!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c554780",
+  "sha256": "c46ebe62be6d7bb6bbe736ca9f0cebd812367f95a0fd12db65d5f5ae9ce24f4f",
+  "en": "Baraoooo! Save the Demon Empire!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0c5548f0",
+  "sha256": "5642933b90fdbea92d6397fd14b8125e128d5648da70ce04bf623aaf9f1304d7",
+  "en": "Belostan",
+  "name": true,
+  "status": "reviewed"
+ }
+]

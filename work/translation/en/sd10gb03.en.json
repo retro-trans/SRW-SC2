@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:01ff9760",
+  "sha256": "ac994a51718ac9e1a947bcb9eb8da4e160f0532a35191b851f1b34196bfd7869",
+  "en": "Our vanguard seems to be in disarray. Shall we open fire with the ship's guns?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ff9900",
+  "sha256": "bc1554c25be8f510adf4030a2bcbc4e3fc6264c8575250c5c74e413002cdcf22",
+  "en": "Our own Aura Machines are still in the air, my lord. That would be…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ff9ae0",
+  "sha256": "08c58bdf5f6e092b7ef02b819a54c0f4573d64c812b4e8552325a43c1b475a10",
+  "en": "Shall we take the Will Wipps into Karakara, then?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ff9c60",
+  "sha256": "abd04a98b188da091833ec9c39abd772eed53ac44fec137c514f106412b1e56f",
+  "en": "Yes, my lord. Will Wipps, full speed ahead! Engage air and ground targets!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ff9e50",
+  "sha256": "65d5d762790f82f60c0a2a79cc9c660a9067fa8358965c4e04a3103ee9cfba9c",
+  "en": "Everyone, here it comes! The Will Wipps!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ff9f90",
+  "sha256": "762ea2933cc7adae0cb2405a729895c657a61107b736332b074e84f5a3995ee5",
+  "en": "Aura Battlers, intercept!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffa080",
+  "sha256": "8cb7282fc966a5b907e4c6eaf69ba860dccb7d351e85a2141cb94b5670bf281a",
+  "en": "Stay together! Surround them and pick them off one at a time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffa1f0",
+  "sha256": "b0d98862b7e626fa0ff4d163e4ac94920b597652eaafb3370575f708724ad006",
+  "en": "That attack didn't get through?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffa2d0",
+  "sha256": "f13914957a4f601e02132b91fee68182416b7b06faf7e227f8d39b79f54b4ee0",
+  "en": "An Aura Barrier big enough to cover that entire ship…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffa450",
+  "sha256": "c8f809d54d6fe3369139be3cf14400713b5f46049403c250164361d8a4c4b2a8",
+  "en": "You'll need numbers to bring down the Will Wipps! Ha ha ha ha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffa680",
+  "sha256": "e8c4999566f8b425723bed8d0a6842136df87802f675ee6d99744b87b21b9a9d",
+  "en": "The Will Wipps has launched another wave of Aura Battlers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffa840",
+  "sha256": "f6b3b4cb1dde9208a0e654d8f465c6e4f0b20bba8750912bbfeda02a7621494e",
+  "en": "Damn it! At this rate it'll never end!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffa970",
+  "sha256": "6c77aa3536f9b8cc83c2931bdd9159dde796357e70700e4540547e26de48d43e",
+  "en": "(Yes… Surround them! Break their will to fight!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffab20",
+  "sha256": "25f76c1358cf6348d0d6511e9244a727ec9761f3ad336f82a57ad60f5fec2543",
+  "en": "(Ideally, the pilots will surrender their machines. But even if they don't, as long as the power units survive intact…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffadc0",
+  "sha256": "4aa5b9fcf8093b9d80ff955c1cb6b5eb4b6ca27f2c9e42a9db2078cd025b4136",
+  "en": "(I'll have priceless specimens… The kind I could never have dreamed of getting on Upper Earth!)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffb020",
+  "sha256": "18b6add8b5a2be6db4f436bce8da63907d316021b2f7137300d4b5f9512266b4",
+  "en": "Drake",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffb070",
+  "sha256": "ca8dfa7db7a9f92af476c68452252dc69cc4ae231c680c7cff78090d3e5c3167",
+  "en": "Shot",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffb0c0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01ffb110",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

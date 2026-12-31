@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:0260f7f0",
+  "sha256": "d4271d940f3cea39df997b4a2c2024b0c9c80300de5f42346b8d21f0055350f8",
+  "en": "Damn…! They have the advantage underwater!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0260f8f0",
+  "sha256": "6b109faf1245a5b3cd6f99ec5f1300cab18386f691e36e36dc6defbfe8ca5661",
+  "en": "Ghh…! Underwater, even I…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0260f9e0",
+  "sha256": "e0279e9a3fece2cea0d72b21b54c29dd751a0f2a1e172845577491dc1710aece",
+  "en": "How could I… I was too late…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0260fb10",
+  "sha256": "dbd3582d30e2e331a0cdec440ffc6886fc8e391f9df8d41b470238c4bb240f0b",
+  "en": "Captain Ramius…! Mr. Waltfeld…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0260fc50",
+  "sha256": "f0fe29bc5043c71f0990dd49c771179c38e423f9c5d9b12c21175ddd5143613c",
+  "en": "Lacuuuus!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0260fd10",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0260fd50",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

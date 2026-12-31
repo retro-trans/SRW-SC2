@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:11d66290",
+  "sha256": "aaee421b9e35ff0add5894fc3e21a285ebbd2b55741abb249256827617ffe6f7",
+  "en": "Heave… ho!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d66320",
+  "sha256": "06dd3f9f3eee86a4a559022bf292c0793446aa2b2b785fa9757783cd2d30fedf",
+  "en": "Okay, I've got it out of the water. Just take it back to port, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d664c0",
+  "sha256": "f6544fadf95594740452f1971cdcb9cda042916d7de08d3b935f650f07ba1733",
+  "en": "How's it going over there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d66570",
+  "sha256": "a01eae4061f1199464db79ec1667b17abb463ad57e0bacac9f1865b81eb0b934",
+  "en": "We've picked up all the lifeboats. I'll make another pass through the area just to be safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d66840",
+  "sha256": "ca91ac14c67cf3944f40195d0e93d3fd1ef95903ef19ab4fd5d5eaf5823e25d0",
+  "en": "I know it's a chore. Thanks for doing it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d66910",
+  "sha256": "671e9af8655f7fcfb59c4f3a0a49ef48b734004f3bc8d76b9e87df265b5c5dcf",
+  "en": "Man… This kind of thing leaves a bad taste in my mouth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d66aa0",
+  "sha256": "6fd3871a0483c9f403cf94f7f8fb7f69ae0c1b586d6df873fcba6c9fa1eb3136",
+  "en": "You said it… I'd much rather be fighting Mycenae.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d66cb0",
+  "sha256": "3b34e555ccc18dda551095fe56bb2f34a6d062bfb12767875dac2a5bf6e7ebfa",
+  "en": "That's war for you. Makes me sick.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d66e50",
+  "sha256": "74936af808d5ed50db17d055c4008d45aa1d31da6cc42818740f3c7e5d4c27f4",
+  "en": "With war raging everywhere, people all over the world are going through this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d67040",
+  "sha256": "6e51f29978a46c04621670be1a59cb18267aa3fa77a931698a1785e8677e85dc",
+  "en": "Somehow… We've got to find some way to end this senseless fighting.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d67270",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d672a0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d672e0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d67310",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11d67340",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

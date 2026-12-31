@@ -1,0 +1,555 @@
+[
+ {
+  "id": "03:1a5c7c90",
+  "sha256": "b54c1af8063cae408ed125661a07679a3f758bdd8ea9baefdbfa2da1cf537070",
+  "en": "Where are you taking us, Kisaka?! We're in a hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c7e50",
+  "sha256": "fc1da619c6240d79b68049e875140a12be5e51daa847aa944a56ece84c410495",
+  "en": "This is our only chance! If A-Force doesn't go after the Macross now, we'll lose her to the enemy for good!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8130",
+  "sha256": "fcd7ec365b3adfae7e411ae48786384aeb1ba094ba214aa9266474ab0d7c296e",
+  "en": "And that's not all! If we drag our feet, the main alien force might get here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c83e0",
+  "sha256": "b8f4820b5750d35351623a19d9662b7ddccdcbc32c09317520a447f5c70d74d6",
+  "en": "That would put the whole world in danger. Even Orb!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c85b0",
+  "sha256": "f44b81d59ac4a6acda8913830a06b80e46af6425633838bfd9d1a6cded9a4d69",
+  "en": "I brought you here to prevent that very thing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8710",
+  "sha256": "adda45ec9e7a5f3dbd24976fb8ce8c2ee968e22b62e61faa0ae5e97881a18d65",
+  "en": "I want you to hear the words your father left you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8880",
+  "sha256": "de84a026424ad8db5f613257452334cb50163e9ec1f4873f60fbb10b01419732",
+  "en": "My father's…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c88f0",
+  "sha256": "4594d99a5f76b5099a8904fc6753060eb7625e316730fad674e5231dc350fc8d",
+  "en": "This is Lord Uzumi's last message to you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c89d0",
+  "sha256": "26b04684a8c6e0021661c7497e40e6d9a0a588948013ba3bc756861193f15d20",
+  "en": "Oh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8a20",
+  "sha256": "bbbebacc5e855c83ccb5831090fc87ee6dd14ee0b0da49fb98d4e61ad60d5255",
+  "en": "A golden mobile suit…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8ae0",
+  "sha256": "bdc712ba83fe6587a8f92815257ba0ab035cfa57d0d4a11bf9c5ff1b2b45abaa",
+  "en": "Cagalli…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8b40",
+  "sha256": "1bb1650e84a1e49fdd9845ed459caa326cb380f89c580d283baa22ba5493b42a",
+  "en": "F-Father…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8bc0",
+  "sha256": "7ab41f8f12a7cbb4cd723f9deaae6fbe7a32938e8139f9f02de6d61b9a162380",
+  "en": "Should the day come when you find yourself in need of power, I offer you this gift in answer to that need.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8e00",
+  "sha256": "81e0d0ddf04bcd92b9fcc350426bfdd51c50d0d4c9f446deaaf9729c977f3efb",
+  "en": "There is much I never had the chance to teach you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c8f10",
+  "sha256": "9882cefe9fb2e7beaa17c8bcb5771465be32f02fa1e7fc8aa455c6ee8cb1f5bb",
+  "en": "But if you are willing to learn, the people who love and support you will surely teach you those things in my stead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9240",
+  "sha256": "f9af50eb943d86913b76be151deee850359cd6b8eb001d0c2e1ca7b90c6680a4",
+  "en": "So I leave you with this alone. Power is simply power. To crave too much is folly, but to shun it blindly is folly too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9550",
+  "sha256": "3ff360f6c1df87d249896582c3ac7d362f108b16521eeb3fc7ecb4dad0287745",
+  "en": "A sword to protect. If you need it now, take it. Stay your course and do what you have decided must be done.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9830",
+  "sha256": "c8f6d4f67e041d08435ddc4b18a44491fb3e4275260da54e9674fd70e29f124f",
+  "en": "Father… Oh, Father…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c98e0",
+  "sha256": "f81f84a05a16a85e13040070c8b0521713dba62b7db5d2ee4830dbdfd56eeb7c",
+  "en": "Yet my dearest wish is that the day you hear this message may never come.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9a90",
+  "sha256": "a706eb9919ceb41ce783df0b98da09f3742996afa969279a1f681cb2f3af1c31",
+  "en": "Now that you've opened this door, perhaps that wish can no longer reach you. But please, Cagalli… Live a happy life.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9d30",
+  "sha256": "30ea97d671975ef430f008d05bd8bd1de3a769f877260f1f55128102619db8ef",
+  "en": "Oh… Father… Father…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9e20",
+  "sha256": "fdd55e77a3aa76eea365be80aa96c16e08691112d25a4fa461ca84e7c4c26e9a",
+  "en": "Cagalli… Will you pilot this machine? The Akatsuki?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9f50",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5c9fa0",
+  "sha256": "956eddb03cb984f4f221cc0e64178e69ab69cf1b7fa8e00567621b399b881882",
+  "en": "Colonel Roanoke!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca030",
+  "sha256": "7d93864b86a49f70f30c3cd7c82953b84e17b004adf7f411b997c1eb330a54c6",
+  "en": "What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca090",
+  "sha256": "14d7ef1c22bec5938217abe74a07679334813ae55b0e08c81ecd10c18fe2869b",
+  "en": "You said you wanted to stay aboard the Archangel, didn't you? To fight alongside us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca280",
+  "sha256": "23d230dfaf031ce65f8edf781aab5d05f9bcd5438e74acf23ad3460addfd6ca3",
+  "en": "I did. What of it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca320",
+  "sha256": "03cbe17494a31c60088d28512e4ed0d48c15b4f1991db29425ed3f5c04607624",
+  "en": "The Archangel may work with A3 and form the core of A-Force, but she's still registered in Orb.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca5b0",
+  "sha256": "79a9543d88602149a232461418bf9fbc49c19e85317ae7bb05a9e5520cbd1722",
+  "en": "If you're going to fly for her, that makes you a member of Orb's military.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca7a0",
+  "sha256": "b0f4bcd5d39778b5c1fc4d9944b313ad8044dfc70b79c1dffb108ec1af48c94d",
+  "en": "Your rank will be captain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca830",
+  "sha256": "aabb41e7e86522510dcd3b4eee8e465ce13982bbf93c0fd303215ce6dc3355a6",
+  "en": "H-Hey…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ca8a0",
+  "sha256": "9c7b96bde5dde6cd9d1d0c297d750c47a2d5ef978757c4d39a4fef4ba595f1b5",
+  "en": "Captain Roanoke, I entrust you with Orb's last line of defense, the machine my father left me. The Akatsuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5caaa0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5caad0",
+  "sha256": "6e18902ab98d8dc22a37b78f654f293fa891f4b7b0da2ffe03eafe4a506386b6",
+  "en": "Me…? Are you sure? I was a Federation officer. I even fought against Orb!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cad00",
+  "sha256": "14d768734c1865a2fb6d5aa0bda00fa67250449966af80f6ac2ea5f331a4b0b3",
+  "en": "You may not remember… No, you may not even know. But I know you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cafc0",
+  "sha256": "b18f7ae018e665a19e2bddc5df688b15ff196952cefc41cee00bf82ee1318efb",
+  "en": "And I believe I can trust you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb0c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb110",
+  "sha256": "ee4523cc1dc72a105fad19b75a65a3deaa14c9631ea8dbc2f16f14b6d4827894",
+  "en": "Please, Captain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb180",
+  "sha256": "9e03bb73b8abe3110fdb7ca99a0571fcbb4841f0c9eed7978f025948001eec21",
+  "en": "Guess I don't have much choice…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb200",
+  "sha256": "97f9b184997914506c6be5b4cd94c563219459748d1fd8a3c4312e878cdcf0ef",
+  "en": "All right. If you're sure you want me, leave it to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb300",
+  "sha256": "bdc712ba83fe6587a8f92815257ba0ab035cfa57d0d4a11bf9c5ff1b2b45abaa",
+  "en": "Cagalli…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb360",
+  "sha256": "e532ec5f39701370dcba7c281c410b9b34c9208142ad09d69b3c7edacd89f569",
+  "en": "I've got work to do for my people. Right, Kisaka?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb520",
+  "sha256": "80d1b320199f150b2b892ceeec7dca77bcaeaf72b0316e9daeb5a2823bb2849b",
+  "en": "Yes, ma'am!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb570",
+  "sha256": "611fc05b8073feae4670e423a569179edca23501bccf518ce813f2c0d3098578",
+  "en": "Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb5e0",
+  "sha256": "df5c058cc1b43939a5d755eff038bc1b36d97f03b928aba0974c532f531ee4a5",
+  "en": "This is fine for now. There's no need to rush. We share the same dream.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb780",
+  "sha256": "a8c8279d7883604332d661d539162ad0883e7b4cc564a71b9df42cfa11d80025",
+  "en": "Sorry, Captain. I know I just said I wanted to stay by your side…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cb940",
+  "sha256": "e298efbd1c7803af844ae5de6ed7ff438e77f709d3cce8ba3ca38970d3530fd9",
+  "en": "It's all right. Athrun's right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cba80",
+  "sha256": "c90d2584d08006cfca7d36048d5f7c8650ba669c4192cf3083a6a8e970f8524b",
+  "en": "Even when we're apart, if we share the same dreams and ideals, it's as good as being together.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cbcb0",
+  "sha256": "7c5b56c5ad6db3b0080f5f402bece1d8b558c0abc1ce925eb6a88f1c0e6316d2",
+  "en": "Yeah… Maybe it is.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cbd90",
+  "sha256": "78726d32eed3b47387308037d2bacb566d8406a17d42a8c1c03dbf0a4556c680",
+  "en": "Hey, we've got trouble! ZAFT's made its move!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cbf20",
+  "sha256": "7ecbbefaa12b51789e3a3f509bdb3a373145e0ceb65006e33da724e5620b04bf",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cbf60",
+  "sha256": "d2d6ed907f8f6dfbdeb7bd59c09914b0c254099eed8f5fee63d23d74e458077b",
+  "en": "Captain Bright just called from the Argama! They're closing in on Lacus and the Eternal from all sides!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cc230",
+  "sha256": "fe956fc77aeb0f189f0ccfc7f03453325a9dfc94780cf45700001f995af9eb1a",
+  "en": "Damn it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cc280",
+  "sha256": "df658cab4d93b451ac67582f2dfafbc2c2dfdf2961b5e8bd7bd135896ccc68d1",
+  "en": "Those lunatics have the Macross and the giants are already here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cc4d0",
+  "sha256": "47e5dbcaa0751530d948262841f50808d00be157c62cc4b2015fc8568ca4b7cb",
+  "en": "What are the PLANTs thinking?! If ever there was a time to work together for Earth's sake, it's now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cc7d0",
+  "sha256": "ae57b90cd56954ca4489e9354c475e74b241dba5d449eb393325a14ee926c90b",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cc810",
+  "sha256": "ee744d452afdb17f7764fa7d6b400547ac94ac0944722a2f750dac02aaacb8e3",
+  "en": "Cagalli! Lend me the Rouge! I'll go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cc940",
+  "sha256": "8918df6e6becf977471129f26af780dfabeaa1ec8b4df88cdc23dbd9bb75f756",
+  "en": "Kira, you…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cc9c0",
+  "sha256": "a7d87ca61fd1d6feb3503ac622933787eb932f12989c226dd9a7b37e4bdc3420",
+  "en": "I'm coming with you, Kira. No… Please let me come.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ccb00",
+  "sha256": "611fc05b8073feae4670e423a569179edca23501bccf518ce813f2c0d3098578",
+  "en": "Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5ccb70",
+  "sha256": "2cb139ef4f361784fac62cccd0a06dab5adde843c55bd16f6728a91b3e8c8586",
+  "en": "We have to protect her. I can't just let her die!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cccd0",
+  "sha256": "aec28bc39df21f5b857bf60b31b4bff72fb6d8b799487bd409530a8d5273d6cf",
+  "en": "If the PLANTs have gone astray, only Lacus can set them right. Just like you were the only one who could save Orb, Cagalli!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd030",
+  "sha256": "92725d8df40d0439cfb3889a45275102232a8796bcc024fe735e5c9e5538c2e2",
+  "en": "Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd0d0",
+  "sha256": "41820fd46acf1defd0ca54cee6dbba93e4a65913cb0e02e0af8b192029c4f884",
+  "en": "We've got the Macross to take back. We can't spare anyone else! You'll be in for a hell of a fight. You sure?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd370",
+  "sha256": "3932df3fef0090e521f481fb57054cd91084084eb719f905175e88aaa2c6097a",
+  "en": "Yes!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd3c0",
+  "sha256": "07687666eb921726f2a70040cf3a70a835d9f6d71d04b2ce88976854b1e4ccd9",
+  "en": "You'd better come back alive! If you get yourself killed, I'll… I'll never forgive you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd5e0",
+  "sha256": "9b7fe89bcad74f7da58f5387b73bed9840deaad0b8a469577f3715a179a5aecf",
+  "en": "I know. There's only one place I belong, and that's by your side. I won't lose my way again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd840",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd880",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd8b0",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd8e0",
+  "sha256": "04b378eeb63ba9c63b1a00391264a7f208470ffa00b272f294adb69744a91fc5",
+  "en": "Kisaka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd920",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd950",
+  "sha256": "7fa9eaf6a719c8ee82c76fed2be62724e74f1b3d2a5e786dba2639a20af1280a",
+  "en": "Uzumi's Voice",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd9b0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cd9e0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cda30",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cda80",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cdac0",
+  "sha256": "db16adc23c1c610ff83af01927cdf7f71c40a9c1d7d128244f0a5e7759d592fa",
+  "en": "Mari",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1a5cdaf0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

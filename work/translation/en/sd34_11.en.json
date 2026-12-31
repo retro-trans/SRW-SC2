@@ -1,0 +1,317 @@
+[
+ {
+  "id": "03:21e9ad90",
+  "sha256": "c39b2b342cdbd05629b3d3eb39d33d96ee002e37827c6947e3e0614d3715f3df",
+  "en": "I'm surprised you cleared them to launch, Director Hazuki.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9af10",
+  "sha256": "5b357b6fb09adef406288998d207539d1abc5315a661a148f2f5626b6bed0499",
+  "en": "It worked out in the end, but even from where we stood, it looked like a risky gamble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9b120",
+  "sha256": "0377f9764ac6d1e34d99f0bc3c5236fa66a19588c973c95211c663336c9c7639",
+  "en": "I weighed the risks against the likely outcome.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9b2a0",
+  "sha256": "7e51d3f46318c535c064fe4129ffab93381b802ce2c1eafcd5b49a3608b13397",
+  "en": "Funny thing is, after years of giving myself ulcers commanding the Cyber Beast Force, a little thing like this hardly seems to matter.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9b600",
+  "sha256": "febde0f83ee7b7d25935b06848964131d7f7ccfe054cdb365f8508911825cb76",
+  "en": "What's that supposed to mean?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9b6e0",
+  "sha256": "736d69c2b27c873b4f110575345bb5b0effe2f80ffb4cadfaee9826ddcc337aa",
+  "en": "Oh, I think I get it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9b7d0",
+  "sha256": "7c1b96371d85bdfa6961d55f0a4f8a90c9df11afa21ee557219a6a1186e8113b",
+  "en": "Maybe Dr. Hazuki really does have what it takes to be director…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9b980",
+  "sha256": "54d5ab0e278cf8622658e62570c903604d942c48089fea0259a6987990c031b7",
+  "en": "Mom! Did you find a cure?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9bab0",
+  "sha256": "58ed590862ff4a16721d3215e9509454e40265c1a1bfc45db5d06f446b17c691",
+  "en": "Just a suppressant. We just finished giving it to all the men.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9bc60",
+  "sha256": "7b95eef9af4f0f0905d31d9359713d634deb0aba67ba2e84b967792edae32a38",
+  "en": "Unfortunately, this drug isn't an antibody that can eliminate the Insania virus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9bea0",
+  "sha256": "a162e2190e8c15d12037657052bcedc10d437d4d241a32b7ebf50d63e2824557",
+  "en": "But as long as we keep administering it, we can reliably prevent the onset of Rabid Syndrome.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9c190",
+  "sha256": "69b5c983f40498dc32d8aa7885bbbcfc812195f104df403279a721ccda866a56",
+  "en": "That's good enough for me! I don't wanna retire and sit at home, or go into battle scared out of my wits!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9c4a0",
+  "sha256": "974cd0ed3802edc11bfc86e3fa0f4b7bc5e933db834c8d8cfd1fc69fcc4fe67f",
+  "en": "But Doctor, could you really make a drug like that so quickly?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9c6b0",
+  "sha256": "16c4c9b473b6fc02846f2627b9103095d7459a5ec92be8d849680c5df204c922",
+  "en": "On our own? Not a chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9c7f0",
+  "sha256": "d78f0165d9818c40eae5b4cccf87b3706a61b9e94faffcd7e2a3292505df7245",
+  "en": "We didn't develop it. It came from another researcher.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9ca30",
+  "sha256": "70649b4acdc491241e84bc15cced3b290572ffe9299855f9fd89f0ce0a083332",
+  "en": "It's based on cells and genetic data from someone who fused with a Mimetic Beast. Your cells, Mira.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9cd20",
+  "sha256": "1b6166e27e4430d03fd8b74e6f6132af256ea438c4626704c7c998b66d771112",
+  "en": "Mine?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9cd70",
+  "sha256": "2f130ed3a2cf74c77784f539b50360f238a5cc3702f8f6908c4be8eb61974e90",
+  "en": "Yes. When we rescued you, we sent data on your cells to research institutes around the world.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9d020",
+  "sha256": "80991f0851f2bde058d87b338ab00d6877b51619f1f473d4741762b0592cae2d",
+  "en": "Looks like it paid off.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9d170",
+  "sha256": "23e9f851db841c7bd64745b3cefc72204db05174a7eaf0e44f7008b1d5f1ba2d",
+  "en": "But why do only Mira's cells have that power?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9d2f0",
+  "sha256": "c35bb4a4971cbfe3a818f49ffa8591b2d63992280f343e7bc7a6ea1c5bd3b185",
+  "en": "Honestly, out of all the people infected with Insania, I don't know why Mira alone has this trait.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9d620",
+  "sha256": "b719d3a4cab85838820028a9976e6455b718c63321e046e41c7701960930b940",
+  "en": "But I'd guess it's because she spent five whole years fused with a Mimetic Beast.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9d830",
+  "sha256": "3aa676e1d7b576effc4a303c99a99045fc77cedd7290c30f38cb748121bf2245",
+  "en": "Unlike us, the Mimetic Beasts are perfectly adapted to this virus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9da40",
+  "sha256": "2517350a6accf0a2cd9ba4b7de125857a167d93883b01e6b4548e92a421aa614",
+  "en": "Fused with their cells for so long, Mira's cells probably learned to adapt to the virus… or rather, to coexist with it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9dd80",
+  "sha256": "308137ca6a2d80aed8817b39df7921b09003561d5175af5b7a03e3d349857d06",
+  "en": "In any case, it's no cure. It can only keep the symptoms of Rabid Syndrome from appearing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9e120",
+  "sha256": "9823a4ac560048cedc1f4ff5033876da78dd4c314fc827f978dccf3bccdc1cda",
+  "en": "We must find a way to treat the cause. A cure that can wipe out the virus itself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9e360",
+  "sha256": "20ca0f5d03785a0b1777e5f742efa16e7f9d57194615592e87359b4bbbf25288",
+  "en": "But if you know that much already, shouldn't it be easy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9e510",
+  "sha256": "2f49976d4d2f3d448b10ed4e19c59996293084d2612b1d7c6b352879f17688b7",
+  "en": "I'm not so sure…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9e5b0",
+  "sha256": "5a2259b9d3ef77f7b90a9b3aa2ea8fe63e06d6276f8e66ec1d152653729737a9",
+  "en": "Even in this day and age, we still haven't found a drug that can wipe out the common cold, have we?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9e860",
+  "sha256": "22ffc97bea1b8d7f800f4696d552ef500bd73a4f45d8d56d36857a847511b57e",
+  "en": "That's how hard it is. Even if it's possible, our technology isn't up to the task.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9eb30",
+  "sha256": "f682221e2f818bd55aa00643e1aba33fd26e7a56c09ea857fa048e7f7281f6e5",
+  "en": "What we need is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9eba0",
+  "sha256": "05470d69f7cdd16e7a07ec8e3f2fba052c4a80d34b04296c5ca42d50fb7e984f",
+  "en": "The PLANTs… Their advanced genetic engineering technology, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9ed40",
+  "sha256": "878f77e6e848f5912b08e2229c8996cb0f78ee900e83d7ca4d74d16e15723e99",
+  "en": "Exactly. I'd like to think we can count on their goodwill. We'll see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9ef90",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9efd0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f020",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f040",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f070",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f0a0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f0d0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f100",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f130",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f160",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f1b0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:21e9f200",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ }
+]

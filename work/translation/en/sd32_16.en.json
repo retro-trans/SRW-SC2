@@ -1,0 +1,191 @@
+[
+ {
+  "id": "03:20998940",
+  "sha256": "d3f17682190674f3c83050a0095c2fe96458d0c388f930d74c5a98513883603c",
+  "en": "We made it… We're safe.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209989f0",
+  "sha256": "0fbd16c3bcea25e40eb971cb42611028d75d716b3ea9a6070ab628ba0a5c56c0",
+  "en": "Yeah. You still have it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20998af0",
+  "sha256": "1e02639e1c90ccc1e9aa9b431b3f3dfeb21c503f59c0191d0808a6e6f1b8da9d",
+  "en": "Yes. I brought everything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20998bc0",
+  "sha256": "ef2312bd6e944b0bcbbd70cf132d1eb08815bf9e0d035c31cc9cb6cd796b8371",
+  "en": "What was on that data disc? I saw it on the terminal too, but I couldn't read a word of it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20998e80",
+  "sha256": "40dbaf05456d23872f0ec11ed4bc430eb134295aae4f4b9b10ac338443548b65",
+  "en": "It's the giants' language. The same language we found in the data aboard the Macross when it crashed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999090",
+  "sha256": "0bb8f31479d2a8675566291d8d7116f6a8c235d004ea72c02081e6c072632fff",
+  "en": "What? Then…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999120",
+  "sha256": "bcb19450785136822db90dba8a1018ace21fb31c81a609390b7101292568c4d2",
+  "en": "All right, time to head back! Lt. Ichijo! Lt. Hayase!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999260",
+  "sha256": "79e8ebf1d6798fbd9863986ea9ddbba8c5bb5a22f40256013e29b3db2fb2fdbb",
+  "en": "No time to take it easy. Ayato's in real trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999480",
+  "sha256": "1ef320281ba02c2b9fce1425d428b4576079bd4ba23ced5d75eb0fcb747614e2",
+  "en": "Hm? Did something happen to Ayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999560",
+  "sha256": "7a66bcd4ad55b009f5dd26efc65464c69ffa323833e4f31f649bf6a4b230d635",
+  "en": "We'll fill you in later! Rendezvous with the Audhumla and make for Japan, on the double!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209996d0",
+  "sha256": "95c9658ba44d893c63f887751fcd0dc2a44b84dc9684aa03a958fac6399b6f74",
+  "en": "Japan? Uh, sure…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209997c0",
+  "sha256": "5eb44f0442e9cf0e61fd96eb865ccc2635f440bb28e3f71bf259a4323871c406",
+  "en": "Look! Over there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999870",
+  "sha256": "543faef2772d7ce3034048cd3885014060bfd86657262a98367e72ad6f9476a4",
+  "en": "The city's sinking…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999930",
+  "sha256": "b5ba0e3c0df6c11cc927ff406696eb71805dc174f68aa0d69e1d1e450e0e1d19",
+  "en": "What, again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:209999e0",
+  "sha256": "2b1524382a9ffde39459659f70514bd0c15f10b60c40ad1d18a4084093ed989f",
+  "en": "I don't think it'll ever surface again, though…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999b80",
+  "sha256": "d8ca0f67c3cb3706ec4e33048eed2aae4d6dac90a0a0d1a5e4e8d50fbac43f69",
+  "en": "The collision with that flying fortress seems to have done serious damage to its foundations.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999db0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999e00",
+  "sha256": "5c1e6141e67f5b31af0665c1987e05568a26793462c61db4326b1df6fb251dcc",
+  "en": "(Goodbye…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20999e90",
+  "sha256": "18476b665a95b3a24c497d0c89442562dd42008b4e6f7a849abe1e1fe7419b6b",
+  "en": "(Goodbye, Altira of this world…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a000",
+  "sha256": "57f1b6de3b7dcf931d047c21706378e129c8114c5b33a266aa305ee8a8f8f247",
+  "en": "(And…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a070",
+  "sha256": "3827b53bc4ab75667f39bdf02e38d4c9853700b5321553ca3a37857c2eeb8d36",
+  "en": "(Welcome home, Ayato…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a170",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a1a0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a1c0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a1f0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a220",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2099a250",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

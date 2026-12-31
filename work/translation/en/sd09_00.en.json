@@ -1,0 +1,429 @@
+[
+ {
+  "id": "03:0ddf1570",
+  "sha256": "d650637258405069f5ba7d13ac232991b8ed5e180373670229654863ae6d70a6",
+  "en": "What's going on, Commander?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf1640",
+  "sha256": "d748da55a2367af9b9d2275fe28a706fb8ff1631bb0008c88830f7e02c63505b",
+  "en": "That's a special cell for Mulians, isn't it? Only the commander's voice can release the lock.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf18c0",
+  "sha256": "4be7d7e286dfaa792a82405c37c6505a1177479712f5f11137f19890964bc25e",
+  "en": "Try to force it open and whoever's inside gets blown to bits…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf1a90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf1ae0",
+  "sha256": "945e2c14a44c799d5edf844dc0ae70db87a0bf4d57c9eddea3608b20a7e6b496",
+  "en": "The biomarker analysis came back. Every nucleotide and peptide showed a MU phase reaction.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf1e60",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf1e90",
+  "sha256": "95af432bdc154b9e1329eb5a6cc3471d3879c68ac3ad8ccd12169797d4e84d27",
+  "en": "But he doesn't know anything! Please! I'm sure he'll cooperate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf20b0",
+  "sha256": "7dba5b3cca8fb63653b2608808a1c1b0d221ba4cb2ba6b46e73effa95363365a",
+  "en": "Whatever the tests say, he's human! His blood's as red as ours!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2230",
+  "sha256": "9db2e2be5b3765d70f805067313e166ee10864d35f7c14516ee10ad90d8baf8e",
+  "en": "For now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2290",
+  "sha256": "83db59657f7858911074f45f7cda2b75fac5997e7fd34be284da9217239cf997",
+  "en": "In time, it will turn blue. That is the fate of the instrumentalist… No, of Ayato Kamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf24a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf24f0",
+  "sha256": "edd4bb160cecf0081ed7afff8d7c5c31693d32634e686c15cf7efd7a5c83c253",
+  "en": "Once your blood turns blue, your memories are erased and replaced with those of a Mulian.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2780",
+  "sha256": "2ba32bba2db187a53b178024a367846bf91ad64d6aa959444b359bbd0d3f95d4",
+  "en": "If the instrumentalist tunes the world after becoming a Mulian…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2920",
+  "sha256": "61a6f3369a27d180559e9b72a2b05428aa1c15693949f443e9c0fbc879601553",
+  "en": "Our world will cease to exist. Humanity will perish.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2ae0",
+  "sha256": "f8fefc99e89dad75a52532565e5cab211be62d4eaa7e1ac838d6c3e7c34ffe33",
+  "en": "We exist to prevent that. We must have him tune the world while his blood is still red.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2d90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2de0",
+  "sha256": "45c6aed7faad8b9b9b8888f9c3b3b05190953b36227dde54714f933bafc358ca",
+  "en": "Please accept that, Captain Shitow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf2ee0",
+  "sha256": "334f4cd1a95e1d8d7ae40a3069612ae31015d90304332e68c3914aec78d431b3",
+  "en": "Understood. But there's one thing I insist you hear me out on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf30a0",
+  "sha256": "0d50d195202288918bb3cc61b9c6dc565d857ca1c16e258d2657e23e79f70ee3",
+  "en": "Go ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf3130",
+  "sha256": "844c1773603c6f18547407b3c0a459b1009b8c9428e7ff6c71a464cff00417e7",
+  "en": "It's about sending help to A3. You know what they're facing right now, don't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf3430",
+  "sha256": "4cee5c02103e688f2946d53d08e1f0f4ebb29e7e374a0994120b75c27f471618",
+  "en": "Then why hasn't TERRA sent a single fighter to help them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf3670",
+  "sha256": "73fb5720879169460b65049cd98473c73485b605f07f5853635463cb875131ef",
+  "en": "I'm afraid I don't follow you, Captain Shitow.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf3850",
+  "sha256": "24b8639ce6b6b59cd4685a9e65bf042609670e71997ab5e02fc059659ea74f0c",
+  "en": "Who are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf38b0",
+  "sha256": "bf433f095424aa81b47e9e8ec00444962e8da00cca989902b741f0af50678305",
+  "en": "Let's just say I was sent from upstairs. Does that help?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf39c0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf39f0",
+  "sha256": "5d64e979313abcd82199b56411927c6c647bab01dd826ef23ddc794fffdb20ac",
+  "en": "Never mind me. Why should we at TERRA have to help A3?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf3c60",
+  "sha256": "d96689e3f63753aa99103da3beb48ff02197f3d0d397f16e9dd9f33c82e6d3b0",
+  "en": "We're the ones who gave the Federation an opening to invade A3!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf3e50",
+  "sha256": "a80a7e42ed1f409027dfb0e077d25ca894afa6e8cdd7d15090086628b3d09778",
+  "en": "If we hadn't called them in, those eight Super Robots would never have vanished.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4070",
+  "sha256": "e3a7c9de7f929c239311b7451e0cc6e15fd0f2af1fe5f6deb0a2f415d6646038",
+  "en": "That makes us accountable to A3!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4260",
+  "sha256": "b89af9f440b5a8b8842d2ee8859f7f3d6b196c9ad5d54c16c4abafd228de6f58",
+  "en": "Losing those Super Robots weakened A3 and left them open to a Federation attack. Isn't that obvious?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4580",
+  "sha256": "861eac6f51247fe00898f3836c2bc4fc837d770ceaf477abf257fc186739478f",
+  "en": "Heh heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf45e0",
+  "sha256": "22905e6e38db1b57f7443db9a03be054494c1c58e0cf69db8ca4587f43ae889f",
+  "en": "What's so funny?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4690",
+  "sha256": "1d764094f3dc749a2fee49cb981e48fd937dfa9b325730650f489d630c77fecd",
+  "en": "TERRA bears no responsibility whatsoever for that incident.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4860",
+  "sha256": "b49e771e5382243be549e86dddf7b5dd4a19c3786c594bcd80217459b8a7d2b1",
+  "en": "What…?! What do you mean?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4970",
+  "sha256": "19076f73039878592ddc4042b2b6caad2fe09aa02738d5ccb55426aa6d95f21c",
+  "en": "That's how it is. The agreement is already in place.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4b20",
+  "sha256": "dcdc5a5067478b06e9e1a47792a511d587f1c267d83320147548a8e4189e6d27",
+  "en": "That's not good enough! Give me a proper explanation! One that makes sense!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4d70",
+  "sha256": "1e3995e7c05f78cb0f4dcd4c8053663aa63109b50acf83ddf770c28bafb469da",
+  "en": "There are powers at work in this world that someone in your position simply can't comprehend.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf4fb0",
+  "sha256": "5e4e0cb14dd76612aed6d2a9cdef06c0304298030a658dab373f81d3c48b8fb8",
+  "en": "Even if we aren't responsible, A3 and TERRA are partners!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf5190",
+  "sha256": "753ce2acf67536288f52b239bf001a561aab4bb52f169ce8b77781729c6e6ece",
+  "en": "If the Federation takes A3, our own position will be in jeopardy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf53a0",
+  "sha256": "ad5ff341e99e3f514d39c5a6b4fd34700621a6f329542fdea701ddd67ac1127e",
+  "en": "Are you saying you're fine with that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf54c0",
+  "sha256": "cf2d842875a8a25819506f62869444be760a297ec75d43610d00ade266338190",
+  "en": "TERRA's position in jeopardy…? That's equally impossible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf5680",
+  "sha256": "bfccbb905d952c520d49807932e13fb4762505c21cf09f5c241eebb785cd0b9c",
+  "en": "Why? How can you be so sure?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf57b0",
+  "sha256": "ca84c0481021f674e74e509968a888bb655d7ff6f0645f180bdf4fca0a1d4e62",
+  "en": "The Federation government… In fact, all of humanity lives in abject terror of the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf59a0",
+  "sha256": "685c0ae20cba6a94ac70decd06cff29a49ed676fb8ed79372a6b1b1f24ce208e",
+  "en": "The fear instilled in them fifteen years ago is still very much alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf5bb0",
+  "sha256": "59e862d4bc3a2477143e58c361ac076fd0a70438b7be36f7f602ff85cdd54535",
+  "en": "And only one organization has ever managed to stand up to the dreaded MU. TERRA.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf5e40",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf5e70",
+  "sha256": "724ddc511794e641f091b7a1f4d48cd575bcaaf61cc691d4150e87b27bfa5bb3",
+  "en": "What did those Super Robots accomplish? They simply up and vanished on a support mission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf6110",
+  "sha256": "0c873290b6fc0f28c90f60a6cf0dc6dac0176826e8475995bfcfaced043c617b",
+  "en": "TERRA, on the other hand, did the impossible. We penetrated the absolute barrier and even seized a MU artifact from inside.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf64a0",
+  "sha256": "61d32dc466e88c0f019e37c9ea3155af77dc8e0c51ce1f4fe72bf9efbc7715a6",
+  "en": "Who did that? A3? No… TERRA did.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf6620",
+  "sha256": "156f74101d9f90c8e525c692f88ed1f2307d08cd523ee3bda846a43c6f4477fb",
+  "en": "And you were in command, weren't you, Captain Shitow?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf6780",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf67b0",
+  "sha256": "a8f7d87dc931f46241a6f4c702fa50eae705be444e1bcdafd2f3a9792d0e5794",
+  "en": "In other words, you proved that TERRA alone can stand up to the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf6a10",
+  "sha256": "7ff43dc0dcd511276b0ad49d80a9b82da949413efa3d3d7fefd7212b30d7cd20",
+  "en": "Do you think anyone in the Federation would be foolish enough to crush us now? Those cowards still quake at the thought of the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf6d70",
+  "sha256": "b0414c5458334cf0eb38825d91fa832d180dcebe71d06b80f90acaee50b07046",
+  "en": "That's sheer arrogance!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf6e30",
+  "sha256": "a3e406595fee5e4273488c18ad8367ba45f63ed4dc03f2eda77035c3ffd090f4",
+  "en": "But it's true, isn't it? That's why I keep telling you there's nothing to worry about…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf7070",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Ghh…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf70c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf7130",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf7150",
+  "sha256": "a99b6876a86ed91d65e77733008cf5b5ed0e0ccafd4bb33e90c8b39085c12967",
+  "en": "Kunugi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf7180",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddf71b0",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

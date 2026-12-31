@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:036768a0",
+  "sha256": "239f0df7d6b790fba19100fb34c9110d715b8c970e723a7583e11360147bed1e",
+  "en": "Finally stopped, huh?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03676970",
+  "sha256": "fd4ae814a8e8b883c53acb4fbb4fefbd94d153f9df36bb9af6d1cd22eb922d25",
+  "en": "Wait a moment!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03676a50",
+  "sha256": "a22f743c85b20d6cb8de2f664c85041950a81f24c371a1117397e979ee37ee06",
+  "en": "There's an energy reading from inside the enemy! That much energy…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03676bb0",
+  "sha256": "cbcd12737eb12c02883669c3ac6df684314760111d56141fa61d86e9541fd027",
+  "en": "It can't be…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03676c10",
+  "sha256": "1a7869706d5b3c84932b1864a751ff53fd133dd9719f4a8a763d6f7b52725f53",
+  "en": "All units, get clear right now! Hurry!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03676d40",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03676d60",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

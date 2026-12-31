@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:07dc8ec0",
+  "sha256": "2201a05cdf59479a6fed66341e46fae1e2cb62e2e581c66fdd9197800f4ecaad",
+  "en": "What?! How can there be so many of them?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07dc8fb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07dc9000",
+  "sha256": "5665d1241d67ad3a1bb9c5f104c57d9007dec5add383e8933b03940651246df0",
+  "en": "It's okay… I won't lose! If I do what Ken taught me… there's no way I'll lose!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07dc9250",
+  "sha256": "f0971faa1682e3e588d512c1a4633522d9dbf003aca65c6bfa5e571ea8582094",
+  "en": "Hm?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07dc9290",
+  "sha256": "b4800db125ee1efd8e832da96dc3890ac1e4727040b042f083df79048554a098",
+  "en": "So some of the eggs have already hatched… Interesting! I'll send every last one of you to hell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07dc9540",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07dc9570",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ }
+]

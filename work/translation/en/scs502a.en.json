@@ -1,0 +1,128 @@
+[
+ {
+  "id": "03:006f12b0",
+  "sha256": "53c02d4a043a5dc7680390526774da40fc969e64b4e1a937718d9813ddfa9921",
+  "en": "★ Pursuing Enemies",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f1310",
+  "sha256": "f24f30f8595a69792f7866fe8109135423bbb6ecdd979e85130abe4d9197022f",
+  "en": "Your units share information about every enemy they spot within sight range.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f15c0",
+  "sha256": "f829e508987fc9ce56dca615e37c2fbd1106dbc3c5f7db0a5715849eca54cbe3",
+  "en": "You can order a unit to follow any of these enemies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f17e0",
+  "sha256": "55936c09176636a7edb34249ca96c32e2e4da157cca31fd23ecd0f876a20b69f",
+  "en": "Just as with allies, choose Follow from the Move menu. A target cursor appears if an enemy is on screen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f1bc0",
+  "sha256": "00f405fd656ae398cc8c80b5b3329ff5a776bb331a92d79daa991f43806def27",
+  "en": "If no enemies are on screen, use the right stick to bring one into view. The cursor will appear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f1ec0",
+  "sha256": "185177ddd282484ef2e5f03eb50cf439b0a4bbdd4339324dde33aeaae0998067",
+  "en": "When the cursor is on an enemy, press ○ or □ to send your unit after it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f22e0",
+  "sha256": "7828e06f1a75ae8f883fed5d89bcf5cc73d94a6dce4f488d70174776c19f7664",
+  "en": "Until it loses sight of the target, your unit ignores other enemies and attacks only that target.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f2680",
+  "sha256": "d00cdd800a26484a15c65bba24fa78d730afc23f3c8b10adfd0090380f849ca4",
+  "en": "Try pursuing an enemy in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f27c0",
+  "sha256": "c424026dff294d036ac450990660f54a985dec377db79ceba17b096624b33559",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f28a0",
+  "sha256": "49a673336beebdb9a82ea9fd5fd5824202e30916d4f8ee05f181cdde84e15fde",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f2980",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f2a80",
+  "sha256": "1e420907ad4a15a25b3f5b95e5e02a887f50b28099ec1a4af2a958df264e2893",
+  "en": "Mazinger Z has moved farther away. Send Great Mazinger after the enemy Mazinger Z can see.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f2e50",
+  "sha256": "81d6de481abdb3fb2e47e344c684d59284b8ebe60db4aa30cff16665b39e5739",
+  "en": "See how pursuit makes sure your unit engages the enemy you want?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f30f0",
+  "sha256": "f40d964667b02e5f48b0bb938385f8fe723fb3fbcf78cc5bf24f1f5b74f8f370",
+  "en": "Pursuit makes sure your unit engages the enemy you want.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f3330",
+  "sha256": "19a138e61eba3649e079028388c470b7f8afb6bbab5668920b5c94acce180e4b",
+  "en": "Since your units share what they see, it's often worth sending one ahead to scout for enemies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f36b0",
+  "sha256": "2b5419763ffdcca184106cae2ceafa49ce8f8fad8997c28398f12e0de97772b5",
+  "en": "Practice pursuing an enemy again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f37d0",
+  "sha256": "05d92b1046a033423678170c61449ffdb657d38556519017f74ea891f908c6fa",
+  "en": "Yes, try again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:006f38b0",
+  "sha256": "49a673336beebdb9a82ea9fd5fd5824202e30916d4f8ee05f181cdde84e15fde",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:205cb500",
+  "sha256": "172d69049dd13fa9cdf4028e209c357dca8ced9c17ca81d0e03343109fbc95b4",
+  "en": "Please tell me! I know about your daughter! What happened?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cb720",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cb770",
+  "sha256": "e3c8714a6323eec9d2e44efb9899756a9c7130fa6e2623972a57f71adb9f32f7",
+  "en": "Sure could use a shower to break this heat…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cb870",
+  "sha256": "9215d7e0045fe1d75fd0ee5032e82646b6bd00c01ef8434a52eb728cb837ac54",
+  "en": "Uncle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cb8d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cb920",
+  "sha256": "3068eaae2e7063d057e88e5b7635ea4414008c3423aa87e7ffb332784b17d650",
+  "en": "I was the old bamboo cutter in the fairy tale.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cba10",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cba40",
+  "sha256": "4e4ea1fc779be92f423c32dde0c27bea20ff77750d538e2e3f637b0b7fb6e227",
+  "en": "I thought I'd raised an ordinary girl. Then one day they came to take her home…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cbc20",
+  "sha256": "051578e62feb50d5dd07bb240c92230c377e8f1fc5200d33c9f52167cb882364",
+  "en": "No, she went of her own accord. Back where she belonged…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cbdb0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cbe00",
+  "sha256": "ba5f29fd49c7a95bf101fc97a07026fac10a956e53fe6c513dca3090a675a0dc",
+  "en": "I sometimes wonder how Princess Kaguya must have felt when she learned she was from the moon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc020",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc070",
+  "sha256": "d7e042f14167f68c2c5dfb9d731045e8ad019494fba3a96c213b611e0d1914cb",
+  "en": "Isn't it about time you told Ayato? He's already…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc240",
+  "sha256": "bc8c3c23bbe3235702271955204a56549b044bf03fa14ffa6be5168142339b73",
+  "en": "No!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc290",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc2e0",
+  "sha256": "2923852ab4c7b07dc42142e4ce0af5896bfe7245a4cf2c1ffaf8d524a59ef01e",
+  "en": "I'm scared… I'm scared of what'll happen when Ayato finds out the truth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc470",
+  "sha256": "344c80e126991915fd76278fd825f0543d2f6192df3cb9dec055458e8d03e8a7",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc4d0",
+  "sha256": "b5a81d727d56032554b90e6b67efbb254eac20df2268e27879a44b25b3209030",
+  "en": "Well, just make sure you don't live to regret it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc5c0",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205cc5e0",
+  "sha256": "93127419d30dd55b63ee7478b9d2bd40f572c93280862b9e157c3b95fb24cdf5",
+  "en": "Rikudoh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

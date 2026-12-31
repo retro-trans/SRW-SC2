@@ -1,0 +1,205 @@
+[
+ {
+  "id": "03:0614f990",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614f9c0",
+  "sha256": "27c1c074d2af1a46ca7da583eed8db1aefa7ad12705700e6d23c3d3acb06ef58",
+  "en": "That sound…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614fa30",
+  "sha256": "bee87df3d45c734a476fa46900566fbfc3a26c95d5270a8dd723c93c717cc79c",
+  "en": "A D1 aria! Is it… calling to me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614fba0",
+  "sha256": "26d23b59fe3ff7dbf5b127b0345434c212f9aa34a3f6ea6f23d75ddcfb10de9f",
+  "en": "That Dolem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614fc30",
+  "sha256": "85fde3fd92005662738d0ff6a36beb655958a5a052b082098893eebe1ff36394",
+  "en": "It's the one we saw before!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614fcd0",
+  "sha256": "1697136164ae1228420617ce175a909d07354823434f779cde1d600bfdfb79a2",
+  "en": "Kamina! Do you read me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614fd70",
+  "sha256": "2f5f89830ec12f67eb7c0ff91c908497df8fd03f00aa7625b052bbdc04c068ad",
+  "en": "Elvy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614fe00",
+  "sha256": "355b5441d02d3d5a66643982fb67285c4a4135b722bdea2994ba751675e11cf7",
+  "en": "Return to base at once! This is no warning. This is your last chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0614fff0",
+  "sha256": "7b30f8d1f72d1a70ba991711ab78c40e69f0e451e3bd2fd929e04f308c3307f0",
+  "en": "My last chance?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150060",
+  "sha256": "066016c8f8b708635361788f58211ab4e9ef205f6abbd1aa10d2e5d9accd0b63",
+  "en": "What happens if I don't?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150200",
+  "sha256": "b36dc459b69b8e123da263576b1017de29ff8828ea1b0338ef6ca33783828c1d",
+  "en": "I'll attack!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150270",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061502a0",
+  "sha256": "ddb1deada845f9db762bcc7014ada65617556630cd95c5616539319bbfa1fc78",
+  "en": "Come back, Kamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150330",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150380",
+  "sha256": "ef78f16fb6d713ee40c8fdf6e041d38e17aaedc7ef247c750111ea02c51c8c3f",
+  "en": "Ayato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061503e0",
+  "sha256": "2e31ef4561d579a00debe298c6ddbc89a1d36af4028bb859ef01e895f0fb9e25",
+  "en": "Haruka?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150430",
+  "sha256": "07d3235b639a2b05bdd4c64985bf7fa04ef109fe88f3b7aa922d9fb06d403d84",
+  "en": "Don't come back now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061504d0",
+  "sha256": "b17ee4444af24e37e5f80c70dc22f3553febf931cc701cf0f253770e0c30ff2b",
+  "en": "Shitow! What are you…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150590",
+  "sha256": "4f5ade8d34242a7736d928e9f177087808228b4da4c93b425ce32ca14259d4c9",
+  "en": "If you come back now, they'll…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150670",
+  "sha256": "7c5f3abd62b6af2c68ed6699b9df022f2e5434fbbbc77afa59503f6b1631bfdd",
+  "en": "Stop it, Haruka!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150700",
+  "sha256": "48a1f542da4cba960dce404cb989789cf0efddcf7e3dcf565e7f7e53b61e6d4f",
+  "en": "But someday, I know we'll…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:061507d0",
+  "sha256": "76bce9a07ad6034a9ef418099183351852c436ad13add955584f692d86702acc",
+  "en": "I… I want to know the truth. I have to know!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150930",
+  "sha256": "612f3ef2747bcf3a1d1138f1d636c52ae0cf52e96ad277b0bdcdb8d603536ef8",
+  "en": "That's all I want! Is that so wrong?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150ad0",
+  "sha256": "3bd9ca05497b4c2defbf83125cbd2b7345dcca8e6d42fa97cec23b7ced68d628",
+  "en": "I have my orders. If you refuse, I'll shoot you down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150bd0",
+  "sha256": "fb9e647d4a5a8f5979ca977b9bbfcccb0c87a137cc1ee7dfda4a5935b1230fd6",
+  "en": "Why does it have to be like this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150cb0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150d00",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150d40",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:06150d70",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

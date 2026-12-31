@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:1ca5b270",
+  "sha256": "45941daa975f2fea015e721b1ac6aa319c4fa6fc24181c6e6ff82298e067201c",
+  "en": "Direct hits on Januarius 1 through 4! Januarius 4 has collided with December 7 and 8, destroying both!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5b4e0",
+  "sha256": "074190a0ac8492c8015c243fd616477367ce33bde111d30b055a8ff366827aed",
+  "en": "Januarius?! We missed Aprilius?! Wh-What about the Macross?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5b700",
+  "sha256": "455ec92a84889e8c72670740d5762fd8d818fb9f4c3038533de8847667147abf",
+  "en": "That was a near miss too, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5b830",
+  "sha256": "d225d5cb883238965801e531ed0d95ed398cc5dfc0d98c21a75b6f07d4fc8fc9",
+  "en": "How the hell did that happen?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5b8d0",
+  "sha256": "9f9d31e78f3b0011d73b6db677cd3aee3a649d8fbf3c5b9b0491351a3cdc5cac",
+  "en": "Sir! There was an unexpected deviation in the firing angle. We don't know why yet…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5bb40",
+  "sha256": "efe6e469a3d1d3865bd988e0bc12f9ba69245090753000ba1454d08949787e07",
+  "en": "Both… We missed BOTH targets?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5bc30",
+  "sha256": "664060e5e89d32350d608801701dbc645a536deb387dd41e6eb78ee9dee00c96",
+  "en": "Find out what threw off our aim! And start charging for a second shot! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5be70",
+  "sha256": "79e2e0905ce5c40a3cbbf40f0e3c81e1c8464e60b5942c2c69ea8a4506cb7109",
+  "en": "(Heh heh heh…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5bef0",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5bf70",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ca5bfd0",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ }
+]

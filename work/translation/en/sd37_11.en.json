@@ -1,0 +1,618 @@
+[
+ {
+  "id": "03:2724ca10",
+  "sha256": "a9b855f59c7f52aca8d25fb7bd0955a7cf7fbd089e122ab6774d71c54fa62852",
+  "en": "Lacus! Commander Waltfeld! Are you all right?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724cba0",
+  "sha256": "434cd943ddc86cdaff9ae110a1b2f67b7c2fbd3acd02ba1882fb5e46f4276ed0",
+  "en": "Just barely! But… damn it! Most of the PLANT fleet didn't get clear in time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724cdb0",
+  "sha256": "92c9f2f1a19b27ad501f7b51d0864212743bf1174b628d7730d91f2910cf393a",
+  "en": "The Eternal's engines are damaged too! We can't pick up speed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724cf30",
+  "sha256": "385468e95b792c29ea96f3c9372b74a42b14ad334754830bb830558a3e640a68",
+  "en": "Bright here. The AEUG formation's nearly wiped out…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d0b0",
+  "sha256": "959acff79af6afb845a3b9b57d018ba267e4354e41e9491b93610b642d7d8aec",
+  "en": "Only the Radish and Argama left… and with this much damage…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d2a0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d2d0",
+  "sha256": "fa50356cc830ca4153f160397ed3cb269324389fea89b69f49ee5de155a69264",
+  "en": "Gunners! What are you doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d3a0",
+  "sha256": "92ef13e8750fbdc46aad19b0f17e0322583da0dfcbeef914bffad96cccbfee2a",
+  "en": "Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d3f0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d420",
+  "sha256": "a2e15046388741e97e1ff764820d934272cad62fa57a60d681fc8027a990c081",
+  "en": "Axis forces? Why are you here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d510",
+  "sha256": "3a12c10692ff21ca84fd024eeb6a99a24e1dd0e007ed3c803af6191489710ba2",
+  "en": "A foolish question, Bright Noa.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d5f0",
+  "sha256": "3a41be669999900e1fcf29f408f96eed7bca42614b181ad052586ad3e1f73e5b",
+  "en": "I told you we too were concerned for the safety of the Earth Sphere.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724d7e0",
+  "sha256": "d197d1547eb1d0ea0847fd14214ae8808fdb91eb07e5ea6052ed18d47557399c",
+  "en": "Axis will provide support. Rescue and salvage for now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724da30",
+  "sha256": "1f5cf5ef7abec0d8fa16e6206fd4a04549cc24702c150e72ce8db3be5cdc048b",
+  "en": "I owe you one, Haman Karn.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724db30",
+  "sha256": "8a29b3b8350f11b62a40eff9c611c5f12ead12bccd0e4b30a3c73f380c87056a",
+  "en": "Heh. The Gaza-C was built for this kind of work.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724dcb0",
+  "sha256": "cfa9f2a9598c8e618fc0b2899ca4cf215ea5cdd74a5cf5539bc0dac50b0e39b9",
+  "en": "More importantly, is the Macross safe? What about A-Force?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724de20",
+  "sha256": "1240b94ff28cb52efbeda0ba8e5f3ba3a59b03989c06eba38fbfe4f3a9915817",
+  "en": "Damn! Talk about a close call! Hey, Heero, you okay over there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e050",
+  "sha256": "03c9057ce15af5e2fac36b2ee0e0699c6102c532c199551a09ecec6a77b7c78c",
+  "en": "Barely. But Earth's fleet… Almost nothing left…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e1d0",
+  "sha256": "2d7152e0fba0d61f57680e93ce2ef7e2bd0291199ee2652c75170428f397d1dd",
+  "en": "Somebody! Help me put this fire out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e330",
+  "sha256": "17672f14397955f146bbe0060408e547b3b179b2a8682e40a7540a37b7d23221",
+  "en": "Hang on, I'm coming! Anita… Watch over me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e4d0",
+  "sha256": "07adfd3c6a678ca03a3c397afa360a55724989c372a8d55eaf39d75eb938126f",
+  "en": "M-Morimoto! Stay with me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e5b0",
+  "sha256": "97f3aea8df8865d23d34a11cb073592c937632e85872f9b9d9975098175067db",
+  "en": "I'm… in real bad shape…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e680",
+  "sha256": "e3e846eff84b5900ce8504eaf283b08c52dcbd9400f23eef079b2327a968a59a",
+  "en": "What do we do?! I can't get through to Medical! Morimoto's gonna…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e890",
+  "sha256": "7976f8f0e824d2ac478bddb61582aeb8073cf1684277db014d4424f32c62216f",
+  "en": "Somebody get a stretcher! Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e950",
+  "sha256": "65250ae065b23ab7989292feaa8324fc1ba14004992cd0546e6d5535956bf38e",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724e9d0",
+  "sha256": "fe8334789d0f016e5d3863f07bdaac91a311b47369465fcb73b3b0e174fc81d9",
+  "en": "Look out! You okay, Tonko?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724eac0",
+  "sha256": "8eba65a8de5f112b0d57b03f4e06fb1f43deb974598431ca52490c590dc47e96",
+  "en": "I wanted one more bowl of the boss's ramen before I died!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724ecc0",
+  "sha256": "d7f064d706572cd55ebbdd411cdd8c112ce4af9a6990b0ffd5dcf24f1b0cbf36",
+  "en": "Get through this and I'll make it for you every day! So hang in there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724ee20",
+  "sha256": "18aa1e0ffd0320586d9c6ba807f150db3e1bfdd8513ecc1ba66e51c89f265858",
+  "en": "Ship status?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724eea0",
+  "sha256": "84a73fabb1e044a545e97ba7689568d07e635fa8467a3baae4b682acdb8db3bf",
+  "en": "Heavy casualties. Some power lines have burned out. The Pinpoint Barrier's offline too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f170",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f1c0",
+  "sha256": "e0ee050927dd71793bf415c7a45738fb914e3f8f1c23fdf6f1cf5cf9c138191e",
+  "en": "Prepare to move out at maximum battle speed. Order A-Force to launch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f350",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f390",
+  "sha256": "93d281deab942fbaa7a83d22409001cfef2dcb0f6e0835574f726a52ec56370a",
+  "en": "Our chances of winning are slim. But we have to try.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f500",
+  "sha256": "c56ab703c17adf870dbd09ea2411194e9ad4b3a6c5f82c51cf71e0ead2b98f5b",
+  "en": "Aye, Captain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f5a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f5f0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f620",
+  "sha256": "463a4fa238652b38779e4e8feb5212354c8cdc06d214c9206e96ab0ab9d0cf1f",
+  "en": "Hah… hah… hah… Found you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f720",
+  "sha256": "5cadc1101fd84591924c124acc60b5114adea914cf5148bc71592a64b9f95ef4",
+  "en": "Hikaru…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f760",
+  "sha256": "00199a4f90589b45cbe99f8ac794774e7105daba862316022ec2bc9c3fdf58c4",
+  "en": "Minmay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f7d0",
+  "sha256": "bb3d1df960622eb078002d493e266f24dba28ca1036e63059b17bd162d8c31c9",
+  "en": "You came… You came for me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f960",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724f9b0",
+  "sha256": "68b50dc7c47528cfba0bfd4adba31440cfac77d2a35f9a7e70c56c0ad3b549b5",
+  "en": "I want you to sing this song.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724fac0",
+  "sha256": "9823ebdd249ca58cc399f45d0c83db785438f0a3fa85d019c254e7bf4e1046e2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724fb10",
+  "sha256": "848ab02cf90ef4452a2d215418a7eec0aa96c5852e154cc6b2d6fd5383d57d6f",
+  "en": "What's this?! Why should I sing a song she brought you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724fd40",
+  "sha256": "77c970cc7be28620a3a0f383ee9d0a164680f6a6e04ee9a511b38870ec0f2673",
+  "en": "Even if I sing it… we don't stand a chance of winning!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724ff00",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2724ff50",
+  "sha256": "111385118009789f9389cc99a48225ba26977d79d20c56b42607b91294bd751e",
+  "en": "Just stay with me, Hikaru… If we're going to die anyway, I want us to be together like this…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250180",
+  "sha256": "7213a2fb9513fb535ebc73cb01f4acb6961fd7a98ddf1ce5113daf824c6930de",
+  "en": "This is bigger than us. For everyone aboard the Macross…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250380",
+  "sha256": "40fa6a3c954fb6ed1c2ff407e337455409f6bcb58711d56c0547960e17c243a5",
+  "en": "For everyone on Earth, in the PLANTs, on the moon… Everyone in the Earth Sphere…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250570",
+  "sha256": "47fb52fa9286f089e36ff88f2ea06f0067db6cc1226a0caf2c5bd83269d71a8e",
+  "en": "What do I care about them?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250660",
+  "sha256": "6dceb33ba2d0f7c6d67400aff8ef9cc0699b77ec5abaa5f8f06d86b70b3f59bd",
+  "en": "Why can't we be the only two people in the world?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250800",
+  "sha256": "a6a8108c28f3f0505085b651cfe7cbc3347f68f2747c3acda9639523b15f878a",
+  "en": "I wish everyone but you and me would just die!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250970",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:272509a0",
+  "sha256": "98269105e80dd558ce6868825fa6fbec4a887d0ecff0fccae54214912fc81d55",
+  "en": "Ah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:272509e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250a30",
+  "sha256": "e12fb3ee4bf0ecddf5c4b252488c67368efdc8b3aff495500933a23ca24dff0d",
+  "en": "Fighting with A-Force, I've seen more death than I ever wanted to see.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250bd0",
+  "sha256": "26fdd2f2f32102540aefb949ffbcda4a1e6808beba86131dd417804855d09f5e",
+  "en": "The people of Area U2 and Europe… The people of Januarius and December…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250e20",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27250e70",
+  "sha256": "b35494f2983ae6265760e48f4097781d09073adee81e4ac23f384d42570f37a0",
+  "en": "Innocent people caught up in a war… They're dead, every one of them. Think of all the things they still wanted to do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:272511d0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251200",
+  "sha256": "4f96644857c43c15c6a614a0fcb69f43ac78837a0ddab3619acb0da21fe3113b",
+  "en": "You can still sing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251310",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251340",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251390",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:272513e0",
+  "sha256": "794ac7acab7c6c8c0eb1f4bc9544f8ebf62b014a5bf7f8aa8cc0fb9ec5d419eb",
+  "en": "I'm sorry, Hikaru.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251470",
+  "sha256": "6b6a262d6acf6497e7f0a2352e9e9529a9a6a9fd65590310dfb0ee022195b7b5",
+  "en": "I don't know what came over me. I chose this life because I wanted to sing, didn't I?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251660",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:272516b0",
+  "sha256": "c2ad779c66252f1f28f3cf27aa4c4a5b7ff79c03d041a1ad109de4e5b1baefef",
+  "en": "If I don't sing now, I'll be letting down everyone who died…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251880",
+  "sha256": "00199a4f90589b45cbe99f8ac794774e7105daba862316022ec2bc9c3fdf58c4",
+  "en": "Minmay…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:272518f0",
+  "sha256": "cf46667dded9b038e6fb410201d2c3031f8861b42ae16f7b6d209251f575c7c3",
+  "en": "I'll sing! With everything I've got!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251a20",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251a70",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251af0",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251b30",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251b80",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251bd0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251c10",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251c50",
+  "sha256": "3c1f3a87deea8c44c06444348ccb166689e489a9c6f767a510c18312010e87c0",
+  "en": "Yanagisawa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251c80",
+  "sha256": "150b94cc13c00de2f8ccb69cf3c3db1d0d1356e7a29d9debd8885eafa2d9b775",
+  "en": "Sugiyama",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251cb0",
+  "sha256": "eabb272d733520dc68cfedb03d3602256bac3ea5ab930958447fc16bdc7232a2",
+  "en": "Hiiragi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251cd0",
+  "sha256": "c2a558cce7ba62f203d2d1d18249afc0fa696b705a0ad58f007ea58e723bee80",
+  "en": "Morimoto",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251d00",
+  "sha256": "609125624b3cbaa1de4c36a84b96dbd2a087f849db1381078d03d8f20ed2ac30",
+  "en": "Hayashi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251d20",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251d50",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251db0",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251e20",
+  "sha256": "f986fb3e22f6b5c1f2ca348caaf5d56012341217e4258737f6a93fa4a0e0dee4",
+  "en": "Minmay",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:27251e70",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

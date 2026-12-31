@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:03e4c260",
+  "sha256": "cd737153dff2347f79c94ecdf4cfe5a6736cabd83963965b40a996a3c1f59130",
+  "en": "A second wave of Mycenaean forces has appeared to the west!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4c3f0",
+  "sha256": "2831570cbd7bf1b130525a40be3b1e097f1d6a7b259e64bfee9bc6f45f6e1497",
+  "en": "The other side this time?! Fast units, get over there and intercept!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4c610",
+  "sha256": "a215b5dde53ffa067dc38561c4a9f3446b13cb25932cb9f750034598e507e25c",
+  "en": "Those are… Are they throwing everything they've got at us, even the Mechanical Beasts?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4c810",
+  "sha256": "d81ab0d5e0db8d5700496ae7557745bfbdedeb8b46b59a2881a4cc6624cecd95",
+  "en": "They're coming in by air! Don't let them fly straight into the heart of the plant!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4ca40",
+  "sha256": "bc54fffddacdb2128b6fb5d53970cabe8c8b1237f1307fe4ded131370ab593ed",
+  "en": "What an assault… Is this happening everywhere? I've never seen anything on this scale!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4cce0",
+  "sha256": "a47fcbaa8b0b3ae2fda611476f8cb51eb45b9c86f036fd76ce092182b48ee8ad",
+  "en": "But there's no sign of Duke Gorgon or the Great Dark General.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4ce70",
+  "sha256": "a62812464bb92073a225829f1dd89fc7dee6a8b4540c0ed6f8a1035b6a4bd08b",
+  "en": "So this wasn't their main target? Or…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4d020",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03e4d090",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]

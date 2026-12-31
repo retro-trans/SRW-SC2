@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:1fec3a40",
+  "sha256": "01357e4f4cb8ce56d2d1b0047fa6018ab0576af985eef54ebfc2626036b3bfb8",
+  "en": "Impossible… That's impossible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec3b40",
+  "sha256": "23cc662ce9eb0f9890f31941d5bf225f58fc4d5d1ddd92d4b0ebba68e4d0d3a9",
+  "en": "We sacrificed so many troops to get our hands on this, and now you tell me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec3d00",
+  "sha256": "e597ef16e9b8178e491aa307b773ca182674a5188646f43311d68087f3c1bb74",
+  "en": "The results are conclusive. The relic is a genetic engineering device. A biological machine that reshapes living creatures.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec4040",
+  "sha256": "999d6c28bfb0d8c4857ec3ac18eac926fe6cdfd27017e4ec69a827c95ef97003",
+  "en": "As you know, we have any number of ways to modify genes on our homeworld.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec4280",
+  "sha256": "8e3b2a3d3d4b883b294f3145a18c301728d9f31be842b717a45c6cb682bb5a80",
+  "en": "We use that same technology to turn creatures from conquered planets into Magma Beasts. In other words, this relic…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec4540",
+  "sha256": "b02583a4ac58c101c8af784fca7208616e7556c14a87880b456d52703f31271a",
+  "en": "You're telling me it's worthless junk?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec4680",
+  "sha256": "990451522da2d4347168090a89f4e528ccf15bde489446020c6743d34be6889e",
+  "en": "Damn it! This… This can't possibly be the legacy of the Protoculture!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec4910",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1fec4960",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ }
+]

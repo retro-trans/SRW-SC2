@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:059a6d90",
+  "sha256": "607c73d70c2848b540f7964f36a03ac6047c73e4d6792b3ccfa11bd30bc5862d",
+  "en": "You're too soft, Char!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a6e60",
+  "sha256": "793fc4be6eff256f8203609160c3a63f69583ad2f7c52144f701d022e3213d55",
+  "en": "The awakening of humanity you long for… I'm offering to bring it about in one stroke!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a70d0",
+  "sha256": "e360e98b76f63e43aae33cdf96d9c6186f5d06588c18ac7976150b75531a454d",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7120",
+  "sha256": "7bab663415a351e5e50c090f90cf48292247f34001d63cd1351feaa98af991b0",
+  "en": "How can you change anything by doing this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a72a0",
+  "sha256": "1a9ab58ab54fabc93a8f8bfa640b7bb4142106e5e1f0cbb814ad56be91c1cdec",
+  "en": "You don't see it…? That's why you're a failure!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7410",
+  "sha256": "cacb56397fcaeb67f1e62e170f4fc632ca8d7aa75bfdb31f834072598785efed",
+  "en": "Don't think you can beat me, boy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a74d0",
+  "sha256": "be26d6d88f87c204259e245954cc36a7461354c9874b5aa9ee22844c364ae94a",
+  "en": "I can't forgive him! Even if it costs me my life, my body, I have to stop him!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a76e0",
+  "sha256": "a97bfdc9708c5db40842f45151649ae807f0acc7401cb0aea0afcbbb514a74ed",
+  "en": "What… What is he?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7770",
+  "sha256": "7df48d251643f7eddc353c9c1fbd7b05df65814c3b799a657795d7a954a14aa4",
+  "en": "Ugh… Uhhh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a77e0",
+  "sha256": "8a06de28f75f6db696cec7f0f313fc4ef463cc927e398f082d9c2af2a0e54f19",
+  "en": "Heh… Heh heh… Hahahaha… But I… won't die…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7960",
+  "sha256": "1484892f6863f59fe8e8273a6e9222ce7fa272e95ce15fd0176a8e2c8b8859cd",
+  "en": "As a witness… to history… I shall live… forever…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7ab0",
+  "sha256": "9366cf8eec4582379c53304d0d11997b3157805bfa07f6efdb0df95c25b5b7f1",
+  "en": "Scirocco… Did I get him…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7b90",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7be0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059a7c30",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

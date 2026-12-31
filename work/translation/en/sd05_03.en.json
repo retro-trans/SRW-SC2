@@ -1,0 +1,457 @@
+[
+ {
+  "id": "03:0ad85f00",
+  "sha256": "58403310033bbcaf5efbdb85fc003ee9297194172671f3d045b2a517d4a2199e",
+  "en": "All right, Great and Z are loaded!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86030",
+  "sha256": "0fb7911382d92c3b6c21c0b557651d41684b3345f1212e3b7b66f15886bac68c",
+  "en": "Great's got it easy at times like this. Those wings fold up…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86200",
+  "sha256": "5c5e30a6277a4ca47324aebe85f73adb62d6da3ee71a5a4a29cb9168b2c68a19",
+  "en": "Tachibana, you're on standby here. I can't clear Habakiri for launch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad863b0",
+  "sha256": "19c517a9d91e0e340f7b96434c700216614545fb571d0a882f8ffacab98fe85c",
+  "en": "What…? W-Why not?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86480",
+  "sha256": "a7106d62a97a23c90e8c892a9e144678124312e9f78d132b5dea6cff21883004",
+  "en": "First, we don't know if Habakiri can operate in space.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86670",
+  "sha256": "e1fd6d475005d125ff1c767e61ec8ebb449df36c9b7ce130e0c5e7f5d595655b",
+  "en": "Second, you've had no training in zero-G piloting, have you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86830",
+  "sha256": "e4a711706775018d8bcdc9ed7d619d75d1558c0df18ecd60fada80096c07f786",
+  "en": "For once, he's got a point. Sit this one out, Keiji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86a30",
+  "sha256": "326ee12de04218f9269f7107a7d72546623edc2b1f8883eabe2089844401501e",
+  "en": "Tell you what, though. If anything happens down here on Earth, we're counting on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86c80",
+  "sha256": "625574ae937533ef84fe83f7cb1ff50c5aa3efbf248849e0bfe9d99bcffc761e",
+  "en": "We won't ask you to pick off every last bit of debris we miss with that sharpshooting of yours, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad86f20",
+  "sha256": "fdd1bb3dd23a7ad54842cbf0c02f25a0359ddaf591a3b1cca9d9db9679d9aef3",
+  "en": "B-But… won't you need all the help you can get?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87090",
+  "sha256": "8357b2cbce65beed30c2c4bc7a3e9ebdbf1a164cf3e646e9b1cc0eee4ee6fea1",
+  "en": "That's why they're here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad871a0",
+  "sha256": "62f3da728dc58d0e55f2d1859228030e2300584746698944a5bd68c335468735",
+  "en": "They…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad871f0",
+  "sha256": "3f316df54998c01a386c198204ac6e34a8b7b8adf61ffccdf58c40e07cd13193",
+  "en": "The Getter Team from the Saotome Institute.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87310",
+  "sha256": "162b6610c2c62563f9801f81a365cdb55b6576123cb8b5e1d4ae818904d0a22e",
+  "en": "The Getter Team?! The ones who defeated the Dinosaur Empire and the Hundred Demons Empire?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad874b0",
+  "sha256": "a6c2b29b009406b4e2e73baf2f3733400a61ff011533200df92f900d2da455ad",
+  "en": "Then those three machines must be…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad875b0",
+  "sha256": "a424ed3749b81b029ee82c3832bcc2b068671273fc2a5d9522e97a83132b7969",
+  "en": "Come on, Doc! Why can't we launch yet?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87740",
+  "sha256": "3871dc1a009b024d6471c44f1789fd383d1d94481ff151118636978e47c5c859",
+  "en": "The Super Robot Act. You know the law.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87870",
+  "sha256": "4b9b7fb96ba36e53187871c3b4d5791f907a9de5e84de50379b34fc722c17d79",
+  "en": "No Super Robot may deploy without formal orders issued under the Act.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87aa0",
+  "sha256": "e2d4a7f3e3df6e3980d51aa9016b92c23035e31aeabd99c673a91a26b77419cd",
+  "en": "Yeah, but…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87b30",
+  "sha256": "78d1782d784670c154d87010b0e10f3e2e6df0b543d3267e6a7ffdf55b51361d",
+  "en": "There are exceptions, though, aren't there, Doctor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87c50",
+  "sha256": "bb92df39ef9c854e0180a1e53284f08958a783a8116e8d10011e4024a4c9a928",
+  "en": "For long-term standing assignments, yes.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad87d40",
+  "sha256": "82d4df9e3eb7704439ef7d1056d4be89063cd12908c64f0e7b1b8a3552e63d29",
+  "en": "Take Mimetic Beasts. Dannar Base can launch its units against them anywhere they appear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad88010",
+  "sha256": "ed96fcb0ed80c3b22516cbaa4841af0e6d843df50fe2f4dfba01c3aab25a339a",
+  "en": "If the Campbell aliens send a Magma Beast, the Battle Team can intercept it in Combattler V.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad882e0",
+  "sha256": "efa4e955129546936d35946ece611f7114d1fa682cd51e7d8fd963bfac00eb47",
+  "en": "A3 can also order its own units to sortie at any time to defend headquarters or A3 territory.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad885d0",
+  "sha256": "dee667148f1cf50c8dae3d919565fd29522f104ab162b599d808e6999a2529e0",
+  "en": "But this is different.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad88690",
+  "sha256": "be852d541e23442a3efad6fc5013c0eb80aa3123d8838f1c4d58b9a13839a6ea",
+  "en": "There's another exception, Doc. Saving lives in a disaster.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad88880",
+  "sha256": "1b0f6f18e3150a6de9c21841328c74cad96d676af49851c886c7f1b2c7a11f03",
+  "en": "Don't tell me this doesn't count. The whole damn planet's in danger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad88af0",
+  "sha256": "cb6334314dab7697464cc3630dfad33d0ffe4fae2d8e9b6114c5237d84d8a2bf",
+  "en": "True enough, but we still need a request for help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad88ca0",
+  "sha256": "40fafbc3ae858e0f07836ee7fe979d413bac1d0bd81c1cf81a7c3d185b95d72b",
+  "en": "The PLANTs and the Federation share ownership of Junius Seven.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad88ec0",
+  "sha256": "3e68f20fe1795967b289655ed2c758241954bb74b51e077716d840c86fd2c0bf",
+  "en": "We can't act until both parties officially request our assistance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad890e0",
+  "sha256": "ab1313fb55753ca01db914c0a887eab0a895b5ede71bc060cd6ab367ac8d7c38",
+  "en": "Damn it! We have to sit on our hands at a time like this…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad89250",
+  "sha256": "351319955469de1354cb38e20069ffbe7fd6df7eb4147a5117746dd1287a6dba",
+  "en": "Rest assured, both A3 and our people are still pressing the Federation and the PLANTs.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad89420",
+  "sha256": "e187d2ff7b94bcdff2900b7e1ff017b300fed065bb0e8002a18c7f1a3351ca0f",
+  "en": "They have just as much at stake as we do. I'm certain they'll ask for help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad89640",
+  "sha256": "2386c6c7219d2acff22c835c746e60487ae5df21e9700c35afe4308aa0457fe5",
+  "en": "I'll call the moment we get clearance. In the meantime, make sure the HLV is ready to launch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad898f0",
+  "sha256": "d51099a4dff68637593b1d9c3369ced5ff498526bfc87614b76108b54737b04d",
+  "en": "Roger. Over and out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad899a0",
+  "sha256": "d297e40a3440562dc060d6e42c5c457bccc4e991da06a834c820967c6f788ff9",
+  "en": "Still no go?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad89a50",
+  "sha256": "c692841c21e2d1b71df79d31a9786404cdd0c025ddcb3772123069f52364c58b",
+  "en": "We loaded our machines ages ago! We're all set to head into space! What the hell's the holdup?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad89d80",
+  "sha256": "20fa470cc4d2ae621aa359ea42c7eccdb8216e5f394dc5e39575e1db9f994cb1",
+  "en": "At this point, why don't we just ignore the damn Act?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad89f70",
+  "sha256": "57bec82ef5ce7a6c50d8adc7cdcc8a20b1bf79419bac0100cc901ab7d1fdeb73",
+  "en": "And what happens if we break the law?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8a080",
+  "sha256": "91d03646efc844256d05bbfee3ecfdb83a207a5a90c39c1a47c2816a2ecae78d",
+  "en": "We'd hand the Federation the perfect excuse. You broke the law first, so we can do whatever we want.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8a3a0",
+  "sha256": "140293dd994c385a3e232ffe10faddb6884a034c71afc24ebaf67a2e9e8e42fa",
+  "en": "Why, folks'd be breakin' the law left and right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8a560",
+  "sha256": "e4e003cb7e68761a0ecffb019542bb94a0dce78a1e7d5a76512de5c969b4f9a8",
+  "en": "Dr. Hazuki!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8a5c0",
+  "sha256": "1ab0e84c791099ec779fa8be91c68df1c68c13e06f1931820d6b302685f3907c",
+  "en": "The PLANT demolition team has begun operations on Junius Seven. They appear to be using Meteor Breakers.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8a8f0",
+  "sha256": "3fdf1b27d3baaf80e97976765a00cf2d126cc23c964dbe0c2b9591148d68aa01",
+  "en": "I see… Can you simulate the effects of the demolition? Run a second simulation in case it fails.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8ab80",
+  "sha256": "d20ab326c664785491e6e3a74d0fd1d0c92bf5f34da352f0bc9408c6ab46c84c",
+  "en": "One moment, please.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8ac00",
+  "sha256": "7af728515d8576bd17d7e596153d1ccb49d3a67d90ca60a5424df8e94ff1df5a",
+  "en": "I have the results.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8ac70",
+  "sha256": "35ba084d5f6b7271adf024bf65f0d021cdf5a726d92deb4876f1a6b7de0e5a56",
+  "en": "If they use them correctly, the Meteor Breakers they're installing now should be enough to break it up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8af70",
+  "sha256": "c0201b748aef61800dde768eb8a76285d9ff4e3a1f0f753e04ef43785b527ed8",
+  "en": "If the demolition fails…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b030",
+  "sha256": "524590f52726ad1ce4ea40ac9c77628cebcd146d1eb824dbb570df93daeddea5",
+  "en": "Th-The projected damage is on par with the impact of the ASS-1!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b210",
+  "sha256": "3072d2bf4c53b3c36151fbc5bbda55c6e8fc386d004c2e1a0bac3b48a3fbe0b3",
+  "en": "N-No…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b290",
+  "sha256": "408436b795f3243e0e6887c3cd39dac4a1aae7bdb52123cb8f533f47e47260b0",
+  "en": "The hell with that! How many times do they want to tear the world apart?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b480",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b4b0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b4e0",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b530",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b570",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b590",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b5c0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b5f0",
+  "sha256": "754d0cf72e2b51283f0b31990ff5805799864337073751b45a8520da16791898",
+  "en": "Dr. Saotome",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b650",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b680",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b6b0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b6e0",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b710",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ad8b740",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

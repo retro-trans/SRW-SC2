@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:2bbbcd10",
+  "sha256": "9b23ac5e9d12b8c10acf7c38ec0b0313b172a53d48b3d6ec47561fe744b515ba",
+  "en": "Hey, Ken. About those things we fought today…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbce60",
+  "sha256": "78c00e06f9bafe3827a61ac701b76458c54a5a67ac2b3fc96d5a44528327b867",
+  "en": "I know they multiply fast, but that many eggs…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd030",
+  "sha256": "4c07952a32c466e59c6012f5fc4151b67c21a4eb61b31a4ed5c5d4f243fd8a2f",
+  "en": "Good eye.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd0c0",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd100",
+  "sha256": "2e5291b193a5e8c3c6d86fe043179864e204fe7e3524f9a9e700d38f68a245f1",
+  "en": "It's just like five years ago. They might be on the verge of another mass outbreak.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd3a0",
+  "sha256": "fa4675b55cc22e6cbaaff11a7bce7a3f86713cd4537ebe4d7701bdd9d9ee3531",
+  "en": "Like in the War of the Giants?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd450",
+  "sha256": "7dc9e2333a1e6a4115db789b165c9b60cee5044b0c9c3c91be8e0bef209cb443",
+  "en": "If that happens… what will you do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd550",
+  "sha256": "de3656a02364081ab72093a67ba2a0f556c3084d9ed30d63b15a5425fee2742d",
+  "en": "Nothing different. Just means more enemies to kill.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd670",
+  "sha256": "07f15142ab3336e3aef69f0d7841c43165fe3d3c5c520010b2682f6bb23f0ac9",
+  "en": "Oh… Right, of course.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd730",
+  "sha256": "022c342936d12041d79e1d035906a724679dcc98e311008ec8c95e0f0a6598bd",
+  "en": "More importantly, we're running low on food.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbd860",
+  "sha256": "287f5bfc7c51fd8941fd7db22184e0cb283ff5255942e49d4105454fc4d77129",
+  "en": "There's a little town nearby. Let's stop there tomorrow. We can pick up spare parts too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbda70",
+  "sha256": "82be2533a74cb78160fd8a4ef24dab78ca6735befd643218eb3e6ebe6e0d3658",
+  "en": "Nights get cold out here. In town we could get you some clothes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbdbf0",
+  "sha256": "d21a0afe5f3ecc4a9cbcd352b352f0de988e34d26f0e33adddd6ebe89fa22c6d",
+  "en": "Lou?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbdc40",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbdc90",
+  "sha256": "8f94ef8080d538cd457b54e6df5caa0c4ff2ed6c57764dbaecf4a68ca67384c1",
+  "en": "Fell asleep, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbdd10",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2bbbdd40",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ }
+]

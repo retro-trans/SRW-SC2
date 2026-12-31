@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:1ea33eb0",
+  "sha256": "20300d40efb98151f633abdc5853aa0aeee92077066af55370a2e80e148e4d3b",
+  "en": "Sara… Saraaaa!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea33f70",
+  "sha256": "f70305572a41945df886040c7a7c830c3bbcdc9393ac2735d38ffd4e2d2a560d",
+  "en": "(It's okay, Shin…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34020",
+  "sha256": "ff92db3eb57a8d1f643953616540f6d7843374e70510856eecaa303882f31370",
+  "en": "Mao…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34070",
+  "sha256": "ec31b44c568d5dd83b402784d8db068fb3df76c2bde65001a424ab40724cb273",
+  "en": "(My sister's still alive. She's waiting for you, Shin…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34230",
+  "sha256": "c05e9f94e0b3ce147114e8e54a0dab46825ba47f4f977598cfc28fd0af6420ac",
+  "en": "(Go get her. Bring my sister back…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34340",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34370",
+  "sha256": "ca59077448ad5938df28d27d1ca879463ee6b96c7c3abefed3d8bd34d34e4ca2",
+  "en": "H-Hey! Kudo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34410",
+  "sha256": "b3256754ff9b9ea67575d170d440a6940c9adbb62b60d70c7a8a205bff67adb3",
+  "en": "Sara! Sara! Saraaaaa!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34530",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34560",
+  "sha256": "6c18db6c93d539d0475fdd47b492bf68c9798d000763b3e8ca2cced5dc074132",
+  "en": "Sa…ra…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea345d0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34620",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1ea34650",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

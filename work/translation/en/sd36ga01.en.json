@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:07175470",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071754a0",
+  "sha256": "b5f2997345f89f19ce409f0eb85484ac7e56a04a91fc23b950d414fb6d51767f",
+  "en": "Major Yakumo! The radar!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07175580",
+  "sha256": "9a432c6b852d0df26a7da9f1e828c964ab0f0be1aae96ec08a7108fd27ce4b04",
+  "en": "Damn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071755d0",
+  "sha256": "3071bf45b15d6b4411a8eec141242c3dbb34985033c4819273d0167f926d07a9",
+  "en": "All hands, listen up! That giant D1 has changed course and is heading our way! Stay alert!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07175800",
+  "sha256": "bc8df39b8bc68d31f7e001177c54a5cef10cb898b74e5e13c0fdc1d58d6d8ec6",
+  "en": "Giant Dolem approaching combat zone! Contact in approximately 120 seconds!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071759e0",
+  "sha256": "31e0aedc798d088cfa0f8184b0f56aa84c31ea2ac3a949fc5d56eda568e180ce",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07175a50",
+  "sha256": "c0afae9cdbcec48d89abc78ba78b1bbbeab3c8f318f03d20b1a91f6e8b58864a",
+  "en": "Commander! You should pull the Lilia Litvyak back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07175bf0",
+  "sha256": "f9214765776382d8e7e6c2b369f6b51612754a614ecb5e28359bc715d56c098d",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07175c40",
+  "sha256": "e110fc7097254d49bd74c040bc93f7af9509fc6f429f3790b7baa7847dfd1817",
+  "en": "If you get caught under that thing, it's over! You'll die for nothing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07175df0",
+  "sha256": "db3e7c089b10377a4451264b8e6e0b12496e16e8fd2dc0018f0a44b994f56faa",
+  "en": "Is that all the responsibility Commander Kunugi entrusted you with means to you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07176000",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07176030",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07176080",
+  "sha256": "97878a2bdafc869775d4fb4f42763b9d0f5b1336399e92ed491d8bce7667d5f4",
+  "en": "Understood… Lilia Litvyak, get underway! We're leaving these waters!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07176270",
+  "sha256": "2896eff8c3c494010d574ac582a3ed83153d71610fd0dc642ad0db34ee405b0a",
+  "en": "Lilia Litvyak clear of the combat zone! Here comes the giant Dolem!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07176470",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071764e0",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07176510",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ }
+]

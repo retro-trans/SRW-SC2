@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:0499ff00",
+  "sha256": "f3bb5545555ecd3aa40f5806202809008b97035b44e8dfc72216e744f73f4eb8",
+  "en": "N-Nooooo!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0499ffa0",
+  "sha256": "8c03fc3fa2fd444f38d9cf1a372c6941af468f77fe88df1bea1644dd31396b87",
+  "en": "Is this… the power of Mutron?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049a00a0",
+  "sha256": "29a76bbb0fde59dcfbee26b3ef8f9671d3a8a04baab760f5bf7eb7a5aa16e4b1",
+  "en": "Gwaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049a0130",
+  "sha256": "ee56a3cb5460a39703a7c56f7d2adcb5e455f0116db6a5ff3ad52d68ceb8b9bf",
+  "en": "Impossible! I cannot lose!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049a0260",
+  "sha256": "f7d78ba7dd0fb949d2d7e3c166c27a915300b0cf469e9b56f639137139f9389f",
+  "en": "I… Demon Emperor Barao… will never… fall to… mere humans…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049a0450",
+  "sha256": "7d08a712649e4ffb30eb612b7db9c2d8a5bf404d1faf4ec3ea36d27af6567c4b",
+  "en": "We won…? Did we really win?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049a0560",
+  "sha256": "a5a6e8bf84928ff67f10e02aa5eba74ef3464b6d8c1493ec9f1e5e7929a2df7e",
+  "en": "Barao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:049a05a0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

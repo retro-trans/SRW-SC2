@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:12203d10",
+  "sha256": "455226e1104deb2b2c07d0fff616caa658b837d28b6d5f1da1c1ac17aefbd120",
+  "en": "Me… flying a plane like this… Damn it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12203e10",
+  "sha256": "b4a22260db077d73e62bfe438234b961500ac0096984403196cf1a528d9381f0",
+  "en": "Sorry to rope you into flying us out there. I just don't know a better pilot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12204090",
+  "sha256": "3886c198370f8ef6f7162c0bf8c41146c426d3f9df37ed73242b3898870f96df",
+  "en": "You… Let me make one thing clear. I haven't entirely forgiven you yet, Haruka Shitow!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12204310",
+  "sha256": "c3f7185210d6655fac3f7acf1e1e8181e40a56c0536236e970f51cc096c75d04",
+  "en": "Oh, really? After all that barbecue and beer you made me pay for?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12204510",
+  "sha256": "e6220bfdda1e3d6bc0bea2d8773313b2c53a3cc9179b3f80c363fe39495d1631",
+  "en": "Th-That's beside the point!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:122045e0",
+  "sha256": "3855732730f9f91616874358eb08cfbbbbe29c784bdfce3e705e4d52fd21f1a9",
+  "en": "Everything all right over there, Ayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:122046a0",
+  "sha256": "cb939eface721a9c11bbc3d81969e5447ae5aa46273b18fee041f32a451a08f1",
+  "en": "Yeah, I'm fine. I've been training with Itsuki's help every day lately.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12204940",
+  "sha256": "d7550ade6d6a0abd86a0e8b59381ee4be76c9ba2d86840af579b98cbec4ee116",
+  "en": "The mission's important, but this is your first real taste of combat. Just promise me you won't push yourself too hard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12204c80",
+  "sha256": "d5393ca26fbcee46ef8bcb1501d82410123f90c3cb0c252580102e17b03070aa",
+  "en": "I never knew you were such a worrier, Haruka. I'm going to pick up the pace a little.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12204e80",
+  "sha256": "8a394fa2ca4e628a12a2f50757b83ed6ff91a4ec7804ba163a2cb93a75650871",
+  "en": "Hmph… Worried about the boy, are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12204f90",
+  "sha256": "6d12ba0db93319c5a31d8210a383a95be99235a46ea149988b0f7e96b761f7b8",
+  "en": "Now, who was it that threw her arms around that boy and made a pass at him?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12205110",
+  "sha256": "f9742115f5175d2601daaaf4bc2dec6d819800d96d52387023a73097e066ded9",
+  "en": "Th-That's beside the point too! We're speeding up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12205290",
+  "sha256": "c1dcdd6949e9eacdcf80a5371769fd013c1188555aa7f03d7650aaa95ed91522",
+  "en": "Eek!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12205300",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12205350",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12205370",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

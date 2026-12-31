@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:030c81e0",
+  "sha256": "a765e5722d2f3bf03118525fed514f92e0d6478beb0e1ee5f1863990bdb86faf",
+  "en": "Damn it! Into the clouds?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8290",
+  "sha256": "c14efd3e6bd0e8c591ce6022ff01532e7228199f2024d503c36169abcb3a4ae2",
+  "en": "Wahahahaha! Try catching up with me now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8400",
+  "sha256": "2a877a16d8b487a28cecec46f3457b29de9662f74f4dc94756d6cb2881bbe732",
+  "en": "Farewell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8460",
+  "sha256": "391b66d51fae3966b95d31ad0d55f46bcc81a44b5386e5b20c088d0bc05069d0",
+  "en": "Mao?! Maaaaao!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8540",
+  "sha256": "de3af02778aecf37df12fa812ce1a6c8bcc7cfae6b05b80e4ec6eb8cae821e25",
+  "en": "Gah! He caught up with Darkron?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8680",
+  "sha256": "273f1c9929c04da22283c9ddf20d73967c3a3de9b84708b80a7b0ba511df1ef0",
+  "en": "But it's only one fighter! I'll shake him off!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c87d0",
+  "sha256": "353b5996617f72a3dd04e187aff64d6f276312489f579adc4dec7d13e126775d",
+  "en": "Damn it… What do I do? How do I get Mao out of there without hurting her?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8990",
+  "sha256": "22fda17980f37be170125580900849d19136e149ae55316d679a7dd48cf24800",
+  "en": "No good! If I fire, I'll hit Mao!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8ab0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:030c8b00",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ }
+]

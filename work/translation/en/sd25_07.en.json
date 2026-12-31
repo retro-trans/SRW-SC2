@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:19022ad0",
+  "sha256": "a7be35ebbb0e2cabfc601e7996c2fd261d24234db0befe750cdaf61e1bb4e1ce",
+  "en": "Damn the PLANTs… No, damn Durandal! How dare he?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19022c60",
+  "sha256": "791c95560a4dd825c8ba92a0031a89a3541543d0d21c82d38c8e6e69f4670754",
+  "en": "Just you wait! With Nemesis and the Macross, I'll make short work of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19022e30",
+  "sha256": "bc3e385405dcfc47f61391ece89adda8571e90124fbdeb0540132def0dceabf7",
+  "en": "Yes, that's right! As long as I have that ship, this is nothing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19022ff0",
+  "sha256": "6dd08233ff145472a53b270ffe6cc5096758dec812d8624b3ea58dc3fc5eb7c9",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023030",
+  "sha256": "c73450f8955635b48d43fc81007f5cabb5a824994e00e03f850838f54c698070",
+  "en": "Why won't it connect?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190230c0",
+  "sha256": "8d09771ff3f6d7a85475423dfc8e431c9b327996c128f425330d4e56a45b1ea0",
+  "en": "Enable voice recognition! Connect me to South Ataria Island!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023200",
+  "sha256": "e729ebbb516a461f470bbd849c771ceb7bad824c3ce680c46e058c6d4fb30e68",
+  "en": "Communications with the requested area have been cut off.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023350",
+  "sha256": "e360e98b76f63e43aae33cdf96d9c6186f5d06588c18ac7976150b75531a454d",
+  "en": "What…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190233a0",
+  "sha256": "17f62eef8f94f06bb0c96183c82e81fc29df3b311537b140402bce92550ce683",
+  "en": "Damn it! Then I'll start with Nemesis! Bring up my direct command interface!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023620",
+  "sha256": "39bb53697f139dae1354173e8d8c7d31a75e8e2558a01e5248f2d04ed013d7b1",
+  "en": "Control code Djibril Alpha! Issue a priority order to all Ascalon units!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023870",
+  "sha256": "60bebbce336a294968b70d5a8f91d3f50dc56dcdfa8e638f39ea1769c580bf48",
+  "en": "Invalid code.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023940",
+  "sha256": "94b6c75493793311db27d9ffad7c6c1895ec1d8de49943dc9efc48e231a830fd",
+  "en": "What?! Impossible! Try again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023a90",
+  "sha256": "4fd6771f766d288736369f535fcd0319dc366fa03457f68af974fac591a29f12",
+  "en": "Retry failed. Invalid code.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023bd0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023c00",
+  "sha256": "85ed4d6a7f1588cbb32371dd7d26f92056132306b250df380feca973e465797d",
+  "en": "No…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023c60",
+  "sha256": "58e5abc43034c0e151014b9b81bac183e802ea83361294f9100b7074b036a1d1",
+  "en": "Y-Yukimura! Soga!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023d40",
+  "sha256": "6b8c81dedbdaaaf9e34f591c2e946c74c9c7d38eb9000e68312d44f1b32cf5ed",
+  "en": "You betrayed me?! Me, Lord Djibril?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19023f30",
+  "sha256": "7cdd84cd297ef52efd38220414655899364bf80ec2ffb5b58a421eaf90a9421b",
+  "en": "Mark my words… I'll make you suffer until you wish you'd never been born!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190241c0",
+  "sha256": "0910c2d839d0ee50197000b6e1db8118e0b295e87618e9aad9808761b6dea85a",
+  "en": "Get me a shuttle! Now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190242e0",
+  "sha256": "282507354f27ef912e35e2b25e8ecaef45f321b39bb831eb6121877d7c2b04e8",
+  "en": "Yes… There's still one way. If I can just get to the moon…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:19024490",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:190244f0",
+  "sha256": "7430c43e0f3d7c9d047c2e18121c0bc08d05833a2ae85c0d43174c33febc049c",
+  "en": "Computer",
+  "name": true,
+  "status": "reviewed"
+ }
+]

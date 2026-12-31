@@ -1,0 +1,268 @@
+[
+ {
+  "id": "03:20e6dc90",
+  "sha256": "ed4f925322fdbf806dbed55ba5a973492ffe970c4def12a6def70a63199f3141",
+  "en": "Where… am I?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6dd20",
+  "sha256": "ffba965b41a939d94972c9f5babdae7735949731bd48e2ad9377945be515485b",
+  "en": "Hello, Hiroko.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6ddc0",
+  "sha256": "ba3f00bd02f85d006d581d313de7552f69555ab7f778f0d34ab2a57e6957d7f7",
+  "en": "Who are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6de30",
+  "sha256": "6a5f15a7452a916ca58c1b751e2532be9c3ed331cd5ae7885182ebb58aac0296",
+  "en": "You've forgotten me? How cold.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6df30",
+  "sha256": "4b29c19388f98277036b9536289e51b1495816c938acb8d55c48550aa7bb8850",
+  "en": "What are you talking about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6dfe0",
+  "sha256": "3e0a9ce88eb0c7b93bba2890036591e680ca96b0142065d0e42cf65c9699ca24",
+  "en": "You can't see the truth from inside. But you went outside.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e180",
+  "sha256": "4e17811cd0806ef9b9ad09a54640d4a3214e235aeecab65d484807d4f9d1191a",
+  "en": "Now you should be able to see the truth… to see the real color…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e340",
+  "sha256": "8beeca2dbbf5d6302136a4d7f9a85335729c14949a4bfb092525eb6eeecef927",
+  "en": "Look…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e390",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e3c0",
+  "sha256": "5650212b18d64949bdc415c1b13a26940c274dbf5e103d3288f8badb190b79b1",
+  "en": "Who… Who are you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e470",
+  "sha256": "d55b129fcc5eb60c6a7570e34defc0eac04435be4536228dfeb878e0bd0c90a8",
+  "en": "Hee hee…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e4c0",
+  "sha256": "cfa633d88d38e94d72fad011afa42908cb457f2eb5c2a3c7bbb1081db363da3e",
+  "en": "Aah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e520",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e570",
+  "sha256": "d4d332f623b53a4169f7d4f4d8d874be64693632e9b3e2f7222aec389b356bfe",
+  "en": "A dream…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e5c0",
+  "sha256": "ec6cc161ed0fd29d5e14594080c03420a2a5b8e10f456be99fab43226cc8e068",
+  "en": "Are you okay, Asahina? You were crying out in your sleep…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e6f0",
+  "sha256": "85deb1a58163b7d60e691d30374bfc665ad248012b6318b08ad323da00a8169f",
+  "en": "Yeah… I'm fine. Just a bad dream. I guess I dozed off…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6e910",
+  "sha256": "00628b2c0dae7ba58d83315023fc3e9bc1cfe335e043a65243649225c5e491d1",
+  "en": "You must be tired after all. Get some rest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6eaa0",
+  "sha256": "9e21279d8b057a1d8ab352b68de0c2106da784a8521874aaa346b39bcf3ed4a1",
+  "en": "Are you going somewhere, Kamina?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6eb60",
+  "sha256": "d3ddb9b9d9350f7a3d1e2b0fa7afcfa4ab91af159bc04aed228ccf15a37affda",
+  "en": "I thought I'd look for part-time work nearby. Something that pays by the day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6ed90",
+  "sha256": "3c5ccb559fd877b2a505ba70df203d652019b85662993bc89a5a66a77e720a4f",
+  "en": "A job? Kamina… Are you doing this because you feel responsible for me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6ef20",
+  "sha256": "6c1654a273c6673a7cef551bdcd48f89b03e88b5b8be534316816eaff529c744",
+  "en": "No, Asahina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6efb0",
+  "sha256": "c52264076cebd60bca176e0eb2bdb158075f8af90cc5d8258a6dde72999ccbab",
+  "en": "I know we can't keep this up forever. I just…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6f200",
+  "sha256": "5a0dd6d56f5f0c126750fa49a933617a9226894cbcc9c8123ac9f1cd2c09e97d",
+  "en": "Just what?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6f250",
+  "sha256": "f2da5555d4939a981c61c0b6d7e840211e040dee71811982b6baa66d38d722b1",
+  "en": "I need time. Time to think…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6f380",
+  "sha256": "797ffd249160cd39ba3293f4aa2831bd8e45b058def51cbcc7edb5a5fa7a914a",
+  "en": "I don't know what to do right now, but give me some time and I think I'll figure it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6f5c0",
+  "sha256": "0f1c80af0629b50f2d1a5d9bcf1b31f76b1c354607fcd387bc5eab583c01c7fd",
+  "en": "Kamina… I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6f660",
+  "sha256": "ff23bfc8eb3b12cc506b1e8b4b9feb584b96c0677c80e16c8ccbf877b044bff6",
+  "en": "Don't worry. Someday I'll use the RahXephon to get Mamoru and your parents out of Tokyo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6f930",
+  "sha256": "bd18b504baa87d0f91a79e66d50492d0e8e41214f2e8c8a47e1a93d09ee7fb32",
+  "en": "Get some rest. I'll be right back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6fa30",
+  "sha256": "a6e427bb6b6e91a98ab4ee82aa49dfe46233ffdcca98dff5f7fb5be247686644",
+  "en": "My… parents? Who's Mamoru?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6fb20",
+  "sha256": "9e8d11bd83fcb35778cd82fae24be879bcdc160d81ff5358bb9f668a9da54383",
+  "en": "I just realized my family is missing from my memories.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6fc70",
+  "sha256": "271040e618db31f4dd92a6e738edfb476e2fed969926bfbf747632a9060a2059",
+  "en": "Who am I? Am I not human? Is that why my blood is blue?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e6fec0",
+  "sha256": "13483b1f59393da3fe916326f407a40c2a76b68fd5d0ef0117af51f4cd86e1c1",
+  "en": "I hate being like this. I'm scared of what I might be if I'm not human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e700b0",
+  "sha256": "cfc1381f7aa7509e9e1ae7f3d4ab568bbadfe8e464dc88c1ba687dc5624efc3f",
+  "en": "If I told you the truth… would you still…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e702c0",
+  "sha256": "58297a0fede93850ce7a3105967b9e87ad80fda82430083e82f75ddc70f82207",
+  "en": "I don't know… I just don't know. Only one thing is clear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e704a0",
+  "sha256": "16b4dfe7247e3d5412ed9de51c86cb0e9421c90b4577e6e62e5094e6d3e1c7fd",
+  "en": "I don't want you to hate me. Not ever… Never…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e70630",
+  "sha256": "9cadf34bfc044a1eabd4b8beaf29ef1f02072538867bd65c9c4f43ab8701057a",
+  "en": "Asahina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e70670",
+  "sha256": "089e704d2356e85dbaec79516fe1db98001d126128c6bf88536e8dc3369a2557",
+  "en": "Mulian Vibrato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20e70740",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

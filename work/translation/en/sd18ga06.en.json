@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:03c49370",
+  "sha256": "dfc4c58af527b3b5dfedf3c75102c7b2dbe9262fae96cd9bf09d4c95307d0f4c",
+  "en": "Is that gap in the blockade still open?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49450",
+  "sha256": "e1ba1822734698b09228bfac192a60fca813b4afcafd7708e8a0d0d168115ab7",
+  "en": "Yeah, and it's a big one…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49520",
+  "sha256": "0636d8856377bc38630f81b8c7f60375798eac8fc45389e2955850cd3631fef3",
+  "en": "Then let's go straight through! Full speed ahead!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49680",
+  "sha256": "445954846b7ee8fdde01ca204371bddc53c9722ad88325016fea14ba859cfe6c",
+  "en": "We're pulling out! Stop, Stella!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49760",
+  "sha256": "4c88a294dfb457c98bf85631eb39fc4993a9e9306616c9de50703a5b0eabe7dd",
+  "en": "I'm not… I'm not done! I…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49840",
+  "sha256": "7731f5dd0e369841d8d46f3b9c4da93d1e7686f0c17d235e7914d26a412c9448",
+  "en": "Stella!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49890",
+  "sha256": "727d9123e83278c92a3ab56ac900b4071b0940d9de1e2df1299e09ea7c696fb2",
+  "en": "Fine. Then die here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49970",
+  "sha256": "48410e8025c023b10c5a3d6425265b4cb6a6ec74a078b9d846474a9dbb37a324",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c499c0",
+  "sha256": "22d60a31b4ea14f60d9672f01aa185e0ea242892e7d12999907144a369511abd",
+  "en": "I'll tell Neo you said goodbye.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49b30",
+  "sha256": "e7a3c4c82cd6498ba07d18256305f7cd78b40e4f060235721457ae6cfdaa7b9b",
+  "en": "Hey, Auel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49bb0",
+  "sha256": "933285de4da70ac7fb6606a5420b5e5c2a10d1aae12a062c35d978791da96171",
+  "en": "Die…? Ah… ah… I…! No… Aaaaaaaaaah!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49da0",
+  "sha256": "7c05cedf444c6dea6557c92873a7fc8a578a6f3a2d42495b70703b3d3afef90f",
+  "en": "Auel, you…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49e30",
+  "sha256": "49b116a4b9b15382a00594363020a291c63d8b8d6b86f326c6b5b13da91194f4",
+  "en": "She wouldn't stop! What else was I supposed to do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c49f50",
+  "sha256": "f909a4335e57b8c301c0074da73be31d2b576fee38bc16dce0bd8748d89a715c",
+  "en": "Shut up, idiot! You just made things worse!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c4a030",
+  "sha256": "2c740f421e170fa81fe1ce72cb70e0d8e5b4a5450eb225de4ff336f6a51651a7",
+  "en": "It worked, didn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c4a100",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c4a150",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c4a1d0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c4a230",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03c4a270",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

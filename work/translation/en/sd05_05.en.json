@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:0b01af10",
+  "sha256": "123bfa3af23509909f1c865a40f6d623a2c5c08eb480cb5d09b8acef81ca4ee7",
+  "en": "The PLANTs made the first move, as expected. Quicker than I thought, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01b110",
+  "sha256": "2ed97c8f83ba6f886e5524c9b8f875d7448f4539fa3909080c8f990e98b33cdf",
+  "en": "It's good news, certainly… but it puts us in a delicate position.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01b250",
+  "sha256": "2a08193657aceca8400c6a72f0810f63063d969bb27d48b50b5a1fd4fea0fa50",
+  "en": "Why? Doesn't it mean everyone waiting on Tanegashima can finally launch?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01b470",
+  "sha256": "c8048927949a9753dc0993f82ca4c6b8adbb2cfdf1f138b37b312a80dc54e188",
+  "en": "It's not that simple. Only the PLANTs have asked us for help.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01b670",
+  "sha256": "ae6303209fd7906a8a1cae0f34602c4457909621e7bb83e7b9064fd1adf4639a",
+  "en": "Act on their request alone and we might as well pick a fight with the other owner, the Federation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01b990",
+  "sha256": "44d3fe9869c9289930af0ef022ad850bd233b73117cfda5620c20a5b2404298c",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01b9c0",
+  "sha256": "e6fb3fad370e20e8fac7b5ce8f6df118141ac5b10f10d6622406f77b2d3ff735",
+  "en": "In other words, we have to be prepared for the consequences.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01bae0",
+  "sha256": "edcd77f9b71dca2a8938ae5850c3384ebd4165563c67a4711db406495611137d",
+  "en": "We have to accept that this could put us and A3 on a collision course with the Federation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01bdb0",
+  "sha256": "2520f949f8018cd69034e24468ab69abf897c1da62edc9faf0a1c8b33caeb739",
+  "en": "Fine by me!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01bec0",
+  "sha256": "096b871c16078bb5bdc7dc508f7e14e47fb50b934b649b1ed01f361d1cfca5be",
+  "en": "It's not as if we've been on good terms with the Federation since A3 was founded.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c0d0",
+  "sha256": "e57e6e6d6934d22f53c35b5d92751008f6648ce0b43743de53adb088f3f8dd39",
+  "en": "Message from Tanegashima! The Super Robot team's starting the launch countdown!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c2f0",
+  "sha256": "f0edb02b391279c6646a94ce06453bba15531f8710c52889c79a4894e62141be",
+  "en": "We're counting on you, everyone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c390",
+  "sha256": "13d72186c8f8961fe11717c18756e974fe0b3e67e77692157fa495a52bca7607",
+  "en": "Now let's see how the dice fall…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c4e0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c510",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c540",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c570",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c5a0",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c5d0",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0b01c600",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

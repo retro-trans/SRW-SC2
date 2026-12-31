@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:071348e0",
+  "sha256": "06dd73e4eefc8f6d4887a9e4787202053359d268913e9f98f32117d4c486cd41",
+  "en": "Alien Code 1! Multiple Dolems approaching!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07134a20",
+  "sha256": "8d5a9ab8b9f3561032b1db3efa64866581f0c5189b551c4fa5fb07be7ca32db5",
+  "en": "There are so many of them!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07134ac0",
+  "sha256": "d594f2548b4d766ffb65124cc3c1b9fe9ae465066e54c8b0a5b1ce38fd0a69d2",
+  "en": "We're hopelessly outnumbered… We'd better fight like our lives depend on it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07134cf0",
+  "sha256": "bf493fd1fec96e91323f7400c905ab195d1a6cc15513ad6300c16501e659fe64",
+  "en": "No suicide runs, Lieutenant. Come back alive.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07134e30",
+  "sha256": "ec1b091c6b9e445f9f596b447ed2871ceece581c643eec67956a41f36f270fb0",
+  "en": "And if I say no?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07134ed0",
+  "sha256": "e86dc2f889c3c8b1106454f4d445a9931dcdd06c1d39e537d0a626a8295f2e2d",
+  "en": "Then you're grounded.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07134f60",
+  "sha256": "bf8984563e74d4fcbbb04a0fd9adfd376fe118a729a7458de61b287fc06c9e74",
+  "en": "Heh. Major… No, Commander Yakumo. I'm not that much of a fool.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135160",
+  "sha256": "462d3c14d0227a3bdd5b4487da725e27b24cab5965cb6cf6798a166cabfd61d5",
+  "en": "I trust you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071351e0",
+  "sha256": "2d414a32139f723cb994dd9c1492c983f1dce05ab0cc7f54e0ab879da885c6f3",
+  "en": "Thank you. Alpha V1, engaging the enemy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071353d0",
+  "sha256": "b4af1192b0f571972c96b399df97036973037a1712e0ed472d9f4a62b13bac3a",
+  "en": "U-Um, Lady Maya…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135480",
+  "sha256": "08ee336dcbc600d94a5dc4d6bb5a7de32656d12c7f4fa7fd367a81b761bbffae",
+  "en": "Are we really doing the right thing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135620",
+  "sha256": "d17043b27186b8d7f1cb9fb5973c4082035d901f866847e4b7de25c2713a1916",
+  "en": "Will this… really bring about the world as it should be?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135790",
+  "sha256": "a7acf58c5ee9e67969518ce74e0f46c743efdc0fc77eae96eea0a8b741d5a3ed",
+  "en": "Miwa… You have nothing to worry about.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071358a0",
+  "sha256": "f44aa62bc3cdd14256e87e54105641ff03b07818829632ee3245ab4ae76ec20f",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135900",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135950",
+  "sha256": "22ba215465b1874464aa36afca6866cbfcda12e6677e7972ffb9c83ae53d7beb",
+  "en": "Eek!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:071359a0",
+  "sha256": "a46073f3a8b9b57eabacd57916f3014205947bef7b20075e5b370611c6a1fe23",
+  "en": "You will do the right thing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135ab0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135b20",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135b70",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135ba0",
+  "sha256": "c9db04d581b6ffa8a211702ac41f05d0f7212a1512910c60375de119c76a9a38",
+  "en": "Miwa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135bd0",
+  "sha256": "993fe0312ded8f5d83470a3e290e9924eae5c6b59d9fddee440c8d080bbe825c",
+  "en": "Maya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07135c00",
+  "sha256": "463ace9d34e2405d96654d66be11f409277a5e1f2e0d6c514640361a9e896ca6",
+  "en": "Mulian Allegretto",
+  "name": true,
+  "status": "reviewed"
+ }
+]

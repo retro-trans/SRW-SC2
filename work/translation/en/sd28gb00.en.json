@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:058d9b20",
+  "sha256": "3a49c767a8b77be0d010f1f7ac8561f0ba0d91932dcb8535c435d1df5152bb1e",
+  "en": "Heh heh heh… You took this route, just as I thought.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058d9c50",
+  "sha256": "3c98a01d4606cc64fe1903d591c75c7994be26b1ce492e01c3ebb580bbcc2a2c",
+  "en": "You! Did you fire that beam?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058d9da0",
+  "sha256": "68430aa8bef3131a414b1c9ca147359ab6d17dcf1b9e7fb39d4209ff1696979f",
+  "en": "So you were the one who fired it, Paptimus Scirocco!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058d9f30",
+  "sha256": "af5887c675f7cb69e799a58dff39aba3b956860d904ad8f21ac238f749a8688b",
+  "en": "Was it you?! Did you fire that beam at the PLANTs?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058da090",
+  "sha256": "039e76e2d314c89aea19ddaf4da7322082ebcd259d07df6f51431d265574ef91",
+  "en": "Paptimus Scirocco… The man from Jupiter! You're the one who fired it, aren't you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058da2d0",
+  "sha256": "ce4f6f63fe2ca4e77f0c7da1a2f2af553373713e323d9b4e71221852bd29ab41",
+  "en": "Me? I didn't fire it. I merely made all the arrangements!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058da4a0",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058da4f0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058da540",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058da590",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:058da5d0",
+  "sha256": "cdd8c381b4310c7f1313a28dfadd23b54614d0640bac6a8857859adb16777513",
+  "en": "Emma",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,261 @@
+[
+ {
+  "id": "03:214e6540",
+  "sha256": "2dddcd1785fd60b96566ffbbaf36675acf14ecc992c79ac356526ab4af79239e",
+  "en": "Is it safe for you to call me here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6670",
+  "sha256": "9e8563914c6904f713d7b12b0f9666e3cd22e662ed4b56b57ad95a024f17436c",
+  "en": "Yeah. Dr. Kisaragi let me use his line. He said the White Snake won't find out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e68a0",
+  "sha256": "50221395ac6225d37c6171fc374563da68a1c718d702b35f7c738aef0449fff1",
+  "en": "I see… Itsuki did that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6950",
+  "sha256": "8291a2eb49ec6f1291f50e3e1288eacd2761173a3412f9dcecbf14bbda0131a9",
+  "en": "Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e69a0",
+  "sha256": "61185c23c010114fc8176a978ef8d56eb486fd6f75524a647d6230a268e33535",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e69d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6a20",
+  "sha256": "2f5f6522070734d8027162d489adce2342b779e646e84df35f60c186580dd350",
+  "en": "Listen… I don't mind, you know. That you're… um…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6bb0",
+  "sha256": "be8043bc90e320b1261e8949cf9b9676c5fa506aa9db40359adbf648f2aae845",
+  "en": "A Mulian?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6c60",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6cb0",
+  "sha256": "8fca3ed59c2a9d87e00a97d583269c253d2e1aa30c58edc61fbbb3f844bd6701",
+  "en": "I don't mind either. Not anymore.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6dd0",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e6e10",
+  "sha256": "b33baa629ea65723056c69b622eb436790dca2509d43f0cd3789afab373b9632",
+  "en": "A lot's happened since then. I've spent these last two weeks feeling pretty low.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7010",
+  "sha256": "fe4362a415b3d64ebac6a591aaf6c1254fb936cc5e0f79478b7389c8c2cbd75b",
+  "en": "But everyone in A-Force has been there for me. And here you are, Megumi…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7240",
+  "sha256": "1916343bff03d78561be1892331ba5b212835d95a08f790fcc04a5e6770bbfdf",
+  "en": "I haven't really done anything…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e72e0",
+  "sha256": "e0ebd534b1cea80776da2ee79c5d2856436d41c28c467794d9b1dd2c73062b14",
+  "en": "I think… deep down, it'll probably take a lot longer to come to terms with it all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7550",
+  "sha256": "693c4517e778f451fc5cb104aa9e0cef2ec11e56fa65c6e9dda010d2849c28fd",
+  "en": "But I'll be okay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7600",
+  "sha256": "3f2dcaf04760be2f14a238c03a14361c589c905b1048e693b0bd1224210cfa81",
+  "en": "I'm glad… That's all I wanted to hear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e76e0",
+  "sha256": "185ab891bca3fdd49b860d408a611fc12fcb5de6c7a0ecd3736c7690afc0f24c",
+  "en": "Oh, say hi to my sister for me. I'd better get off the line.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e78d0",
+  "sha256": "64941df3b514e38b7ca78365b6647d488fc2a89afe7025f1de4d5993be1fe0bd",
+  "en": "Yeah. Say hi to your uncle for me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e79c0",
+  "sha256": "e7a66ebfcc241feb0d328d07903d96614a914e6f6fe8b6689b901b15b8a3bd95",
+  "en": "How long are you going to hide there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7aa0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7ad0",
+  "sha256": "cd4b96c9b393d67679da97ce13c0dc9782a0de6a3be524f156d9069e60619011",
+  "en": "You knew I was here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7b70",
+  "sha256": "413249922500962a119e103da07e4f7b3ee235ba51259fe1f2e405b3e3cde078",
+  "en": "The whole time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7bd0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7c20",
+  "sha256": "ea5b6bfc7a2ab2a375ed581ab77aa54d86f94aa2913f7a6365cb21ec31afcd9a",
+  "en": "That canvas… You're painting? Did you bring paints with you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7e30",
+  "sha256": "5de324ff2dd14e36928db73d3c55342dee08343804bdd3d0fc2c84f7841cf355",
+  "en": "No, Daisaku lent me some.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e7f60",
+  "sha256": "6965562ffd274484d4b3c69abf45e872f42f29871393dca66baacdb54014cb6c",
+  "en": "I'm sorry, Haruka. I said some awful things to you before…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e8100",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e8150",
+  "sha256": "3608db0ad172ac91352e71722a83694ed51845e35943ee0653a78de4c7981381",
+  "en": "So… I'm sorry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e81e0",
+  "sha256": "102bf1bf00bd8756aba08b4a60e46c1f93ce085361360c547c1729371bfb5ad1",
+  "en": "It's okay.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e8230",
+  "sha256": "9cc8190876a56ba97ac6b8f31dae64db13e9d2cad643a6a32fbd00aefd456ecd",
+  "en": "Hey, when I finish the painting… would you be the first to see it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e83e0",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e8410",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e8460",
+  "sha256": "51142ae0b37f385d78a07836d90d134ffb7cad720edd2d0922943d35cd5f424d",
+  "en": "Yeah.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e84c0",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e84f0",
+  "sha256": "da1fc279b5e2a811b81cecf9df0d572f16afbfe56e48ff7b6e3e7f6ce07313f0",
+  "en": "Megumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:214e8510",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

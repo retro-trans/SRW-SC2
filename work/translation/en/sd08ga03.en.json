@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:0192cdc0",
+  "sha256": "0850d3f9698553e661d27661ce69d4e44db4a2fa2c46b3d5b3f86a6b29f7049a",
+  "en": "Oh no… The passage has shifted!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192cf50",
+  "sha256": "7532899bcf849a8c305d64824825b3b9931c19e622e171e2e867cc42b949aded",
+  "en": "What?! Why?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192d000",
+  "sha256": "1a56c47d5bb9363e29d87ba1a562e0f9f75bf3702f0edf49ebe39404ab062fe2",
+  "en": "The passage is inherently unstable. Its position changes from moment to moment.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192d220",
+  "sha256": "a2fde3b84ee53265c2c5366b1d7be7c4bae786f2074ba7817413a39298db4429",
+  "en": "I'll show you the next position. Come, there's no time to rest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192d3f0",
+  "sha256": "fe956fc77aeb0f189f0ccfc7f03453325a9dfc94780cf45700001f995af9eb1a",
+  "en": "Damn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192d440",
+  "sha256": "80713a64bf8feca835fa17032825e45a72f81794282254c8e97f16e78e17b4c4",
+  "en": "The passage has shifted again! Try once more. Hurry!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192d620",
+  "sha256": "414a7a26850c6abc3078344d044d0eaa32193b7691475bf851b4c625cac81753",
+  "en": "The passage has vanished again. It seems to have moved elsewhere.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192d800",
+  "sha256": "af8c7e9cc9fafa50dfdf6f085c9e7ae4132c9a221346f1d01a47e137b539587f",
+  "en": "The passage has shifted again. Change course at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192d9d0",
+  "sha256": "e6c8a8e420f94e53731077a76296c183cbb4c9ac2f03325e8a803ec4db10a72f",
+  "en": "Here…? I don't see anything…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192dac0",
+  "sha256": "eb0d83240cc6ea495109c04e513204e9300d392a3bbd23a315c2b43937946ff0",
+  "en": "This is the place. Show, use Dunbine's Aura Barrier to fix the entrance to the passage in space.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192ddc0",
+  "sha256": "6497280eeadb3d7a654ff392ba66c4539ecae201781d98978d344cb086f329ec",
+  "en": "You must stay here until everyone is through.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192dfb0",
+  "sha256": "bd30b5f5de23b9e68168f435dcde24099b9e3721f860d681a701c7d0eb472a80",
+  "en": "You want me to leave myself defenseless that long?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192e090",
+  "sha256": "2ee52ebd3cfc4b773b524a0239791ff3d8ed7f0a9cf37326821d74c370f6ffff",
+  "en": "A Holy Warrior should be able to manage it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192e190",
+  "sha256": "64f56b0bfa8f017488939a292f52302a93aed87a5079c671f560ec4b8e7c2805",
+  "en": "If I have to…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192e200",
+  "sha256": "7839481b490f82282ee3ca088bed6dd652da8b026d1be654ba299387c89f1d7f",
+  "en": "All right, I'm here! Securing the passage!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192e320",
+  "sha256": "18bb6f7a15de4d94a7f7c4b170a08bbe8e2fc16996128972a6ea4d167064ef9d",
+  "en": "You must stay here! The passage will shift again if you leave!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192e530",
+  "sha256": "abe66b1c16224b08110d8b48a50f881c31e1c6686d7702fe0765faaa50a49f01",
+  "en": "Too late… The passage has moved elsewhere. We must head to the new location.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192e7d0",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0192e810",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ }
+]

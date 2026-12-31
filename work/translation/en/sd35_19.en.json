@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:240ed250",
+  "sha256": "68bbffa4241d2a5de121115d7ef7534cce6e3e7a3c44cb448e7f669f67e3dbde",
+  "en": "Heh heh heh… So Gilbert Durandal is dead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240ed3f0",
+  "sha256": "7a577393c630c3c485dfbcbf6b3a9a422118dcb261a9f40cf0412eff8acc5bf1",
+  "en": "You seem pleased…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240ed480",
+  "sha256": "4615f1a66b590788d36dec90f5195ae3e2a0bcf586484f7b8aa9b6e42324781a",
+  "en": "Of course I am! Who could tolerate living out a fate dictated by their genes? Don't you agree?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240ed700",
+  "sha256": "5344463029ac2049e246b369eb57454d215426d1e57fc9f335cdae83d0d40bc5",
+  "en": "Let the rest of them accept it. I never will! Not I, Makoto Isshiki!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240ed8b0",
+  "sha256": "e3f487984492900781a8df8e5f5f81e65c0688213c4fdecc4865eb26d1b2a854",
+  "en": "If A-Force hadn't done it, I'd have gotten rid of that man myself sooner or later!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240edaa0",
+  "sha256": "c70acd1cb14fcb2c1538040ccd19dffe6dc9e2ecc668b334be666aa78ab1f505",
+  "en": "(I doubt you could have…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240edbc0",
+  "sha256": "49e726b4ea05953217206261626a43f35f1e875ffae2f603683f586a4ec39f38",
+  "en": "Heh heh heh… Still, they do impressive work.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240edd50",
+  "sha256": "565a9bb0eb41ee091c2ad7d3c519e3cdcdc34902932988441ed8d809b3856ad8",
+  "en": "Maybe having them owe me a favor was for the best after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240edf10",
+  "sha256": "eb64de3255a698dc298ef32e115b2e34aac1574037e36fcb6f3b406b63a9516c",
+  "en": "They did promise me their full cooperation, after all. Heh heh heh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240ee140",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240ee1a0",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:240ee1d0",
+  "sha256": "89f48ce511ecb4c55f412caf3900a894472eea52cdf60b9ae3ff8c45fd752aba",
+  "en": "Itsuki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

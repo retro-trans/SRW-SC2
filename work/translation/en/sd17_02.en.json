@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:13db0690",
+  "sha256": "ed66b4263ba0a1cb7c8d28e2881bf4f1c01c9bef698128d242086f500c0e0102",
+  "en": "Hatred, you say? That woman?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db0770",
+  "sha256": "2c2f95a09efb6bca428c043a7fc76b2086295e5b0f4df2f79511fcbb6fffe363",
+  "en": "Yes, an intense hatred of A3's Cyber Beast Force. A burning need for vengeance, you might say…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db0a80",
+  "sha256": "471037785d8c61a40f7a72c1650db3ef9eb3277f3ca0f91248684ce66e2222ef",
+  "en": "She hates Hazuki's unit?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db0b50",
+  "sha256": "4700a5e53dba13bd17132239414380538ff75cf6a9ee4f5494d5fd9c45732c7e",
+  "en": "Yes. She… Or rather, whoever's controlling her is feeding on that immense hatred.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db0da0",
+  "sha256": "a30212dbfdf55121889019765b6ab6ba9335ff88b94bf4a78c828284e31f5bf9",
+  "en": "Though I couldn't tell you what inspired it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db0ed0",
+  "sha256": "cec4e24c1fcbfb1ba717f3e11644b877506ffca002fd737ac10e343e6f328a89",
+  "en": "What do you mean, controlling her? You haven't…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db1080",
+  "sha256": "58f0536a6177ed1938a59c0916378cc33559bd1ce5fb2da116d817c4af9487b9",
+  "en": "I took the liberty of scanning her brain waves without her knowledge. It's my specialty, after all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db1340",
+  "sha256": "5f64ccc0ff3250eeab378f9e0987ef68cf216f39f951b4db761a586102f04b24",
+  "en": "I can say with certainty that she's under some form of external control.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db1550",
+  "sha256": "540f20bf64b0d779ee7da89b08593dd01e0204a815725bdd1b356ba1fa7d4084",
+  "en": "By whom?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db15f0",
+  "sha256": "dd883304cb672b38d71a9711b1e7c8b9ed1bfa819fc4870d99fe2000661f5250",
+  "en": "Who knows? That part doesn't interest me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db1760",
+  "sha256": "540d9715cb431890e2ab376002087ad24136c57bf4ce438c037f33c55a9e2fa2",
+  "en": "But…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db17c0",
+  "sha256": "8d5b1b3c4868b077196bd49344a24a456765083c98c916766a40f71ca6f26112",
+  "en": "As long as her hatred serves our purposes, I couldn't care less.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db1a00",
+  "sha256": "0e29fd0fccd961a2e77a9e665804bde97ae1332a4eab64bf7bdd0fa2f56ee192",
+  "en": "Whoever she is, all I ask is that she carry out the first stage of our plan on schedule…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db1cf0",
+  "sha256": "638db26407d2f8494a00c0ffdd5113d8a9a09f19ac5ab332816e3bb5a5f2945b",
+  "en": "Hmm…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db1d30",
+  "sha256": "840cb1a460c4407990cc895a1a7ef8f75d5083b083f662d021043314db40e077",
+  "en": "Now, it's almost curtain time. Let's take our front-row seats and watch them fight… our friends at A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db2030",
+  "sha256": "00c52911a34b0ee6ce3604dea081365229b797e443994ad3557f0cc2e375ee92",
+  "en": "Professor Soga",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13db2080",
+  "sha256": "ee1c89e2078e0653887bef3486f5e8e7f68db74ff84da5fb712a2a6189425d78",
+  "en": "Yukimura",
+  "name": true,
+  "status": "reviewed"
+ }
+]

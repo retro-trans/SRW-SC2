@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:007b6fd0",
+  "sha256": "201e5ae6903fdbbc73d1c1f3e7cce1abd491c77a9286103af4792c84cdf451c0",
+  "en": "★ Transforming for High-Speed Flight",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b70a0",
+  "sha256": "8ec970cc54617ae3cc5a7d828e280e5701bfb56efd98f0f33b4910c2c689a23f",
+  "en": "Some units can transform into a high-speed flight form.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b72e0",
+  "sha256": "ab302d2a2860d6f0092226578dd5841d200f78c82bc23b645a75d480fe9d1b75",
+  "en": "Open the Transform menu and choose one of the forms available to you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b7510",
+  "sha256": "53229eb081650b5be289b4343ec236c0261a8611be063ec47a06ef84fda55491",
+  "en": "An airborne VF-1 can switch to GERWALK or Fighter. Fighter is its high-speed flight form.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b7880",
+  "sha256": "18e94a2a38d94ec682cad6d952e50449703f6188dd66e0217f82d0022be57ee8",
+  "en": "Choose Auto Transform to let the unit pick the best form for the situation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b7ab0",
+  "sha256": "22890684658048ebfbf1baead67945dae9fc29e428e59bb7c722d9d1f5307dbe",
+  "en": "In Manual Control, press R1 or R2 to switch forms.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b7d30",
+  "sha256": "245b7d1d5ec21baa889b7287d070bc4fcc24e2b2e69573e7d12eb3bdb73391c7",
+  "en": "Press R1 to shift one step toward flight mode.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b7f60",
+  "sha256": "e2c034370443b0863550a3fc052eda758371c277a965ae582cc6cf3649cbec52",
+  "en": "Press R2 to shift one step toward ground mode.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b81d0",
+  "sha256": "eca2e11305f041c83c772bad69a4b8a26093f9009b1319419b179626ee64aa6d",
+  "en": "That covers transforming. Review the lesson?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b8380",
+  "sha256": "5161f198d9cc5856353bd8391294171bfc557324b9e8d2adbbc9ee1b8e9facf1",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:007b8460",
+  "sha256": "b9d01c2e96979dfd2101cd5b914555487aac5acfd6f250f1c18357a474ffbaf0",
+  "en": "Yes, review it",
+  "name": false,
+  "status": "reviewed"
+ }
+]

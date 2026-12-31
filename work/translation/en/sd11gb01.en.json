@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:022a6fb0",
+  "sha256": "02cbed46353e698f28799b886b23dd5c594dc30ba83b803537d0361fedbb823e",
+  "en": "Is that…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022a7010",
+  "sha256": "1b9c56195d5629d0c062643aa56add2f2e8fb9860b1d7d657d0ccc745e7746ae",
+  "en": "A Mimetic Beast! That bastard's out already?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022a7120",
+  "sha256": "92bd5e6c93a111de6cabb89c6b1c824a8127d2bc1ede3c9d7b807684383332f4",
+  "en": "I'll never forgive you…! You wrecked the base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022a72a0",
+  "sha256": "2e6f6cbe67c4c044614197a3dcf01167b2e3dd265d2fb4b9052226eacc268bd8",
+  "en": "Easy, Lou! If we get ourselves killed, it'll all be for nothing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022a7440",
+  "sha256": "0e4114c51cfe76d0c8c10f7488f26fcd6b28afb1ed5e40a7adc00c0704770e75",
+  "en": "Damn! It's so tight in here we'll hit each other!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022a7590",
+  "sha256": "e525b8c51904d0513d85d0f7a198b06a7f47764548635ff8ffde15836e0e1139",
+  "en": "Lure it into a bigger compartment! We'll only do more damage fighting here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022a77d0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:022a7800",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:155bba50",
+  "sha256": "6ceddec47b51e20da4d8c31bc493584fc6f943a617a950c61a3d1b0323324a4b",
+  "en": "No good. We've lost contact. Sounds like they're in real trouble.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bbc50",
+  "sha256": "b3272da9d41c78fe4cf794846b07810c1ebcec99e394baa874ef51dd7fda376c",
+  "en": "Hurry! Before it's too late!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bbd70",
+  "sha256": "6ec396bd488698f5ab1aa66de0999a673a40d79d7dfbb105517380c696d5ca50",
+  "en": "Captain Ramius, there's another message coming in on this channel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bbfa0",
+  "sha256": "efe350e27700e64cd3ede25519671eccde0e626b54ad984dda973532e774492c",
+  "en": "Another one? From the Audhumla?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc0a0",
+  "sha256": "35029bd511a41473d374e7e6b5e9d8613f49f8edcc9ecef378a0db7c953d1bb6",
+  "en": "No, it's not…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc130",
+  "sha256": "0e5b9a85458f1aca9dde42c11579a70eafb9dbee54872f7a0149dd9f30c4374d",
+  "en": "What's this? A telegram?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc200",
+  "sha256": "4ad08e0b2f655584c07b1a8af0f7745a88df2206a7dcc488c1b46ae64adcbd8d",
+  "en": "If it's not from the Audhumla, who sent it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc320",
+  "sha256": "54e6302376394c028e02a21c5c2b0bd040f13dd321ddc11d6db9f59bc293999c",
+  "en": "Is this some kind of joke? It's from the Great Dark General of the Mycenaean Empire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc530",
+  "sha256": "f38dcd634a71ed07e8051fce3e3b91ee82b01ac0701a0425c34d30a5f9486cbc",
+  "en": "The enemy…? Lieutenant, can you trace the signal?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc660",
+  "sha256": "9989809022a580c4a3399a4dde8ead380ae9175b520c4c1e2bc4e7ab656839a3",
+  "en": "Yes, ma'am. I'm analyzing it now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc700",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc730",
+  "sha256": "9f66b248d1c67188a383037e915a8dcc3d77e053f71e1b446241751ca7e4d3ec",
+  "en": "That's impossible… How can this be…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc850",
+  "sha256": "16c4a798b306b5e698a8e1c04883e9430e869973d1d9111d503e53a6372e31ee",
+  "en": "Where's it coming from?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc8e0",
+  "sha256": "d7d3c887446cfacc1fd95fb255afc42216f12d73ae8e13b17f71ca993ec8d652",
+  "en": "It's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bc930",
+  "sha256": "41de36dbbfae4a654f78917ff094fec6403aa1e654afe3e6f629b049ee3d2a88",
+  "en": "The signal's coming from the Fortress of Science!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bca60",
+  "sha256": "41ff4588b04794ef860efb4e889a7315dad65a98170de80a5ef5b3603b26fb9c",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bcac0",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bcb40",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bcb90",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bcbd0",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:155bcc10",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

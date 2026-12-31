@@ -1,0 +1,324 @@
+[
+ {
+  "id": "03:224dd230",
+  "sha256": "887ff6659617ac6d69afeaa3abdedcd22da534712b3ed206e6d3de12cca925c7",
+  "en": "The test results came in from the Macross.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dd340",
+  "sha256": "076089eb58af134e7683d7c9b3d8316fb01a2903eab8c89363de2e3dd5fa8a75",
+  "en": "Me, Lacus, Commander Waltfeld… Looks like everyone here is infected. Everyone aboard the Macross too, of course.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dd680",
+  "sha256": "e23f4a0bd088f978debde062eaf25e2f2012a8ce82db8ad18a6d840e64f05229",
+  "en": "The Insania virus…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dd740",
+  "sha256": "cd4c7e21b36742c0eb8a29c6f6499ac2cdfc129a7309e0d9357092ef082ff77b",
+  "en": "I think it's safe to assume anyone who's ever set foot on Earth is a carrier.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dd930",
+  "sha256": "7afd39a9669891ed7b2b30227e3b32d04785bfd10ca2786d6f28d6cd133321df",
+  "en": "If carriers can pass it on, the moon and the PLANT colonies may already be infected too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224ddc60",
+  "sha256": "c5fa716a2da759599775f9707e949cc458aa6e0abfc4a70558de0a226db1d5b1",
+  "en": "Then Chairman Durandal's bound to make his move now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dde40",
+  "sha256": "14310a996127902cb2217b2b06d7176c200f25d4317b93e9fe77219fc710ed29",
+  "en": "Any news from the Clyne faction or the Factory?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224ddfd0",
+  "sha256": "643169f27e9ac7dcf64d81655cd586eff0130d4288f5a75cd8bd72969f0127a0",
+  "en": "Yeah. The Chairman's moved to the fortress Messiah. Along with several large shipments of cargo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224de240",
+  "sha256": "98188cdd798a4bc77c484cd3492a879f35dbc82e10ca5402bfe6e8b3c17cafd8",
+  "en": "Cargo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224de290",
+  "sha256": "a0e46511782689501dada2cdbe151047c555ea0c6627f390153be745536b186e",
+  "en": "Couldn't it just be regular supplies or weapons?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224de3f0",
+  "sha256": "60be7af2d8e51d7c532df7cf8cbcac60f4f63042f3bd509d4bacd4b98f34af7c",
+  "en": "We've confirmed separate shipments of both. Probably something else.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224de5b0",
+  "sha256": "3a9bb8f3d150416e0f7bd97d8eef789c8e8f88b03aa192c2711a38dc5a0ddc5f",
+  "en": "I don't know whether to be impressed or dismayed by the Clyne faction's intelligence network.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224de7d0",
+  "sha256": "aefdb0446e5dfb4bac2ac8989b89e396e0713cb23cf9f0eeee2399e4ba0c005f",
+  "en": "Maybe you don't hear everything, but the amount of information you get out of the PLANTs…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dea30",
+  "sha256": "2093e0a56009f088972e5c4be05c908dae76479f2882d573f31c722ea01c18b7",
+  "en": "Only where the PLANTs are concerned.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224deb40",
+  "sha256": "a087ed94776cbfb6b44e259a1056728a5c20c51a1b23c32bbb3227fbda6615c8",
+  "en": "Well, we're not all of one mind either. Look how many people inside the Federation opposed Logos even when it ran the show.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224deec0",
+  "sha256": "7299a412beff08704372968ec35607d4aa7635e2761ac269ce1a84b3d891b83c",
+  "en": "I see… So, any guesses about that cargo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224df0c0",
+  "sha256": "660d6f8d5382e4042da224d766ee550ef4bb09265713dc88b383e99fabb032f3",
+  "en": "Several containers were taken off Mendel about six months ago. My money's on those.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224df400",
+  "sha256": "88cbc451550436e6f9906211bb810291d10db1c63860b5b4c45bc26b488fc64b",
+  "en": "Mendel? The abandoned colony?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224df520",
+  "sha256": "93e91852b938b8f21dfcd8dd722654ec62d88f13fea6523b824b21e3d444a35a",
+  "en": "Yeah, that Mendel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224df5e0",
+  "sha256": "2d425e551b4a6b70a4130748b32d0a382e0e576f8f282023de5da72f1718a55b",
+  "en": "Site of the old genetic research lab, where Chairman Durandal worked as a genetic engineer. And…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224df890",
+  "sha256": "fbcc18ad36edde646d310479056be5d3e0ae6d7d32d800db5a8bf522f8bedb62",
+  "en": "Where Kira was created.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224df990",
+  "sha256": "17248da750afe302bffc1ee436f3fb8503e519eb7379b65a97bb5d3f8055ea29",
+  "en": "He must've brought something over from his old stomping grounds. As for what…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dfbb0",
+  "sha256": "cbfdb1c4f947369597a7fbc3e6cb2871de9682446ea684ff84cd8747bb65a00b",
+  "en": "Captain Ramius, please switch to the wideband channel. A broadcast from the PLANTs is about to begin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224dfea0",
+  "sha256": "9898f636d0f8490d3550dc01bf332f907dd5018767f38dc2919d37b90c24cdfa",
+  "en": "Roger. Thanks. Looks like he's making his move already.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e0030",
+  "sha256": "782098d455faf2719220fb54fed5768af854df492dc85f9c95bbbece06a16aca",
+  "en": "Let's hope we're not a step behind.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e0190",
+  "sha256": "16e05c7fea1845c2a39718c84ae6cefee582ee3b94ca5d36f168bec5557ebfeb",
+  "en": "People of the Earth Sphere, I am Gilbert Durandal, Chairman of the PLANT Supreme Council.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e03c0",
+  "sha256": "6d0aa8eb71bcda07f80e9d82e481d7707b374ef25ab5c44ff3880f4e8160c2a3",
+  "en": "As many of you know, A3 recently discovered a new virus transmitted by Mimetic Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e0730",
+  "sha256": "40f5bb60f52a4e3fd819f9db939dc8c4f1f0b34ba563e1c944e5dfcea6a17c49",
+  "en": "An intense urge to fight triggers a condition known as Rabid Syndrome in those infected.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e0a20",
+  "sha256": "c531ce068e905641347a9760311f9633d6f13b67f53c6895dc6627b672ab38c1",
+  "en": "Might we then turn this virus to our advantage and use it to put an end to the fighting that plagues us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e0d30",
+  "sha256": "faaf2d618d225ea186f49533400845ef7c98746f980365c49ac1bd31faaec468",
+  "en": "Some of you may be thinking just that.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e0ed0",
+  "sha256": "4e36da1ec9bbfc85d6b01c187a30b07961e3e5ac592e2e20a92a7f5a98fe0077",
+  "en": "Well, sure. If the whole world quit fighting for fear of Rabid Syndrome, we'd have peace.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e11a0",
+  "sha256": "d90e89600ad8ce72dbbb4e99310faacce9f05d0b27cb044bf187f5e31bc64ec8",
+  "en": "As long as you don't count Mimetic Beast attacks or alien invasions…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e1350",
+  "sha256": "25d9c58fea41d2e4431833e04235db0276066e4859a4ffc1cfe67faebcb5e18c",
+  "en": "Even so, the danger this virus poses is clear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e1530",
+  "sha256": "73012500033ea300e6e95fa0f0a346056f6036fbc3f27dc48b1ac040a82cfdf7",
+  "en": "Viruses evolve with extraordinary speed.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e1650",
+  "sha256": "05f48315a5fcd6a8b2c67c540d513296baba3410a4936768aff1ee6071a9ca27",
+  "en": "We cannot rule out a mutation that would allow a much milder stimulus to activate it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e1970",
+  "sha256": "e0bafa5c26be7b637eedebc6a8e3a0f397e5e7b4847b4c7a3534913e922b7c47",
+  "en": "But rest assured.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e1a40",
+  "sha256": "456a74c30cd0b162f8819803fe472514e05a350178596c345b6d5c6d33ad899d",
+  "en": "Here in the PLANTs, advanced medicine and genetic engineering have already consigned many illnesses to the past.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e1dd0",
+  "sha256": "40176cd906ce3c0d130d062ccd3434ce59abba1fd54dbc981956191d177c1de6",
+  "en": "I pledge that we will use the finest medical technology of our age to swiftly develop a treatment that eradicates this virus.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e2100",
+  "sha256": "a7f9730376a91bd44b62c96cda6b24cda7e7f44412c3bfe936497521f31e8922",
+  "en": "Another boost to the PLANTs' reputation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e2240",
+  "sha256": "cdb451a499e30372944ddea2ff1b2f2684bf888b26443a3a785e6fca37c31c19",
+  "en": "So far, just as expected. Now what's his next move?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e23d0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e2440",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e2490",
+  "sha256": "818e97aa5e16d65d16f0c3b2b8d0c4b8b39e93fb6690a82a5ad9211ff8d0221d",
+  "en": "Lacus",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e24d0",
+  "sha256": "03224ffe16bf4158a451a248a27693ab73889c33b3ee0af354f52b077802b45d",
+  "en": "Waltfeld",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e2550",
+  "sha256": "4370b7613eda6188c7cec9d2218ace256993dc208063425f775495355c6e08e6",
+  "en": "Claudia",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:224e25c0",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ }
+]

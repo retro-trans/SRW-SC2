@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:17841570",
+  "sha256": "2b20a84390f94e0596541dd86adac227efce820d53cc5f14c3f29f643d004c5a",
+  "en": "It's over…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:178415f0",
+  "sha256": "16a5dbd083df4f51676cc9b438f454b732602ba81bec49e138f8d7ff4bded31b",
+  "en": "It won't bring Dad back. But it's over…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:178417e0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17841840",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17841860",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:17841890",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ }
+]

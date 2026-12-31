@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:16e81610",
+  "sha256": "0d6fbcb2cb8fdf7b651847d00f67746440dcdcf7e52096e4b2350913a1ebd294",
+  "en": "An emergency call on your day off… You really know how to make a splash, don't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e81880",
+  "sha256": "7790bb0e63209d6a211d547230a41633dcded5ca79dd6f0d9ecf8934d295cb5c",
+  "en": "Give me a break. I saved someone's life.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e819c0",
+  "sha256": "734bbb0fba92c27251d5a78368bc7c645ba44ff6b953c7978d19bb6d4d315a6f",
+  "en": "We owe you folks at ZAFT so much…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e81b70",
+  "sha256": "442009988c9f3ac98ac0ae2fa41a7a63724853528167a237a0c92cbe29e35c38",
+  "en": "I'm just glad we found her family. We didn't know who she was. I thought we'd have to go back to base to check.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e81e80",
+  "sha256": "83cd5efd4dee21fc879e28d81b3ffe469573ec969eb38a66325c6860f2430394",
+  "en": "She fell into the sea. I happened to be right there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e81fe0",
+  "sha256": "5ccdcdca8c0061f8a0c76e7a433d421d1a8435c89154ff1265d6372bd7d945da",
+  "en": "I see. I'm sorry for all the trouble. Thank you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e821c0",
+  "sha256": "8122a12414a8817872e8a0695dc99e5a46183b50881a465de2f8a6deb02db7d5",
+  "en": "Well, we'll be on our way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82260",
+  "sha256": "fe0a665805b2408c8e961ef017fd82002312a178308aa805643d69046745a80c",
+  "en": "Shinn… Are you leaving?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82310",
+  "sha256": "782d0850aac28379e900c129ec3d6a907342fc4588ebf90850da5dd70343f85d",
+  "en": "Huh? Oh… Sorry.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e823c0",
+  "sha256": "f0b42afc4ec798a966c3cc99c4a619fe9e25d5eb1b3fc20da586a5e72f423fa5",
+  "en": "But look, your big brothers are here now. You'll be okay, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82560",
+  "sha256": "d8ac050e8a62560fea310bc4d756ef963b589a1636a0fcd69d26c4b625692509",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e825b0",
+  "sha256": "95056aeeb1f530e9f5af73174596e24ea8301ac25f94f6a18dd5ecc1476785e7",
+  "en": "Hey, I'm sure we'll see each other again. Okay? In fact, I'll come see you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82770",
+  "sha256": "808b4263c8269efd80b790c9bff3e0e51f34c44f1a14c7b3d65b9b9becae4d9c",
+  "en": "Shinn…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e827c0",
+  "sha256": "209cda44f7f4ef81b211d583f774745e6733613a13ad03e0027d2b64c59ab2d8",
+  "en": "Time to go, Shinn. Ready?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82880",
+  "sha256": "fe4b5c0f89ee002105b5714e89ad4f01b990d87e38254b7b3094c784ff1d13ca",
+  "en": "Right, yes, sir. See you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82930",
+  "sha256": "3a9ba12cd512c1e01ce2f71f6c1cd82e3bd1d06b7029f4223e082803094e8f25",
+  "en": "Man, that was close… Those guys were Red Coats! Scared the crap out of me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82ba0",
+  "sha256": "f79c212d8aef2c42f8bf43be54731b52f3cccb8417b47898aa0dc82edea6b14b",
+  "en": "No kidding… Hey, Stella. Let's go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82cb0",
+  "sha256": "656851d222b975ccc7e1b9d5c8491618e359efc5af814e7f6464868a9ede4a48",
+  "en": "Shinn said… he'd protect Stella…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e82d80",
+  "sha256": "42e3837731713159c3a5dd886c7804fc331c76b70650f3bac52694da2508fcae",
+  "en": "I don't know what you were doing, but when they say stand by, you stand by, Stella. We've already got our next mission.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e83050",
+  "sha256": "c1053d9a1fe8744d4a978850118730d305f0acd835fd2fc55135afcd86c651c4",
+  "en": "Yeah, but I hear I'm the only one on the next job.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e831a0",
+  "sha256": "1284cc300181d2fce7039176dc6908656bbed1562bd0586a6b7c07775efe764e",
+  "en": "Huh? What's that about?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e83260",
+  "sha256": "96d168be40d6bfbe1e6a916c2709fbbf6b4bcd00cfa7c17bbeabb3daa3f8755a",
+  "en": "Beats me. That's all I heard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e83340",
+  "sha256": "808b4263c8269efd80b790c9bff3e0e51f34c44f1a14c7b3d65b9b9becae4d9c",
+  "en": "Shinn…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e833b0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e83400",
+  "sha256": "1a531d71415306f88e4a45d004d99c567df88ef4f296a44847067e83beeb6e67",
+  "en": "Shinn",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e83430",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e83490",
+  "sha256": "f81c0619cff2bde30c188d79aea75418063f07e129bd7893443c3f644bdab46d",
+  "en": "Stella",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:16e834d0",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:072dec10",
+  "sha256": "db320912f8412066a96168360f47041e5b374ed29092e812683c43afbbcce2e0",
+  "en": "I won't let what happened five years ago happen again! Never!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072ded80",
+  "sha256": "0be7adc65fca6613a172af9bd7e632c89674c102c9e6f29f4a014b6adf9d3e89",
+  "en": "So you're the boss?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072dee70",
+  "sha256": "d7f9014efd8668b8eda9ce1cc51ce22ad7b3cb69dc19baced752db3b42091344",
+  "en": "All that bulk just makes you an easy target! Get ready!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072deff0",
+  "sha256": "bc2a02ac90f8b5cf8a6eb5aa193604878c3fe1d5f9041e4e0c6ae9a7180ddbda",
+  "en": "It's huge… Way too huge! Now that's what I'm talking about!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df180",
+  "sha256": "93e803183ffcf81fc9833616fd238d287d4dca72288987e338c778c1032dd78d",
+  "en": "Dying once was enough! You're not killing me this time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df380",
+  "sha256": "64efd58a57af451f940362b0dad8cd092239cd1900a74aae070907f4d8afad18",
+  "en": "I'll never forgive you! Any of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df4c0",
+  "sha256": "231d11f81f728822ac99fec7c6f86802914117a2e6eed82f374b92f94b2bb86f",
+  "en": "I was spared so I could bring down monsters like you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df640",
+  "sha256": "b23046813a5f4424a5bc6d13bba85a0dcf5cd094f171ed851c3de96d09602b9a",
+  "en": "I'll stake my life on ending this once and for all!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df7b0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df7e0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df810",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df840",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df870",
+  "sha256": "0a5d4125f6422c99349813adb062cef7c0b7f8645463848861d2995a3547ae24",
+  "en": "Mira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df8a0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:072df8d0",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ }
+]

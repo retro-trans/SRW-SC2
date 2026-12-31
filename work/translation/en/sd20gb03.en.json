@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:04420d80",
+  "sha256": "09e71843c9193c0a553078b8ccc43337ca7ae36a7c31d570a368cc4939244bfd",
+  "en": "So this is it… Put me on the shipwide intercom.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04420e90",
+  "sha256": "aa6e69bbb3d845b960c5cf1e8bc086e92ac932e352dca18efb087091fe3b771f",
+  "en": "Yes, sir. Go ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04420f10",
+  "sha256": "e490d9c94c6ed4d0a4f0dbfe70e1893383cef6cd054f5bbdd0acf638c3f5418e",
+  "en": "This is Captain Wooder. All hands, stop what you're doing and listen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421100",
+  "sha256": "ed469627d194aaa39eba3cfe04553339425329aaa70586424e41962ab17f4b50",
+  "en": "Without our mobile suits, this ship has virtually no combat capability left. And we have no time to resupply.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421410",
+  "sha256": "8f0760de58a9c6012488d6bcca6caa6a58565937327ecb36abf7a0b21794bcb0",
+  "en": "We have one last option… to ram the enemy with this ship!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421570",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:044215a0",
+  "sha256": "6946a352bdcd3ea8640cbc0b144dd36b8f427e7c58b9fbc14f8fd8a23d73250a",
+  "en": "All crew, abandon ship immediately! That is all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421700",
+  "sha256": "7f01c4f1e057110ab42b796fc8e33d5c5369d60d1542aad352aac2d2c4381d0a",
+  "en": "You too! Get going!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:044217a0",
+  "sha256": "6e2a7454984f2990ae9c5a80de05729eca608de790c988ab8fa84582e84d4c4f",
+  "en": "Captain Wooder! Let us go with you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421900",
+  "sha256": "79775ea27e6d9e46442e9b31c85f12ad2f036f9e871cb2a896da525f8a436e3f",
+  "en": "Me too, Captain!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421990",
+  "sha256": "a3afa31a25550245f166404038a14693ce3d0cd773700eb7146b66264934736b",
+  "en": "You men…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:044219f0",
+  "sha256": "6e965287d0ad792414e56aa75e9b8f71206de8933d859d97b5c192949b33a649",
+  "en": "Very well! All hands to the guns! Keep those enemy units away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421b50",
+  "sha256": "8d786d724ac4029686c9254d39030685b98c7353883ab053d210f50fa524026b",
+  "en": "The Sudori's coming straight at us… What's he up to?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421cc0",
+  "sha256": "dabaff4f014f36e8b131ffeec0a8d2878d64dbc27935fb87b935c2a35a1983db",
+  "en": "He wouldn't…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04421d70",
+  "sha256": "aa0f555b94a5e381a20599e77ef3df29b33d56569665733699811d6f97c142df",
+  "en": "All units, shoot down the incoming Sudori! Hurry! He's going to ram us!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422000",
+  "sha256": "6dd08233ff145472a53b270ffe6cc5096758dec812d8624b3ea58dc3fc5eb7c9",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422040",
+  "sha256": "d6bcee292e483cdb24ef2b3658c9c7b696caa42fb090bd285526d796f1c0c049",
+  "en": "She's a Garuda-class ship like ours! Aim only for the wing engines! You'll never bring her down otherwise!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:044222e0",
+  "sha256": "1237021c425f77177c9322225f40a02e635e0c64e31b993db12daefa454b31b7",
+  "en": "Get the Audhumla's engines started! Any engines that'll run! If we can just move a little…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:044225b0",
+  "sha256": "6ae4a80cddf047dcf5113b7d29aaabf7a90e2e2abe200ac7c1154b6c4d469e8e",
+  "en": "Damn! I can't get up to speed! Two engines out…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422760",
+  "sha256": "2565ea5bdc18220d48a2436bb16f859880337b504c1978dfa4c9fea8b1615dae",
+  "en": "But she can still fly!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422830",
+  "sha256": "53f3c9b981c14a2de25ea1df1207b2a807f0200f0fff4563018657e3b8e84736",
+  "en": "Wooder",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422880",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422900",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422940",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04422980",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

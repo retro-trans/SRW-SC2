@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:0589ab70",
+  "sha256": "096225ff9239948161e82570fd4a5b83267634fd0e02807a45f52b20a6d3d998",
+  "en": "Hyahaha! I can't lose! I can't lose! I CAN'T LOSE! Phantom Pain never loses!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0589ae90",
+  "sha256": "7d94dc0d628a0803f84663e102ab06ff57a5c5b2954b247d73e588282c5ae8d6",
+  "en": "I'm sorry, Sting! Is this really the only way I can set you all free…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0589b110",
+  "sha256": "dcc2f294c5b621d5f5e9d3ea824081593a8446f3c4c996913a8cd83e05a41699",
+  "en": "Is this another sin I have to bear…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0589b1c0",
+  "sha256": "67b4f0d576e72655788242d319ff0543199d75c14d7e3eba175f2931840c96f2",
+  "en": "Gaaah! Me…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0589b280",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0589b2e0",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

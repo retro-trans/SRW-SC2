@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:1c8abd70",
+  "sha256": "f38571baedf8154cbcc99be47dfea91b5af5790a6e02dd95583f9eaae2280755",
+  "en": "Hey, look at that light!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8abdf0",
+  "sha256": "a62d3665452d16a39948b05e4afa95da6cf6ed523ca0cd70fec596632e310825",
+  "en": "What the hell is this?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8abe80",
+  "sha256": "0bebd8907a981e4401b44e3a50c4c88f27deadd5860d0f4240475d5cad22bba6",
+  "en": "The beam bent?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8abf20",
+  "sha256": "7844a16d9a1e1c6c19a1e48abeaaeaa9ee49e44d045221ee6a231bb3b4b9725c",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8abf90",
+  "sha256": "4b67f1ca925064ed6e99a298e81c61ec08f2fb857dafd056e80af816838990b7",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8ac040",
+  "sha256": "5fe54d312ffbf6e2a36582bce19e81829d0bd69b0c9690c076318a3ce283409f",
+  "en": "Th-This is…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8ac0e0",
+  "sha256": "0c68657e5ccd1a660463122d445d452d05d2fccabf61d4fa24f411048a86aff3",
+  "en": "Dearka",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8ac140",
+  "sha256": "beaaf8b336b6c77572de82c922e516a7a05be804237bc2075bab6dffc857c365",
+  "en": "Yzak",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8ac190",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8ac1c0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1c8ac1f0",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ }
+]

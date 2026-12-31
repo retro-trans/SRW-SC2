@@ -1,0 +1,338 @@
+[
+ {
+  "id": "03:0a7272d0",
+  "sha256": "d2c9272db4eeddd3f449fbc5944a8043e3321234664a41f907f748b60820d373",
+  "en": "General Dangel!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a727360",
+  "sha256": "87904959be3d7bfeb0fa797ff54d7b2c764b56d57a09fcc920afcce039724f45",
+  "en": "Y-Yes, Your Majesty!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7273d0",
+  "sha256": "4633d1d859d5feb2cdf1add5924ea249667407640ef05f371094d09fcaa78202",
+  "en": "I have had quite enough of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7274c0",
+  "sha256": "55a4da1378621fc7f19dff402449dc64666e5351595555afa4297f3431b11439",
+  "en": "You launch an unauthorized sortie, squander the Magma Beast army I so painstakingly assembled, then dare show your face here?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7277b0",
+  "sha256": "eb35806924f13e9521a36f4616c14c6b5777073cfe1351b6c208cfb95e2392d0",
+  "en": "I have no excuse\u2026! But if A3 hadn't interfered, I'd have destroyed that cursed Connection\u2026!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a727aa0",
+  "sha256": "e63c60d0875b299a0c07360e3a37d931854dcad7f25daf978cfbca2a3bbc2066",
+  "en": "Still making excuses?! Pathetic!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a727bd0",
+  "sha256": "d581a12e0e84a4d6d95e468f3c0e830968c7d391b567243af5a811439f7a2287",
+  "en": "Lady Janera. For my sake, as your commander in chief, I beg you to forgive him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a727de0",
+  "sha256": "5bde859e4fee0610bfba02c9d86f64b8311b2435a3568b0096966738d0261b13",
+  "en": "My wayward brother is still the finest general on Campbell. He'll make no such mistake again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a728030",
+  "sha256": "3a6c67c3ce35a2dc8a78a09ffe2aa8c5aa6e785dac808bedcd01514208c6bca7",
+  "en": "Will you, Dangel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7280e0",
+  "sha256": "13fadfd658ffc0d3967c050afdeef31998af7c9a9ccca0094522c95b5536b104",
+  "en": "\u2026Ghh.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a728120",
+  "sha256": "9268d0fbfd9bd6dcd0c0c9e43b1e58c2bb1842a0c598d20549adac0412de9922",
+  "en": "Does it sting to have me plead your case? Swallow your pride for now, Dangel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a728340",
+  "sha256": "bb740d28d8ebc8b8b1b248eef67f51b643f1a686704001fa1145ca85dfa1c429",
+  "en": "I know how badly you want to destroy the Connection, but you must remember our true objective.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a728640",
+  "sha256": "2b662e011eab6633ee617785270bb29837ae8d7a87f331e9f7b3bd163b3753ea",
+  "en": "Our true objective\u2026? Something about the Protoculture, was it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7287f0",
+  "sha256": "5d13de2b665280bfaf20a2029603ea326bc2c300ac12f23dea249cc20deacb5c",
+  "en": "Yes\u2026 A race that ruled this galaxy in the distant past, half a million years ago\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7289e0",
+  "sha256": "190a5491a5034a9b5cf6d63f0c1127a5fd39b044b9372c7b999c2c736c358c17",
+  "en": "Twenty thousand years ago, a Campbell expedition came to Earth on reports that a legacy of theirs lay here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a728cf0",
+  "sha256": "d1c9a20cf7ec43076b2a79e08b2b73839e36346bb151fde8290848cb5f6779be",
+  "en": "Is that correct, Lady Janera?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a728df0",
+  "sha256": "5d931ced510849c7f17f8ed788d70520c35e154c8787b7b940c910758feba975",
+  "en": "Indeed\u2026 Yet the expedition returned having found nothing but a primitive human civilization.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a729080",
+  "sha256": "af95474a4461f9c83ab0d1ddb34e53c89c9bdcbf7fce2cd5bc6aee4da62e64a4",
+  "en": "A year ago, after twenty thousand years, we chose Earth for colonization and sent a survivor of that expedition.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a729420",
+  "sha256": "a89424349a7a609e847ea2cc5c0704f8871f9a78188e51f15db5ac2a5fe01ca1",
+  "en": "You know my predecessor in the invasion. Her fully mechanical body made her far older than even I am.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a729760",
+  "sha256": "26b843c6045b0b70b51934e802d1fa2099e80aed7c99acb0b4df5e0abc800b31",
+  "en": "Her name was\u2026 Oreana, I believe?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a729870",
+  "sha256": "be0bb897982f3385f62c6b83c14403947ad941a890174987e48664a42ec9dfd9",
+  "en": "Correct, Dangel. And the report she sent me was astonishing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a729b00",
+  "sha256": "1d6fce16a4523407e09a13026220f4db4bddbbe95eda57b7e68028c7d976fa3f",
+  "en": "A ship belonging to those accursed giants, whom we have avoided since our first encounter, had crashed here on Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a729e00",
+  "sha256": "d2327210a4fde0324a1baaa01fc192ff69fcd8b4dba7c9222e8834e8992a5850",
+  "en": "Even you must know that contact with the giants has been forbidden since ancient times. They are a dangerously destructive race.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72a130",
+  "sha256": "0f6b081b79b823006d96a5a63f31ea3a70147cf1f88d1328a08717617431da04",
+  "en": "Yet they are also thought to have some connection to the Protoculture.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72a380",
+  "sha256": "e4422ae69dedb801fc8b68f219d7a1c18d0832441b87c3d75de5c75e05a4aaaa",
+  "en": "Was it truly a coincidence that their ship fell to Earth\u2026?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72a520",
+  "sha256": "af18ada9225d61e828eab8326bff058e550c7a07fb202e4af1777f2438725556",
+  "en": "And there is more\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72a5d0",
+  "sha256": "4ec0c828813db487bd552f5303fa28bb553acf283b13136009ec7dc33cf6ba09",
+  "en": "A city encased in a red barrier that even Campbell science cannot penetrate\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72a830",
+  "sha256": "f81fe89071dc40a53b82170425c14b82bc96cd7d3cfd62c4627da33c21277cd7",
+  "en": "The Demon Empire, a strange people who use sorcery to command giant stone puppets\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72a9d0",
+  "sha256": "063292104e12d8c538b378ab075685868cd17ff8bcea691469e1d59b4db58ad4",
+  "en": "The Mimetic Beasts, mysterious creatures whose rate of reproduction and evolution is all but unmatched in this galaxy\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72ac40",
+  "sha256": "945dd1a508a980b55be4006e4c447f3f801c299251aed6dda72bc39ff8e36025",
+  "en": "Too many strange things happen on this tiny planet called Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72ae20",
+  "sha256": "4cd7121883e4482eedc8a06d0a9437cf3285e1300172c0b8d127f0346b2eb085",
+  "en": "Something is here\u2026 Something our survey missed twenty thousand years ago\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72b050",
+  "sha256": "f846a3c913dc3cbbd2836fedfb60f4fb9bae34e0c973aacd175ed675a7920663",
+  "en": "And it must be linked to the former rulers of the galaxy, the Protoculture!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72b2a0",
+  "sha256": "39551d747c4f506bd80c02f6a85f1e36289963f81c8e5fbe5f857a4aa3ed7c10",
+  "en": "That is why I, Empress Janera, have taken personal command of the invasion of Earth!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72b4f0",
+  "sha256": "1182b4b9961427add25e9065b4571243cbe5897b8853bbfaa88a0c782d47fb85",
+  "en": "Y-Yes, Your Majesty!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72b560",
+  "sha256": "bf589c661cee9da140dfb8700ba7a0b02283d7defb8ec2d63c450e1b82edf7fc",
+  "en": "Alas, Oreana fell before I arrived, and most of her research was lost\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72b860",
+  "sha256": "28abfa13c7cc4b7cf3e988a2b1c6e8e4d9a95c91e1e997bcfbfb69ab414373b8",
+  "en": "Curse Combattler V\u2026 Dangel, you are right to seek the destruction of Nambara Connection.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72bb90",
+  "sha256": "d09c1007eb3d6df409738e3b951ecd2652b8a9072ca64ff74df01e2b711bb6fd",
+  "en": "A3 controls the giants' ship. In time, we must destroy them too. But for now\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72bdc0",
+  "sha256": "9bfd662d23733c03cd302f3ce22c2dc43a31ebc7217baaddba15ab285b38f3d1",
+  "en": "You mean\u2026 our first priority is to investigate the legacy of the Protoculture?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72bf70",
+  "sha256": "84f832a413040fcd4dbd2a8bef4c85e84778aced210e41923f80aa9756a0013e",
+  "en": "Precisely.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72bfb0",
+  "sha256": "23c897816ec514fc0a422e961cd541fe4d82b0c7e2a47f540f7d58adcd75f2b5",
+  "en": "For all our prosperity, the people of Campbell are fast approaching an evolutionary dead end.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c250",
+  "sha256": "419e3d62cd5d332457551ee2ac165eead1f316fc23d77c3edfed9baa7183d82d",
+  "en": "But the secrets of the Protoculture, who once ruled the galaxy, will surely usher in a new age of glory for Campbell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c5c0",
+  "sha256": "3d1090adcda623eb0bfd3fc4a965c00d946ccac8826e0a0710d0460e3cabde40",
+  "en": "Warchimedes! Bring me Oreana's files!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c700",
+  "sha256": "d881068fad14bf465fc8901404b80aa55d0adeda676157e016aa80038593162c",
+  "en": "At once!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c740",
+  "sha256": "d76fe0620fd51f85d8823fb03e36e974b430b8d238bba59e7d508c55a30d9afe",
+  "en": "The Pacific Rim\u2026",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c7c0",
+  "sha256": "a935525ab2088e7a02d2d2c7973349ca13412ad55ab67be64dda42a0507e6faa",
+  "en": "Somewhere in this region, that secret lies buried. I am certain of it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c950",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c9a0",
+  "sha256": "b0be8d0098ad30bae0588e884dfc0f59dcb91f005c3b667bd6939086fe842730",
+  "en": "Dangel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a72c9f0",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ }
+]

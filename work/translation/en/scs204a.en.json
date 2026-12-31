@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:004cdbf0",
+  "sha256": "c1a4729333ba8c6d2d239e30e97a02807fa71fb1fdc917bb9e460a64c93ade6b",
+  "en": "★ Manual Control",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cdc80",
+  "sha256": "ec6de669062922a447a750dd9e63ce8bf3c4068cf6668083e190b3aaa62fc01e",
+  "en": "You can control a unit directly or give it movement orders and tactics and let it fight on its own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cdfd0",
+  "sha256": "aaa006b67b9dd1556c8d4150b817ef9e3a2554813e5eeafdf89fcd31382d5fc4",
+  "en": "Press SELECT. The radar compass moves from the bottom right of the screen to the top right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004ce260",
+  "sha256": "c39e35813b68df4841badb1a20ec008cb94a641ddabfc979c0b7a5eb81f1c344",
+  "en": "In Manual Control mode, use the left stick to steer the selected unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004ce590",
+  "sha256": "00003c832f4bfe1fed8c89da51494d2aa5f52bb2aba62f719dbbb944b9ed14a4",
+  "en": "Press SELECT to switch to Manual Control and try it out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004ce8a0",
+  "sha256": "7afd65cb2e58c4aa6f5eb3e541f47fdca66165f7d53bdd780582c3fff7295874",
+  "en": "You're in Manual Control now. Use the left stick to reach the checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cec40",
+  "sha256": "05b9eb754dd658af0e3a5c235ff6798efa62f4c44ec17e79f1fe8bf42ffa0759",
+  "en": "Press × to jump.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cee10",
+  "sha256": "503a096db81110dde869ba74d5e78f0c61ddb2d1f734a7c6ce6ccaef1bdc5d66",
+  "en": "The longer you hold the button, the higher you jump.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cf070",
+  "sha256": "bbc46b874f782d8a70f26a8b832284d3bb9f7b172ad105511b99e3f6b5ccc074",
+  "en": "Tap × while tilting the left stick in the direction your unit faces to dash forward. Tilt the other way to dash back.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cf4d0",
+  "sha256": "b66375a9592f9abaebb9d23f5c9ee2565ddd51d0e38e4301980fddc0311ed775",
+  "en": "To sidestep, tap × while tilting the left stick to your unit's left or right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cf8b0",
+  "sha256": "d3d052beac09d823c4177c9e197f6ed19a811e9e5c72e5845eab96fb6452df36",
+  "en": "You've reached the checkpoint! Now let's try combat in Manual Control.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cfb70",
+  "sha256": "ecf74be6b9e9f12153b66576bf45013387c1f168eb7259eb27fabbe4f8158192",
+  "en": "An enemy is waiting at the new checkpoint. Steer your unit toward it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004cfe50",
+  "sha256": "6486a05308c543fc5379f2d1dc5d1fd0caf042432ac5afc70d7a21edf019c82f",
+  "en": "When the enemy is in sight, press △ to lock on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d0110",
+  "sha256": "a78f377885e1287384fa488ef0404f74780e517ef9ec9da4653aefdb47d75cb2",
+  "en": "If you can see several enemies, tilt the right stick left or right to switch targets.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d0400",
+  "sha256": "55088442ea1d0b18eb901cdba7dfb2bb6c44cfd2002293c88cd24bbee43ff0e6",
+  "en": "Hold △ to release the lock.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d05f0",
+  "sha256": "b0389a905bea20170cc8c691f6f6abd307ab68e4ce7d845cbfe8824ecb662aae",
+  "en": "While locked on, press ○ or □ to attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d0880",
+  "sha256": "50411b2f715041a9d9b9a35421580719dac07542a7203fd4505992f95d1de266",
+  "en": "Press □ to favor powerful attacks or ○ to conserve EN.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d0c80",
+  "sha256": "81e91025b88ff4fc3b42b50cc76f44b5a1e8fb41eed0cd49175a90a0e274ef6f",
+  "en": "You defeated the enemy in Manual Control! Fight again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d0ee0",
+  "sha256": "7baaae43eefd8009d52ae29cc0b762ab5486fa461d26769846471352abc9b6e4",
+  "en": "Yes, fight again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d0fd0",
+  "sha256": "7d19e418400bc00907c3afcbf0dd4449176e620b5c146e434237a097fafcb965",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d1080",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d1180",
+  "sha256": "faeadbaa425d5b9b966465432a0321f72a32101fc61ef3acda8ef93a340a92c4",
+  "en": "In Manual Control, press the D-pad to pause and open the main menu, just as in normal mode.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d1540",
+  "sha256": "353c89d8c52593b8fd2b4b8e7606ff28b5e6caa23434c5143fa8faaeb9484c89",
+  "en": "With the menu open, press up or down on the D-pad to switch units as usual.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d18b0",
+  "sha256": "9d88936fedd654c07c40ab1b12fb39345b0401f777abbc8cefcc11aa73cad2e6",
+  "en": "This lets you steer one unit while giving another movement orders and tactics.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d1be0",
+  "sha256": "07091937c7c72a6ce5847293ffc3a662ab6b9054e3051857b6a65b135b8539b7",
+  "en": "Enemies will appear in two places. Control one unit directly and give orders to the other to defeat both enemies.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d2010",
+  "sha256": "3bb8ca41f34fbaf65fc195b0646eb148845a9525fc2ec6af36545b719e337e81",
+  "en": "That covers the basics of Manual Control. Review the lesson from the beginning?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d22b0",
+  "sha256": "fa49a1396f6b4949f63dd1bb3cde39c969e96b2ec5f22c26a36d8f53607cef69",
+  "en": "Yes, start over",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:004d23e0",
+  "sha256": "b11b166f9413b76381b65f624b8dd0767c4a76259aa68f508ff375f1322ee3aa",
+  "en": "No",
+  "name": false,
+  "status": "reviewed"
+ }
+]

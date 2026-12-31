@@ -1,0 +1,156 @@
+[
+ {
+  "id": "03:12b7fa00",
+  "sha256": "26d2608b4db02fe49af53243ac08cf931ecab313d56443b3e84fff9ad0499178",
+  "en": "Ken… You write it with the character for sword. That's a nice name.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b7fb00",
+  "sha256": "6d1c0d8190217db24cd4067cae00cfbcd6474610012d8b2843fde1255cbed8ea",
+  "en": "Please, Ken. Teach me how to fight in a robot.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b7fcc0",
+  "sha256": "f2174602fadcab87cf55be2264a2ac01c5e45787404ad51c8df71b71eea77f17",
+  "en": "Lou, was it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b7fd50",
+  "sha256": "46bb0ea57f2aa6dd869e2e35908a5b96599c8f4b115721421bd04472321d7829",
+  "en": "Why do you want to fight? Do you enjoy it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b7feb0",
+  "sha256": "58e836117bd55c63dd810eebb7ab6dc42f1d5172c8a2aff2cd6a9903c4aebdd0",
+  "en": "No, I hate fighting… But I want to learn how!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80070",
+  "sha256": "dce1ec734fc64f3ecf2109eabd3f1967b95d472e88327729c12a925a7fde9a7e",
+  "en": "There's someone I have to beat with my own two hands, no matter what!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80230",
+  "sha256": "d99f7d824f83dbd04c340a3553008c0041a06bac4a46e089b1bbb772de38fc64",
+  "en": "Someone you want to beat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b802a0",
+  "sha256": "055d614d2332760b79c04f408e26e91dc5445e700da03b36ea505c9e45840c27",
+  "en": "The one who killed… my father. Please!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b803f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80440",
+  "sha256": "ce18f0a3ade87fca7cc212f96ca09f59b1ec670d53ebf435ea8b94e0e742c04a",
+  "en": "Revenge… We're two of a kind, then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b804f0",
+  "sha256": "4419d6f8a78a0f33aa0101175c7c1699d056aee8389301d74648cd9d540d86f3",
+  "en": "Huh…? What did you say, Ken?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b805b0",
+  "sha256": "c014fee64790d8b0e1e927f6864e7c2b41b120f69e23f9bac87d1091bd39d51c",
+  "en": "Forget it. Just talking nonsense.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80670",
+  "sha256": "fa84cef36b4a07492ba0f89d016db7869f115fa8c7aed0ee7a1744f17b03a2d9",
+  "en": "Hmm?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b806b0",
+  "sha256": "5a09f843ad5eea81fb648d75ef08fc93112bfe5827d5e9a0fc1b21f2734f1467",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80720",
+  "sha256": "63ab79380b9f7aa2630162d072d95e1c20e7429c88d068292b208154c3872348",
+  "en": "They're coming…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80770",
+  "sha256": "88da8e284c17f207881b8208fd6bbc15c82415e6ab6702f7b7faf1729ca8638f",
+  "en": "They're coming!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b807f0",
+  "sha256": "f9c3d4ea074952eb8b174701d8b4e6174df60e440c79a8ed686c58e9c1ddf589",
+  "en": "Wait, Ken!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80880",
+  "sha256": "368195a9d04bff13fa21038e6b24016d1fac3152388d390cbf440c31dbb11160",
+  "en": "Don't follow me. Go back to your friends!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b809a0",
+  "sha256": "c43eb1f4b09e93b70c794d4817de1bbf40471bc99aa71bfa04ae89eb065e354d",
+  "en": "Wait! Don't leave me behind! Don't… Don't leave me all alone!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80b40",
+  "sha256": "4d3f5247a33b0805c9a4726aa8452907a29d1c5cd7b7d4e584e403e8b97875aa",
+  "en": "Keeeeeen!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80be0",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:12b80c10",
+  "sha256": "dd33e51b1a5ff47331588d08bb047b3b0e0c4cbe83d6e7319758ae1eaa3b3a3b",
+  "en": "Ken",
+  "name": true,
+  "status": "reviewed"
+ }
+]

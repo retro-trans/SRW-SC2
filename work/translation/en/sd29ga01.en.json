@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:05a69ae0",
+  "sha256": "0d97c176ec070529471944f3bf89116eed3b959eff543fa9a2d331076fad2eab",
+  "en": "What the hell is this?! I can see the signal, but it's a maze in here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a69d20",
+  "sha256": "f9c1ec94dd96a58ec9d4cfda074221aad2229b72173e431cccab713a89d0584f",
+  "en": "I'm worried we won't make it back in time…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a69e20",
+  "sha256": "5ae3663baa0f554d3d4ed286fff87ee80d4ae9d6ef2d3c2887d8b8e512e509f3",
+  "en": "Damn! Did I move too soon?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a69f20",
+  "sha256": "7f300476f398cbf76538d68927534a2cfb377525520153bba82d549d57dee076",
+  "en": "I could manage on my own, but the shuttle and the VT-1…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a6a0c0",
+  "sha256": "abd73a77be2f0fb3225b0928acb4b7c2119c411a91acae810acdac3fa594b0ae",
+  "en": "Damn it! Saruwatari!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a6a180",
+  "sha256": "4ce4a3fe0885efe99ac2dc37b1666c7b77cd9485cac7270afebda570d5d9ebbc",
+  "en": "H-Hikaru?! Hayase!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a6a240",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a6a270",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:05a6a2c0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ }
+]

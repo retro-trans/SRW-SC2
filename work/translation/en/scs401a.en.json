@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:005f9660",
+  "sha256": "ccd2d12156e3fbbf14bbb480d3e63305097aad17b9e6428b526067adce66b01c",
+  "en": "★ Air and Space Flight",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005f9730",
+  "sha256": "5162f7aa0c8c0b2e85b73c67d425e7e826ebcc2577d9f430fa46255eefce8391",
+  "en": "To make a unit fly, set a route through the air. The unit must be capable of flight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005f9a10",
+  "sha256": "bc9c60078ed03cd481e750f2c919dda0ff52cfffaacf7c0df74a91e819b4e28a",
+  "en": "While the route cursor is visible, press L1 to raise it or L2 to lower it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005f9da0",
+  "sha256": "83d34fe8963a25425e0333a7e91705ab49ff62a7aea8efb0fe3cb4ddbb971e3e",
+  "en": "The cursor turns green in the air and yellow on the ground.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fa0b0",
+  "sha256": "d6f5237570a2bc3b8939d3749184e697232a0e19811dd2388eebf85c6181ebe9",
+  "en": "Set a destination in the air this way and the selected unit will fly there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fa3e0",
+  "sha256": "ced644dc4999c6eaa47089475819290b802eb641f75c712227ff4ed00cf18b06",
+  "en": "As usual, you can press □ to set waypoints and split the route into stages.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fa6b0",
+  "sha256": "d19aa1a904708b26addf075a1527d28858cda30f64bbabbe5019b6a99f9c64e3",
+  "en": "Want to try it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fa770",
+  "sha256": "55c85d150a0d1c6cfcb7abc01cc07df46eb44a9a802326d687e8843b93412032",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fa840",
+  "sha256": "49a673336beebdb9a82ea9fd5fd5824202e30916d4f8ee05f181cdde84e15fde",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fa920",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005faa20",
+  "sha256": "04084b5f849a2db2158a7a00546bc71577968cd973f654e020ac78d77605e566",
+  "en": "Now fly your unit to the airborne checkpoint.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fac70",
+  "sha256": "6dff31eae57655d2c5f215a887a0daa6f683a298ff6d34e9221ff2a00e30f982",
+  "en": "Keep practicing flight?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fad80",
+  "sha256": "05d92b1046a033423678170c61449ffdb657d38556519017f74ea891f908c6fa",
+  "en": "Yes, try again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005fae60",
+  "sha256": "49a673336beebdb9a82ea9fd5fd5824202e30916d4f8ee05f181cdde84e15fde",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005faf40",
+  "sha256": "c2ff1d28e59d046fac40df47a522949c2e900f51765e0fd324f170b4c36e399a",
+  "en": "You reached the checkpoint! That covers flight.",
+  "name": false,
+  "status": "reviewed"
+ }
+]

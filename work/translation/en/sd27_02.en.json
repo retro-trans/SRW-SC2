@@ -1,0 +1,401 @@
+[
+ {
+  "id": "03:1bf37210",
+  "sha256": "9d60fe303f389105bf8325592f93c0c8027add3fbd21b7d82f66fe38624e8a97",
+  "en": "Sara…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf37260",
+  "sha256": "808b4263c8269efd80b790c9bff3e0e51f34c44f1a14c7b3d65b9b9becae4d9c",
+  "en": "Shin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf372b0",
+  "sha256": "ebaf1cfc1e723f070436e2de03267bd8efab5b7ba968e9e0ef4293d8fa241461",
+  "en": "Man, we finally get the Macross back and things just keep getting worse!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf37590",
+  "sha256": "e637ab8c605b1de4a500751429039fefbdf19ca165db54045f38c109ce1a5777",
+  "en": "But there's one thing I'm glad to know. Until now I wasn't sure I could trust you, Captain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf37840",
+  "sha256": "852ef6558d0533890034aac2833f335d597f5b61e880460a0750374d65178d63",
+  "en": "You mean me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf378a0",
+  "sha256": "b1248a00d186812b4d62b7ce7a93c3ef8744f267736abbd043391432af0c9ad3",
+  "en": "Yeah. So you weren't out to put the Zabis back in power.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf37a90",
+  "sha256": "6ebe9714f242a17fb58d5caad5d07679fc53305e53c33350dd32d4ed76799b4d",
+  "en": "I have nothing to do with the Zabis.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf37b60",
+  "sha256": "168e592a33bc083332cf4228a85162c48bdc716633661e91025d69cbc8fbc353",
+  "en": "Right now, we have to decide which of Haman's two options we're going to take.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf37e00",
+  "sha256": "6e068c8fd3008183e75d4e2185590820391639bc8eb71ae4b59ebf156874f78b",
+  "en": "Nobody wants to fight…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf37f10",
+  "sha256": "55f660bd6756b38bf5f0d479de67975fffa2075a5e89d031fc211b5e91e1b223",
+  "en": "But if we side with them, we won't be A-Force anymore.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38100",
+  "sha256": "19323783035a0d8da2e4f6270ec2e74d544a7c18ee07d0b5da3935a58e4db052",
+  "en": "No… We won't.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38190",
+  "sha256": "b0149bba1c0799b775c39bb7eed52b0201f7ea6f5c7b70ecddfcc2fc438603c5",
+  "en": "The Bird Human… The monster that wiped out an A3 fleet with one blow two years ago.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38350",
+  "sha256": "7325c975dcc599752381424f54aea9286dd61d66d4bba021a3bf0873ed22c2ad",
+  "en": "I still have my doubts about whether they can actually control that monster.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38580",
+  "sha256": "3eea523ff096e55d1303ac910fdc27bd93152cd683fbcb5632ac04c7103ea0e4",
+  "en": "Yeah. Maybe it was a slip, but she said Sara was \"starting to respond.\" Starting to.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38850",
+  "sha256": "03f7ec62133f745d323e32306a137e981e0801713ae71c870f3943b9a212fb7e",
+  "en": "They may well be trying to control the Bird Human through this girl Sara…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38a90",
+  "sha256": "ecc8360ac45016b1e3d92e4f85707dab9c904dface22dfd2b21a5e899bd75395",
+  "en": "But their system might not be finished yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38ca0",
+  "sha256": "5e35417b152fe6a9ad4f84fc25f9db3d4f72932283fe38c923b05c1c4d958ad4",
+  "en": "You saying she's bluffing, Ryoma? If she is, now's our chance.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf38ec0",
+  "sha256": "6b81ad461e56c66e2bc64d924800642031ae5ab8d8a3321daed8f681866bde96",
+  "en": "We can't rule out the possibility they can already control it, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf390e0",
+  "sha256": "554a4df9c510e21e1f49087524d67a92cf0c948c1f01c5751aa97da1e44a00b5",
+  "en": "I hear Axis technology is very advanced in that field…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf392f0",
+  "sha256": "8dd633ff3222d14d96f8d1e45a2f8c22e5676ef61ff5697dcaedd7adaae9f3fe",
+  "en": "What's your take on it, Kudo? You were there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf39480",
+  "sha256": "223490f9856b854cbf6a8494c110e8545ff31a35407a035a78713530f9a6e680",
+  "en": "I hear you're the only one who went head-to-head with the Bird Human…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf39650",
+  "sha256": "83c3f94d8dca65b51f5881e3c9c0adb5c5a17fff63349f4420e61ee23da46b87",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf39690",
+  "sha256": "67dda9c414b48549168c8c044e13dafefea60a6ebc52401ef3d6c1fa69714ff6",
+  "en": "Sara had merged with the Bird Human, all right. But I don't think she was the one who wanted to fight.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf39950",
+  "sha256": "c8a01e2737c8e6d568582929132dfb96d5a0d12abadb04d6f6feccd57abf863b",
+  "en": "When I got right up close, Sara woke up and stopped the attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf39b20",
+  "sha256": "d31182c6c59f32885c17103633c12741050c57e0b7748cfc60ba5bf69e0c2ee6",
+  "en": "So the Bird Human was attacking on its own?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf39c80",
+  "sha256": "7924850f6b1c3e148d945c473b52ce2eb5e38f9bf10e76789f7825269920a709",
+  "en": "Then hasn't Axis got the wrong idea?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf39e40",
+  "sha256": "a280a39fed754858a0cdb2fe08f7772a31b85ade7a0cd5e2a1d97309bddd8227",
+  "en": "Yes. Waking Sara up or controlling her from outside won't change what the Bird Human itself wants.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3a160",
+  "sha256": "e7ed1356d8fd9224525d7ea516bf13dc59ea594e66567b99b974f1ca9a531a46",
+  "en": "If anything, disturbing Sara could start that nightmare all over again!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3a310",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3a360",
+  "sha256": "9c6e1e8cb708fa7a7067f7307c5e5de9701faabbd4da304f5073bb96972c0a39",
+  "en": "Well, everyone? What do we do? I think Kudo's given us something important to consider.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3a580",
+  "sha256": "7689ff616b2b3f91ef14874cf7195f3092b23ca457eec9ffcfbedee16edfad51",
+  "en": "I think we've all made up our minds. Right, Kudo?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3a720",
+  "sha256": "0aa385d593a8ba529f25b1d5587701e099564b7054900c3077f2373bb564c9d6",
+  "en": "Sara's still… in there. Inside the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3a850",
+  "sha256": "cf081f590eb777087f1ae47321a664be87b006d4969c300ed30e95c5ca622b92",
+  "en": "Accepting Axis's offer means letting them keep using Sara as a tool. It means abandoning her.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3ab60",
+  "sha256": "b918a130df8a74299fbb78693d1d9ee1d78010e56529d22b6fccef8fd16fdbc5",
+  "en": "And I… I can't do that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3ac50",
+  "sha256": "808b4263c8269efd80b790c9bff3e0e51f34c44f1a14c7b3d65b9b9becae4d9c",
+  "en": "Shin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3aca0",
+  "sha256": "e7d52b4070b09e1da93682a70683a49a245a9517cff05bd20ffd3f00f2a5bd9b",
+  "en": "I think we're agreed. Commodore Global, Special Operations Commander Une, your orders?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3af20",
+  "sha256": "cbfbfb28e2d7e2405962837da7e7e7b8b103e15880a0d377e90ea6f177a16242",
+  "en": "A-Force is still an independent unit, isn't it? You hardly need to wait for our orders.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b150",
+  "sha256": "0e85ab2a79cf4485f5a1d34a962d1bf7415c4e430e516b85b04e96c24896f781",
+  "en": "Even so, we'd like a decision from A3.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b2d0",
+  "sha256": "6dfbc1f06045d7186fbc60c68d99f0c0046969b23acb525d6763cca64737e4aa",
+  "en": "Heh… Captain, if you would.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b360",
+  "sha256": "b262ff8d23688794da7aad082f9c21b446ecf0974940c5fe4af56b6c53b6fe4b",
+  "en": "Very well. All ships, all units, battle stations! Prepare for an attack by Axis!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b5a0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b5f0",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b620",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b640",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b660",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b6b0",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b6e0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b730",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b780",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b7b0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b7e0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b810",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b840",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b860",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b8c0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b910",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1bf3b980",
+  "sha256": "7fae55231327bbc01c84b83237ef6a67c616b2fd00cc141781723fb7beec9bb0",
+  "en": "Global",
+  "name": true,
+  "status": "reviewed"
+ }
+]

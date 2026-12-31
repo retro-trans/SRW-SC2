@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:111130f0",
+  "sha256": "f56d69ce4676d015db4464f71eedc5fe7532127accd8b6ee6c78f6319f2c41c8",
+  "en": "Lady Haman. A report from Earth.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111131f0",
+  "sha256": "85cd730fbcdca41f048ecbdeaae7959eb665650182db4cb6dfe0062050aaf92e",
+  "en": "The AEUG has made its move, I presume?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113300",
+  "sha256": "526c4c025ff5aa979eaa9e622eed849167cf3cfa3d7c9e8c8190e579ec981bd5",
+  "en": "Y-Yes, my lady…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113370",
+  "sha256": "3b1639f2023f10d5c86a733673b94c76647a5a922f4927984bf39e15d9bc0035",
+  "en": "Char…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:111133e0",
+  "sha256": "d96c448efb712bc38ea5bd0296550d3517dd881066333b76987850dbfcf90b99",
+  "en": "Does he really think he can skulk about without word reaching me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113650",
+  "sha256": "8a7754b3fc8012b25e36a63621d302c50cf8ee1d638344c07fadd98c4295ccbe",
+  "en": "Then again, knowing him, he may have counted on it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113770",
+  "sha256": "9060b6d62f2e3bdcf262b4a94ac6bb6f9c50f906aadaddaf84aeb36077d2ee97",
+  "en": "But Lady Haman, at this rate A3 and the AEUG will form an alliance…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113950",
+  "sha256": "a08a5e7018f5086595bd10dfce86a6a192ef1f0ba7f5d65a9bae92c80a3416ec",
+  "en": "Let them. Our prey has taken the bait, that's all.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113af0",
+  "sha256": "7b7dc6a0fa710ccdf09b95fbd21dc8bb8e40e137fb815d9a11924d3fafbfca33",
+  "en": "Now we need only wait.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113be0",
+  "sha256": "ba12ea973df4460bac771e001eb7283ac78dba38729ede7fd5dc89c9cd54a8b7",
+  "en": "(Yes… I'll be waiting, Char… Until you and A3 come up here into space…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113eb0",
+  "sha256": "e8b492790ea6fe833782e4ccc872542e6f930b5b6266d56c237d2b17676cbfc9",
+  "en": "Axis Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11113f10",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ }
+]

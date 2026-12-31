@@ -1,0 +1,520 @@
+[
+ {
+  "id": "03:13e874a0",
+  "sha256": "34993a1ad3f43424bbe12c2a9f911c924326e981af9a763d261f0cd11c303b49",
+  "en": "Dr. Hazuki, what do we know about the enemy?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e87570",
+  "sha256": "26030d2166b520147bd8a331890751ff4dac19d0519064966a59e55fbd00c0dd",
+  "en": "And how bad's the damage?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e87630",
+  "sha256": "696b7a983858e53dc54d5e7b92df9a67fcee52770a5cc367bd360a39b49a5b13",
+  "en": "I'm sorry, but we don't have a clear picture yet. The information's simply not getting through…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e87890",
+  "sha256": "f70c66a696111faf3219d8012639dcf13fcac84db0a1cf86679dfaac7c6b0126",
+  "en": "All we know so far is that an unidentified enemy has appeared in Japan and is advancing on a populated area.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e87b90",
+  "sha256": "ca0bb3bdff296f33a5537a7b348a12b199ecd07da7fcd333c649281e21e59c39",
+  "en": "Is that all? That's nowhere near enough to go on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e87d20",
+  "sha256": "0680895653556c5fe43cb9c67cedfb3d6e3edb112481f37ad24647e87b6d2901",
+  "en": "I know. We keep sending top-priority requests for information, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e87ed0",
+  "sha256": "31fe85356fe57d77a7186c0d1ae1dab34f2be29b88c8073d5aaab670b34bbd68",
+  "en": "So much for Japan's Central Bureau.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88000",
+  "sha256": "dba81d203b6cc184bcd6e94fcaa490f464fca97fb565c066240185763252d638",
+  "en": "We need to find some way to get more information. Every second counts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e881c0",
+  "sha256": "887722733a4cf4f7a9a9785efc3d68cb77f1486cac4081270c6228f322bf442b",
+  "en": "Dr. Aoi, use your direct line to Dannar Base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88330",
+  "sha256": "d1619258c78874748cf4181bc548cc0d1c4d3fef9c2aff431768970adfa42372",
+  "en": "Of course! Why didn't I think of that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88410",
+  "sha256": "705bfd41e0f8ec18d8b38a84750e8fbdfabd9b4d8d038b536c7503a39f358630",
+  "en": "Kagemaru, what's the situation?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88490",
+  "sha256": "54c5c1fb36b678832699f2d44b637e40823f9b6bf4293111f0123cf6863f2db1",
+  "en": "Doctor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e884e0",
+  "sha256": "a6dd078312d520316ec37a4e79c5c00e67822119e6727038eb1caf3c0a319bd7",
+  "en": "What's going on here? The bureau's cut off all information. We haven't heard a thing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e887e0",
+  "sha256": "9084a6eefa5cfd9e6307a402b078af0834deb6e349928d152cf923fbc125b202",
+  "en": "Tch… You too, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88890",
+  "sha256": "470f1d72a0fae157bd7db584e160134a3eccdcc52abf635ff21a33bbd5feeea8",
+  "en": "For now, send us everything you can gather at the base.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88a90",
+  "sha256": "13b50b49b1e41f6e6a972798dafbb302b604f44aa1a6685250ef9cca1384a088",
+  "en": "And patch us through to Saotome Lab. They're closest to the scene.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88c10",
+  "sha256": "93b1731c9fa419457ce2776e3f40b45c0e02237545f862dd2b519d948167a002",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88c90",
+  "sha256": "4cc96169cf9acdbbf07525d53876f29423142524fcc83fcb7f13a742b4242166",
+  "en": "We're connected! Data coming through from Dannar Base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88e40",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e88e90",
+  "sha256": "4606e45b9385bd23b9c066e06f3a6a2e221f0fcef0d21cb6ad7692cc5d9ee90d",
+  "en": "Doctor! The monster's data doesn't match any of the Alien Codes from 1 through 7!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e890d0",
+  "sha256": "ae4d00bff5bff5a07a9aef1be059e47edd2f4082620c4cd18cc391ef15b0e2c4",
+  "en": "Going by appearance alone, it bears some resemblance to Code 3… the Dinosaur Empire's Mechasaurus units…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e89350",
+  "sha256": "62e33c10040737b6633a785e5a02b70650649169c68e41a71c8b9cff6fe693b0",
+  "en": "A Mechasaurus?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e89400",
+  "sha256": "a5b68696446395c6e3e28bb5b880183857b680b36bc2c416785b2e9db0810940",
+  "en": "Impossible! No way! We destroyed the Dinosaur Empire!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e895b0",
+  "sha256": "41d1c50e83e1968aa883732961f4c48e6f8cfb12d5f5645026a108a9919279b3",
+  "en": "Yeah… And it cost us Musashi's life.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e89730",
+  "sha256": "e2a6d088279e06b7033e05a8480985267411776524e08241fc98cefacf5b9dc8",
+  "en": "We're through. It's Saotome Lab!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e89850",
+  "sha256": "7b0aa2a2f730c0c0ffc6602608d64d1a458c3081532b04535cd92b2387c775ef",
+  "en": "Quite a mess we're in, Hazuki, Aoi.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e89970",
+  "sha256": "b403317ebde040f7600972b025f6458b013de0b0791b8e7d4c7c724f69304270",
+  "en": "Dr. Saotome! What's happening over there? Is it the Dinosaur Empire?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e89bf0",
+  "sha256": "7748d651ec4fd605bb14f7d78604f40c30abca9689447530429c0e1c1049c783",
+  "en": "No. The resemblance is purely superficial. The energy signature is completely different.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e89e00",
+  "sha256": "8deea4619545bfb7fe459110c39157900ed2eb9ec384b3f1fca05eb3a8334c99",
+  "en": "Besides, if it were the Dinosaur Empire, this lab would have been the first to get a call. We've heard nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8a0e0",
+  "sha256": "35359753b86a2f0adcd576e10579f969429bbc8851534e2c98edc5140a5bd7f3",
+  "en": "We should treat it as an unknown enemy. One thing's certain from the data. It's tremendously powerful.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8a3d0",
+  "sha256": "cbb61541ac257f8878c995c4b1563f182c4dfee9b61aeb37db6f762aaf90a0f4",
+  "en": "Then you haven't received orders to deploy either?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8a520",
+  "sha256": "a32b2eb7db02cf24fe945d1a113d8233fb382c2e1b2b1fcb9ab34863e9bbbd79",
+  "en": "No. Neither have Photon Power Lab, the Fortress of Science, Mutropolis or the Nambara Connection.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8a800",
+  "sha256": "68f958bd866a647ea66dd49c17661b0ecb8c4855a6b87deeeb0c66a9e205b4c8",
+  "en": "In fact, I hear the government has decided to deal with this unknown enemy using only its own defense forces.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8aae0",
+  "sha256": "b0dac6d41c09386c9cd01d54b3f3989fd94337826381c3b95ce9081087697e3a",
+  "en": "Just the defense forces? They're taking on that monster with tanks and fighter planes?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8acd0",
+  "sha256": "8e012a2b97f4d4c47ff4258797eece50abd78ed45b44fdf9de247a24f5045273",
+  "en": "What's the Central Bureau thinking?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8adf0",
+  "sha256": "4ce40829c2fb0df44c48b5fe7dbf90136ff07389b8bcb141004505572acadf14",
+  "en": "Wasn't it supposed to be a perfect system that never makes mistakes like people do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8b040",
+  "sha256": "48a93907627e230f577f98fbfa43046615ada2bdf55d5247f2248f12e8f8fe95",
+  "en": "Hah! Who'd believe that? Even with perfect machines and computers, it all comes to nothing if the people running them slip up.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8b360",
+  "sha256": "c56691f7d02778c10c63ccf4fb10ce418475753f95e2ff6c35fdb444c3f5abb0",
+  "en": "We've gotta go! We can't leave this to the defense forces! Once that thing hits the city, it's all over!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8b690",
+  "sha256": "da908a02d919a5a985f2c19fe8abd57fe76dcb2c140feb6ae5f95aed594dbe43",
+  "en": "Wait. I can't authorize a launch yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8b790",
+  "sha256": "a42a8371a05045ad7fdbdc772a890ec651ec869d72c9ddb84f544a022a0b4a75",
+  "en": "Huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8b7d0",
+  "sha256": "c7053e2019f8361209cb102445a54edeadb58dc2fcee768fc430d4d722d365a0",
+  "en": "I said I can't authorize it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8b8b0",
+  "sha256": "d4e393e0ddf3dc5cb1a45632cbc143a23e537e86beb5dcc460eb2c180c8a4488",
+  "en": "Hey, what gives?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8b980",
+  "sha256": "e53c03d301f7614cedf2958daa2222296bb8377d70d74e8ef7db5c629a02fc18",
+  "en": "Don't you see? This isn't one of the known threats we're authorized to intercept without prior approval.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8bc00",
+  "sha256": "dd21af713a7d37a2c01bf45061def052faadcc759b5f984b4b80eba1bb9b3203",
+  "en": "And unlike before, Japan has refused to allow A3 to deploy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8bdc0",
+  "sha256": "f45d1fb2f0f7ca619ace90543e40a111c7ed18aecd1039e78751885ae9ec4a5d",
+  "en": "We've dropped our defense-only policy, but we can't send in super robots without a request or permission from the country under attack.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8c170",
+  "sha256": "f1c005a8c05b7085c05713c717922d32ad8737be4d52d9409ee4c35d58748c16",
+  "en": "That's just high-minded talk!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8c240",
+  "sha256": "33b37d15bbe57c29a7185cdf207f9011776f37c2470cfb3b423ef59e9367f9f5",
+  "en": "So what, Dr. Hazuki? You want us to sit here twiddling our thumbs while that monster runs wild?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8c4e0",
+  "sha256": "bd386c66c194665b9e67ec0b56b72e7e73c9ac291836a784dc845a566eaa99b3",
+  "en": "The monster's changing course! It's picking up speed and heading north-northeast!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8c740",
+  "sha256": "c01fac1f161f9a5ab140a224bc9737135aba0a906740e80ae8910e798659c1a8",
+  "en": "We've got trouble! It's heading straight for Area U2, one of the Kanto reconstruction zones!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8c980",
+  "sha256": "f8e4943f085db347b1f98f507ed004fc6607bcd9f78e5900aa79d12e78595f92",
+  "en": "Area… U2…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8ca10",
+  "sha256": "2946c3f7ed4bb2e4e0b0a9ad1a134c1dd0c149957f4fe9cb5ddc931b48697b46",
+  "en": "About 120,000 people live there. If that monster reaches the urban center of Area U2, it could be a disaster!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8cce0",
+  "sha256": "30600bc56a48a7d0d1be983e7247a821a7767bdca3cfcb28594d51f3a92ca64a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8cd20",
+  "sha256": "46f0d7f0c6e060d87a1bc268fd2aa823a8f659f530a7591e2c7f5d1880d5e36b",
+  "en": "Shikibu?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8cd70",
+  "sha256": "602773a5725b004fdefc238f2a5ebe5a0cefe6680c196934d9a1a91f6c6df94e",
+  "en": "Masato! Where are you going, Masato?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8ce90",
+  "sha256": "372168f2d64430733589bd9bb859582deeceb942c3ef6266f0ad82c7a1fdace5",
+  "en": "Where that thing's headed… Area U2… That's where my dad is!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d080",
+  "sha256": "1bbcab9b461ed02e059c18a694c1f655cdcb4d1e6557a68b2e21f5a8f75e1551",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d110",
+  "sha256": "5c03b25cda36d57f6cf05a3defc9b1591910d35b36d591a3c4e706eecea8ceb4",
+  "en": "Wait, Shikibu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d1a0",
+  "sha256": "5e296389bb5ac4905fb4339379d67f0ea40eec35d392ff97feb6c3cf944d4c73",
+  "en": "Masato!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d240",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d260",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d290",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d2e0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d350",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d370",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d3a0",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d3d0",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d400",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d430",
+  "sha256": "754d0cf72e2b51283f0b31990ff5805799864337073751b45a8520da16791898",
+  "en": "Dr. Saotome",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d490",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d4c0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d4e0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d530",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d560",
+  "sha256": "dca296b83807b493ecbbd0c0a0fa2bd98dae0d112b32021ee6e2862e58f5620e",
+  "en": "Lady Une",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13e8d5d0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

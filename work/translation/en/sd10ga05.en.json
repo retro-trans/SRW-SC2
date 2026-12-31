@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:01e7a8a0",
+  "sha256": "f0b96666fdc68095e6f4d54ff3cfd3b75e2035da92438ad4a2ba250540933d0b",
+  "en": "Hey, look at that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7a950",
+  "sha256": "5db2f86686f5cfecc114f12cfc3dd12c584fcdf042f66e2814774c0a3582bf01",
+  "en": "An attack?! Alert the castle and the factory!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7aaa0",
+  "sha256": "f0b96666fdc68095e6f4d54ff3cfd3b75e2035da92438ad4a2ba250540933d0b",
+  "en": "Hey, look at that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7ab50",
+  "sha256": "98077457f36f63b1c2a1a539b13e8473a84335b76920fe747f249b7d28deb287",
+  "en": "An attack?! Warn the castle! Launch the Aura Battlers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7ace0",
+  "sha256": "1b141ed0fb31d1ae0f203b63d32e595097b2cea810cdc4e726b12368cc8614ab",
+  "en": "We got too close to the watchtower…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7add0",
+  "sha256": "5e168d91a48182b6ca5f2cf7a83f000dcc38094868380916cd0ea06bf44aaf4e",
+  "en": "They'll send out the Aura Battler garrison! Be careful!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7afc0",
+  "sha256": "9389313d77c6071a2823cd0d5dc3101d66b5d8c954eba00e14a0722945a17d5b",
+  "en": "Show! Here they come!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7b0a0",
+  "sha256": "d3b6541b4302428739d8ae2bd6ea36393b298b891e7412eb67fe83419187524b",
+  "en": "Damn! Speak of the devil…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7b1a0",
+  "sha256": "c204c83e8b2a78af0db6bc4fb4b50590bbdf39311a4feef47bb43e746d6137d9",
+  "en": "Drake Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7b200",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e7b240",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ }
+]

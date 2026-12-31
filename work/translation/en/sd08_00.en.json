@@ -1,0 +1,352 @@
+[
+ {
+  "id": "03:0cff1040",
+  "sha256": "bcb73022d02598a784f155febc0a1459fbc54dfcb49629e803a9e7e261ee244b",
+  "en": "Ugh… Uhhh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff10a0",
+  "sha256": "0a02b20b1727806c8f5d188f9393cd0f0e3df9911552c435d6c1a9ae324e49d1",
+  "en": "Finally awake, huh? Hang in there, Keiji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff1200",
+  "sha256": "8eca14817c6b26d19183012865124e98d30c012ab42ebdfb7cb5ec7161188a07",
+  "en": "Koji… What… happened to us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff1380",
+  "sha256": "d332a12376828d4e0794ffe5db26a1805627f327fdb63cdc04b49b9aaedda24f",
+  "en": "Beats me. The others are trying to figure that out now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff1580",
+  "sha256": "cebb833b0872b9d60a4d8434adced3a3fd1bd4cbbeec73f6e0dd48c918748292",
+  "en": "Hey, you look pale. You sure you're not hurt?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff1730",
+  "sha256": "91050c9fa18731c401c3ab2af0f1fb8b1d5a1a88077a4aa41dd4798732abe2bd",
+  "en": "No… I'm fine…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff17f0",
+  "sha256": "cba50f59de44433c17df02b9bf5677ccf027147261dfb89a9e7761a91ab6ca30",
+  "en": "(My head… My whole body feels so heavy… Is something really wrong with me?)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff19d0",
+  "sha256": "13b56b6b9ccf25186c37b97fa5cc08226ca61f02db43339512c28ca1167638d7",
+  "en": "Masato, got a fix on our position?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff1ac0",
+  "sha256": "75b522f8daa3d5d724838bb022e66d24c27eedd1a17864edec0e0ba34bc632a8",
+  "en": "No luck… We could be inside Tokyo Jupiter, but even that's a stretch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff1d00",
+  "sha256": "fbc721e12edd3841e468a58f08327c77b669abb73d98456ddb470a571a546d79",
+  "en": "Then what's with this red world?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff1e60",
+  "sha256": "88ca646c02861f486fe4eb5c10b54c86826d1bacdf5fe9d42e9387477e148662",
+  "en": "Hey, Goh, what if we're on Mars or something?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2010",
+  "sha256": "95d04b7b6041037611f2ec7472e9a3d0647123641fd7aa2e0e4e672abf3b0ac1",
+  "en": "We're breathing, aren't we? No way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2150",
+  "sha256": "8d8610acea52defe29050e83786905953bf19aafece95dc6d721b59019bfb020",
+  "en": "Don't just shoot me down like that! I'm trying to figure it out, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2370",
+  "sha256": "fb92c74280118f9778e9a1b2041a4c5b7657cde3361220ccb16eea29b27f54ad",
+  "en": "Well, one thing's for sure. This ain't the world we know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2530",
+  "sha256": "b0c9b70dac97a03a60c2c39fa6168f8d801ed78229bb7c9f4a18b42f976bc224",
+  "en": "That thing that flew over us just now… Couldn't tell if it was a giant bug or a lizard.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2820",
+  "sha256": "3e4ef6bb0ee928854bf5b261d0b40ae73c0f865a975f28818342e4cffb505dee",
+  "en": "Wait a second…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2920",
+  "sha256": "e6fdc37d895423fca324c4a0f52119f64585da3935e7ef68fdf55041f9f80a5a",
+  "en": "What is it, Keiji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff29c0",
+  "sha256": "af1c9f9ffc1454fe9ad8e7d44512dafabb87b5e4b414c6d6cba1c83265bb7706",
+  "en": "Look over there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2a20",
+  "sha256": "a87aed1e1a84f77350166092136176925b60b5105528e78ea18bd06c53235878",
+  "en": "Show! Look!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2ae0",
+  "sha256": "c7b2daeb3915c806d77f6b2a4c8ce22f8973a1cf856df5b2e29c570da591ffe1",
+  "en": "I'm busy, Cham! I can't afford to look away right now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2cf0",
+  "sha256": "87dc49df99c9ec1fd02fbb041a20627ede5e7c2fe9ec0fca046713dd1c96de4f",
+  "en": "I've already got an extra person crammed into a one-seat Dunbine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff2f10",
+  "sha256": "d6382df6c7823c6550d2ebb67ee277515f7f25944b78672996322bc01e0f6a80",
+  "en": "Do you face such horrors all the time?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3030",
+  "sha256": "76f67af3d4c87d5612982b2687a9ff064a3166400b339828bb4d78382111e3b8",
+  "en": "Call it fate or call it luck… It's been like this ever since I came to Byston Well!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3230",
+  "sha256": "3ef07cf4319ecf1bbadb310dc79b6e891baf6e75bf9d279912c2c39fdb017c58",
+  "en": "(If Show Zama can see me through this, he will truly be a Holy Warrior. And then…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff34f0",
+  "sha256": "65ad2fca98f49387c65361fe55ab88ce10baadf7c60e39cea1a3dc305d958b87",
+  "en": "Wh-What…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3570",
+  "sha256": "8f9c9363eeb22645bb8d6898236b60a7eac3f903539bc697eee8327d4115d4b5",
+  "en": "That's what I've been trying to show you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3660",
+  "sha256": "75e5d05a049d1053859aea8eb7b8f809f2cc59b21624c564d10d44b355505cc9",
+  "en": "Hey, hey! What the hell are you doing, Hyoma?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff37a0",
+  "sha256": "184528e68d9e6b13b07f80d354801e68aac723bcd601353159fc53875bc7c362",
+  "en": "Heh! You can see how badly they're outnumbered, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff38c0",
+  "sha256": "b50eb71e685529cdf7579cf8cddc34bf89e4b78dc38f521264c8f2a1c952896d",
+  "en": "This is where a hero of justice jumps in to help!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3a30",
+  "sha256": "2b62a0db2076883f6d0281497674e746660f0c1d520798f64df3461937b07e4f",
+  "en": "That was reckless, Hyoma!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3af0",
+  "sha256": "751ad908246d23157b1ec4349d111d08d2379dfc041cef90f8dfa1327831936a",
+  "en": "I'd have preferred a little more caution on our first contact with the locals.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3d50",
+  "sha256": "8b1a9eb7c4c455e4d9d95320ecddf99698509608d3622abad688c50c9d612334",
+  "en": "What a strange machine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff3e30",
+  "sha256": "13b339e4342df33970b5332e12814c8bcb9c0583618c5ee0c5609610236cac61",
+  "en": "It looks organic, but it seems quite different from a MU Dolem.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4040",
+  "sha256": "a3d713ca9257cdf3ecaa9f544f7769a4ce48a43a5b152bb077777873bc8850ca",
+  "en": "Wh-Who are they?! The army of Na? No, Rau? How can an Aura Machine be that big?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff42e0",
+  "sha256": "0e66e9abbdd71d8a6da57a995db163101ec8cd7e057661b622b1392e2b724408",
+  "en": "Damn! Fall back for now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff43e0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4420",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4450",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4470",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff44a0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff44d0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4500",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4530",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4570",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff45b0",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff45f0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4620",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4650",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff4680",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cff46b0",
+  "sha256": "c204c83e8b2a78af0db6bc4fb4b50590bbdf39311a4feef47bb43e746d6137d9",
+  "en": "Drake Soldier",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:04334b90",
+  "sha256": "89d628b429f921cd8d1fdc3bc1c182ac3aa1be4ad0a02a5711cd804c651a8878",
+  "en": "Thank goodness, she's still in one piece!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04334c60",
+  "sha256": "bc14d6bcef50b1db0d2a4f7d8e3a8dd81ed9703efcf9144d6fc801da83fefc1c",
+  "en": "Can we reach them from here? Hey, Hayato! Still alive down there?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04334e40",
+  "sha256": "02485787089147b8f62bb34676aba1866aa87eab1ae7e6f67b9f3cfb3e1c904a",
+  "en": "Don't jinx it, Amuro. Glad you made it, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04335040",
+  "sha256": "84812dac336e5b1a9ef169ac06170aa4d7bb2eb1ea83b7bba755d54e76f43a3e",
+  "en": "Everyone here made it through in one piece. But the enemy's practically on top of us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043352d0",
+  "sha256": "fb1b8529f290db7df73495b5790a2ffe647846e728596d4b136b2d0aaff5f334",
+  "en": "How are repairs coming, Captain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043353b0",
+  "sha256": "4eee2e59e5289e6fdbff704660b5a8578718364f09b91e794cf0899f663c857f",
+  "en": "I've got them working flat out, but I still can't say when we'll be ready.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04335530",
+  "sha256": "f022e953282332646025b8092fae79f8b9dbc590aaaf1dcbdb5d03f7a42d8b55",
+  "en": "So we'll just have to hold out here somehow…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043356b0",
+  "sha256": "d44bfb06529774ff9bfb3838637ac44a3cd65b721ff5169c856a5bf254092340",
+  "en": "Enemy sighted! Closing in from three directions!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04335810",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04335860",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043358a0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:043358e0",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04335930",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

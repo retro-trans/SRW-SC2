@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:00f7fef0",
+  "sha256": "d5d05aa851c8bb9a806e15c8260bace76ec451c6331f10839b04ad0d05710616",
+  "en": "Th-That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f7ff70",
+  "sha256": "bb4272c718396ae348fba5b94054336996c43d6dc4196a11d7c650dbbc0de957",
+  "en": "First time in five years we've seen it like this. Not since the War of the Giants.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f800f0",
+  "sha256": "90f2656933c86a8bd9bfd1c8ccfff863aeae90ca200df02ebde7e86b47b12f11",
+  "en": "Twin Drive Mode… Yes, that's Godannar's true form.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f802d0",
+  "sha256": "21b533cef0fdce8145a88a1a71f81e3e8a21094bc45ee064c214a222ebeb4224",
+  "en": "Mimetic Beast destroyed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f80350",
+  "sha256": "9e6c9cbf1f10ff921404da4fc70ed7f2fa4a06e40ef6364dc08234e2dbbdf204",
+  "en": "Whew… Waking a giant sure takes some doing…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f804d0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f80540",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00f80570",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ }
+]

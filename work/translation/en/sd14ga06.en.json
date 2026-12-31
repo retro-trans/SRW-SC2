@@ -1,0 +1,121 @@
+[
+ {
+  "id": "03:02e0e7f0",
+  "sha256": "4f36b43ecf12a652a6c0dd123e7052c7fd5c57206d6cf3eb75d622d6476348ee",
+  "en": "N-Nooooo!! Impossible! How could Leizal lose?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0e9d0",
+  "sha256": "648a9120513f4af135ff61feb6a465592db5da50c1a37edbcee476d1865083f6",
+  "en": "So this is the power of Raideen… of A3!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0eaf0",
+  "sha256": "88a159ac62f329a2e15e8548c0a59b8f5e2f04c84aab4c3a87ba223df1698882",
+  "en": "Ghh! How can I face Lord Barao now?! Worse yet, what will my brother say…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0ed50",
+  "sha256": "000cae372930838434fe758b1adb281274c85ceacb6b1dedf6db924f9740b16c",
+  "en": "You'll pay for this, A3! You'll pay, Raideen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0eec0",
+  "sha256": "d52b9ec62a6a1fe361ec328ae8b6a29986d168bc0b9af9b3135c0d8c3d6c0236",
+  "en": "Next time… Next time, I swear…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0efa0",
+  "sha256": "351d8fab99cf55447be0849e5323979387a119274c5b57792336666e768ea7c5",
+  "en": "…?! The Dolem's retreating…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0f0b0",
+  "sha256": "0ae8390ddae79a720951a90c033dbcd7f355fc7fb8a8326ea0f4616e23cdf28d",
+  "en": "Almost as if it timed its retreat to match the Demon Empire's…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0f1e0",
+  "sha256": "43eb1a8ac12b71aba754e5493e984d3df193438322ab5920e670642157c8b757",
+  "en": "Haruka!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0f240",
+  "sha256": "12585aacab41a10f10c31233df9f43e3545b2c6196ed4a6f1ae36d0174dc899e",
+  "en": "Yes, it looks like the MU are pulling back too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0f380",
+  "sha256": "cc4acd92ff46a1f95fa18e99dac1332d55b06a104b7095a85fa2b0b709c9d440",
+  "en": "But why now? Were they waiting for the Demon Empire to lose? No, surely not…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0f5e0",
+  "sha256": "2c78277159ba256ace03400902c0b587fa6670d3786409928b64b51e645bbe25",
+  "en": "Anyway, good work, Ayato. You did a great job.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0f760",
+  "sha256": "bfddfffc13e988909da47e30e9a47a0780c71f14a4ffd820bfb541ac732f83d1",
+  "en": "I didn't do it alone. I had the people from A3 with me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0f950",
+  "sha256": "442521235af120e291756f7d6ddd78a23d01581561a7ddbf1a138ea0588521eb",
+  "en": "Yes… Yes, you did…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0fa50",
+  "sha256": "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47",
+  "en": "Gekido Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0faa0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0fb10",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02e0fb40",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

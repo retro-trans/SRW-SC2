@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:00c4a0e0",
+  "sha256": "670eac18285b66967d8eb2f1521cd55d4d5b48e60b491422f13ac5b6e0b95078",
+  "en": "Hey! The Cyber Beast Force is pretty good!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4a250",
+  "sha256": "8562a45634195edbe82f688655db228c2da0b399948ebc25bbc69ce30b0e1e18",
+  "en": "You bet! This is what happens when you let us on the front lines!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4a3e0",
+  "sha256": "9fd51a0d7c259adea6a3adddad00f93256896dec8784abf68354e9dfe043aedb",
+  "en": "Spare a thought for those of us getting tossed around every time Shinobu grabs the controls…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4a5a0",
+  "sha256": "b83a5d57f54d15d56df36e563f8a5222326fd284950adbdffa07c45c8ac30e2c",
+  "en": "Tell me about it. Hyoma! Ever heard of a gentle touch?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4a790",
+  "sha256": "8881b5865d56af8590edd27002d111f933e5203973a1c13705958f3b18d31f2c",
+  "en": "Shut up! You think we can beat Magma Beasts by tiptoeing around?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4a950",
+  "sha256": "acaef5abc11f54602efb7833a091c3e1b6c1ef2b554cec61589a2f05cff74fcb",
+  "en": "You tell 'em!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4aa10",
+  "sha256": "8eae7f10482c2141ad7183d735fc7f0fb05715a0da34d287ebc53c6df77ebf97",
+  "en": "Aw, no. These two have the exact same screw loose…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4ab70",
+  "sha256": "99b3c69fcb8d6e14834c8aefc0cbd74a5e924c4c5b1635fdb7fd0c29ed4ec6a0",
+  "en": "We've both got our work cut out for us with lead pilots like these…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4ad40",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4ad70",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4ad90",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00c4adc0",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

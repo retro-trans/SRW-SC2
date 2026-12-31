@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:04eed5f0",
+  "sha256": "2711208b4a1b33b9258155ef05e960a72f994709aa158e9cac14206eb674723a",
+  "en": "More of them?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eed650",
+  "sha256": "b3bbf92005f280b2585516540b0b130a0f64d5a9ffd4a68c2aad4ee63f045263",
+  "en": "Over there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eed6c0",
+  "sha256": "357902548bf7576422f8209b1d34d0f6c9298263758d3406e74202662d23c2e4",
+  "en": "Show!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eed720",
+  "sha256": "1c0b50e16ae45ce488d327f6031528598b64c6b06c31267b368e4fc04a18b4b3",
+  "en": "Todd?! You…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eed7f0",
+  "sha256": "242c0dade8b3ff189c16b461757ea636523f610bb4c4c8f9e0fbfa78b35ee17b",
+  "en": "You never learn!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eed880",
+  "sha256": "d9ecae3ce73b8cb94fb3f77a80fa71501eb89e00377c6e694b2b83fa2fc80391",
+  "en": "Let's settle this, Show!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eed980",
+  "sha256": "4977eac3a17186e633babc5c3f0ef08cf4cc6a7dc1119b0fb021876f6a88522d",
+  "en": "Ugh! Has Todd's aura power grown even stronger?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eedb70",
+  "sha256": "7ff50814b4a7131c708ecb795407ebfa8f2b0e88acfc2a302537776ded622923",
+  "en": "Don't underestimate me! I'm not going down like this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eedcb0",
+  "sha256": "76c896c587231e08d277fe86c53f6d7abfb04184e61fc2e1c39b77bbfd2d27ff",
+  "en": "That aura glow…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eedd40",
+  "sha256": "74cce24a470beb0266c7dea3d89e833a858910d95a6cacfa8558d17ba0f1ddb7",
+  "en": "Todd…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eedda0",
+  "sha256": "6c663e2e9586ffdb5ff190c9a05d97e07e9d14faff9614a5210e95ef874b8d5e",
+  "en": "Todd's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eede10",
+  "sha256": "78153be660a53ba1b7102f4f292c3190bd4e773c3e340c1bd38cb77e529e4956",
+  "en": "He's going Hyper!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eedec0",
+  "sha256": "86208dd5b6871aed74ddf8d19b60d44e4f057e747844d24587f1a822a4cbdb93",
+  "en": "Watch me, Mom. I'm gonna bring 'em all down with my own two hands!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eee080",
+  "sha256": "1a66086d9d1fb65b4cd804d343bb1198f2ce3dcf3e59861a63399185fb0158ad",
+  "en": "Then you can finally take it easy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eee1c0",
+  "sha256": "bb41c7c8f1d6e32f54dd635759d804c33aaa56423813bc32d45297773849021c",
+  "en": "I-Is this what going Hyper looks like?! I had no idea Todd had that much power!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eee3c0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eee400",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eee440",
+  "sha256": "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660",
+  "en": "Todd",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eee480",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04eee4d0",
+  "sha256": "e151f0c766b992a535b496b850451a98397d32625806f92b94889962e952809f",
+  "en": "Galamity",
+  "name": true,
+  "status": "reviewed"
+ }
+]

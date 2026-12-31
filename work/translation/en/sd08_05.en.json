@@ -1,0 +1,660 @@
+[
+ {
+  "id": "03:0ddc3410",
+  "sha256": "2dbd9e1d14e98b0fde92caa12a391ddfc5dfde6a711ca5655b8b45a2988463f7",
+  "en": "Night still comes, even without a sun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc3500",
+  "sha256": "20d8d5d09c3b5da23356b8e6a5c8328fcf33916e048b51d7229352abf97639e6",
+  "en": "And those stars up there are really lights from deep-sea fish, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc3670",
+  "sha256": "c962cd804cfe490f533d07abe8511513f3fcd8178d0168be9c83d7924a2eb7be",
+  "en": "Quit slacking off, Masato! Give us a hand!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc37e0",
+  "sha256": "f6b4c48f001d93524b31c84b40b54b6e3ee2b8a7df380f02c17f578b6c7fb3d6",
+  "en": "Yes, yes, as you command!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc38b0",
+  "sha256": "98c40103af7be8e41c92cfd7312915c5ed6bd280a9f9897f0132a621db937309",
+  "en": "Here comes the firewood! Think that'll do?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc3a90",
+  "sha256": "84885b7a2672c044573db0d916cee794c39159a63c3a6f6d3641290a80183dc7",
+  "en": "If it ain't enough, there's another pile just as big.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc3bd0",
+  "sha256": "4622374942fd9ff34db085fe688734de37d43a0c68abf0376707ce43cd561e24",
+  "en": "Whoa, are we building the world's biggest bonfire?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc3d70",
+  "sha256": "81f1f75fe808dcc7ce59b5c3418c18dfdc4b5689e49f8b6748e6d990a05c6d9e",
+  "en": "No, that'll help. Keiji's skin feels cold. We'd better keep him extra warm.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc3fc0",
+  "sha256": "1aa4ba2803d591c684d50d11246de2b9764247d38869bd92d08a0d195f2822f7",
+  "en": "Hyoma, could you help Anna boil some water?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc4140",
+  "sha256": "c89d973970a8eadd99e9f80c964bf9ac628c4913d91ffc569bea0b837fa23b12",
+  "en": "Sure thing! You got it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc4200",
+  "sha256": "43fc6b11deb6ece2c26fea0c6b3c3a8ff9ba56520457ac1c61c17c04bea45036",
+  "en": "Leave it to me, Goh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc42b0",
+  "sha256": "6ccb756d0b52158c8db79785d1a59493e6ce692916c8563764037761eef21c01",
+  "en": "I get why Anna listens to old man Saruwatari, but Hyoma, too? Maybe it's 'cause they're both Aois…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc45f0",
+  "sha256": "27e1cabc0e06a2d7615a943754ce49f6490ee076802d875a8e930464da0f0f40",
+  "en": "My last name's Saruwatari now!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc46e0",
+  "sha256": "4384dabc8ecaa65401791a8b401240020f31b5e3f6982614ce62cd828e644fcc",
+  "en": "Right, sorry, sorry. Anyway, how's Keiji doing?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc48f0",
+  "sha256": "75e962591c96bf7cc52d9ae0e4fdd00d4310fb12b6c399acb524669a0a682056",
+  "en": "He seems to be settling down… Didn't the doctors and the captain mention something when they examined Habakiri at Dannar Base?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc4c10",
+  "sha256": "e37a40f3af21cf4c003f325e51640e4a08329d887588db1a1ce33ff47a5a415a",
+  "en": "Oh, Chizuru, pass me that towel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc4d20",
+  "sha256": "9d150f9c51ee1a59972d325fa649622251970168fd2cd123439a9e0895c24e43",
+  "en": "Here you go. Now that you mention it, they did say piloting that machine could affect his health.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5000",
+  "sha256": "329269b428578d22fe492c933818e47aa1087acdd2a8b5f882b872d443fa071b",
+  "en": "In any case, we need to get back to Upper Earth and get him to a doctor as soon as possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5200",
+  "sha256": "d76a3e313465fc13c897290e0d1b9b5e3aa392ea682dddda92ce2c79a677f4d2",
+  "en": "Our camp has medical facilities. They're no match for what you've got on Upper Earth, but they're there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5450",
+  "sha256": "ac9f05d213b33b2ab9a7c6da3705764f48136ccf720532a80f0b58c75070e41b",
+  "en": "I'm worried about Keiji, but I'm worried about things back home, too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5600",
+  "sha256": "485e8b33856168ec26fffd464214070c62f5e447357ab2b8e19da36ba1e26246",
+  "en": "What if the Mycenaeans make their move while Tetsuya and I are gone?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5850",
+  "sha256": "088b2a96ad8beadd321782f29a0c33362f849c26192c96df4ada11b1f8d463b0",
+  "en": "It's not just them. There's the Campbell aliens and the Mimetic Beasts, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5a30",
+  "sha256": "24384bfd6c7b31af14356e2db8c47386c3d78b608a6d2399ac8197b8229e234c",
+  "en": "We're the only ones who can stand up to them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5bb0",
+  "sha256": "96efba7c61b8c4ba536e8fd505965033e15ab01efb318fd8685b6eb091c7ee70",
+  "en": "You're forgetting someone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5c70",
+  "sha256": "d04df481d7796d9c97cfce044eef0c72b8bfc6ad6b4634bd5cd54fa1a7efc3ad",
+  "en": "The Federation…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5cd0",
+  "sha256": "59862c713bf8cfe6f0952b3a7bbe4ad799fe48e36f14b7935664f2209ecffda3",
+  "en": "Yeah. The Federation and the Titans have always seen A3 and the Super Robot team as thorns in their side.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc5f10",
+  "sha256": "6dc9a957a3d85652c2da828ad038a18864e31a94e3613402948b2f3dac8d9a94",
+  "en": "They want South Ataria Island. But with Super Robots backing A3, they knew they'd get burned if they tried anything…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc6260",
+  "sha256": "15d5cddd6a19d001015d5a3e06eecbe4244cc4cc921b048d237e03e89c0d02e5",
+  "en": "Wait a minute. Are you saying the Federation might invade South Ataria Island? No way…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc6500",
+  "sha256": "bdc1a62c478c0fdee61ee9da8e21aecbc6aabf3e08e66b81f9a540c30f0d1c53",
+  "en": "I think it's a real possibility…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc65f0",
+  "sha256": "fdf7b5c4f3fef58bec54dd49848f6fee7e4801b1d11822f61328a617ccee1006",
+  "en": "I get that things are bad on Upper Earth, but what can you do about it right now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc67c0",
+  "sha256": "7a8bc7f63af5bf4467adc6bd8077b969b3ad63bd00b3dca599e266bb8aac6dc7",
+  "en": "We still need a way to get you home, and he can't move. We'll have to spend the night here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc6ae0",
+  "sha256": "4e09ff6d2fe36ad52f75fabd0cd3e5e95328baf14d865734cea4e6491a61fe4e",
+  "en": "I'm… sorry… It's my fault…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc6be0",
+  "sha256": "d3b2a73eec0cf65c02b5be23bdcf0f9b4f9e75cbab9b7de6375e2994cca5ea7a",
+  "en": "Oh, you're awake, Keiji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc6cd0",
+  "sha256": "e65d6d3e2d8f8a9e8b70e73c6c898982ac497abbba8f3a9788240835d45353c2",
+  "en": "It's all right. Get some rest. Leave the rest to us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc6eb0",
+  "sha256": "d1c9fc16dce8e6ab77537433dce69dd14bbaf6b2e301e6da5ac8339f7bcaf5ed",
+  "en": "But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc6f00",
+  "sha256": "f293df81a224694737ee1da47cad31d8588baa6fa673ad2614aec645617fbc0f",
+  "en": "Don't worry. Getting enough rest is part of a pilot's job, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7130",
+  "sha256": "72661d9f0316d84c00c1375320e0aecb2fe2c59c22509e014855167de9e5a187",
+  "en": "If we're staying the night… Naniwa, give me a hand. Let's find some food before it gets dark.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc73b0",
+  "sha256": "a73fef79904034b1c24ac284cf3798006ddb5a09a1542935bb4fbce62aacf9a9",
+  "en": "You got it! I'll go get my rifle!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7560",
+  "sha256": "2fa12fb901c84b24b1133e4551a95498f29f63bd1d24381a68b9226dbff51ea8",
+  "en": "Hey, Show… Do you think that Keiji guy's gonna be okay?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc76e0",
+  "sha256": "bfd1850d00eb483e692d5883c41fc2822c74288493d94346ab7bf0074a208ba7",
+  "en": "I don't know. The way he looked back there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7860",
+  "sha256": "0fae68e08dd954bbe40492a0332093844e53ad0c55ab6e58b12382e5e28ca1a4",
+  "en": "Maybe he used too much aura power?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7970",
+  "sha256": "b3cad30bfef89b3d2cd27ca57d1a753c8401c43e607681babcd3dc650fcaeabd",
+  "en": "No… I believe the machine he pilots is to blame.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7ae0",
+  "sha256": "712bfae81f228c83f96b9caebcdd658f3f7d32d88a40d7d910c3d2bd66e5b893",
+  "en": "Your Majesty?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7b40",
+  "sha256": "d04290e2d2ad3ca2952101d29b444372b0f5fba62632e77c16fff01f922da240",
+  "en": "I sense something sinister coming from that machine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7c80",
+  "sha256": "e278fc4e2f47f38ca8bbe808ad3b15b9ff97378ba003df9c99fd6e632e48cb00",
+  "en": "You mean… evil aura power?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7da0",
+  "sha256": "425926f884652c6d030f51dd3a07b6d7e0e4188112eaa3f1d5771e8098ca03b9",
+  "en": "No, that's not quite it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc7ea0",
+  "sha256": "4b09923ab15aff070bc7837377188a4218ccde54e4b2691be0082dbc27ff0faa",
+  "en": "Hmm… I can feel it a little, too. Gives me the creeps…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc8090",
+  "sha256": "06565c99d881b2335d785edb45e0c7d65d177aea665fba525ca1f15462b74a4f",
+  "en": "You too, Cham? Maybe there's something special about that machine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc8230",
+  "sha256": "eaa2427a03e46e349899b337225d47566541711656cca0c56c1231a8f100ed77",
+  "en": "Though I guess from their point of view, it's the Aura Battlers that look strange…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc84a0",
+  "sha256": "01962711e53f48705c215bd29f7ed9a2f4e563b9334d4cecffe14abf502759c9",
+  "en": "But just as there is day and night, life and death, all power has two sides.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc86d0",
+  "sha256": "340996c55489fb7bab8d9d550f6bfb80af2e224bc2dff8ecde1bc63dd538f6ff",
+  "en": "You and Todd Guinness are both Holy Warriors, yet your aura powers have taken very different paths…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc8970",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc89c0",
+  "sha256": "4327aaa224c13cf07310558563b0d819163a0cc299e3655f8d81c2675ed626a6",
+  "en": "With the right guidance, that warrior and his machine might both become a powerful force for good.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc8cd0",
+  "sha256": "eb31fb4831766b4a48072b09fad0bbb9ebf6973fc3d1fae732a9b1f2a6260685",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc8d20",
+  "sha256": "65ee0465a9c7e475a61f4114a49f31f07e245e3f8bceec95a8be64b3bf40c591",
+  "en": "Your Majesty, about sending them back to Upper Earth…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc8ee0",
+  "sha256": "7b873d18b11b93fd1afd482d0c3673c2bd7142f07a2996b7b397a47829b766df",
+  "en": "We don't know what brought them here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc9080",
+  "sha256": "b26afd3d9e2a5fc1d91375ae095a759a48d45cc3c604f6590a3444b832d743c9",
+  "en": "Without that knowledge, we must assume we cannot recreate the event. That leaves only the Aura Road…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc9340",
+  "sha256": "eec12b162cd949e3acc9e21ee79a1bfe54b37ddb08bbf6c55ee51deb577aa171",
+  "en": "And only a select few E Ferarios can open it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc9540",
+  "sha256": "07068bc0d545f80247c76767f4915495b78755141cfac8fda79689f0a99c7401",
+  "en": "I know of Silkie Mau, who brought me here, and Nuckelavee, who summoned Marvel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc9820",
+  "sha256": "3b36eecd72c5236ee49794455519ca02b3647979a336143305e3673c23293cad",
+  "en": "Then there's Jacoba Aon… Cham, know anyone else?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc9a00",
+  "sha256": "9eb9ecdd5552c9f6e956fd202fc9119078e52c00f24094d4aaeae6265818b8df",
+  "en": "That's all I know, too. You're not even supposed to open the Aura Road in the first place.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc9cf0",
+  "sha256": "0897c353f1ac0ba9d2a566320fae27bd02733cff84dcd7cfb2228369513b49ed",
+  "en": "I hear Nuckelavee is missing. Jacoba Aon, ruler of the Land of Water, is unlikely to listen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddc9fc0",
+  "sha256": "82755163671e031e44b3895e6425eaa0553cceba901c91703d227615148188e2",
+  "en": "That leaves… only one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddca0b0",
+  "sha256": "75c15648272ddebf939fd34d02351d3a6b735981e468844f4862a0dbc53c2e7f",
+  "en": "Silkie Mau. But she's a prisoner.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddca220",
+  "sha256": "9428bfe0b9150936ebcdee9556b63886dd52cec643f8214f34ffd4fdfbdca046",
+  "en": "Poor Silkie…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddca330",
+  "sha256": "578151b6c2bd96bd32beef7ba536c3d8c4eaa5467b40bfa884b4a34affbed9c8",
+  "en": "They're holding Silkie at Laas Wau, Drake's castle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddca510",
+  "sha256": "36a32b9e213d6a4749cf1d3bd48e9fa9cb2a46ec98d45d426c01ba515160fbe8",
+  "en": "So we'd have to lay siege to the castle… Or maybe a surprise attack…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddca680",
+  "sha256": "f8c1db02940b6fde9a89778ef1f33d4d174ef00e76843fa0e4d7a12d158540b0",
+  "en": "Can you do it, Show Zama?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddca760",
+  "sha256": "0c6f0b49dc1ca73919c542e12128dc87514521ab09e988cd2b2a2522ea4e6de7",
+  "en": "I can't promise it'll work…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddca860",
+  "sha256": "06b7c9b407d5351b3d37986caffb0e935a1b55c8d11c31525dee7defa6e6800b",
+  "en": "But I have a feeling that if we don't send them back, the fighting and hatred will only spread.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcaac0",
+  "sha256": "8498239f954c950609072c4b8c4278c4b12abe91776f8ff52e55c6e3ffffe84b",
+  "en": "And I think we need to do this to defeat Drake and Bishott, too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcace0",
+  "sha256": "b89fe8ebfb3e9c56fc7971f78e9c8411664197c5077e8ba53505a4e72135f536",
+  "en": "It seems you're beginning to truly want to save Byston Well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcaee0",
+  "sha256": "8574f828cd6f60bb73d6dab11c3103266c8814659e9c9d241f8d415a94819ff7",
+  "en": "I wonder…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcaf70",
+  "sha256": "064a1e02643adb30ab49df4ea02ad9bb2a98a58538e60021f33097b91b4830cf",
+  "en": "I won't pretend I've figured out what I'm fighting for…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb150",
+  "sha256": "88c16a13883679b8730e6c2d2d275165315675289dcca070e40ac16ce0d441af",
+  "en": "But at least I'm done making excuses.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb2a0",
+  "sha256": "f706b215c73e9e968a41c1c7abf94124f01c8653688b5786c3a284c360081389",
+  "en": "Now you sound like a Holy Warrior.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb3c0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb3f0",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb420",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb450",
+  "sha256": "765eb7f0ac30429d3230c7ce260ccf6e43d61e9887041eef626ea3e0d696f311",
+  "en": "Daisaku",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb480",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb4b0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb4e0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb510",
+  "sha256": "7cf4fbfbe6d31e748ea3e4a93fa3c95ac4e28e080f021986e1fa79868ae27a69",
+  "en": "Juzo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb540",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb580",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb5b0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb5f0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb620",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb650",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb680",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb6c0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb6e0",
+  "sha256": "09dc2511da5ca37349d32fbd266a8ed4aa30074f10361fb7853b67d7ea0da0ac",
+  "en": "Cham",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0ddcb720",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:2058eff0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f040",
+  "sha256": "4ab62dba5239167addff157568c102fff188aade685474812422dd85d70e6fa4",
+  "en": "Something wrong, Mu?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f110",
+  "sha256": "f8dad08223366c6a379003492ed18ba666cf1c9d5134749c6524aa3ed5c22ed5",
+  "en": "When are you gonna start calling me Captain Roanoke, kid?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f330",
+  "sha256": "a7350c1fd66209a6bd9e4ece5b5b21912551dd33a942dec15325c878a7ca1ad7",
+  "en": "You'll always be Mu to me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f420",
+  "sha256": "5a66975be48fea2369dc869781eb11c2c2767030d1bd38f5cb30c17793c53d65",
+  "en": "Well, suit yourself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f4b0",
+  "sha256": "defe9625638b9b433cce530f2dc10038d0a6c2966f067b9772877a2188e0e071",
+  "en": "I've gotta hand it to these guys. That took guts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f670",
+  "sha256": "b3bf6fe287875b833b2d88c3f703d5051c183d553a9084799838c47e5b0d4f72",
+  "en": "You mean keeping A-Force together?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f770",
+  "sha256": "9acc4ebc012ec96ad9b939c2561fd6ae6389193c01390233a2f6f74da15f9b61",
+  "en": "Yeah… Hits a little close to home.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058f860",
+  "sha256": "e6c54d5d518b578c15836c1ba6abb6dc19ec90879a664700d3d2f93758ead873",
+  "en": "I was helping those bastards directly. That cross I've got to bear… It's too damn heavy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058fb20",
+  "sha256": "1b5f548d9675f2b602ee4bb2fb2900dc3c7d8272d6c18d3b370175263d154a08",
+  "en": "But if you put it that way, so is mine…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058fc30",
+  "sha256": "febd0b0047cbac885e9aef21f717650211a6b7707fa5617aefc065a9de82da8e",
+  "en": "Going back to ZAFT just made things worse. I even dragged Meyrin into it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058fe50",
+  "sha256": "611fc05b8073feae4670e423a569179edca23501bccf518ce813f2c0d3098578",
+  "en": "Athrun…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:2058fec0",
+  "sha256": "01853b7e71b557e96df0d68fe7945a59cfa31cf5f5d0df47bef005bd6e7ac191",
+  "en": "I think everyone in this world has a cross of their own to bear.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20590120",
+  "sha256": "39263940e8580009675f8e4fb5320b8dfeb4a42059bb8765f325c5df0cd8c3a1",
+  "en": "It's hard to admit what you've done and live with it. Most of us take the easy way out and try to forget.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20590410",
+  "sha256": "e087bef161626759ea23f1d417099ef2a4148683b387277164da38ffaef0709a",
+  "en": "Admit what you've done and live with it, huh?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205904e0",
+  "sha256": "6a914359c97650f90fb48db45f78603a43d756162fdb8226e4ccadd8a0ef9ba7",
+  "en": "Maybe that's the key to making peace a reality…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20590700",
+  "sha256": "8fd433e208fd2e053fad77cda3104c4ac2143000c5c24aa3263b80cfa3c0ae10",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20590760",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20590790",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205907c0",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ }
+]

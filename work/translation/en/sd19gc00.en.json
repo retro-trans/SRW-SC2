@@ -1,0 +1,86 @@
+[
+ {
+  "id": "03:04009370",
+  "sha256": "cbd03801a25eb9ee578af62db7bb0d3f7517101f917ae7a5574291491fe7c3bd",
+  "en": "Dannar Base, do you read me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009470",
+  "sha256": "589e3b9ec656a9ed598a3ae7ced6996d374a1afbae969a239f56618adc1521f6",
+  "en": "Saruwatari…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:040094e0",
+  "sha256": "59004015ca84e687bf5af0658768baf5cde2fb0969fa2d2e4d5b7a2da7042113",
+  "en": "You made it, Goh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009590",
+  "sha256": "9e3be1dfc2e112463d9effc539322291ad2e2f9cb7595409ea4319e03c0daa05",
+  "en": "What's the situation?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009610",
+  "sha256": "2b83407c778c39f88d5a5cbaf7e4f7c7ee8d59f9c383b342e8b7e51f256cb797",
+  "en": "Eight Warrior Beasts on scope! More on the way.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009770",
+  "sha256": "e9f963d9a3b0e6c8fab72dc679194fc99975c07b349a097090b61910ead6f831",
+  "en": "We're still evacuating the area. Stop their advance at all costs! Understood?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009a20",
+  "sha256": "5d0401cedd85804c025aaae5a3271ef97eeaa56b21bf48c3283dd29e23abe54d",
+  "en": "Leave it to me! They won't get one step past me! Like hell they will!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009c30",
+  "sha256": "38ac18cf238156682a9a827339a23c0ebf9e8de3ed34a90f7d7a69aa5b342417",
+  "en": "Marking our last line of defense! Don't let a single enemy get west of that line!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009ec0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009ef0",
+  "sha256": "f66d1b3097b42a8767af2f4d2d6f5641574e82b586b4605f8719a218b188c013",
+  "en": "Momozono",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009f20",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04009f50",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

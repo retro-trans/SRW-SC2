@@ -1,0 +1,37 @@
+[
+ {
+  "id": "03:01537d80",
+  "sha256": "da738729ea5cbc053a65be667009ed09656b3bc72fab4f2322dae9a75074e694",
+  "en": "What's the big deal?! Sure, they're tough, but they're nothing special!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01537f50",
+  "sha256": "f765eb685cf2157a0138a1f345281a15f2d17feb702692a321dad4fa7cb2fbae",
+  "en": "We can handle this!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01538050",
+  "sha256": "7c0ec5b8dd86746e1156775bebf0af1c74a4af4e70ea430b75f188404f7740bf",
+  "en": "What's… that blue thing…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01538130",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01538160",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

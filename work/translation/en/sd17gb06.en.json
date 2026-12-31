@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:038bf0f0",
+  "sha256": "c75bc847a01d426e6ba6f354960afcfc2d5b0dc50804c9ecf9adbf0f61c624cf",
+  "en": "Enemy squad in the western canyon! Watch out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bf250",
+  "sha256": "c1ba87a43274c77060699377ddb673296d3aea0b51cd11debdce965668ae160d",
+  "en": "Enemy formation entering the western canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bf330",
+  "sha256": "adf63856b28659085fe63b7149310733967379f40561d7fea17433a393ae964f",
+  "en": "More enemies have entered the western canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bf450",
+  "sha256": "adf63856b28659085fe63b7149310733967379f40561d7fea17433a393ae964f",
+  "en": "More enemies have entered the western canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bf570",
+  "sha256": "27136f128257578a34e4e3adf791f5274751702893213da0c090546f47ecf482",
+  "en": "Reinforcements are trying to break through the western canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bf690",
+  "sha256": "ad6c1e65e410431f900404a6249feb8dc820f06304a95a92abaf8ff1af2cb43c",
+  "en": "Enemy squad in the central canyon! Watch out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bf7f0",
+  "sha256": "2b1c664b308a97d7011d1dfbdd4025fd13590f20dc0325b1616a671d51a6eb12",
+  "en": "Enemy formation entering the central canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bf8d0",
+  "sha256": "d056d2f9cf2401ab8283cafe7c6cde2ccac806b4064de2a56448c62d204b153f",
+  "en": "More enemies have entered the central canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bfa00",
+  "sha256": "f6c88608938b0b33be7f89d5452a5b428885ab57c15692378fb3e616919c0461",
+  "en": "More enemies have entered the central canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bfb20",
+  "sha256": "813d33ac0191ac4e78294e57885e318ebc4d7c26e8e84abbb030360309956237",
+  "en": "Reinforcements are trying to break through the central canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bfc40",
+  "sha256": "2d8fc41a6fb1e722e08f9b982b573913305fe3a9ac26624c997d014165108021",
+  "en": "Enemy squad in the eastern canyon! Watch out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bfda0",
+  "sha256": "7ef2bb6cdf48a0408a2c9d45c93348f453e1d3bd013268d9c51a6132bcfcd580",
+  "en": "Enemy formation entering the eastern canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bfe80",
+  "sha256": "550de183263dc9d0d9b4f2da2b946305895c8a42c261b11644a7844d6a6fad40",
+  "en": "More enemies have entered the eastern canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038bffa0",
+  "sha256": "550de183263dc9d0d9b4f2da2b946305895c8a42c261b11644a7844d6a6fad40",
+  "en": "More enemies have entered the eastern canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038c00c0",
+  "sha256": "06266cf3981518c47e1cd6e4b2f7a3c00e6e27a21622528692c1312112a22930",
+  "en": "Reinforcements are trying to break through the eastern canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038c01f0",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ }
+]

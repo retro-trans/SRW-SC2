@@ -1,0 +1,373 @@
+[
+ {
+  "id": "03:1f4725d0",
+  "sha256": "adb77840ba6bcf47e7d5f56d0bfaacf231d3b606580edc7c61197f4921d85a3d",
+  "en": "Right. Your body spent a long time in a state close to hibernation.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f472780",
+  "sha256": "144c31301131cd14a387670436ac8aa6cace31535ead0d59c8158f778701c601",
+  "en": "Hibernation…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4727d0",
+  "sha256": "b1ddd5d5a093e4fd5edba413af3d37f09ba2f9cbbc512d054a7544b3bb69f2e1",
+  "en": "I guess you wouldn't know about that, with summer all year round on Mayan…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4729a0",
+  "sha256": "7d02361505e7b3cabffffdee664243efbe2143f3d800548f51f64e19e48920c5",
+  "en": "The point is, your bones and muscles have weakened. We'd like you to do your rehab in low gravity for a while.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f472d00",
+  "sha256": "79f65893d6334b4acf7feb2f8c5cb216fa7cf8a6123a1169675c5d166eb79dd2",
+  "en": "The Macross has artificial gravity, so we got you a room here in the Argama's living quarters. How does it feel?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473070",
+  "sha256": "1ccad84566e4ae335831e6c3e47405c1664ca5b8cf3670f8462bfd5a864bd5b3",
+  "en": "I don't… weigh anything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473110",
+  "sha256": "c7b1157934b4c51611ec1e1d8d225c6beb9c60f7791dd14b7a8344da2b56cbf0",
+  "en": "It's strange. Like I'm falling and falling forever…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4732b0",
+  "sha256": "7bc4443fd7c88aeb23d9182d29abf97726aee4079952e56d468cbe0977528f4c",
+  "en": "Like when we fell out of the sky together two years ago, Shin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473410",
+  "sha256": "496aa698fd89f62bfe3fc34d849c727acd699f4e368f51900b4ead9e93549254",
+  "en": "Though to me, that was only the other day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473550",
+  "sha256": "564d439f513d3d323f9c11bf72d4cd1af9bee441e6ec4f6f77a3bb4d35537e8d",
+  "en": "Feels that way to me too. Sara, you're not feeling sick, are you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4736d0",
+  "sha256": "d274b4f52adbe41870f01e89a253556b299679c9620530e56673e9c12e30ca4d",
+  "en": "I'm fine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473720",
+  "sha256": "f32a21f97d731b2f923d4c3f5d8f85e1c47ba642bf04304003101f8fe6e092e1",
+  "en": "Thank you, Shin.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4737d0",
+  "sha256": "8cb48366a1012aef6ab4e8b55bfd7a58a521b016476d02797961b2c65121d5bb",
+  "en": "Mao made the arrangements. You should thank her…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473900",
+  "sha256": "28047212ab8fd3c62c280e4cce528fca91030915a20595ee94070a67ed317357",
+  "en": "No, that's not what I mean.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4739c0",
+  "sha256": "9b482aaf4e288409803638da226a71b2a20df838e9391d88ebd88d16548798e8",
+  "en": "Two years ago, and again today… You believed in me and came for me. That's why…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473b90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473be0",
+  "sha256": "63f7ba7c9f2f300e195fe39a62b53496625623df5df1220addc721da147d6fbc",
+  "en": "I'm the one who should be thanking you, Sara.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473cf0",
+  "sha256": "61cd8eb97e4c600d81d03ce923e768966a51208d074b9b3dffe38236b5ba7691",
+  "en": "You healed Mayan's wounded forests and its people. And you healed my heart when I'd all but stopped feeling anything.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f473f90",
+  "sha256": "84cf2451642df2be8cdab2b62047d1c7e9217b42091f4ae911006fdc9d46e46e",
+  "en": "I'd never trusted anyone to watch my back. Let your guard down for a second and you're dead. That was how I fought back then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4742e0",
+  "sha256": "e1667ba318676a78d2b1e06a5934fa68d02b3019b8f1c9769a99aaef519e362c",
+  "en": "I could never have put my trust in my teammates the way I do now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474520",
+  "sha256": "0d51d90822b1645388589920bd815d3c93bd4d72f67a9db061aef5953f9cb022",
+  "en": "Sure, Commander Focker had a lot to do with it, but you're the one who changed me deep down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474760",
+  "sha256": "0ef39ccaf63ba54ac5901eb6db6943e283ecbd691b81bdd4402eb8534a7ba79c",
+  "en": "I made a vow that day. That morning we sang the Song of Life together in the forest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474970",
+  "sha256": "05a5fe3e6813d1b9b069178ad5af873c28a32a24115221083aab6e99fd9200bd",
+  "en": "You were hurting too. You healed everyone else, but nobody ever healed you. So I decided I'd try living for you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474c20",
+  "sha256": "808b4263c8269efd80b790c9bff3e0e51f34c44f1a14c7b3d65b9b9becae4d9c",
+  "en": "Shin…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474c70",
+  "sha256": "06309016ad053246a079683737681d7c930a0d505c3b2501eb64ac5a412767f0",
+  "en": "M-Man, it sounds pretty corny when I say it out loud.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474e20",
+  "sha256": "80ba487d08e001026f56ea22441dc0c8669e9b292649d99c94c10f89ec3e227f",
+  "en": "Hee hee… Yeah. Mao would've burst out laughing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474f50",
+  "sha256": "a1542226ce9c1cab829cdb4ea1192066586a53d9aa3333010f6ef7f9740d8ff6",
+  "en": "You got that right! Ha ha.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f474fe0",
+  "sha256": "afcfa5746f4d2a130396a0fe6c020d6fb675df8a3f1bc45f73e1f27c6909b0dd",
+  "en": "Oops… Am I interrupting?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4750c0",
+  "sha256": "864db30b312c9cf7954085cc96ec9b08572529b99f7dcd6369fc807c92196178",
+  "en": "Oh… No, it's okay. What's up?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4751b0",
+  "sha256": "3cb10f2dacb5e6f66a82ca0d6c466f9ab2bf7987ff89687555439669b7291081",
+  "en": "Just picking up some medicine. I'll be out of your way in a minute.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475300",
+  "sha256": "62e9e1c55a328c5ca500823af0b0637ad3027604de8b9cc52e8d40b8994ef790",
+  "en": "For Lt. Tachibana? Next door?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475400",
+  "sha256": "d7f1348cd3096b6b7eaeea6459db6cc6b3739f2c2853a694340bc240b56f61eb",
+  "en": "Yeah. It took a lot of tranquilizers to settle him down.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475590",
+  "sha256": "d9cfde364b9bf475805b43f2de9449f11bf71978cc6116748b16b6300c53e1fd",
+  "en": "The doctors are looking into it, but they can't pinpoint the cause.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475750",
+  "sha256": "42c9873ff1f10e8bab141f027d6861392d4396858fbca8760803dd0ce51efab0",
+  "en": "Well, they know his machine's behind it, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475970",
+  "sha256": "a2f21e582465f84474438fecc891272d3612347537d90f7547410c070dc1e155",
+  "en": "Until they figure out that reactor, all they can do is treat the symptoms?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475b60",
+  "sha256": "1ffec03f58be97d134a38c628417f5c24a3288f192f51ce71c6f410ec70f0468",
+  "en": "He's getting better, though. Let's hope it was temporary.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475d90",
+  "sha256": "5f3efe70d1f26f0b8f9d6ed2cbe78f49235e372355ef89532a796e52d611dd8e",
+  "en": "Oh, that reminds me… Sara?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475e70",
+  "sha256": "47d36718350a35fcca3196d68c38a70e9335199442f3992317eae1ae1499de92",
+  "en": "Me…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f475ee0",
+  "sha256": "71ae9f43260f072518cd6309496032e1d358bef24498353b1776516ba84d50b1",
+  "en": "Yes. Everyone's got questions about the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476090",
+  "sha256": "fadbba7d462961b0af83998cf3b2fcbbac5c1f57b0493cd735bbc93903fdbab9",
+  "en": "Once you're feeling better, could you spare us some time? You too, Lt. Kudo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476290",
+  "sha256": "c513886264c207949fd2711b966394e2c11ba55c403b00c5ad68e80791501c57",
+  "en": "Sure, I don't mind, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476370",
+  "sha256": "c561fd9fda0526bb8985be10e431f0227a2d60ea9590e3268dad1ec4b8977187",
+  "en": "I'll be fine too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476410",
+  "sha256": "cd5544b9db6c7e5f14ddaa9701fa4699566bfcb3548594fec1681009f4717adf",
+  "en": "All I know is life on the island, though. I don't know if I can put things in words everyone will understand…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f4766d0",
+  "sha256": "10de2583035bf73cc04412d83329d5348acf2c547de22bda5fe58953bd549fe5",
+  "en": "Shin, the Bird Human… What happened to it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476810",
+  "sha256": "357c93d8e57f5476db097b5df4e9c3a88f8c3d46cf42b8fa337177ac0d2a8f28",
+  "en": "It's in pieces. I'm sorry. I know it's the god who made the islands of Mayan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476a20",
+  "sha256": "17298d75d92a7fd860c26c7cded55eada3b8896acebbde04c7d383e4d093885e",
+  "en": "But it was the only way I could save you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476b90",
+  "sha256": "270d2afb87f232cdbb099f7888edac16893b394965f160abfb442f816c6d25aa",
+  "en": "I see…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476bd0",
+  "sha256": "511cdc93a09e7e1342380e441da496b828d84544ccedb2ad08e9b084e6207afc",
+  "en": "But… But…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476c40",
+  "sha256": "ca71ca305164c4ddc3406d730082475547989fc6a573129388ebbb0423f0165f",
+  "en": "If you hadn't done that, I'm sure the Bird Human and I would have destroyed everything…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476e60",
+  "sha256": "9d60fe303f389105bf8325592f93c0c8027add3fbd21b7d82f66fe38624e8a97",
+  "en": "Sara…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476ec0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476f10",
+  "sha256": "7fbe6be9b9e8d7f593be17ef00571e47b5d7a4e137fbcd82c7eaf4f2463cec59",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f476f40",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ }
+]

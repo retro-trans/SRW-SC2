@@ -1,0 +1,30 @@
+[
+ {
+  "id": "03:0173dd70",
+  "sha256": "281c8a2846252bf5d9c0afaa82dfea9b53950360e46d63d3610117a0e5e23c64",
+  "en": "Incredible!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0173ddd0",
+  "sha256": "537ff4207ff91d71d9b329753953e6b83602d6266b4f14d884267c760fe8e99b",
+  "en": "So this… This is Raideen!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0173dee0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0173df10",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ }
+]

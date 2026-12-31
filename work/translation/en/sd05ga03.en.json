@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:0107cab0",
+  "sha256": "603c03c9ee8b7f440ecee2f0ebbeb0811784f427fe54adf6aa04b8546970c47b",
+  "en": "You've done enough!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107cb60",
+  "sha256": "120cb684e41ae9c8a592bec6ae09317a34bbf5a7ca19d0202725b44241b4d052",
+  "en": "The world will never change until my daughter's gravestone falls and burns it all away!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107ccf0",
+  "sha256": "d1c300caa4028b9bf882e8ad9eed747a844d0defa7fea747ef8e701c720bdf16",
+  "en": "A Natural superweapon?! I'll never forgive you lot!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107ce50",
+  "sha256": "dec25fb6f341ac57c5433c1e45a48265f5abeb62e95a8a122b07b72606094530",
+  "en": "Are these the bastards who changed Junius Seven's orbit?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107d060",
+  "sha256": "bec956632285beabb3a739905e008e5d014e32731642a19b9e9690fe7bd8342b",
+  "en": "Damn you! I won't let you Naturals desecrate this grave!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107d250",
+  "sha256": "e84d4adda760e146d9f6458c8c2e82e715a86347b8a392cc7d8eb005d0bfae08",
+  "en": "What the hell are they talking about?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107d330",
+  "sha256": "362fc87fba520a16246e6c093b2c0b9cf8d1d6bbdabb52e4cb2a3b55875f44cd",
+  "en": "Have you forgotten the cries of those who died here?! How can you laugh with their killers in this world of lies?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107d5c0",
+  "sha256": "0a4191050024293a934b83adc50fe781d8c83ea6691461903d2956d711799522",
+  "en": "ZAFT has changed! Those spineless heirs of Clyne have deceived you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107d7d0",
+  "sha256": "275c150d722df42b3bae4bf7e74f625dd9386ac22783df84948901ab2599253f",
+  "en": "Why can't you see it?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107d860",
+  "sha256": "9f7bcb1e95001bbbfec7bdf14675e7e4a6cce4aef25bb49f6979e4e03f409c39",
+  "en": "The path Patrick Zala chose is the only true path for us Coordinators!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107dae0",
+  "sha256": "0681532d779f051bd07610623f4340d5b4705b92e5ce2a02b14e215be8649383",
+  "en": "…Ghh!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107db50",
+  "sha256": "4063a4d964718a8a122a23d87302c4518ace28af3c3dc3da0fd5c95b9e90d49f",
+  "en": "ZAFT Terrorist",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107dc20",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107dc50",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107dc80",
+  "sha256": "3305cd13b87381361466fb29cbfd56f7ad43b9f13fd6e677baa807c9cda29b58",
+  "en": "Sato (Terrorist)",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0107dd30",
+  "sha256": "b89e7424b7b8407ae3b890bfb9aa6f0dc577ff2a4b1cd046ae70977713c32f73",
+  "en": "Athrun",
+  "name": true,
+  "status": "reviewed"
+ }
+]

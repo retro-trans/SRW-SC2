@@ -1,0 +1,1 @@
+load-map17,5 circle,300,300,300,300,300,300,watch-14,save-zero17,40,5 circle,22,5 circle,22,5 up,22,5 circle,32,22,5 right,25,5 circle,32,22,5 circle,30,5 circle,30,5 down,25,5 circle,35,aim=-635/294,20,5 circle,35,5 circle,22,5 cross,35,save-run17,watch-11,until-15,until-27,until-38,until-33

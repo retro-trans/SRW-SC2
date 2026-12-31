@@ -1,0 +1,149 @@
+[
+ {
+  "id": "03:20552760",
+  "sha256": "70dccabea5e92376d9cf6e0e3405743bf8bdcc15ca03a7cb07b43eb7b97ca816",
+  "en": "Bright!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205527f0",
+  "sha256": "23b0897ce61c698fdea50419094f72856fcd2ab375ac47f3ae4b9736d09708c5",
+  "en": "Seven years, has it been, Hayato? You've filled out quite a bit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20552990",
+  "sha256": "cc2316eae7e8dcdada9beabfccc6c1b6e3ffff5bb7ec94da4147f54882ea6259",
+  "en": "Believe me, I know. Go easy on me. How's Mirai?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20552b80",
+  "sha256": "050703b07f508e27c6f840a58bf0985415ae6928984a0f98746671d4f06b2a3e",
+  "en": "I haven't seen her in a long time. Or the kids.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20552cc0",
+  "sha256": "a778f6b975d231449ad4d8c021103668f2dadce91496f0bbe8f854c44b224982",
+  "en": "Mirai says that as long as husband and wife trust each other, the children will still feel their father's presence…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20552f60",
+  "sha256": "cf158cb265733d6dbf8dab2efbf2cbac46adf76766361cad033356f5085c0878",
+  "en": "The sooner we put times like these behind us, the better.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205530e0",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20553130",
+  "sha256": "ee3cfbda85f46d882b3d7ca7460b62b9eb2a1e4753607904bc7b2ae746196523",
+  "en": "We're back, Your Majesty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20553230",
+  "sha256": "0fb70b6d45151b6708ce0f94e8a50b8932a474ad70b7e48289a0d441bfbc4eee",
+  "en": "I've heard of your battles in space. Well done, Show Zama. You too, Marvel Frozen.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205534e0",
+  "sha256": "ab09d0794debf94ab5ca4228fecabd2977ac5a42c6c19d767576272b69dfa16d",
+  "en": "I hear you defended the island with Karaba the whole time we were gone, Your Majesty.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205537c0",
+  "sha256": "9b132ee4f17a56771db0afa4d7e4f3e8c98a88d76b5522fff17884166645e6ce",
+  "en": "The soldiers defended it. I can take no credit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20553900",
+  "sha256": "21d00d227c5fd8c201158991f21804ca9c3194257ff8cad750d526f0aa43e7fd",
+  "en": "But should you be here? I believe A-Force has been summoned to headquarters.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20553ba0",
+  "sha256": "2cab41a38f38e70f6c1700f539128b531f83a5e309fc90673dc9e5b8760266f1",
+  "en": "Yes, but we wanted to report to you first.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20553d10",
+  "sha256": "3dd1700075dcac29c65691708b3c9dcd5b60081ae25ee2e32f2a57401a84577e",
+  "en": "Oh… Do you know why we've been called in, Your Majesty?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20553e80",
+  "sha256": "6106963408a6ea7caf6ca1d545f4b1b54e2192462b33992b4a3b914e3fc8a06a",
+  "en": "Yes. A-Force will be asked to make a decision…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20554030",
+  "sha256": "9c7afdef910a8d58ffcd42a8ff1869fd79946048c816a7ecbbd37e8acb95c77f",
+  "en": "A decision?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205540a0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205540e0",
+  "sha256": "9dcdc87d06b5473872ab7b373227fc4a0f0e7950356304e8645002e181fdfde6",
+  "en": "Bright",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20554130",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20554170",
+  "sha256": "4ecdd17d59d999acfe849948ebf14b14865a332f1804c28a43333237e4f4c49f",
+  "en": "Ciela",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:205541b0",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,30 @@
+{
+  "difficulty": [
+    "Easiest. Enemies are|weaker than Normal.",
+    "Standard difficulty.",
+    "More enemies, tougher|positions and more.",
+    "Hardest. Enemies|are even stronger."
+  ],
+  "options": [
+    "Vibration",
+    "Camera",
+    "Vertical",
+    "Compass",
+    "HP Display",
+    "Show Comms",
+    "Sound",
+    "ON",
+    "OFF",
+    "Unit",
+    "Auto",
+    "Std.",
+    "Inv.",
+    "Radar",
+    "Slide",
+    "Stereo",
+    "Mono",
+    "Reset View",
+    "Done",
+    "Change game settings."
+  ]
+}

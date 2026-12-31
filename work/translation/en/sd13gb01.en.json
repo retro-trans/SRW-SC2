@@ -1,0 +1,142 @@
+[
+ {
+  "id": "03:0281e630",
+  "sha256": "10757caf8b17f344d5bc5dec6e95811790b75826411c2d51df3a15b223087c75",
+  "en": "Isn't that the Archangel? I thought our target was the Minerva.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281e7b0",
+  "sha256": "20e82d3d2a0458e7d7f73ad1835cf3c523439cec51267c9c6917ff7d3a277452",
+  "en": "Our orders are to treat everyone we meet in these waters as hostile! Open fire!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ea00",
+  "sha256": "f6f8fd6b90292d93a5e4a753ffc376cf43fb053504c2fad9e2a0fca3191f15b2",
+  "en": "Hey, Ryoma. Looks like we're not their type…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ebd0",
+  "sha256": "2be746d06d14fe318330b98bda72bb5a80cf5e86c3f5bd62cd202328d142a3fc",
+  "en": "Damn! They're going after the Archangel first?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ed10",
+  "sha256": "5df8f00b8aaf336c25447191c0d69daa6049eb8d8974ca295fc646fbcf9f6848",
+  "en": "Right, A3's super robots can wait. Let's sink this one first!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281eee0",
+  "sha256": "364526c438deb00cd2d36a0375f334db70ff5dbd4c9e05db8e5c12c9da84cc6c",
+  "en": "Incredible…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ef40",
+  "sha256": "6bbe9e6945854be7a10afd4e891a7b398a3fc667bb19cf02fc9e3f555c80d7dc",
+  "en": "So that's what A3 can do. I can see why the Federation's wary of them.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281f120",
+  "sha256": "e8a96d29d8855e984b3f709836f08bc970f5ff5baa023cf0037a7f3e91bfb770",
+  "en": "A3 Tactical Command to Archangel. Come in, Archangel.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281f2a0",
+  "sha256": "8c188d239abc11652db1a08de7362e32d775f411b6e1268c0b6da0795273ff88",
+  "en": "This is Murrue Ramius, captain of the Archangel. What is it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281f480",
+  "sha256": "e178dbaecaea8bd15e73b7deff415618690bb8d29480355262da6211dd04caa8",
+  "en": "I'd like to introduce myself properly, but I'll get right to the point.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281f5c0",
+  "sha256": "28d869a1946f16bc056faa84bb921370f05b44df30ba8b18ee098f08bbe6bc91",
+  "en": "ZAFT's Minerva has refused to come into port. She's still on a direct course for this sector.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281f8b0",
+  "sha256": "ec44dbc86e481b5ba275f62161bbfdbd6ae2b093b241183b828f9a375ec496d4",
+  "en": "I see… Are her guns trained on us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281f970",
+  "sha256": "6d86c7a7518c16cde48d2aecda0bdd7dd33c9b4b2e11e8cd1c8fc28f2f2d6779",
+  "en": "Yes. With no sign of her backing down, you could find yourselves trading fire.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281fba0",
+  "sha256": "22fe37d80a8b0a5c08ec450c0986d7faa6ac51e7c3a12f80d097a9a22934cb25",
+  "en": "Please withdraw from this sector. We'll hold the line here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281fd90",
+  "sha256": "2135fcc707106ce4cce09755a2d13625cac590de2f3979ac99f616b122bfc9a5",
+  "en": "I see… All right. It looks like that's our only option.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281fef0",
+  "sha256": "d68644097641e8a87eef886817d9433fad27ef089144f43ecc48e7375c0e1e7b",
+  "en": "Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ff20",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ff50",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ff80",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0281ffd0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

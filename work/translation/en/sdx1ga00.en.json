@@ -1,0 +1,135 @@
+[
+ {
+  "id": "03:07c457a0",
+  "sha256": "858f02f7a86f33cc0b97caa304fc6337f40fabbbe4f09bb1413da3622978a57d",
+  "en": "Two Federation platoons are waiting on the high ground in this area to rendezvous with ZAFT.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c45a50",
+  "sha256": "ab6d7b56d13fee7e67c3e1a597e137432741d34c0997511c7ff88911ba2f437a",
+  "en": "And they're our targets, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c45b50",
+  "sha256": "904921e1770f9920ba50681dd823df1c8f609c4f566c024e912d47c48263f084",
+  "en": "That's right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c45bf0",
+  "sha256": "822770057f063a090230194c07ffdd411c0168293b6e18141ed4862aa901af23",
+  "en": "They're on high ground in sight of each other. Engage one side and the other's likely to run.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c45ef0",
+  "sha256": "8333891ac65770d3c1466deb3f792f1e3a86e84deac27496897c892a628eeff0",
+  "en": "Hit both at the same time so they can't get away. Whatever you do, don't let them escape.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c461b0",
+  "sha256": "4710df281149b41d27f3871a844263678b1035fbfff95e64e58444959b0cc06a",
+  "en": "Got that? Attack simultaneously, okay?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c462c0",
+  "sha256": "35286ad705b1c2f29f67c8590ca74307ce1deeaace667225e3b9db7628748ac7",
+  "en": "Yeah, we got it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46370",
+  "sha256": "4410cb4a830b89b09c7987e5cc98b1f7999ea947b7a280cbc87ffb5987cdb547",
+  "en": "And Lt. Murasame…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46430",
+  "sha256": "7110d4bcd0e6624ee3cf91bc0b15701fdc45d72aadda9e1e6b158439b130321a",
+  "en": "Yes?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46470",
+  "sha256": "9bf325a7f93ddbdb077f554cdba7c64020ebd903153af7242742ae322ed60644",
+  "en": "I might have a job for you later. Until then, stay put and wait for orders.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c466d0",
+  "sha256": "03f52357ab281f4f6492be22929f532426c0f9f493d5b9788007cd061fdae867",
+  "en": "Because the Psycho Gundam stands out?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c467f0",
+  "sha256": "e833870681e279ad13f34c227240a1e112eb3e73b91c3f2404eb9452247c4571",
+  "en": "That's right. Sorry, but I'm counting on you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46920",
+  "sha256": "3b05ea67348422f86b658db728ecc8a31b2c0feb121a4b5f0186b7f93cae5c00",
+  "en": "Yes, sir.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46970",
+  "sha256": "0361316a5b3cca390f3753b1e4e1bad68ed146d6b23176d93583a492dc2ec7ae",
+  "en": "All right, Sting, Auel, Stella. Let's get started…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46b00",
+  "sha256": "aae674d167e12ceb27ec322c5425939d5ab352cdb9df2794702bf15067ce1997",
+  "en": "Roger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46b60",
+  "sha256": "47ce9091d0a573f572ec73be3e0e1ef274715c5cc5760b9b7ab147ba0606dffa",
+  "en": "Neo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46b90",
+  "sha256": "d7e7d11d44db78562c571fd8a339892ee30fb7064867c860994b943d21adb66f",
+  "en": "Auel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46bd0",
+  "sha256": "060d81f0847cff983810abc63ff9853f3997f8a5ef00e5113449e4fdf12b6b4a",
+  "en": "Sting",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:07c46c30",
+  "sha256": "971f5748d81f09b45024f7119658f3f366c64ced642ce3cfd4090598d5e9179b",
+  "en": "Four",
+  "name": true,
+  "status": "reviewed"
+ }
+]

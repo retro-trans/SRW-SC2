@@ -1,0 +1,205 @@
+[
+ {
+  "id": "03:0caff2e0",
+  "sha256": "1c1baae64575b4e9c1a178232b956170785cde0b7fe721a6325fd7b2f6f4970f",
+  "en": "Boy, those Super Robots sure are something, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0caff4b0",
+  "sha256": "1ac81b9fb9f54717cd0b92e22b8f6a6902fc8d6fa2f51c483d39c5f070389190",
+  "en": "The size! The power! Man, I'd love a piece of that!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0caff640",
+  "sha256": "81178f8ff1889e3f4938a9729a242b2a186ab0fa2e0fe717d17890b6581514f2",
+  "en": "You think so? I think a nimble VF-1 suits me better.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0caff890",
+  "sha256": "81e4a2ea40c4bfc542d2923e1b106cc2e9374d0543624e2760abb17810b58e66",
+  "en": "Easy for a genius like you to say.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0caff9d0",
+  "sha256": "4bb84794607e234fc12c730826d7f4cbeb389bef13ef7b32d5fe67e6e9511828",
+  "en": "Hey, what was his name? Lieutenant Tachibana from Air Defense? Even he got to pilot a Super Robot, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0caffca0",
+  "sha256": "2b333fc1cd500083630c15b9d370b9fcc29e9dc5a33f65b89a2355354b9d853a",
+  "en": "It doesn't have to be a Super Robot, but I'd love to fly something bigger.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0caffeb0",
+  "sha256": "353824df5700963b4ee8366193a7d0740b030013150dd6bfc9e1716d30b859ac",
+  "en": "You got it, Kakizaki. Soon as we get back, I'll put in for a transfer. How's a heavy transport sound?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb00180",
+  "sha256": "2e4a20a0aafc1515b1568ba4d7d1ef739494c768d2cde85396a378db44cba1c2",
+  "en": "P-Please don't, sir! I take it all back, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb00330",
+  "sha256": "28805c1173bd827b251c75cb5c3e55bcda3a19351d4b64d696f222b967c1c218",
+  "en": "By the way, how long have you been here, Jinguji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb004b0",
+  "sha256": "e90cc5e52caaad0375555c0c60fa74fc8520a93cd4ca225d69c410d2ba4d3f73",
+  "en": "Let's see… Six months now? Finally found a place I belong.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb006b0",
+  "sha256": "e11f9c8de04e577c41c23e342d80b859bcbaa15ef981940a50e4b2233e81d00a",
+  "en": "Same old Focker. Military life hasn't dulled your edge. Your boys aren't half bad, either.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb009c0",
+  "sha256": "40e4933987c48453b0821df531dd1155b899c64a4c3d6cb00cf7c291a76ffa7d",
+  "en": "Speaking of my boys, this one beside me is Hikaru… Hikaru Ichijo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb00b50",
+  "sha256": "37ad7fdfd4627e8d5925c0f25a159b86d08d20fd0f692bcf97355080ba118429",
+  "en": "Ichijo…? You mean he's that Ichijo's son?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb00c90",
+  "sha256": "db05518ea9816372ee5117a3733e0ea6e010f0183518f53e68a7af6caaf35d63",
+  "en": "Mr. Jinguji, you knew my old man… I mean, my father?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb00e30",
+  "sha256": "6cde06dd98c98c3342f25c0c2366e647efc55d1c7f5fb4c1f50c9e7f6f28a73b",
+  "en": "Knew him? Your dad taught him to fly, just like me! We went to the same school.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01020",
+  "sha256": "07c84c4da69c8f0a97b4e68d8c7735d625da1d89796d644784b28a4824935117",
+  "en": "Oh, I see! Pleased to meet you. I'm Hikaru Ichijo.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01190",
+  "sha256": "8cbb5c23cf091ad283e5fdda42b3fb711f17e141660f14eeafe8ada7e525196d",
+  "en": "You've got your father's touch. Can't wait to see what you can do, Hikaru.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01360",
+  "sha256": "a91811712a569df50a6abed26240fbe528b05c3476d6bf386aa6909f738e2e97",
+  "en": "Okay, we're heading back to the Prometheus. See you on South Ataria Island, Jinguji! You too, Akira!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01600",
+  "sha256": "3c17b7b7bda0fca039b73e9ae91ee0722520d268da591ad47587fadfdf639341",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01640",
+  "sha256": "06bf19beb0c930b098a7a52756fa495fb56090d1d60275a02aee841ea248c662",
+  "en": "Friendly bunch, huh, Mister?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01760",
+  "sha256": "83c3f94d8dca65b51f5881e3c9c0adb5c5a17fff63349f4420e61ee23da46b87",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb017a0",
+  "sha256": "0aa08d0d147fcc616d5be3acd67d5922f25d92efca59943cfe25cec683ee7420",
+  "en": "We're almost at Mutropolis. Let's get home, too.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01970",
+  "sha256": "7f9c9556bebe763a62250b9b1f1abf4e39e4800ed6cf296d2503c94e70f86ad5",
+  "en": "Right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb019d0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01a00",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01a50",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01ab0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01af0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0cb01b10",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ }
+]

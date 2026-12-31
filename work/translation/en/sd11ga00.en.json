@@ -1,0 +1,23 @@
+[
+ {
+  "id": "03:0212abe0",
+  "sha256": "21957efe7ab2cdd6ce99eafcfc26360f8ca2aa376244bf0c529de12d75be76fe",
+  "en": "Titans mobile suits still approaching at the same speed!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0212adc0",
+  "sha256": "4641b91144af9a15bf4396271d4b49601c9d8c3d936a81a00ebd730777c8f7ac",
+  "en": "Destroy them on sight! Any that slip past will put the entry team in danger!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0212afc0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ }
+]

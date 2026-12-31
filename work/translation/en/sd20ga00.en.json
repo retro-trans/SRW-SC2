@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:0414d550",
+  "sha256": "f8614af9a4face772c224ceb421aa7d84a6084210e82a9d10e31e803c7a22ce9",
+  "en": "Hear that racket? They're working flat out to fortify the lab.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414d730",
+  "sha256": "e65ba558e37d7f19997c53936f5a2d0d2b9209b381916ea8222e293aadfbae2f",
+  "en": "And just look at this fog…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414d860",
+  "sha256": "76ff9dfa24b3b3e19ae24f334b4f66991c71f8725456b80935e032fba3d8716d",
+  "en": "What do you think, Tetsuya? I tinkered with the radios in Z and Great a little.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414dab0",
+  "sha256": "ee30908f0c288b072840c5d014b1cb6c560684e4cd32cc044202df5abe3df36e",
+  "en": "A radio jammer? I never knew you had it in you, Koji.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414dcb0",
+  "sha256": "3fb958efaaf9424eb8f4867d0aa4aa41f0ffb98b6aff9955d28f0ce0aba33136",
+  "en": "Hey, I learned a thing or two at A3. And I'm a Kabuto, remember? This stuff's a breeze.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414dfa0",
+  "sha256": "26e93fd2b701f616dfb5fbd6d92894e90b2d7f4121d796a89fa6dbcd53c214b0",
+  "en": "I did throw it together in a hurry, though. I can only jam their radios for three minutes at a time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414e250",
+  "sha256": "3388045606b237d658a946db5c4c3e7a09bcaa3c8a9d5628d432a6aa2cb76f4a",
+  "en": "Three minutes, huh? With all that noise and this weather, the odds are still in our favor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414e470",
+  "sha256": "55ad341bf9b1e4d54abe9c627826eb3373caa7b8381c2d7542d6d5c59819ef8b",
+  "en": "Even the Great Dark General has to use a radio to contact his Warrior Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414e690",
+  "sha256": "d66e19420dadbf70951ca49471527f29489bdd91835383696bc3875af228b21b",
+  "en": "They're bound to be lying in wait around the lab. If we jam their radios and beat each group within three minutes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414e970",
+  "sha256": "84ff1698075a8346918c5b2abb19b48862c2f74826603f5e2b51952ae4e3460b",
+  "en": "We can sneak right up to the lab without tipping him off!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414eb50",
+  "sha256": "6c6b142069dd4263d90ac6f5ab2628c39cf77f29e1486fcad60767bbf6b009ea",
+  "en": "Hey, you and me don't need radios to work together! Three minutes is plenty!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414ee30",
+  "sha256": "a29fbbdbc13c74e79e5bb77dd69957b4f79c742bd0841dba5cb411b30ff9d398",
+  "en": "I did throw it together in a hurry, though. I can only jam their radios for two and a half minutes at a time.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414f0f0",
+  "sha256": "2da67106d6cf34691689198e32a8f590be54eaf17f45c749a1f0d9e031648f45",
+  "en": "Two and a half minutes… 150 seconds. With all that noise and this weather, the odds are still in our favor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414f360",
+  "sha256": "55ad341bf9b1e4d54abe9c627826eb3373caa7b8381c2d7542d6d5c59819ef8b",
+  "en": "Even the Great Dark General has to use a radio to contact his Warrior Beasts.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414f580",
+  "sha256": "9f38be71443f1122c37f5593423f49f4ed8caacd88b078769fcd9d671f55b361",
+  "en": "They're bound to be lying in wait around the lab. If we jam their radios and beat each group within 150 seconds…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414f880",
+  "sha256": "84ff1698075a8346918c5b2abb19b48862c2f74826603f5e2b51952ae4e3460b",
+  "en": "We can sneak right up to the lab without tipping him off!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414fa60",
+  "sha256": "5647b3bbbe806ac3d14dfe840354aff5532a31f4374391d57b70d95d43a79506",
+  "en": "Hey, you and me don't need radios to work together! That's plenty of time!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0414fd60",
+  "sha256": "33aa48511ae84e707cc403bf9644a3c954cac324bd7f8688037e4af073ff122e",
+  "en": "But if they spot us, the director… your father… could die. Are you ready to risk that, Koji?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04150030",
+  "sha256": "5a4a32968171c6b66bd3b7fa80e2513ced1cbf6d5ad4e2796282a071e0d797c8",
+  "en": "Yeah! What about you, Tetsuya?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04150150",
+  "sha256": "9136d02a6f655594c1a4289131dc66bae15692547fd7b86b0b93aaeb28744057",
+  "en": "Why ask me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041501d0",
+  "sha256": "f76180c01131033c19b297baf3d0b299544168175b622b574c81bad7c3853952",
+  "en": "Because it's you, that's why.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041502f0",
+  "sha256": "66e0a343523371c53b2d8aaed9ffbda2432892e8af99eb4e6c349ea1f6eea2e8",
+  "en": "I know you love my dad like he's your own.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04150510",
+  "sha256": "15e6947704330fbe4c749de931532ed9d7ef5029865c1d04d504339f2ddbef30",
+  "en": "That makes us brothers, doesn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04150690",
+  "sha256": "d55efc6f4e5e2d5bffae7a81fca6f206913da7e6dcad65822781f102398dc364",
+  "en": "Koji…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:041506f0",
+  "sha256": "ee0819bb5ca304acedbaf1c416b157369888c29d30ee82cc02f47fd0111861c7",
+  "en": "Let's go save him! He's our dad, both of ours!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04150800",
+  "sha256": "557597e32c12b8ddd8e73180c30454b5de06eabf5a4a97b68ad69b6f51a30b4a",
+  "en": "Yeah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04150850",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:04150880",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

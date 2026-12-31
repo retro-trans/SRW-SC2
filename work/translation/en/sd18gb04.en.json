@@ -1,0 +1,44 @@
+[
+ {
+  "id": "03:03dcded0",
+  "sha256": "9675d3575e507a3eee9ea72642614890567954179b7db58bffdf4612946b2cd6",
+  "en": "Is that… Is that all of them?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03dcdf90",
+  "sha256": "bded2ed22dfddf1ba4491183853729b5c5476fdfb2174093856ef7bafdced9fd",
+  "en": "Grrr… They've taken every last launch gate!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03dce0f0",
+  "sha256": "34753c887fd96857cd7771d3b7a6eb7b9067e71f77957c69cd67158c274e1e69",
+  "en": "Heh heh heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03dce160",
+  "sha256": "d7044eef5e15bddf6bb43459eac5debd0f2c7453a045ef223c16d8982b3f7ec6",
+  "en": "But you're already too late! Heh heh… Hahahahaha!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03dce340",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03dce3b0",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:03f09760",
+  "sha256": "33d899df4fbbdfb3471c1b2262aa99cafd98e3cb38d34d69ae8d09c852a3838e",
+  "en": "What's the situation, Lt. Leanica?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f09860",
+  "sha256": "47dc9edd34bbc97eb26c4eb1797e1487486eeaa0cc4775c34b206de7f7801319",
+  "en": "The enemy's already entering the city.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f099a0",
+  "sha256": "367ebbc99c3ede478eda1f4d9fafa29234ea902ba787cfebfb913f5db0e5b87a",
+  "en": "And there's a serious problem. Most of the city has been evacuated, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f09c60",
+  "sha256": "0f37e5a37c28bcbe764d42b2923c369eee5afadc6feb98ae22ab3f0b837985c3",
+  "en": "There are still civilians in one block to the southwest.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f09e70",
+  "sha256": "d7334517825c9ef5d8a65276fbd66a368a2cc837ad79258a3819e7189c9e15a9",
+  "en": "There are still civilians in three areas.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0a090",
+  "sha256": "4029fd13e440a9e85c713879cb7444084cea212b78500451115e12adacf40301",
+  "en": "Tch! We've gotta keep the fighting away from them! Mark the locations for me, Lieutenant!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0a360",
+  "sha256": "4a3af79a885b8480e6cbf6d0efcd9851a9dcd5545e1eab42271bb824926dd771",
+  "en": "Marked! Avoid combat at the marked points at all costs!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0a540",
+  "sha256": "525399ce50faea9a526fa5804fbdab98322b599d6f280eb30ef839630739d1e5",
+  "en": "Got it! All right, Mycenae! Here I come!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0a6f0",
+  "sha256": "81fc12849a21e18d0a998611f01b1a5142ade4cab3a973addb775b2cb608c693",
+  "en": "So, A-Force, you've come at last! You stand between me and the rank of commander!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0a9f0",
+  "sha256": "d4c285f4d0f5b8cd41a629fa8285170ef900b10276522845bb4eaee14e9883ee",
+  "en": "Once I crush you here, the post is as good as mine!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0ac10",
+  "sha256": "6c4729a2d5dca996125a88c98accf7407c3474399a1991a14e5735f66b6bb2fb",
+  "en": "All Mechanical Beasts, attack!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0ad00",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0ad30",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:03f0ada0",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ }
+]

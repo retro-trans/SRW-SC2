@@ -1,0 +1,79 @@
+[
+ {
+  "id": "03:20a95d30",
+  "sha256": "d23296f94939da3b03ede7300b0c5b0277341cbd4058a9ac9e9404daa9bdd638",
+  "en": "What?! Those things!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a95dd0",
+  "sha256": "c8d4ece8b6df1c46464edabe1d49b4ea7e6ab2143d78cc29d35debc25903e81a",
+  "en": "Wait, Elvy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a95e70",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a95ea0",
+  "sha256": "bcbe79a9d07815af1a887c2b09d2467e8ab6e17803f09a007fb1a968736b7e21",
+  "en": "They don't seem to be attacking…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a95f90",
+  "sha256": "c48937499123ef60a84eb961415f604f35b57f70d9aefc0c324c2a0286212735",
+  "en": "Where's Ayato?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a95ff0",
+  "sha256": "59af22c815d1b2f642d9b9d2e19445806f9bcee1d44edead657d0a2dddf63903",
+  "en": "He's gone…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a96050",
+  "sha256": "cd2bf444702360f8efc56b150c28da6fc58976b5128c83bc7f0d35708c26dedf",
+  "en": "Tokyo… So I've come home too…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a96150",
+  "sha256": "34d38f0baf8cb6ecfbf5d6817f33d4d7298d55da6e9bf152560cb89d3f320d76",
+  "en": "Can you put us down on the outskirts? I hope we can find somewhere to hide the Vermillion…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a96310",
+  "sha256": "7abdcfe68a5da58cc74e7b4c1d73cfe1381a961efdea2ad75ce08b1a8c3fb4db",
+  "en": "I'll try.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a963b0",
+  "sha256": "099c3f512589011fb774d6ab8ea7284ba6868ba9fef126c9f00d31065e5fde5c",
+  "en": "Elvy",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20a96400",
+  "sha256": "fd14a9ca01403e3e76acacdd99a250fe04f4981403102c64f2030e9e02c4fe0a",
+  "en": "Haruka",
+  "name": true,
+  "status": "reviewed"
+ }
+]

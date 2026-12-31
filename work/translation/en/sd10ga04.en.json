@@ -1,0 +1,30 @@
+[
+ {
+  "id": "03:01e3c3d0",
+  "sha256": "b6e58441c6317c4c8ad9d5438fec730b438438d66a162b102cd6c71cb1625195",
+  "en": "All right, pull back! Hurry, Keiji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e3c4c0",
+  "sha256": "74a9a77eed2e0dfd7b21c42104abd13c1472b51b4b09a68f6883f499d0c69e67",
+  "en": "Show… Hurry…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e3c590",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01e3c5d0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

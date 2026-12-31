@@ -1,0 +1,205 @@
+[
+ {
+  "id": "03:10a3f9d0",
+  "sha256": "7edecc1783af3899b0734000601e3928a44ef97eafb9091b1e58aef0814fd5ea",
+  "en": "Are you really gonna live with us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a3faf0",
+  "sha256": "dd3478f26eb96152bcb649c70f7a77eaf1cc21097db54be895ebbd70d7fe1143",
+  "en": "Hey… It's not like I asked to live here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a3fc50",
+  "sha256": "e51731e05ee7f41c34c4e5047d4add2c32227d471028f22bec0b9bc922c73888",
+  "en": "Don't get too familiar with me, okay?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a3fd40",
+  "sha256": "f5223bddcc782903b6f061f7327526217fad3d9ce1f5586d08f9d034b6081d7d",
+  "en": "Oh, and my sister and I live in the annex. Don't even think of sneaking in.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a3ff40",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a3ff90",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a3ffe0",
+  "sha256": "5ed45c836a1223b86be7820c35736bba173018ebe838917d0dfc4fff3e1ec8e2",
+  "en": "Hey… Do they have high schools and stuff in Tokyo Jupiter?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40130",
+  "sha256": "7b8b00adf393d4e507468dbaca3518e8ad082ce526504c73c1f184c61d932d96",
+  "en": "Yeah. Of course they do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a401f0",
+  "sha256": "6444027abb4f7f00fde39b182ccf1b0cbf203b19f0924787d12734ba58d4977e",
+  "en": "Want to go back?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40250",
+  "sha256": "a0e03a36eeb605cf1f88bd85d0ec805076bd6c5906c609dc71ea6a6a2d8e0100",
+  "en": "Of course you do.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a402d0",
+  "sha256": "2ede84cdb2bdb4299c2be714e28dd135e13b27fdad623b3b2a852a6b4884491f",
+  "en": "But… There's nothing I can do right now…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a403e0",
+  "sha256": "489204f82fb5723b1daca086ac5ad2257dd015ec6ade36a4e453c4098f8ae77d",
+  "en": "…Sorry…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40490",
+  "sha256": "f0ddcaa5c393cb72d8b49d5ba88f3b10db9e1cd27d5a541f65dfbca079c598c8",
+  "en": "What for?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a404d0",
+  "sha256": "2fafed2a10bde4dfddae7cb69857b6fd75b578122efb6ece0314d7d4a857d561",
+  "en": "Drinking this ramune all by myself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a405e0",
+  "sha256": "440094a66efd138b2f6a32cd26f238b9c5e7f9e8c7766b5c1db422c93a3bb11f",
+  "en": "It's okay… Is it good?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a406d0",
+  "sha256": "bbb9872f3648da418fa82139ba93089e0e5965e7a1616f2780e359e4eb33b762",
+  "en": "You don't know what ramune is?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40780",
+  "sha256": "5aaff4ba11cc27711c89d728e761e29a49f3d73eee82c5daedff786d1b75044b",
+  "en": "I know what it is. I've just never tried it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40890",
+  "sha256": "3b05ea67348422f86b658db728ecc8a31b2c0feb121a4b5f0186b7f93cae5c00",
+  "en": "Here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a408e0",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "Huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40920",
+  "sha256": "b570ac2d3b837114b73fb5c495456c8fd0d45a487154c28bd0442503a1f4fa63",
+  "en": "Go on.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40970",
+  "sha256": "cd8df050e3043d9c2f51bbffe82b486d6c8effcddf8c5d2ebdd172784fd55d1d",
+  "en": "…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a409a0",
+  "sha256": "d601654bad2fd42c15064acc3c17da1fae61564bde6245269dd9f1611526e56f",
+  "en": "Mm… Mm… Mmmmm?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40a50",
+  "sha256": "eceaf942e96c1977c0a9f44e1f9e03a5bce623983f27dbcb84baad58c6e94bc1",
+  "en": "What the heck? This marble's in the way. I can't drink it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40b60",
+  "sha256": "4f7126c6ca620447e8de58d681e417adeb38f4aeab4be7190d52bfdd6032d64d",
+  "en": "Pfft! Ha ha ha ha ha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40c40",
+  "sha256": "76475ecbd6b567ac8b06cec2b5bc8e60a873734ca83e341dc12e5f136791fcba",
+  "en": "Wh-What's so funny?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40cc0",
+  "sha256": "814d9dd0e40da06beee45a459ccabd84393d4ce006af1768b766269eef444a5f",
+  "en": "Silly! You have to catch the marble in the little dent in the bottle.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40e90",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Oh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40ef0",
+  "sha256": "da1fc279b5e2a811b81cecf9df0d572f16afbfe56e48ff7b6e3e7f6ce07313f0",
+  "en": "Megumi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:10a40f10",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ }
+]

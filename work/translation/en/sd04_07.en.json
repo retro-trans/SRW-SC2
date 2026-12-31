@@ -1,0 +1,513 @@
+[
+ {
+  "id": "03:0aa62340",
+  "sha256": "5e8d99cc78ccb24255a1272ecdbc114cfb0a4d0d6e906df3811cf963ad2ad44d",
+  "en": "Two designs made it to the final trials.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa624b0",
+  "sha256": "249389f78aa70cba77aac3d0803e1c39018b2114219339388af6c66a232db0cd",
+  "en": "One was the Plasma Drive series, developed by a husband-and-wife team of rising stars in the field, the Aois.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa62780",
+  "sha256": "5c4265cf7528d5a831379ca430b5fdf2030ed295228ac424fc11e542af00e1d3",
+  "en": "Plasma Drive…! You mean that's when you built Dannar and Okusaer?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa62960",
+  "sha256": "5edaf1ed137d14e7c370a9e0bcec9247ff0e8a0b923d2751736a3e17068202d5",
+  "en": "Right. We ended up switching to multi-capacitor systems for later models like G-Gunner.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa62bc0",
+  "sha256": "7a87fe12c164aa77b89ebcfb98e5939a885c6a28f7f48c5cc5ba74685a2b126b",
+  "en": "The other design came from Professor Soga, a leading authority on robotics. He called it the Nemesis series.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa62e90",
+  "sha256": "3c4b16f052a5a9f7c4c670e3b12fa1461d4debeabe1cb07746b23283caa53d34",
+  "en": "The Nemesis series…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa62f50",
+  "sha256": "f2af8dc97b2d9bab76a9abcbdf2a561263b5ee728979a4bfb8273d884f861d07",
+  "en": "The Nemesis had a powerful energy source, but its origins were a mystery.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63170",
+  "sha256": "060acf2b45184a3aa3ff16aa7f50389c53f980249f67673f27c4deee537749ca",
+  "en": "We had doubts about its reliability, and there were problems with production as well.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63310",
+  "sha256": "092158e9d31a084c7616d3325ec67d03b9bc6281a94b4f66e563dc81767a9a36",
+  "en": "So naturally, the Plasma Drive series got the go-ahead for mass production.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63590",
+  "sha256": "ebed6ee405014af6ac6d48f4bc81e9a3241b6c5746698b097a9c666e09c9493f",
+  "en": "Most of them were destroyed in the War of the Giants. Only a handful are left…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa637d0",
+  "sha256": "89f540ea9eb95b02a746b1e84552a30e13c00296a39757f4fbee0ef3c5f82be3",
+  "en": "I think I see where this is going. You think Keiji's machine could be one of those Nemesis models?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63a90",
+  "sha256": "aca23e8b0c292083a460b7fb23a8b1d30923fd0cf0a7519bb031c268275d5d99",
+  "en": "So what's the problem?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63ba0",
+  "sha256": "b84eff167c73c301daa1d10108f4d16f91b279d5e78f91a2626b101bcc14f28a",
+  "en": "I'd better take it from here. Mind, Doc?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63d70",
+  "sha256": "1fbe3820569e7a7439fbf0e49dfd6be08325f624a48c917178436c109ba48a64",
+  "en": "Please, go ahead.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63de0",
+  "sha256": "dc42faee6c6ad256be622bd32d519a554cfecd0938526d7618457f786a0864b9",
+  "en": "The problem's the reactor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa63ee0",
+  "sha256": "e27a57b447f11f105e315f37207abbabab28f8f1e5b3eef8a82a47aa508c96e2",
+  "en": "All you feed it is the pilot's brain waves and a trickle of current. And boy, does it crank out the power!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa641d0",
+  "sha256": "4af911f10f431cd55853b5152428ebebd0612c06d828d4a3bc03b4197daf3bf9",
+  "en": "But nobody knows what went into the design, how it's put together or even what makes it tick.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa643c0",
+  "sha256": "c05ee634d39b7bf60a1be2bd1755cf72fbde29742f4f39bf471eee9dfc72f4ce",
+  "en": "Ask any mechanic. That thing ain't a machine. What's the term they're throwin' around these days…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa64670",
+  "sha256": "01a956baae8d4316f3edb6c0fe1353eefda681352bc9dd618b74065c9b479aaf",
+  "en": "Overtechnology?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa64770",
+  "sha256": "fdf1279667f7c675fcfcd573cf37f171ba15c1da933bbd49ff2cfe2f5b308cad",
+  "en": "Yeah, that's the one.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa64810",
+  "sha256": "80d8eb451e89dd3b5a5c4ae1af06a0182f4ed5c7b94b7f236d3ac7b7f37a97c6",
+  "en": "You can't stick something like that in a robot. Who knows what could go wrong with it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa64b10",
+  "sha256": "c037b4515c22672d2e106166012fa7b426cb9d2a7dca3609ed9233c9b3bfc67c",
+  "en": "Right… People's lives are at stake.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa64c20",
+  "sha256": "7e0782790ce68df702d17432b8449d2ef6c3417dbb317edd8911306264edc223",
+  "en": "You said it. I'd never call myself a mechanic again.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa64d60",
+  "sha256": "7bf9f5cf96c15a342fe2b66656f320403c0c95986e5bfcbd8cd19392950df66a",
+  "en": "But there are strict controls on Overtechnology. Didn't Professor Soga offer any explanation?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65090",
+  "sha256": "dec0806a7d54a4eb904b1c5e9efd9278b7a3b583d593b6831272055b54ad8492",
+  "en": "All he'd say was that it was a trade secret…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa651a0",
+  "sha256": "3b2414766f7971335d09bed393d89d19cb4643623bba1eb9caacb4a8d74a2350",
+  "en": "So that's the story. Now we just need to find out if this really is a Nemesis…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65480",
+  "sha256": "8370f16ea755bd5b4940de27625627a653e258cf81639d386d924dcd6bb562cc",
+  "en": "Can you handle that, Chief?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65530",
+  "sha256": "31cbf6752a90ebc23b15f955e95aaef2195a5297121936aa60ab3ad9712fbc9d",
+  "en": "Heck, we won't even have to take it apart.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65670",
+  "sha256": "97bcc8e76d6a6d400451870836f122e65bd9a6ec051223f8f220836a7ba5d6d7",
+  "en": "What's the verdict, Captain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65750",
+  "sha256": "be4dc4fd60ad0dd8d41596b00066b53306dae321b10f7fdc06bd0d0103f6912c",
+  "en": "Th-There's someone in the cockpit?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65870",
+  "sha256": "b518712701a61fc3a42667e4517ec6c1b3525f76778cbb13c4355764cec40ee9",
+  "en": "No doubt about it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65930",
+  "sha256": "63fee5e593824368d3608652bdb5934910ebf7317a89940df5e1f6706eb1d577",
+  "en": "Kagemaru… Y-You…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa659e0",
+  "sha256": "c5c06cba9f52b1ff30bfa30bdc58599e05347aa1379589546a3cd8508d1ed7a2",
+  "en": "Oh, another introduction. This is our deputy commander, Captain Kagemaru.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65b70",
+  "sha256": "69af88b4eec6748504cb6433c7aa1c0ffa65a1c109041ebc4994b8fe576ecbc1",
+  "en": "Kagemaru, at your service. I was a test pilot in those production trials.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65da0",
+  "sha256": "28ab2e71ee187eb92864d2da9abda5c97dc586233b0ac7b81992caca28abc7f1",
+  "en": "Huh? Were you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa65e60",
+  "sha256": "4ef8ccd82b3339a398efc7928eeb8c34e9c3c225c1bc765a68e9706f3dc88552",
+  "en": "Y-You could at least remember that! How many years have I worked with you, Doctor?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa660c0",
+  "sha256": "447dc5e251ee5f9a8d171ecd820199b0027241488c7cb253f50ecab5887be730",
+  "en": "Anyway, there's no mistake. That reactor in there is the genuine article… a Celestial Reactor.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa663b0",
+  "sha256": "caba7d55f502ece73cc3cb0a99238e06822b609695a1971b9826afda4ac2fd2e",
+  "en": "A Celestial Reactor?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa66490",
+  "sha256": "4522cdaf6ef2e1ecc784adbcc8c62dd421452ad336f3b698e379525bc9cc5c7c",
+  "en": "Yes. I'd know this sick feeling anywhere. Like it's sucking out my soul…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa66690",
+  "sha256": "13997ca0f8aaff327996d6f05ba549f0c61d8599b6c9631c981e6a01a51f954e",
+  "en": "Come to think of it, are you all right, son?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa667a0",
+  "sha256": "dc15ebe8d5fad2fa783b318d3f12094f748919d129965b6ef6ff12a4fc80955d",
+  "en": "Oh, yes… I did feel a little sick the first time I got in…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa669a0",
+  "sha256": "0dd0f56eb60405edae40708be8778d304fbbfdfd09bde28e73e46ce18856cff2",
+  "en": "But now I'm fine. In fact, it's like the machine's a part of me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa66b50",
+  "sha256": "d8d9f602618f81df27d56097048895406b8f769de241dc160cc6df2389f08b1a",
+  "en": "You must be an exceptionally good match.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa66c50",
+  "sha256": "2359b8af156a053f07343e03f65c4fa862ceb366f92fd237c4a097654ada309d",
+  "en": "That's the main reason the Nemesis lost out.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa66dc0",
+  "sha256": "86a0ea04e1daee1346f84b85e0e74e8ef49a1d1e441ba8a433ca02dd6a292b86",
+  "en": "The Celestial Reactor puts pilots who can't adapt to it under extreme physical and mental strain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa670d0",
+  "sha256": "cf6039edad61533cb35cb60aae2c167f5009ad2e46ba4b48e53031e76bcc37ed",
+  "en": "That's why Dr. Hazuki objected to letting the lieutenant pilot it.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa67290",
+  "sha256": "17c80f41bdacb8521f8057e8b796900eb95ec27a3245783c157341cb1384eb32",
+  "en": "Then the guy who was in here before me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa67410",
+  "sha256": "a95364e02b969857595b563ae0e39d87e6412175e9567dc7d33e055270b50865",
+  "en": "I doubt he could adapt…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa67510",
+  "sha256": "d35aa486ac8d8b3a15280358f1fcfaa9fb51b43f33aada32ee2cd79b18a09855",
+  "en": "Dr. Hazuki… I had you all wrong. So that's why you wanted Keiji out of there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa677b0",
+  "sha256": "9d99eb0b9ff4576ef43b2549c998ab7f03f8b18eb7f97ff56d862ebb665dfd65",
+  "en": "Come on, Doc. You could've told us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa67920",
+  "sha256": "fbac799962375f2c885fb0384529eae6de8d08d7817e1c4a47392639248b120a",
+  "en": "Yes… Fortunately, he seems to have adapted. Perhaps my fears were groundless.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa67b40",
+  "sha256": "54dc5fd5c6286b9221b7fadd91b4a10f79a2a66e277749de01205eba688ae243",
+  "en": "But let's not get complacent. Tachibana, if anything feels wrong, shut down the reactor immediately.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa67dd0",
+  "sha256": "d177a6ece96894f3093a51e9c1aa32f310fbd68f6fd229aa100f5f6239aabbda",
+  "en": "Yes, sir! Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa67e80",
+  "sha256": "1536d083432a476652a641cd5c1eddcea1ebba04248b06b437d36a48c1704a80",
+  "en": "By the way… Um, Dr. Aoi… May I go to the infirmary?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68040",
+  "sha256": "aa2ef28dd134cf6968e07a9bb37cd55bcc9e639d9ba050f08bcb16503bb90c96",
+  "en": "Wait, Captain Kagemaru, have you been in there…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68160",
+  "sha256": "29054f66bcd7c88c8b1f1c7e0b747ce49914b992028b808537dbc92ba5933b1c",
+  "en": "…this whole time?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68200",
+  "sha256": "24de574054410c010ed60c5aa8758d943fb23f232d938fe02da84141e1fd792c",
+  "en": "You all kept talking for so long, I never got a chance to get out… Urp!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68400",
+  "sha256": "5119ce093160604981cc4a80afd7cd744457d1d3d4e56662d92aae85dba53ab8",
+  "en": "Ugh! Gross!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68470",
+  "sha256": "12957b4baddcefa81ee321b918fb645895f6f74cd916a5a3ebe560187b36c1b0",
+  "en": "No, don't throw up! Keep it in!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa685a0",
+  "sha256": "1033608229d00061c1b833964569bcd7c8d3d7d7612884b42a0e2b410c356998",
+  "en": "We're the ones who have to clean it up!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68650",
+  "sha256": "6588c9615d070dfaef2f5513e7ffd9f4d829666ee60142784336fce43fd44708",
+  "en": "You really don't know when to speak up, do you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68790",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa687e0",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68810",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68840",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68880",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa688b0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa688d0",
+  "sha256": "e07ce8dad07a5031184812c7696e38226164647a1c4e5c613b7d924ad80182d6",
+  "en": "Shibakusa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68900",
+  "sha256": "ad5184350730202c9c1e9c17fb9482b12afa19d2454a5865080e767ab2a8e64f",
+  "en": "Kosuke",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68930",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68960",
+  "sha256": "8ddb0b0296c0da4d168c06a936ffb3de7d89940fb1efd824d1f04a8609203674",
+  "en": "Kagemaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa68990",
+  "sha256": "609125624b3cbaa1de4c36a84b96dbd2a087f849db1381078d03d8f20ed2ac30",
+  "en": "Hayashi",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0aa689b0",
+  "sha256": "c2a558cce7ba62f203d2d1d18249afc0fa696b705a0ad58f007ea58e723bee80",
+  "en": "Morimoto",
+  "name": true,
+  "status": "reviewed"
+ }
+]

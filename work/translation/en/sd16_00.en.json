@@ -1,0 +1,212 @@
+[
+ {
+  "id": "03:130991e0",
+  "sha256": "69d7136a900be9642932e72321b0df452d75e7630633a08abade7492ee96b29a",
+  "en": "All right, let's get those supplies aboard! Spare parts go in No. 7 by the hangar, ammo in No. 4!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13099450",
+  "sha256": "e6a156e1190c4965f69f20ca454273b4225ff8879afd5eb68a391435d605f0dc",
+  "en": "What do you think of Japan? The air's not as clean as on Mayan Island, and the wars have taken their toll…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13099720",
+  "sha256": "e8902aeffa8946bd6270001437e60b4d208ac6e3e263b0b3360a136dea4cc584",
+  "en": "Is this where you were born, Shin?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:130997f0",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13099840",
+  "sha256": "adb750c4810a7f8c3478f26be317e7ff4d1ef3b53f88a12d5e6787d3b4b1cf85",
+  "en": "It's changed so much it feels like a foreign country now, though.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13099a10",
+  "sha256": "2ce8febb4ef683a43d1550112e032f158a8d3dc26925f0e8ba4ba4223adb0f98",
+  "en": "But there's something here… I don't like it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13099b20",
+  "sha256": "fa13ca3ba47921a4bd8416e12eda9ef48fc723c079b274ca5398ca6e1428f033",
+  "en": "Oh, sorry! I don't mean I don't like your country, Shin! I just got a chill…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13099d50",
+  "sha256": "6e8fad6e40297d71dbb1e9f856aec8ef2fec1e721cb7c7c3115b773aa5d2fade",
+  "en": "Hmm? Oh, it's pretty windy today. Must be rough on someone who grew up in the tropics, huh, Mao?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:13099fb0",
+  "sha256": "4cf95ad5d1e906c6de1b06907052e9f7d60eecbab396f63c02a19048c3f72243",
+  "en": "Sorry. I thought a change of scenery might do you good, but maybe you should still be resting.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309a240",
+  "sha256": "386b9b2e75b1e581f1141881e6bdd0eb9ea1e156eaf2794eae8a18e54656a75e",
+  "en": "Want to go back to sick bay, Mao?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309a320",
+  "sha256": "d8ac050e8a62560fea310bc4d756ef963b589a1636a0fcd69d26c4b625692509",
+  "en": "Yeah…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309a370",
+  "sha256": "7b5b6c154e526db48968d4fa0a869d691f8437fa34919395f1cf064942fa668c",
+  "en": "(What is this feeling…? There's something awful… nearby…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309a530",
+  "sha256": "0c507abef9e0a6f8d2ae083de9d6545494b3b75ceb70a6e8461f61bf6d9108c6",
+  "en": "Jeez, where have all the other guys wandered off to? They could at least lend a hand…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309a750",
+  "sha256": "78a763e6403749411f9c3bd133b986d763e21f5d7e7b89834bd6372e670efb4e",
+  "en": "You're about the only one I can count on to do an honest day's work, Ayato.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309a910",
+  "sha256": "c991d99e93f4e611eb748aa034dbd725ae1d2fa2dd138404aafba9362c81a113",
+  "en": "Oh, well… Even if I went ashore, I wouldn't have anywhere to go.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309aab0",
+  "sha256": "9cd28dde48404cac2e462db16ec7d924ba8f7d80f9b43bfd9b45f8a62b0ca83c",
+  "en": "Too bad we couldn't stop off at Nirai Kanai. At least you know people there.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309ad00",
+  "sha256": "bc05a763f97022ea3938f3747948b47fc90570473254a3851f5938ab153721d4",
+  "en": "Oh, there you are, Sara.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309ae20",
+  "sha256": "e31ef70a776b45f9d0412a31ef24ed2abef1123f97e1cd561dea80cc025adbe7",
+  "en": "Someone's here to see you…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309afb0",
+  "sha256": "b1a1402af76d59ca6f187fcf211622d1c6ddda66402d7287e340e027004835f8",
+  "en": "Huh? Me?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b060",
+  "sha256": "380412d0272c11495e84d67b4898298dbd177cb98d7dd8be013b61df80a12512",
+  "en": "I was in the neighborhood, so I dropped by. I wanted to see how you were doing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b290",
+  "sha256": "217af427b3c4d58f71171411be879d0ba697d99fcd341c737ec4bc5a11d9b783",
+  "en": "Y-You…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b310",
+  "sha256": "14d57586c48552fba7a05773da33a4a0f4f89b9c7f46b5c904e3b7cf1d7079ff",
+  "en": "It's been a while, Sara. Since the academy, hasn't it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b460",
+  "sha256": "1818aae06fbbed79fcfb0402062516da4a59ddf9cb88d4040a185bc710658577",
+  "en": "Sayuri! Is that really you?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b580",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b5c0",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b610",
+  "sha256": "1b30fa06c165eb71ed4eb4d6e1ed3c0548d92e0a6698b334d3155354ff02b493",
+  "en": "Mao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b640",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b670",
+  "sha256": "f93213903345c895c281939132de86fd80b3de5f3e6be735d62d2f53525e44f1",
+  "en": "Ayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b6a0",
+  "sha256": "d17fdb49b35696b0390e4ed1a1fd63b09b5e4a7697b4a3fb7876fff30bdf757d",
+  "en": "Chizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1309b6e0",
+  "sha256": "1ce1714791e0b99f993cfd773740c92e48dd09c7d40a0424fd3149310818b52f",
+  "en": "Sayuri",
+  "name": true,
+  "status": "reviewed"
+ }
+]

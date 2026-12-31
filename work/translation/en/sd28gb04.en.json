@@ -1,0 +1,100 @@
+[
+ {
+  "id": "03:059e7fe0",
+  "sha256": "b9a761726dc87bce7d072ab3dc97eca6a3e1f9304a615833bcf83048261b3b73",
+  "en": "Two minutes until Requiem fires!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e80e0",
+  "sha256": "4e8352014c9428175ccad8ba262788586e1cfc1425861ad8014bea195826db02",
+  "en": "Good, good! Hold this position and victory is ours!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8270",
+  "sha256": "4f6b3e54baaf935c5ade465f7c0242e6b64899e96f6e7e5d47b7262e3456566f",
+  "en": "At last it'll be over. Our long struggle against them…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8410",
+  "sha256": "a47a99e137e72744c694a8e6eccbffeb465ad75302feb697e60d3fef22f11121",
+  "en": "I'll accomplish what no one else ever could! History will finally be set right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8660",
+  "sha256": "62672274ddff805150d77b9b26fcd937871519fefbc573aca5fa495aca627107",
+  "en": "What?! A-Force?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8740",
+  "sha256": "a0f7cf05ef5f100d60ea1a40119bc3083a8acbe3c43e7f0a950a9e1083a7b325",
+  "en": "What's Scirocco doing?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8810",
+  "sha256": "c4c1c49d57a5a93bea35a42cc3f234d75f0b3afdaf60662611ac2f3f74620466",
+  "en": "I… I…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8870",
+  "sha256": "0d03a7632502054e092671e9c099747e543d83f65e90a1ce6ab38cafed408274",
+  "en": "Aaaaaah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8900",
+  "sha256": "100a3503ddf0e26ffb296762e66a819b2aff9e5261e09c08cf15f7c09a42b149",
+  "en": "The control center… Destroyed?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8a00",
+  "sha256": "e3b1f53c64e49ce58f27570f58eec33422736a3e3e07fa630df856d4a41637da",
+  "en": "Damn! But I have a backup of the system aboard The O!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8c00",
+  "sha256": "4e81e9f8a4fc7c31b7f08967966d7fc568585f3fda8eb98c387367fdc9755e42",
+  "en": "I can restore it once I've buried the lot of you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8d60",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8de0",
+  "sha256": "ed4af803a3a9fb19565f1571658d6218ed5873ac689c939981a1f4bd30cad988",
+  "en": "Djibril",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:059e8e40",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ }
+]

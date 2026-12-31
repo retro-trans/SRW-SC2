@@ -1,0 +1,443 @@
+[
+ {
+  "id": "03:20f15130",
+  "sha256": "ef3d3f3507b36e086c99eafbd278aa7df6ebca70ecea8f0be049984328875d3b",
+  "en": "An out-of-place artifact… found at the bottom of the Pacific?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f15260",
+  "sha256": "21f5c08107e5ea2b77b63accac68ee296cfc11d3c128bd44454270e5a3684bcc",
+  "en": "Yes. At the time I was developing robots for deep-sea work…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f15440",
+  "sha256": "89f3dad26dc9b279fef574dd124671d3128620e5e8b5ffccfa5416fcc5d2941c",
+  "en": "That relic we found on the ocean floor was where it all began.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f155f0",
+  "sha256": "8b81acfe10e531d8f43acccb0d9c14c652490d9d5d55fe8085a8f633ed45c0ca",
+  "en": "An ancient artifact that responded to the human mind and released tremendous energy…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f15810",
+  "sha256": "08995f94121f74bf89f99a08e6ae9be957ae038a92bc599b93074981d7eb5292",
+  "en": "You don't mean…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f158b0",
+  "sha256": "825df7473b6213bf46390c6677ec3ec5c30b03e2efbeee9e93190a464a26de0b",
+  "en": "I built a special scanner and managed to identify about thirty percent of its molecular structure.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f15ad0",
+  "sha256": "2bcaf380c068623e3469b6037e051be628feb5caa496596c4590580f9e101032",
+  "en": "But to my shame, I still have no idea how it works. The principle behind it eludes me to this day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f15dc0",
+  "sha256": "e8f3faacb35a4c60fe6c3dec1cdec40f6f1cbe51014fb4e5b856a8fa7c2cb416",
+  "en": "In the end, all I could do was build an imitation from the incomplete scan data…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f16070",
+  "sha256": "49ba2ac506735361d72450cf0263c5fad15ee6179dd72c6429c0bec4f689ac4e",
+  "en": "The Celestial Reactor…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f161a0",
+  "sha256": "0e059ef70e6fe7f70a4f7bacc40a0ac0afcaf3e20cebbee366037164912160e9",
+  "en": "And with it, I completed the Nemesis series.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f16350",
+  "sha256": "39e96d287beda65ce862349d0781ab9f196d44c2f1670b4accbd731572ee971b",
+  "en": "I thought it would change humanity. Give us the power to overcome any threat…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f165c0",
+  "sha256": "bd7e1b3295479779c19fb2217efce8cd40b2e6fa34a0e6b47cc015f27a9d7c01",
+  "en": "The ultimate machines to fight anything that threatened our survival. Aliens, Mimetic Beasts, forces from other dimensions…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f16840",
+  "sha256": "208e83023859d100350c7612ad332323e9b69df80334c72ae8d0a56c37bce635",
+  "en": "So even the Nemesis series was originally built for peace…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f16a80",
+  "sha256": "93102e13586e2ebe5cce5a3a0f88292ccf9481be36ca5d1a566839495dd2564e",
+  "en": "But I let my thirst for revenge twist that purpose beyond recognition…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f16c60",
+  "sha256": "13cfb50061119dcf97db38c2a35aee488a41c1bb7eb0cf22a78d97135274c076",
+  "en": "No… It was just a petty grudge. I convinced myself they'd unfairly dismissed the machines I'd poured my heart and soul into.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f16f00",
+  "sha256": "7b0809e8c2400956fc4a37c14d5da9771c02621adc408901667f9b15db2cf119",
+  "en": "They never stood a chance of being accepted in the first place…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17080",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f170d0",
+  "sha256": "5c16d989cab93b2651715d699d7262858ace06fed7cfa4a9085135f1e4d9eeaf",
+  "en": "You know about it, don't you? The Celestial Reactor has a grave, fundamental flaw.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17380",
+  "sha256": "db230425185a7e4d27a3bc39b1f1f06e1504566f1417273f4dba1ec23d11b252",
+  "en": "The lethal effect on incompatible pilots… Yes, we know.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17540",
+  "sha256": "ccb17806aa1903aeb103864628c7ce0be8f0d47d8659ca9e7919623afefa76b0",
+  "en": "Heh. It seems so absurd now. Of course it would harm the human brain.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17740",
+  "sha256": "dd1030d9d1df4b0a914f39fdf246d836334942ff036c1930c6b01473d80f1faa",
+  "en": "The Origin Unit was never meant for human use…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f179d0",
+  "sha256": "0d6af337033e4ac2b4d9825a59d71cb0882f98e282665ff081fa57e7a9a093b2",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17a10",
+  "sha256": "295d4f918b096c81d693d2dea483d764810b744481ee016dd585fe94a0324943",
+  "en": "I learned that from the data Shuichiro brought back. That thing you call Yukimura.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17c80",
+  "sha256": "507a6bb769c2119aed33f23f15338b5f646d8704c4fd4ec81010de3231dbcb0f",
+  "en": "He also took the biological interface it was meant to connect to from you the other day.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17ec0",
+  "sha256": "ae8a28387d5022ea364e2aa3ec9bffe0d7de6e664144e47287bbe77e0a4289e6",
+  "en": "W-Wait… You mean…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f17f80",
+  "sha256": "2fb6bcdccec9f1bf8dedcdf537209d2e11e1ad54996e5fd1fea7a9775867033b",
+  "en": "Yes. The Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18010",
+  "sha256": "859a2a39445ac5c044ff63b9107be9f4653fc65b4aee859d0912a0ef0329e5c3",
+  "en": "The ancients built the Origin Unit to install in the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f182a0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f182d0",
+  "sha256": "044583a401f9a1ad13f6217836870e7abc988a2c57f72b3570c45c4caae9435c",
+  "en": "Sally! Hey!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18360",
+  "sha256": "10e2efe2b8f8466348eb623e5bef5896538fb58240063bd213db82f2e0d7afbc",
+  "en": "Oh… dear God…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f183f0",
+  "sha256": "eee6687c06d41585ed652c7600088e107c163cb39d4a268a23acd70867798fac",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18460",
+  "sha256": "f0794ec35fc86c1c902dce1ff928cbf528d05cb73fb555eb8fc518b839f4418a",
+  "en": "No… It can't be…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18500",
+  "sha256": "e8bd494d44cb8c9007aa64126a1eef631b7463f3e4139138a988fdd805ff6fc4",
+  "en": "It isn't a power reactor! It's the voice! The voice!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f186a0",
+  "sha256": "125e6bae4080e417ffa60ea5610240ad49c3936712e6e84e1cf481f7c121aa14",
+  "en": "Do you have any idea how serious this is?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f187a0",
+  "sha256": "b9b88ab1504d40202ce4073ffd92d3ed1015011af3a93044777a6d0a39bfd730",
+  "en": "Professor! Where's that artifact?! The Origin Unit, as you call it! And the Bird Human's head!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18a80",
+  "sha256": "c484692a548bb8e850eda99d466792cb66480923db26c8c278e73e2cde7b6c97",
+  "en": "Wh-What's the matter? What is this voice?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18bd0",
+  "sha256": "5a7f3d0e87524dbe56d7f64af686178d8429bdb4b578ee10d72a1436d8d8a0eb",
+  "en": "Wait… Are you saying you know what the Origin Unit really is?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18e20",
+  "sha256": "36d99d96dc8f860d4e7743bf9503974887b5b0701dc0cd83611ef56f3a85f6c4",
+  "en": "We're asking the questions! Where is it?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f18ff0",
+  "sha256": "55999f5b4248e0d7dbdb065a0b8e96e0854d34aabe2859ca1044fe8ee4262698",
+  "en": "It's not here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f19080",
+  "sha256": "e1052efd2abae167673cc972e5a64949cbc5c225d7aee1ab56eae2e8097d1c63",
+  "en": "He took it with him. Along with the last Nemesis…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f19210",
+  "sha256": "9a3275c6e0628bce7bc194b542a263f3bdd47c5335072da305cb54b813c5faff",
+  "en": "The last Nemesis? Professor… Don't tell me…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f19350",
+  "sha256": "8f9db5f3f83d69323b1f1b50809f71172a88c769a3e1ae64d5c23b72350aa4b1",
+  "en": "Yes…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f193a0",
+  "sha256": "82b9919700e8f8e47cf5f597d26f693ef9dabdcdb06ac6e02133aa80ae3e81e2",
+  "en": "The final machine in the Nemesis series. It uses the Bird Human's biological interface to house the one and only Origin Unit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f196b0",
+  "sha256": "ee3566b7773ad977b124bab481505aa267b7f2ede6696f4fc77e6f4e9dd40930",
+  "en": "My creation. The ultimate super robot…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f197d0",
+  "sha256": "02677fb0c917ecf6d309e6dcdd588974bbec627fef475a452c271c0a797789b3",
+  "en": "Tell me! You know what it is, don't you?! The answer I've sought for twenty years!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f19a70",
+  "sha256": "ac062f9c40c35a416eb6ffc8f19d9aa4326f6c4e5685f583ed132de2c2de1661",
+  "en": "Professor… What a fool you've been! Without even knowing what it was, you unleashed it on the world in its most terrifying form!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f19d60",
+  "sha256": "b6e3440069bd8f29bc5bbf744813abfa619ea092d00da466d2b0eb5edd8f8836",
+  "en": "I… I only…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f19e40",
+  "sha256": "9862d9ec2a35856cba16c0f606de65dd71078f68a21574c3a70b1c77dc9e9330",
+  "en": "The ultimate super robot? No! What you've created is…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f19fe0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a010",
+  "sha256": "3d8d6dfc44cdc439fbe0126e1818c48932c533bbf418021fd62fdb57e555df29",
+  "en": "Wh-What was that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a090",
+  "sha256": "1988a0516a5c7e7b8c8abba7b5e3f421d25d6403415e07d448c03f967359369c",
+  "en": "An earthquake?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a0d0",
+  "sha256": "c97b0a5ea223a558dc164d44c1985022d069d457873a7f2f1059c2fbceddab0f",
+  "en": "Something's happening outside?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a190",
+  "sha256": "7e49575f6eae0fd97b8f461d9e1dac33bff877002b4da002baaaddf2d522a863",
+  "en": "Preventer Water to Audhumla!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a2e0",
+  "sha256": "cba229de08fbfc1ecddcbacc85fc98b6720ed31128ae10874e90526450c4068f",
+  "en": "This is Sally! Do you read me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a3f0",
+  "sha256": "2c7c00ba5c218164208e4880d51e2afc7d9f10211d46f60d940be4eefdd467b7",
+  "en": "No signal?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a470",
+  "sha256": "1ee8ca2f04527a76ace505a442b3599f8d89cedb0e37ebb20ff0f8d11ddec0ba",
+  "en": "It's no use. Radio waves won't penetrate these bulkheads. Only the dedicated line gets through to the outside.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a6d0",
+  "sha256": "5f8dec0d5eba93bb5a5be0a672b9f063c45028f7a864750d86c856e028928d78",
+  "en": "But what's all this shaking? Nothing like this has ever…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1a860",
+  "sha256": "14be5ab0fc5897b464215252a98b6ede95059f00eefc1c8bcb25893815d9076b",
+  "en": "Didn't he say they abandoned this place before the war because of a cave-in? Sally, let's get out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1aac0",
+  "sha256": "31d8e3584c6c92b3845af6752953b07672c35c1ac45ce31ac9ace58219b5d13d",
+  "en": "But the Ascalon's still…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1abb0",
+  "sha256": "cd12ff35f1a4da5c0b5bceaa5fc436eb4e0b77fa7d6e5527d243a8fddf0b524e",
+  "en": "The place is coming down! We can dig it out later! You too, Professor! Move!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1ae10",
+  "sha256": "9d356bd1506d312f62a759aae6432b58ff760c48e80463460c6fd06fa5606688",
+  "en": "Noin",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1ae50",
+  "sha256": "00c52911a34b0ee6ce3604dea081365229b797e443994ad3557f0cc2e375ee92",
+  "en": "Professor Soga",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:20f1aea0",
+  "sha256": "fb47a9ed66d8cb4d372e4d1e639f591589fd99e82525c1430c5034a3cd72d756",
+  "en": "Sally",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,177 @@
+[
+ {
+  "id": "03:00b4d360",
+  "sha256": "b0c87a0caeb0820a172a27341ec048d03a33da8c84bb959c85f95feaee60b038",
+  "en": "A-All of them…?! Curse you… Curse you, Koji Kabuto!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4d4b0",
+  "sha256": "ea05627f94f6f3a74e40ce95808acddfce339500abbfeccbcd0c0a4fbee18941",
+  "en": "I'll make you pay for this humiliation! I swear it!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4d580",
+  "sha256": "9d71389656f19f48942a1485106e1caa775234aa9ebf6805e056bd5e1c62ee74",
+  "en": "Whew… Looks like that's it, Shinobu.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4d6b0",
+  "sha256": "3f61b576810cc98f1ab42da50830d8a0402c70acaa59b55903dab16d81216351",
+  "en": "Heh! Serves 'em right! You sure haven't lost your touch, Koji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4d890",
+  "sha256": "e37955e4181517e99d27f5da0682ab7a52f794651a80010787be910d284cd2f9",
+  "en": "Heh heh! Tough luck for them, but I really needed to blow off some steam! Thanks, guys!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4dad0",
+  "sha256": "4db2d3b5da7d96728091b498e268fe11e537c686a42e8504d05f398da0a9b2bf",
+  "en": "Nice work, Lt. Tachibana! You've really got the hang of that… Habakiri, was it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ddb0",
+  "sha256": "e928e65b34e2b669e1883c700a8ca1790f7d64c3082b0777bec4284b774eedd9",
+  "en": "Yes, sir! I couldn't have done it without all of you and Lieutenant Leanica.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4df40",
+  "sha256": "b79a7ba62c1878385362bdf0d19784c13dc00ce1c2da7cb59c88ab4a93d51b31",
+  "en": "(Come to think of it… fighting felt a lot easier than the first time.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e130",
+  "sha256": "5ee7ba67fac7932cba922589ae87a227a39b2dde2db04b7bbecda7ae863b59bf",
+  "en": "(No, it was more than that…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e200",
+  "sha256": "8c63c6a8496e5f9e229cc259c8a0234258594518ce2b904aac15da3385e63b84",
+  "en": "(It almost felt like my body was becoming part of this machine…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e3f0",
+  "sha256": "ce1d6b4733778910ae616e684c012fe4ac53af31007cc94a2021b4da41afc286",
+  "en": "…I hate to admit it, but it looks like the little lady was right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e5c0",
+  "sha256": "a21d51fdf0298ea9c5346fe3251e478701cce416ad78d5e35bdd1dd2c26017a2",
+  "en": "It's Lieutenant Leanica, not little lady. Is that clear, Lieutenant Yu-ki?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e7b0",
+  "sha256": "409dee0a7b65d36e7d1241f5b290f0e22a72a51b40e3d7ddbce998be57df8be5",
+  "en": "You really hold a grudge, don't you…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e880",
+  "sha256": "63bf56be79e4783d59f9ec6216bd8423b02e8bbe57f2421955f835f1c3ea3f50",
+  "en": "She got you again, Sara.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e940",
+  "sha256": "3679cd174c9c4fa605340bf28b7bd9c025b91137add56058e32d4669dd6230a2",
+  "en": "Heh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4e980",
+  "sha256": "6cbab74d8654637800e7c4adcdd7ce3516a94f03345acc8bfc00098daadbc11a",
+  "en": "Ahahahahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ea10",
+  "sha256": "24fe68d125ab7426c500ceb17a34f529d189e82f2d6e7287beb0413d7473dbb3",
+  "en": "All right! Let's head back!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4eb40",
+  "sha256": "20f879c87712c8fcc0600d83ddb9b939fe52609abb7063da344bb59a77bcbb35",
+  "en": "Duke Gorgon",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ebb0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ebe0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ec00",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ec30",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ec70",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4eca0",
+  "sha256": "f30cd9db2c62be087d25f21dfb532d266a86cb3db0b86a05a465bc1f1c871219",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00b4ed20",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "03:1f2153e0",
+  "sha256": "7d7dab91dfda7ef1385a91259d5785ffb50358c4751bdc8b3c4d068f84c636ee",
+  "en": "Listen, everyone. Our only chance of rescuing Sara is to capture the Bird Human.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f215690",
+  "sha256": "709515b22f2167897d39d474d070e3d8832f4725a5efda68cd83207442e21282",
+  "en": "Which means wiping out the enemy before they can activate it…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f215870",
+  "sha256": "23d6d2f82f7a23b71d5e416e9d025042f863feaaffd03a67efec507fac14110d",
+  "en": "Exactly.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f2158f0",
+  "sha256": "5581762f3d92a3db5c0d4937fc39c340445bb9772f5419c9b85c63b854e1f4bf",
+  "en": "The Axis Gaza-C mobile suits excel at long-range attacks, but they're weak in close combat.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f215c00",
+  "sha256": "59ece92d9e119c41d0276bbea10c2062d77d0a1a855997d4a4ab58ea78317e70",
+  "en": "Your best bet is to close in and finish them off quickly. The problem is Haman's Qubeley…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f215ef0",
+  "sha256": "a19dc3b6cd6c545a0dc9592e19a5526c11dc05a810c318a669d7ef099d7562a1",
+  "en": "I'll take her! Captain Quattro and I will keep her busy!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f216070",
+  "sha256": "51db0b58444a40ad7545765598a5279ba393a9cd0fb1d22174a506a929e5d3da",
+  "en": "Me too, I take it?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f216110",
+  "sha256": "da44b9a40258fc69ac0fa73d0704b704f48b59dc98a203e8ac6d234baa99d278",
+  "en": "Of course. You have a duty to do it. Don't you, Captain?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f216300",
+  "sha256": "a247ef168e8be40e5b2f2e48bd9a85cd0462232d1b48cf9e813ca4d77a3d41c0",
+  "en": "Or should I say… Char Aznable!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f2163f0",
+  "sha256": "7f3652d0e7f258ff182ee975ded5953ccd81df895730b903466e85619bd0f54e",
+  "en": "Yes… Perhaps I do…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f2164f0",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f216560",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1f2165b0",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ }
+]

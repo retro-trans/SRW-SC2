@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:24674ff0",
+  "sha256": "6ec756f70321169e0e994f6c2687fb92fd98208c76c1b18f489985fd80faea01",
+  "en": "Are you sure we should go ahead with this, Major?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24675110",
+  "sha256": "d6512fdc58ddf94bdfe83dcde2f16851263f274c79d8bf2da3606d71edd84c8d",
+  "en": "Good question… But he doesn't think he's capable of making a mistake.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24675340",
+  "sha256": "459a1a7b715fc186b67630a0a624d243ebefda909bc89af88725e52f83209986",
+  "en": "Oops.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246753a0",
+  "sha256": "7484692d072ac19bb2c5c731c386c3db00d50eddb8a6aa17f14e2a0982368411",
+  "en": "At last… Heh heh. At long last…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246754b0",
+  "sha256": "78185cb7dcab8d69713a8384340b0a579ac3aa4ef71ebdf0513fd2096110288e",
+  "en": "Deputy Commander! Where's A-Force?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246755d0",
+  "sha256": "6438cf22f086fe725246706237888043031b7cf9fd556c062331dc0d92047243",
+  "en": "The Mimetic Beast sweep in the T92 reef zone went off without a hitch.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24675780",
+  "sha256": "69e525446b8a779b930ab46d249e59962fface8e41c0a244c0904e8d10a03cd3",
+  "en": "All units are on their way here, including Lt. Hadhiyat's Vermillion and Ayato's 5A.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24675a90",
+  "sha256": "b9b7a9ee52259434343fb9fd7128732c23a3f5d6cdf97ad9e9988c61ab4a4b7c",
+  "en": "Speaking of which, Commander, about Ayato…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24675ba0",
+  "sha256": "ae673ec90875e66f5501f6cd0e54e7e10cf378bb05dd63cfc4081a5c4d257300",
+  "en": "Rest assured. As I've already informed them, I no longer intend to detain Ayato Kamina.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24675e30",
+  "sha256": "7b6a8f0f62f8a712e0dff1fae7c7e9b99f4fbbda6c9076cbd6f19731e8755bf0",
+  "en": "That Mulian is just a tool, after all. It would be a waste not to use him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676050",
+  "sha256": "2d362c9eb8ff8554301ca592b1909968fdbc18001bb29b222b47e51d82453247",
+  "en": "Hm?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676090",
+  "sha256": "31115f30db0cf4f8ffa6a8398bae4988e7f39a9a38c0d74ac49240c30f80142f",
+  "en": "An encrypted message for you from Unity Government HQ. Please check your terminal.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246762a0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246762f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676340",
+  "sha256": "59de14e4474e9362fb9a37fd80457f80364d225be5ced08ea6b936d707c3bc76",
+  "en": "Major, we're moving Operation Downfall up. Begin the execution sequence at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246765c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676610",
+  "sha256": "29fbbda788e97d4e29c25e52104dd4721857451b5bc1f049ecabface0b97687d",
+  "en": "Is that what the message said?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676700",
+  "sha256": "0b41fee27ef202d12dba116fe914e433772ad5ff3bc60f6eecb3840a3c10a510",
+  "en": "A-Force is still a ways out…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676850",
+  "sha256": "fcb501f91b8677ef916cf57faa353b6919805614379e7a5e51028393f491ebbe",
+  "en": "Don't make me repeat myself. Open a channel to all departments.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246769c0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676a10",
+  "sha256": "33566b441c522ad8d6c4e3004b9db1a401a97d688da294c6006f799cfec16c0c",
+  "en": "Ladies and gentlemen…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676a60",
+  "sha256": "dd9c790a36a7699ac5bbf2ca9758a1506999578630cd619b0b0985334cefa623",
+  "en": "This is my first operation as commander of TERRA. It will also be my last.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676d10",
+  "sha256": "70d9fdc801314029374d8fbb16cef542a0cb9774bcf298cb2066c657d64bd942",
+  "en": "For today, this operation will eradicate the MU's absolute barrier.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24676f10",
+  "sha256": "aa85a340881393db6b1467d126df10371ebddfff952a5d9875dd7aeaff5a8557",
+  "en": "The time has finally come… The day we wipe out those blue-blooded Mulians.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24677140",
+  "sha256": "fec1a51fd92230a887ea50948209a7283ceffcc872d64e2db59f55970014d28b",
+  "en": "Readiness report from all TJ Busters!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24677270",
+  "sha256": "89f48ce511ecb4c55f412caf3900a894472eea52cdf60b9ae3ff8c45fd752aba",
+  "en": "Itsuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:24677290",
+  "sha256": "88aff5cbf890609a18e403bcf1296772d3420ceb4dcbab687d253a964f5c27ae",
+  "en": "Yakumo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:246772c0",
+  "sha256": "a71ad53ae2f3cd052dbc321f1f2858ae223328374a0178a72db25dfe2c856b40",
+  "en": "Isshiki",
+  "name": true,
+  "status": "reviewed"
+ }
+]

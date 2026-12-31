@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:00564b40",
+  "sha256": "1ad31ea014a0dc47b4f8d93328874da3ee8dd97fdb25387c98a5b8de43a55d8b",
+  "en": "★ Charge and Snipe",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00564bf0",
+  "sha256": "c36f229867282786d532784bd15e4c12437e412be93ff232ee7f0366ec0b523f",
+  "en": "Charge focuses on close combat. Your unit sacrifices defense to hit harder.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00564ff0",
+  "sha256": "93c8c395b9590b25214246e1fffe6b9995560fafb1bf9423593ef47054473bb8",
+  "en": "You can finish enemies off fast, but your unit won't block or dodge. Watch out for heavy damage!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00565450",
+  "sha256": "a79f8c386d1dd45e914cc46043bedb79003ac70e0251fb85318ad98de9cb9ad1",
+  "en": "An enemy that prefers long range may keep backing away before you can land a hit.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00565880",
+  "sha256": "c14c1b01492e72645c4043ebc27741476d22ed5ec2568f261ab79ec333d9bb9f",
+  "en": "Snipe focuses on firing from long range.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00565a80",
+  "sha256": "af92b7f6d5324531f51dd2861d4e04e22790557c670d4480d5582e828821afad",
+  "en": "It boosts the range and power of ranged attacks and extends your sight range, so you can hit more distant targets.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00565ec0",
+  "sha256": "0f316bd764c55b1825ff47cba1eff4ffbefff943c6faf73bce1edf9c0af0567d",
+  "en": "Like Charge, Snipe is risky. Your defense drops and your unit rarely moves or dodges.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:005662e0",
+  "sha256": "30692c322c95bb96d69d78e8ee75f1976ddbd616bcd16fc0290a227230fff555",
+  "en": "Try these tactics in combat?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566440",
+  "sha256": "c424026dff294d036ac450990660f54a985dec377db79ceba17b096624b33559",
+  "en": "Yes, try it",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566520",
+  "sha256": "d8bdd0ca5df217cd1b936af8b2f4e4893dbe8566711087c08aefa8b45cdd5e22",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566620",
+  "sha256": "2743d355559e09837de51e4aeb57d083fddc8ce6a90acb604c70d24159b1092c",
+  "en": "Review from the start",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566720",
+  "sha256": "69ab2ebc1237ebe742be653569b466fd98238918065c358727735e6636a9b64d",
+  "en": "The enemy to the east will keep its distance. The one to the west will try to fight up close.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566b10",
+  "sha256": "388b50791b0b87be9d7f5da877c64ac197ccdcca4f256a9405e645579e73279c",
+  "en": "Now let's fight!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566c10",
+  "sha256": "a5dec69fe6f32dafb05d3da64731ccd5212daf8af1c6c105b3f82d5098fbb0af",
+  "en": "You defeated the enemy! Try again?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566de0",
+  "sha256": "7baaae43eefd8009d52ae29cc0b762ab5486fa461d26769846471352abc9b6e4",
+  "en": "Yes, fight again",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:00566ed0",
+  "sha256": "d8bdd0ca5df217cd1b936af8b2f4e4893dbe8566711087c08aefa8b45cdd5e22",
+  "en": "No, move on",
+  "name": false,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "03:11fe0940",
+  "sha256": "3dd6befc8352d28deee3d13fb070644beaffbea23b4016cde18b1e97a52610a2",
+  "en": "The match is decided! Victory goes to Gekido Kyoretsu's Leizal!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe0ac0",
+  "sha256": "ce890ee0f244881dad63b9cb2a46378126c729c3f4cf00e6c103c29a57dd084c",
+  "en": "Bwahahaha! How's that, big brother?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe0bc0",
+  "sha256": "118652ba4ae261abbcebefba43c1ee91dd5f5472428901b3d98b4651890f2eda",
+  "en": "Grrr…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe0c30",
+  "sha256": "ef1ee127d46e338bf88a325ebe25e9094768bcb028efea65edbb1985b8580040",
+  "en": "Curse you, Gekido! I'll stand aside, just this once!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe0dc0",
+  "sha256": "37bb37b4804dc2eae6e7dfdef35a7633c3dabb6cb35a84bd4dd082dda454ca4f",
+  "en": "Gekido Kyoretsu! Use that strength to crush the hated Raideen and seize the power of Mutron!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe1060",
+  "sha256": "feff59da3bfa959b02e7e7ede0f3d3468e6ab3821ae44cd4169ebb8f644d2a35",
+  "en": "Yes, my lord! I go!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe1130",
+  "sha256": "a5a6e8bf84928ff67f10e02aa5eba74ef3464b6d8c1493ec9f1e5e7929a2df7e",
+  "en": "Barao",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe1170",
+  "sha256": "7ffac4aec6cdffb550de5689d12273322b7a7d4ef3fac9a87d782a5704233c47",
+  "en": "Gekido Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:11fe11c0",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ }
+]

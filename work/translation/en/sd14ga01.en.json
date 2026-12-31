@@ -1,0 +1,457 @@
+[
+ {
+  "id": "03:02a6bb20",
+  "sha256": "e80fb168bf5cbf8d1044b8dea93441b093d54c5f6adc2631d2f5bb63aed2b0fc",
+  "en": "That's… TERRA's machine?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6bc10",
+  "sha256": "1c33d66587d3ecc7ff2262e761cdca0ea1b826480411230d8db679205af83164",
+  "en": "What is it…? What's wrong, Raideen?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6bd30",
+  "sha256": "72a9addf87c03ebf0b29d6f5590b13535d3935826322b1c492a6ca9a49d46e66",
+  "en": "Is Raideen reacting to that white machine…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6be90",
+  "sha256": "f8d7f6b6ac6a8facfc4a709a7c8ad20ce0ac012a5366c780455f7e98450d406d",
+  "en": "Is it just sensing the Fossil Beasts? Or is it…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6c010",
+  "sha256": "f378f1a9f233132ba88d5e339be366112a9c701b659e44729569f54121af64e0",
+  "en": "Well, I'll be damned! It's that white one from before!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6c1a0",
+  "sha256": "f42953a197b6f1c76078425a7f40f7708edef996581c980373a845fbac76b3cf",
+  "en": "That's the white one we saw before! TERRA's using it now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6c3b0",
+  "sha256": "f42953a197b6f1c76078425a7f40f7708edef996581c980373a845fbac76b3cf",
+  "en": "That's the white one we saw before! TERRA's using it now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6c5c0",
+  "sha256": "f42953a197b6f1c76078425a7f40f7708edef996581c980373a845fbac76b3cf",
+  "en": "That's the white one we saw before! TERRA's using it now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6c7d0",
+  "sha256": "f378f1a9f233132ba88d5e339be366112a9c701b659e44729569f54121af64e0",
+  "en": "Well, I'll be damned! It's that white one from before!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6c960",
+  "sha256": "49a9576f088fba865f2f5cf8dc64410b9fabf47e1e1c79d56fc731e1db7e37b0",
+  "en": "That's the white one we saw before! Is that what they meant by TERRA's machine?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6cb90",
+  "sha256": "dc652facb3fe4843415fe4de3edbd1e8db77542c3512dfc3301e301a19276c11",
+  "en": "That white one again! Heh! Now it's all starting to make sense!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6cd70",
+  "sha256": "f42953a197b6f1c76078425a7f40f7708edef996581c980373a845fbac76b3cf",
+  "en": "That's the white one we saw before! TERRA's using it now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6cf80",
+  "sha256": "9150018acd72fa8b11da05a0827538ac3b506f48491aa2c56aee44e8c07a50f2",
+  "en": "Hey, it's that white one from before!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6d060",
+  "sha256": "6ac7a2f3e56f8972bd14bd95ef9e1c7d2f670dc06b2712da31c47e09bb53b372",
+  "en": "Is that the white giant we saw before? Is TERRA using it now?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6d220",
+  "sha256": "8c7c769ea0d8550c9e2c8681e041914c00e92df61c0cf08cd80d059bdc2f3271",
+  "en": "What's that white thing?! Is that TERRA's secret weapon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6d3e0",
+  "sha256": "8c7c769ea0d8550c9e2c8681e041914c00e92df61c0cf08cd80d059bdc2f3271",
+  "en": "What's that white thing?! Is that TERRA's secret weapon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6d5a0",
+  "sha256": "670d5ca57f5e151073a20176428b071b5ea9d744800268c8df564e117cc5b363",
+  "en": "What the…! Is that TERRA's new weapon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6d700",
+  "sha256": "670d5ca57f5e151073a20176428b071b5ea9d744800268c8df564e117cc5b363",
+  "en": "What the…! Is that TERRA's new weapon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6d860",
+  "sha256": "670d5ca57f5e151073a20176428b071b5ea9d744800268c8df564e117cc5b363",
+  "en": "What the…! Is that TERRA's new weapon?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6d9c0",
+  "sha256": "e7b5fef74288ccbe813ba708030302691b0985484fdbe7504f3b6245a9988b8c",
+  "en": "So that's the secret weapon TERRA got hold of…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6db50",
+  "sha256": "e7b5fef74288ccbe813ba708030302691b0985484fdbe7504f3b6245a9988b8c",
+  "en": "So that's the secret weapon TERRA got hold of…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6dce0",
+  "sha256": "fc502a347fcc10d06e03d5e61372a12c19774f38280fc244d775cc71ac7ac6dd",
+  "en": "So this is the secret weapon TERRA got its hands on…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6de80",
+  "sha256": "3c7176b168d8d1bcdc76dd16912aa565ec7d8d0a193e90d43f09a21890b5c59a",
+  "en": "That shape… It seems they really did capture it from the MU.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6e040",
+  "sha256": "a85371843e305e466a5075c35faaa6532db64d0f79e6eb4c3c71430ecbd81878",
+  "en": "So that's TERRA's new weapon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6e140",
+  "sha256": "a85371843e305e466a5075c35faaa6532db64d0f79e6eb4c3c71430ecbd81878",
+  "en": "So that's TERRA's new weapon…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6e240",
+  "sha256": "03523140e407bf8ac17ae0688580334ac051c1065909c39e140a264d0db59588",
+  "en": "Whoa, they sure build 'em big over at TERRA!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6e400",
+  "sha256": "b6dadd2000e77c655e8c1f4a867c1b2f7fa7e2ec5a89d3759faa3e1612479f75",
+  "en": "That's the secret weapon TERRA supposedly captured from the MU…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6e5c0",
+  "sha256": "b6dadd2000e77c655e8c1f4a867c1b2f7fa7e2ec5a89d3759faa3e1612479f75",
+  "en": "That's the secret weapon TERRA supposedly captured from the MU…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6e780",
+  "sha256": "62a7435ee502900d376b3493ae09f2ec905f4ee00f849635c9c779e0e5aeac31",
+  "en": "Hmph. TERRA's new weapon. I hope it's good for something besides taking up space.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6e980",
+  "sha256": "ca3c86d35e565fb9200b44f888a4abd1e3c89d4edc688e7ce5c52c21902f95c6",
+  "en": "It's huge! That's TERRA's new weapon?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6eb20",
+  "sha256": "b59b735821bae0617fb311a827b059d60defc1184613c891ff76ac56d0953f99",
+  "en": "Is that the machine they captured during Operation Overlord…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6ec90",
+  "sha256": "6fdef7a35af2e84f27a82f3b24b47bd998d4a6032fe79baba78c3e16eea2dc16",
+  "en": "That's TERRA's machine?! It's bigger than the G-Gunner!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6eec0",
+  "sha256": "5bc936920fa3efce5fa9969b330afedb756d9f662f445825d72f7a06b90e1c6c",
+  "en": "It's so big! Wh-What is it?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6efc0",
+  "sha256": "5ade301674648d05cf4d4e4c8d0f22debe77f766a1145393d23198f2eaf1ce30",
+  "en": "T-TERRA has something like that…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f1d0",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f1f0",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f220",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f250",
+  "sha256": "b51d85c6cd5156008ce4e32b4485d4fe173d9a99420b85446e6b3c0697eaabf0",
+  "en": "Ryoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f280",
+  "sha256": "acd2bfb27a4870cb68d584b210a35abb574b402c6e2833ecbd5a221412a6bd69",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f2b0",
+  "sha256": "a77fa45d2ee97c619d561a0b9fdde1e9a2257743fbeb6bcb96a884c962126de5",
+  "en": "Benkei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f2e0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f320",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f340",
+  "sha256": "a2608a1a5bb06a474d63995b554ac62eeb51087417c4aec6b7be64856b44fb70",
+  "en": "Goh",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f370",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f3a0",
+  "sha256": "64c3e1fee246fd8fbd2848a32643f81bbff67a601ae31f104183f4306abd98d2",
+  "en": "Anna",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f3d0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f410",
+  "sha256": "093a1c56906f60071d668fc26bff22b3d235683011aea0952916553d47db7919",
+  "en": "Shin Kudo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f460",
+  "sha256": "f15dc8faa07e637717ae65ed8d7e2dd814f9b7be3d661d0fdf49596e7e4a8b0a",
+  "en": "Kamille",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f4b0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f4d0",
+  "sha256": "48c01891315f0b54b27cf46ce7df4726eb9609e231f32cd51c58619b83bc94a5",
+  "en": "Max",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f520",
+  "sha256": "ceb0ae1c8537f7ee8ce407cfc1f10789e8575c118e5bb449074e25def429da0a",
+  "en": "Quattro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f570",
+  "sha256": "53a14cc984875a2415a73699209eec57c1def9df91d3883ed13bd264bc0c9bdb",
+  "en": "Zechs",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f5b0",
+  "sha256": "66658b84c28c692f1f842f94cf31644b420bb5a40ef4c9d079379f260a8b7252",
+  "en": "Focker",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f610",
+  "sha256": "bf2c14316ba2197055f8352f96957c6edf1646840fc5584dff79b1f2eafaeab7",
+  "en": "Amuro",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f650",
+  "sha256": "501c4c36e242601232ba9bac14a344a0d1148a22e113b401d3d08d3e1abe84c8",
+  "en": "Heero",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f690",
+  "sha256": "77e79eb89d70b96975a7a0ab1547edeca8bd0b130b294634ad07d9c623b88671",
+  "en": "Trowa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f6d0",
+  "sha256": "84b3c7aeee0b46c544cb6aa348046232783a40a74221a39f3e2906ae9a23e2e8",
+  "en": "Duo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f710",
+  "sha256": "ed677d920d31b93642e160933ae00e7f72968c1c37419442437907377066b286",
+  "en": "Quatre",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f750",
+  "sha256": "c3c191d99b618006f71ab1ccbfd0e1f94ac79c6ab03eb8e0c7fd95a6c152247d",
+  "en": "Kira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f780",
+  "sha256": "31d3d73530215d3658cbd38b90ee5d0495a37b8462c2d227972efda84cdd32e0",
+  "en": "Wufei",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f7b0",
+  "sha256": "ed633691d6ecaaf580cd1b2e65c5fc74a6069392b1e934474991959ac7b4d954",
+  "en": "Kakizaki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f7e0",
+  "sha256": "7cda93ce9abebd563be276611a51bfcfd2d92e9136b00c8b8558d2447919d5bb",
+  "en": "Shizuru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f810",
+  "sha256": "f203c70672c6bd0f700d265e313fb7ca3fd3f22a2c0a3f9b18f74d536f5ce881",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f840",
+  "sha256": "a50b4f6f89b48511ab21adabde9f8119befa53afe2c8b43f1d1ae08668d186ba",
+  "en": "Lou",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:02a6f870",
+  "sha256": "761f131d37e2dd0e54b746614e4edc51438ab9b409ddde88977f1080f210e20d",
+  "en": "Cagalli",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "03:01fb9af0",
+  "sha256": "c92a0acbd8d28223dfc03cda3112db7e9b257cb2d50f2e2b9cba193817dd3379",
+  "en": "No sign of Dunbine…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fb9be0",
+  "sha256": "64dac2d097082009c61fdbf4116040b36d76291dff5462e007150aee2ac18c91",
+  "en": "Where are you, Show Zama?! Where?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fb9d10",
+  "sha256": "1cd0448fb2a019a7cfe7a726424411bae87e647e323abfa8ded6559b7e628e38",
+  "en": "Out of my way! I have no interest in you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fb9e40",
+  "sha256": "c8889cb933152aa2d2400883fa1395ba49adaaf036c13758637fbea2d1e0d28f",
+  "en": "Damn…! Is Dunbine nowhere on this battlefield?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fb9fc0",
+  "sha256": "16d94caac02343d45cbe171ccf9a0e7e90206c6355a1b92b7aeeca65caef8559",
+  "en": "Such a powerful, malignant aura…! Could it be Bern Bunnings?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fba190",
+  "sha256": "04785a8665e4f3a5d6fc04b40ab3b1346d496db11309e0c1c1dc213741fbe0e2",
+  "en": "Another malignant aura…! Could it be Bern Bunnings?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fba390",
+  "sha256": "94fbc7225dd56c1d8a6bfc068507d99e40fcd4cea690fdebfedd4b76ef5ba84f",
+  "en": "Ghh…! I can't die here!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fba500",
+  "sha256": "d52a9a7bf6d94f17bf6fb9c49959f42f3f2c8ce5426b797fc418230e4549c987",
+  "en": "Not until I've crossed swords with that man… Show Zama!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fba650",
+  "sha256": "2688f78ca074faf4cd0b0758251ea95bfa93ecc77a04f3b44a11a6aeb6fed651",
+  "en": "Black Knight",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:01fba690",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,394 @@
+[
+ {
+  "id": "03:0a24a020",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…………",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a070",
+  "sha256": "56ff8b312e1d332a0ecc03bb2d79adf8e35c455e2238a76027acb691b8e67a23",
+  "en": "…Lieutenant Leanica. Forward these documents at once.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a1f0",
+  "sha256": "a5dfc8de66d24c060157a6fa8706d7cc074b1c971ac4db3f0b0721d0594df97e",
+  "en": "That's quite a stack…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a2f0",
+  "sha256": "e8e81cb237c6969aa9214bfad1acb0eb62d9b1bcf0b2cffb8d9aa150b56fbb77",
+  "en": "There are a lot of recipients. Be careful to send each one to the right person.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a4a0",
+  "sha256": "93b1731c9fa419457ce2776e3f40b45c0e02237545f862dd2b519d948167a002",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a520",
+  "sha256": "8b4f07c031d45538a82f4e28e1b49e84cbf40f4dcc665015eed864bd8880c391",
+  "en": "Doctor! I hear you've finished examining the Habakiri!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a670",
+  "sha256": "4968a05471652170cca7344c831ed790eb6f319db7c0490e2886a14cb76b0817",
+  "en": "…Word travels fast, Lieutenant.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a720",
+  "sha256": "50de3f3f09a5251c2097b466526a061bf815a433cc0e4041dfdd68f25c177952",
+  "en": "Doesn't it? The research team told me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24a8b0",
+  "sha256": "442612a7cdbfa741d5c29f596e477a3bf03af7cfd1012fb3f4c6dbd0c3d59ffe",
+  "en": "Sounds like that thing's even more incredible than we thought.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24aa90",
+  "sha256": "bc2eafc69e7b6d25e8153ad6fc6bd25707082f010765de4c60d72f2a566ba409",
+  "en": "You lot too…? Even you, Kabuto?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24abd0",
+  "sha256": "d9931f4b874c4425864532143bfc274ff73e32f9ef5636f8670e78974ab59a94",
+  "en": "Heh heh. I couldn't resist a peek.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24acb0",
+  "sha256": "863e938ceb663250a7771520b2d28e9ad87d31fbabcdb08f6cc5d262cf74eb1d",
+  "en": "In any case, we haven't finished all our tests. I can't give you any details yet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24af00",
+  "sha256": "e0ee18f95ca60e8a08e9fcabc909494049aebd1039c2eca4f29363a4651d67df",
+  "en": "Doctor, we have replies from Dr. Aoi at Dannar Base and Dr. Yotsuya at Nambara Connection.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24b1c0",
+  "sha256": "5df4679ac7919d7afc79300b0493e225adfb27cb9afe3063228d4129ad72429d",
+  "en": "They'd both like to meet with you as soon as possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24b2f0",
+  "sha256": "7967e2afa7558b63e9b153c590bdc20aa0722c0b5610f6717d33ccfe250ce506",
+  "en": "I see… As decisive as ever.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24b400",
+  "sha256": "178374856f551abfc27a6ff9113c5ec3be8f6a26a6149f9e8d0f40a3db5a02c5",
+  "en": "…There's definitely something funny going on here.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24b570",
+  "sha256": "bcdc1ecf21bfc681cad8647cdefccfd1bc195d61aae87248964b14b3ce1de58a",
+  "en": "Funny how?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24b640",
+  "sha256": "7c0cfc4aa18dc41f45dc460db54275623d4767e7c8ef0818090cad12f1db9415",
+  "en": "Dr. Aoi and Dr. Yotsuya…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24b6f0",
+  "sha256": "854c7aba455f53b2900fb987459d2f9fdb4a49d63b9f62e8c4aa8c8177ce260b",
+  "en": "They're both renowned scientists. Leading authorities on robotics, in fact.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24b890",
+  "sha256": "d8501198a9c9fa469a2528592bfd1c19e5f030f70027402db90efbc0dcc47c14",
+  "en": "So what's so strange about that? We're on good terms with both their organizations.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24bab0",
+  "sha256": "9e5614e40981cf157a1a32659933fc8f7534dcb10898c4cb5a23778ba94f7f35",
+  "en": "We're studying a Super Robot we know nothing about. Of course he'd want their opinions.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24bd90",
+  "sha256": "bf449f09766eaec505c52f7e1b4fbc1909eab042d3981eab4fee342918adf743",
+  "en": "But Dr. Hazuki is a world authority on robotics himself.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24bf30",
+  "sha256": "5ef7db0d79d3a4bbfe0bab86ef5ea35330f16a7e2b1d831afbb27024a948516c",
+  "en": "Whatever the problem is with that machine, it's too much even for him to solve alone.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c170",
+  "sha256": "35dd2827a9ee53733bd838e63647b6c509cd195c38d5182bf602d258924a7b23",
+  "en": "Doctor…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c1b0",
+  "sha256": "8d0b34feb27d61fb104c265e79c28940bdbc2c49fba3eb52c607d7aa2ed468cd",
+  "en": "Is there something you're keeping from us?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c3b0",
+  "sha256": "a3a1e5b04243b4674e9ee3dc15a4522bb9df2aed290ff92027ac3ce84de59e63",
+  "en": "I was just thinking the same thing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c4b0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…………",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c500",
+  "sha256": "22f94ae71dcdd364ea5332cbfb9d0cecf56deeb39bc76cec866e94e25a37e5a4",
+  "en": "Come on, Doc. Quit keeping us in suspense. No secrets between friends, right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c790",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…………",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c7e0",
+  "sha256": "c2cad1bda101018c79225383679de8fbdcc9700997a1f560837da49bd55a6de4",
+  "en": "…I meant to keep this to myself until I was certain, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24c9f0",
+  "sha256": "5a2b13f76e56ed6aa901aa6ab54635602492e262a6feca07607b24fec16eab62",
+  "en": "Several scientists, myself included, have seen a machine built on design principles very much like the Habakiri's.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24ccb0",
+  "sha256": "54d5ac0b356b721d88a6554d70b91feafe8bd12e1368e2e616f10221a061b205",
+  "en": "Nine years ago…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24cd30",
+  "sha256": "d471709a2a04121d76062f711deeef6c1dcc3d3f503ee2fc5ee92103b4902e2a",
+  "en": "Wow, that's going back a bit. Nine years ago, huh…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24cec0",
+  "sha256": "dd8453ce5d4a7f0678ebc494fd0c7484dabc79b6e7db519cb216e566138f2029",
+  "en": "Let's see… A year after ASS-1 crashed. The fight for the Macross was in full swing… And I was ten.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24d1a0",
+  "sha256": "57724ae9b810a706e6be20ed8020533190ce27c20ecc2f9c40d41d4fedff5c87",
+  "en": "Who cares how old you were?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24d2c0",
+  "sha256": "133a1020183a62651ee4330b756a2a316f08e27ce3f253f61843e977cd58b0a5",
+  "en": "What?! Shikibu, you're the same age as me?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24d400",
+  "sha256": "59b6d8fcc6348dd4bf47cf8e3a62e607785f889d2e1aaaf4226370ca7ee0992e",
+  "en": "Yep. They first put me in a Beast Machine two years ago, when I was seventeen… I was so young then.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24d690",
+  "sha256": "3a7ea9e52caddb26cf104a5f927d7ae2843c3e400a08f821cea3593922acd4a5",
+  "en": "You're still a spoiled kid, if you ask me…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24d7a0",
+  "sha256": "70d677da50fdae94a8498e7b94a94b35f185f2e7ad504ece826f44b06c495a73",
+  "en": "Wait… Doctor, wasn't that the year of the Super Robot mass production project?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24d990",
+  "sha256": "d0baa190828ef8302bec3de8d456ff4cb3b188d97d22e5d6e6ef25fe1838c19e",
+  "en": "Oh, I've heard about that… Right, Professor Yumi told me.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24dbd0",
+  "sha256": "8ace97429f0e83c52895e4ee2969f5dd362eb708cf95df16d2e7677cb1800ede",
+  "en": "The year the Mimetic Beasts first appeared, they held competitive trials to pick a Super Robot for mass production…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24deb0",
+  "sha256": "69dd8f821fe0598019ae4961b1a76df2bd7d8b99167ad46c8b1fb817ccff72f5",
+  "en": "You're both right.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24df50",
+  "sha256": "702921110108347af00b8805277c6d136bd58a364f6fba422c15d5ac8c8e81db",
+  "en": "Mass-producing Super Robots… With the Act tying our hands now, it's hard to imagine.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e170",
+  "sha256": "09a9499deb9a8a78977eaff6c8d1bca8d9d94fd6bd638cd4bc05219c61774791",
+  "en": "Let's continue this discussion once we reach Japan.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e310",
+  "sha256": "d8afe49dfa9e0e91a9f529486bb56bad9015cc2df3d8e23c53eafd4803170a74",
+  "en": "Huh? We're going to Japan?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e3f0",
+  "sha256": "8177f282f5b436c2ddb00159025204502bdd78abd56b469a5f7d5dc05a2c7905",
+  "en": "Yes. Tomorrow, if possible.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e4a0",
+  "sha256": "564df0cf711478196e1b968941a3c8caa2c63758e1ea7371b39176928de36588",
+  "en": "I intend to find out once and for all whether my fears are about to come true or I've been worrying over nothing.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e7b0",
+  "sha256": "b4ed7f48eaaeecb25299a10df072a53625842d4593471aab44bf3cb33b22eac7",
+  "en": "Your fears…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e830",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e880",
+  "sha256": "b9fd74364ce6dae6b0ab179e0fe2da7cc3309eca5ee0cd605bec12164c91aa90",
+  "en": "Valentina",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e8f0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e930",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e960",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e990",
+  "sha256": "ed9c50184efeabe83d5d36c45f964bc2044b2d6a3af86866fcc6b3476f53202e",
+  "en": "Koji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e9c0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a24e9e0",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ }
+]

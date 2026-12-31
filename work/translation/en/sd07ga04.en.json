@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:017ee190",
+  "sha256": "f1746c2909fc9b5352f348b0c72c874528b2ef4eda137f742af2b0f9376bdc7a",
+  "en": "What's wrong, Raideen?! Move! Please, move!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ee340",
+  "sha256": "8a74d622c2fcf003a7b0e77ad7bdcac7c0353b1ef4202653f22ef3e0f70a0af8",
+  "en": "Ha ha ha! You've done well to last this long against Kokatsu!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ee560",
+  "sha256": "478f9084d549b75b44eb383baed0bc4896254645cc4b46d6ecca2e9d9673a918",
+  "en": "But this is the end, Raideen! And I shall be heir to the Demon Emperor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ee7c0",
+  "sha256": "e799474847f0a2683b929748209d76faf3d7874ed65c547c436f8043b342b030",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ee840",
+  "sha256": "71aaff8f1fa13055170a6c7bfe1e6a4c3062a2165050149a3d5b1780ed06b2c3",
+  "en": "Where… Where am I?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ee900",
+  "sha256": "efb011935198a517a2113ca7b8f69ffab4b08129ca4651e21afbf057bcb4956a",
+  "en": "Raideen's wounds… They're closing up?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017eea30",
+  "sha256": "feda3e1650f5a27793c95b79673aee0a15801490582da511df192ced4d182ccd",
+  "en": "Wh-What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017eeaa0",
+  "sha256": "683db2ffae0431a1b5afe6af3d76298e19ed9c4f1d746e3fc8fb46df03a1e48b",
+  "en": "What… What was that…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017eeb70",
+  "sha256": "fb0bd03f76a0cbb17b625d2b218c3e49f3d5adc00f5520c6b538ba1f7182f9b4",
+  "en": "What's wrong?! You're wide open! What happened?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017eecb0",
+  "sha256": "195a3519ebc698233b4b2327bfdbb8a739ffa838304d2457afa63e5338343939",
+  "en": "Mister, just now… out in space…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017eeda0",
+  "sha256": "7e2774ab51c3a3493bdb9f46213242a2a133a22272ced8b8efb0e80e6a8f549c",
+  "en": "Space? What are you talking about?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017eee90",
+  "sha256": "30941739c66749375f9f29625bc401aa254586f3c3a2e7fa697f4f65934b8f9b",
+  "en": "I did see Raideen recover in an instant, but…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ef060",
+  "sha256": "640d468373fe2425fe69fb5722c9016e03975e784974eba1d5ef533f3d3487bc",
+  "en": "Akira",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ef080",
+  "sha256": "fa6bd29d7ce4fb6596836aa9e2cf2bc74a190f7491380511441820890bd3f802",
+  "en": "Gohrai Kyoretsu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:017ef0d0",
+  "sha256": "32cc1b0f02c7df9225297e1b79992861b5cbfa6888962165f7e33898a855094e",
+  "en": "Jinguji",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,107 @@
+[
+ {
+  "id": "03:154c5810",
+  "sha256": "a2f90b3583d63ab77a99a7f237c4ad6167c6f4d98dd21e6579174a54efe1304f",
+  "en": "One more… If I can take out the starboard engine…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c5940",
+  "sha256": "aef5dae5aa72bf808e4781d283c099e324bfddd58f7699e2051ed3bad5fa3315",
+  "en": "Gah!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c59a0",
+  "sha256": "a99ef7b7d2cd4ec47d63a450e8b193fa4c69713e19f5e51e5de710765ab2808e",
+  "en": "Damn! I guess I'm no Major Blutarch…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c5b40",
+  "sha256": "9a01d0efa0e8ca17bdaf5a43127bf2c71ceb677f95f9ddfecfc1ff75f717c12e",
+  "en": "But they'll have to make an emergency landing now. Our ground forces can take it from there!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c5d70",
+  "sha256": "e81b69cc97312fc9436084acb2366a81f883bf96f40512ca4eb1f049a426bfac",
+  "en": "We held out somehow… But in this condition…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c5ef0",
+  "sha256": "5110d37027d3705183910bae9f3194c9ddd7172c94ff45dc6616399d7ed79bef",
+  "en": "Captain Hayato! What's your status?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c5ff0",
+  "sha256": "e57f173fd89f0e5fa2a9384c2351f6e27e064d073c58be291df8e484a08df07e",
+  "en": "Grim, to put it mildly!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c60e0",
+  "sha256": "fc73b97e92bdc7a2c94aee29960bde49c412d6ba9a909ec5a25e559304b145e1",
+  "en": "We drove off the mobile suits, but they hit the engines. We've got no choice but to put her down!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c63c0",
+  "sha256": "95cd6580b6768c36af9e4d13f9b9585e06dcf1000dd9d5530ac0a347e8f02d65",
+  "en": "Under…stood… We'll send… right… aw…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c64f0",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c6540",
+  "sha256": "6ed58ec1abb3b3c77854b8e2b4c7087e453e9db982082d68784111af0d929148",
+  "en": "Damn it! Now the radio's shot too!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c6680",
+  "sha256": "d436107dd19ee934ec25ded1767382f3fd93247a5d1ebc815a0e7e7b3e3df7f3",
+  "en": "All hands, brace for impact! We're making an emergency landing!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c6850",
+  "sha256": "3fced38c837c4fdc7396a085140fdda1d35492b3adf3e221d597794713d4601c",
+  "en": "Titans Soldier",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c68d0",
+  "sha256": "2f140e21576de93f89618d9d7bb26e0de2eb18b0a828a9d04c7f28790c317247",
+  "en": "Hayato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:154c6910",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ }
+]

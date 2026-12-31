@@ -1,0 +1,163 @@
+[
+ {
+  "id": "03:0372cdf0",
+  "sha256": "5e12d5d10b5f6604fb9c8efe3543f176d686edfa4a9a4be772806acf8fbffc08",
+  "en": "Here they come! I sense powerful auras approaching from the north!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372cf90",
+  "sha256": "0cdbc81509818135e7e8a5b1301615c1b4551ded01f24b334b028fd978277792",
+  "en": "They're going for the canyons, just as we thought…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d0a0",
+  "sha256": "3e1c0552c678fb42b4a725252c52546b78004f70748854ae05a599b5a7869d82",
+  "en": "If they get through, the Goraon's in danger. I'll keep you posted on their movements. Stop as many as you can from getting through!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d3e0",
+  "sha256": "41bd07858e88242d96f127c7a7b2a97b1eb7001c621e661651b68e4c0755d480",
+  "en": "Understood!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d460",
+  "sha256": "b30fbb2ec54ff1480c0f6261d4f02a9021b9f77d9c0aabef1047540cdb11a340",
+  "en": "Drake's and Bishott's Aura Battlers…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d5d0",
+  "sha256": "8b1c2e877827877bff30841b97be6f9df35879606c1d8ed2b6cef5b76101c3dd",
+  "en": "Don't worry, Lady Elle. We'll hold the line!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d790",
+  "sha256": "18f8c55c5dc68f02e4ff5912e77fbc2a8861b60cc1fd3e979fe416d251afe911",
+  "en": "Thank you, Show Zama…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d880",
+  "sha256": "cc4e0462cda8d2f8016934e31812eb96b61746a2a6500e031473aa0732caa2f7",
+  "en": "…?! Ah… Aaah!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d910",
+  "sha256": "381051a4ad9715a1c9aff708643000fadc956acce4d674898ccd300329fbeaac",
+  "en": "Lady Elle…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d970",
+  "sha256": "5fe54d312ffbf6e2a36582bce19e81829d0bd69b0c9690c076318a3ce283409f",
+  "en": "Th-This is…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372d9f0",
+  "sha256": "5dbe0317672feb2e540b88494cfa8de28bb31e36547f71dfa2738cccc7540186",
+  "en": "Lady Elle?! Are you all right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372dac0",
+  "sha256": "823f69ec6abd8d21f58f2eb0eb54a80fa20a948fbcdd73a0b24efdd4f2e7aa3f",
+  "en": "What's wrong?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372db60",
+  "sha256": "079da6be9343ce2e55f29b6583db9aeae6ba6e192b7158d2b07ec27b0e28ae53",
+  "en": "An Aura Battler… and a woman… a woman with red hair…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372dcb0",
+  "sha256": "afad0a4f427472b89dcce75b15ef96c0b03f8ab1b1ead87a76388507a2bbadb7",
+  "en": "A woman… with red hair…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372dd40",
+  "sha256": "b206360838618e03082bb6a4f1e5dd652a0dabf25d9c05431e166346e5e1684e",
+  "en": "She's coming! Her power… It's far too strong!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372dec0",
+  "sha256": "49c13c5af85a3323798ca30ce5994c2cee8e2eb3281cbcbc2bd0e1546106f414",
+  "en": "I'm sick of waiting… We're not out here for a picnic.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372e060",
+  "sha256": "3c5b8807561246bb44c33df73698e0392eec78bd6eeb9e908a5c448beb933bfe",
+  "en": "Todd Guinness! You're not beating me to the punch!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372e1f0",
+  "sha256": "b233479a383bf6019eebd08af02ffabffd4f674e0c05a16befa5ca21fa245cb8",
+  "en": "Elle",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372e220",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372e270",
+  "sha256": "feeaa159ba99c0034331151323fc2fe393236ed954b82f7597effec5ec616d29",
+  "en": "Marvel",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372e2c0",
+  "sha256": "41df6012d24d3852773ed66144914ac5cd8e8351f374d214968f71b9eb3460c0",
+  "en": "Show",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372e300",
+  "sha256": "d59b1632b33e47e53a0b937735be018c141ff3522868d78092f7a0f16a12e660",
+  "en": "Todd",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0372e340",
+  "sha256": "b973ef1796b30f4585c202571fc444207f2f0c0188da3756e03e7551cf1eb791",
+  "en": "Jeryl",
+  "name": true,
+  "status": "reviewed"
+ }
+]

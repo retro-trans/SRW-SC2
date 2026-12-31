@@ -1,0 +1,114 @@
+[
+ {
+  "id": "03:23717df0",
+  "sha256": "b3edaca468d583aa0991e885a1687a8f9238402039d78468200f237ba16c894b",
+  "en": "(So even Rey fell to him? And they sank Talia's ship too…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718050",
+  "sha256": "ed0f181f861615eae197fcd4442ac60b6e82e26a8a6d8b6d0f2f2243a07b2246",
+  "en": "(What a nuisance they are… Lacus Clyne, Kira Yamato… and A-Force…)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718310",
+  "sha256": "8928a286aa5b2767d28f23767dbd597f66b8727a17907d56613fb877e89f093e",
+  "en": "(Well, no matter. I'll deal with them later.)",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718490",
+  "sha256": "eb02b79172dc6a3073d3f312ac9769fa2fa47d89f7cf75a7e3774723f38efed5",
+  "en": "Retarget Neo-GENESIS! Aim directly above the firing port at Daedalus Base!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718690",
+  "sha256": "f9ef2daad8a2e554982f9a3e217c574e17658bfee0572f095a6d1804000f6a78",
+  "en": "Open Requiem's port the instant GENESIS fires!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718880",
+  "sha256": "cde794f9668a8a4f040741f2aae5cf6ace071eb24fbc6ac397eef91860ad8f10",
+  "en": "That'll keep them out of the port. We'll strike Orb and end this battle! Notify all forces!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718b20",
+  "sha256": "65607ac4650e52d3a9991d2a4bbe58fc4cb0defa592acf3ad780a80eccfcfe3f",
+  "en": "Yes, sir!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718b60",
+  "sha256": "6b00fe34131a630c260febb4eeef0c8c5c3b3131f121664bb8ff91f1d6b3f324",
+  "en": "Thirteen degrees starboard, eight down! Neo-GENESIS firing axis locked! Output at ninety percent!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718d60",
+  "sha256": "b358b96a1de2897672bcd84a234b4c0d949735a3a52d44e9b6d4f7dcea765c1b",
+  "en": "Requiem countdown started! T minus sixty seconds!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23718f00",
+  "sha256": "f82c6be7554ac16832177760b459718a30846bcb4c799bca707f2ae4323aa649",
+  "en": "Station Two, firing angle locked! Deploy Geschmeidig Panzer!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:237190e0",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23719110",
+  "sha256": "50e1708cb3f048a4e33a3088372d75f09ed29ec703560f78f09658fe5d9d8b62",
+  "en": "Wh-What did you say?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:237191b0",
+  "sha256": "b9c2cf26d284d208254d9c72a7f40fa3e7e19e3528d6045e72a7a32aabdf602c",
+  "en": "Station One destroyed! We've lost the first relay point!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23719360",
+  "sha256": "bd86cbca73d10896d1c89951b980f9f90c34761b8d6d08d8a60cd340704ae73a",
+  "en": "What?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:237193a0",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:23719410",
+  "sha256": "8cb6fb48bc979ee59fada63cc1d36050ad514052d0fe983f8c66f5d3817c4048",
+  "en": "ZAFT Control",
+  "name": true,
+  "status": "reviewed"
+ }
+]

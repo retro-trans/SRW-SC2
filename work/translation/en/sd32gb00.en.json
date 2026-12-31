@@ -1,0 +1,198 @@
+[
+ {
+  "id": "03:0621dcf0",
+  "sha256": "9252866cce3821a557c2fbd820158b5f70eb237b8f51ef6e6906577bdfb0db57",
+  "en": "This way! I see light!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621dde0",
+  "sha256": "49ebb6a3ef70c125936f4a556f0302781b41c98cfcd7502a22e6742a89c1dc58",
+  "en": "There's a breach in the outer wall! We might be able to get out!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621df00",
+  "sha256": "8893b5ca8351be3ad52ba909b1d6c8eb1550975d75a8c043eb24a0c52753241e",
+  "en": "Wh-Where are we?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621df80",
+  "sha256": "b81d1355ff0fa20e79816465b0d52f3d5499bfe80ba6f8401ce9c9f8f6a1a285",
+  "en": "Pfft… Ahahaha!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e020",
+  "sha256": "7d0b97026e1713ac4566127c268493d1e642b8bddc1f1ead9d957e7cdce76879",
+  "en": "Well, of all things…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e0e0",
+  "sha256": "767e08104f2b03efd060081b224367612308ea087b641c0539994c22dcc514f3",
+  "en": "We've been inside that sunken city all along?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e240",
+  "sha256": "fc8ac9ef8f2c9a759516df125cc7f3efd351fce9e79a1d942944fe178cd77c27",
+  "en": "Hah… hah… So we were back on Earth… right from the start.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e430",
+  "sha256": "7f5afd7be3c73e50ca5a9b8704174b50498a55f37e5f3269eb11fe058ffa6ca1",
+  "en": "Do you think we can reach HQ from here?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e5c0",
+  "sha256": "0e8d6b9e5894f324190b86054a16cb421ec7a3ca9c0e8157d2203b600e06cdd0",
+  "en": "Our suits are almost out of power, so probably not. But if we bring the VT-1 up here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e8b0",
+  "sha256": "c92d588328ce1e3559b4e982f7a56a31ee106c3cd894273b1f86fbb5e4af8f23",
+  "en": "Hm?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e8f0",
+  "sha256": "5856c6e921da00f4229b3858ce56c4e1f6b24c5c11e1b8d9dacd4f9b2cb1c272",
+  "en": "Look! That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621e970",
+  "sha256": "7bdc54e94450eff2b031aded7595e2d65ec3b844731be60f02abbb9e6c788a77",
+  "en": "The Campbells' flying fortress?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621ea60",
+  "sha256": "c70d8063b5fc609579d5b8f3014cfc6f266d8d80cc0e77a58c555b0b3295269b",
+  "en": "Magnificent… Simply magnificent!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621eb50",
+  "sha256": "a15d7f728dc71713845b55feee5694b8157a70b982679cb5d3b325215eb307af",
+  "en": "Warchimedes, you were absolutely right!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621ecd0",
+  "sha256": "2516fa414a485f187a2f2f0a1fe3873461d993bb08140a2754b924d53ed344d6",
+  "en": "We should have investigated this sunken city from the start!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621ee70",
+  "sha256": "2b73ecd0c2b3068e915091f73bf50ed8e5384d86f65af77490df230ca6ea6da6",
+  "en": "An ancient spacefaring city! This… This is the true legacy of the Protoculture!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f0c0",
+  "sha256": "6966b8c997a61e6d969bed1f63138b84087c47fb0b190866ecc6b3820b5cce30",
+  "en": "Warchimedes! Bring the Bramble alongside the city!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f220",
+  "sha256": "6181105aa54a47bf1ff3e66d8da1894b82be0822f216a9cacae635cf774dbc96",
+  "en": "Search every inch! Today we claim the advanced technology of the Protoculture for Campbell!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f4c0",
+  "sha256": "9fbdd90e5731a666fc7c725766a98399c7f5b5ee0661d28243ad4207f93efd26",
+  "en": "Yes, my lady!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f510",
+  "sha256": "518ee16a5ff73c89245e72c9bb5daec592d7d520703ee6b1b50320f783cdf6a3",
+  "en": "But I'm afraid it won't be quite that easy, Lady Janera.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f6d0",
+  "sha256": "e360e98b76f63e43aae33cdf96d9c6186f5d06588c18ac7976150b75531a454d",
+  "en": "What?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f720",
+  "sha256": "829de7bebd09711046cd0d75048b4dce15d9d2e80655a8707c28ae2d527b76ba",
+  "en": "Grrr… That's…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f7e0",
+  "sha256": "1d5610bf1cceb8a6cf0d2856aef2bd8dc3af9a9e734e7f2ad8151e1a154e3bef",
+  "en": "Combattler V!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621f890",
+  "sha256": "c8796df4b45fe852cee9136453b11ba1a1eca7c5ab9f236b5f81c343b27bb94f",
+  "en": "Blast it! How long… How long will you keep getting in my way?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621fac0",
+  "sha256": "d3050fd04edd5534b1ba89d9a3b0cb4fb9a498205b123307e11ea49fd8925fb0",
+  "en": "Misa",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621faf0",
+  "sha256": "d2f861cd829d1bb02d747edb49e7f8e07fab0cf2ebb3ce80d7c1fd986088a0e2",
+  "en": "Hikaru",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621fb10",
+  "sha256": "708816c28a896ef9aae5b709a6678df78aabcf9a217d6129ab7fb348b1488387",
+  "en": "Janera",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0621fb60",
+  "sha256": "d6f2ea1928d57331f8028dfc82ce1916f25f825aebda836a350c3497bb558fa6",
+  "en": "Warchimedes",
+  "name": true,
+  "status": "reviewed"
+ }
+]

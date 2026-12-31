@@ -1,0 +1,51 @@
+[
+ {
+  "id": "03:1af59c90",
+  "sha256": "53803527c411c2f008c472afc3f120025b79b28d4e4aa5f3ea5b91499999f32e",
+  "en": "At last… They're finally here…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1af59d60",
+  "sha256": "a6bf3f7389e8884a83c79524e553afe9ca71eb9ca996845f1b6cfa4077290f00",
+  "en": "To think even I would feel fear…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1af59e80",
+  "sha256": "714c91a87447aa9198eb3bcd87288218aa705de20d6b7a546ec8a3803f89584a",
+  "en": "Over 3,000 meters…? More than twice the length of the Macross?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1af5a050",
+  "sha256": "c21ab38e71818ab1bc4f3124939f5cd582d4ed5236b4d8b9982bb282812353fb",
+  "en": "I never imagined anything of this scale…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1af5a130",
+  "sha256": "32157abf3732b0beaa6562a8fe0bfac2b6c8dc75a0ca2b4917a5f673a88f19ff",
+  "en": "Durandal",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1af5a1a0",
+  "sha256": "3c6acf09d145e42fffaa1adfa64a281465eec196dcbe48ef40f472ef0bba68b7",
+  "en": "Scirocco",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:1af5a1f0",
+  "sha256": "b2219bef0f89ec0ab389a6719ae0c61124fa70ff50ddf04f3fd7fe5d3f2e7c90",
+  "en": "Haman",
+  "name": true,
+  "status": "reviewed"
+ }
+]

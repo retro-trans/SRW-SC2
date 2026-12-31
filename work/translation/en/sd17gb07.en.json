@@ -1,0 +1,58 @@
+[
+ {
+  "id": "03:038fe8f0",
+  "sha256": "4622ab9f53fd76ccf3f2e4d8e883eb761023ed259a5b64fd6175f4304a8f1aea",
+  "en": "Damn! They made it through the canyon!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038fea10",
+  "sha256": "e6507da93726c1024d165cba849a925b1097ab33dadc1e7908ce5ef4b0e48772",
+  "en": "Another squad got through! We'll intercept, but don't let too many past you!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038fec40",
+  "sha256": "39ee350b915c767c003b599c6a3ce567de6c00426f19c028771000113efd7ba4",
+  "en": "Enemy through the canyon! Things are getting rough…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038fed90",
+  "sha256": "8207d98d7c58952638858eef5c2abccda5df059054446992d013ac60501d7c0d",
+  "en": "More got through?! We can't handle many more!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038feef0",
+  "sha256": "225e47474953a9fabf7eaddf3b6c7337ba282209b54960dde00007fe334855ea",
+  "en": "Ah… Aaaaah!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038fef70",
+  "sha256": "6e98559db62cc6b9df940287a9faafda5727345bf2e94897131a7e9c52db95ad",
+  "en": "The… The Goraon!!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038ff020",
+  "sha256": "ab76103ef6af8969e32650b6fc2622b59f7c4308e7fa4f65d637335e8946b4de",
+  "en": "Murrue",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:038ff070",
+  "sha256": "b233479a383bf6019eebd08af02ffabffd4f674e0c05a16befa5ca21fa245cb8",
+  "en": "Elle",
+  "name": true,
+  "status": "reviewed"
+ }
+]

@@ -1,0 +1,380 @@
+[
+ {
+  "id": "03:0a7e47a0",
+  "sha256": "e8be95e1455c8ee37655767addc07d92c14c1b8b58b7899c041ef4d8aa48e2bc",
+  "en": "You came all the way out here, Tetsuya? That's quite a trip.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e4970",
+  "sha256": "10e3b49152102be4c196af8ea39de2bcfa6255563ebe2872a7fe34e9fe995e41",
+  "en": "No trouble. I wanted to say hello to Mr. Saruwatari anyway.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e4b30",
+  "sha256": "8715053c13f4a4f5286918e42cc1ef6e7953ba312f6024913b6ec20d3e1b6f28",
+  "en": "Hey, come to think of it… Didn't Koji come with you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e4cb0",
+  "sha256": "d24a3553b1a03709128ba23db5c8bf47aab3f97dfae2029e79208c0e890a7b2a",
+  "en": "Koji's with his father right now.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e4da0",
+  "sha256": "2514a98d05a621f106a9b96e501a985ea99b244d5ce3ad7bf6b2e0ae4526367c",
+  "en": "I've got enough sense to give a father and son a little privacy.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e4f10",
+  "sha256": "246fe2434b0085ab15c1a48b810fabeb8b9fbbe60b90e1768ebeffb38fd13598",
+  "en": "Heh… You felt like the odd man out, didn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5070",
+  "sha256": "f32afd0d202b67427564ab6a3c34d17f8e11a381862b2226f331ed4d42f6b82c",
+  "en": "That obvious, huh…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5100",
+  "sha256": "50f8095d2262ed46abe8aba8626e0a73656cb35a80b32706ae4894acaf0bdbc7",
+  "en": "A family reunion, huh… Can't say that's something we know much about.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e52f0",
+  "sha256": "c51c34ba8bd4cc04a6ab653583ac0ad679c81cde6f64cb8a3678a6eb6397fcad",
+  "en": "No. Orphans like us don't have parents to come home to…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e54f0",
+  "sha256": "0009b15702882795566eabc37ec837c2cf8bc977ecb4be41b0db6dbe52b112d2",
+  "en": "Oh, let me make a proper introduction. Hey, Keiji!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5660",
+  "sha256": "2e191995e806f7855f44aaee6f39b33786308d1a78b5a40651bf09b3d75cf402",
+  "en": "Oh, yes?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e56c0",
+  "sha256": "9060dc594c250490228939cc256726c680c675db672dbddbd5103417b6308517",
+  "en": "This is Keiji. The rookie Shinobu's taken such a shine to. He's one of us…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5920",
+  "sha256": "afb4e3b4c5b62cd5ec19b61e43dd421ac413c95ff07e64df59900fd8c65ecc51",
+  "en": "Huh? One of…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e59c0",
+  "sha256": "af4ac4e6aa636eed78214b3b5b58e227701f24a4ef316aebbced6a70d18e075e",
+  "en": "An orphan. That scar on your face… You got it when you lost your family, didn't you?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5b80",
+  "sha256": "096a8aa2bd0645501027eb5b9ed124e281099b49ab05d4210d9896efb106e557",
+  "en": "…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5bb0",
+  "sha256": "31b7a1412f872e5a06ae5b1253be1d8b74c7f7b3078c6873735c7300e2af6db9",
+  "en": "Shiba, sir…!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5c20",
+  "sha256": "717f129f2a6d23cd5457274a89dc24a0619f565e0ef3453303a43a7c38383941",
+  "en": "Heh. All it took was a little digging…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5cf0",
+  "sha256": "6741225cb4dd622bedcff2f893f917ed9167c6a21e4ac2095fd32045cf0edc39",
+  "en": "Hey, then we're practically brothers!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e5e80",
+  "sha256": "a976c581c0e4f2d4e5b920937952367a7af966b608cf3a75ab8475fd931bfeac",
+  "en": "You should've said so, Keiji! Let's stick together from now on!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6020",
+  "sha256": "ba41802bf45b461b353fb3dda6d8d00bd97452268bcf973e50d042d4260381b3",
+  "en": "So you're the Habakiri pilot I've heard so much about. Tetsuya Tsurugi. Good to meet you.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6200",
+  "sha256": "37b00f29b302f3b729faefc197e2127ded8ce5b9f6ce54e660e2e345eb14cede",
+  "en": "…Y-Yes, sir! Both of you… I-It's an honor!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e63b0",
+  "sha256": "13f5fa18c519ab5a30d710392f019b3031d7a2a38017a78b2c54c4ed20e6730f",
+  "en": "Still, it's good to see Mr. Saruwatari back on his feet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6570",
+  "sha256": "9358ca50e6135103b1906d86ed4bf00db2be37848c8131ba4aff37fac65cccef",
+  "en": "Five years is a long time to get back on your feet.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6680",
+  "sha256": "ca05c279bb7772ed7af232f438bd0355adc70a2ad75b72b1cf66efba633a7446",
+  "en": "Hey, come on! If anybody ought to understand what Goh went through, it's us.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e68d0",
+  "sha256": "8026e17ae34514b6e12b4b2bfcf417725641ad0f195d72ee7bc7d13cb15ac976",
+  "en": "You mentioned that this morning too. What happened…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6a50",
+  "sha256": "3c73b2aca9380c94c9fb7dd433f7cee36d07f155500ccd792d33e2ac8b07bfa7",
+  "en": "Mr. Saruwatari… He lost the woman he loved in the War of the Giants…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6c00",
+  "sha256": "5d6bfffda59eb998c0a0d61f0e480d9f77c0bf62451198effdbbf88a7eb283cc",
+  "en": "The woman… he loved…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6c80",
+  "sha256": "5536cc3439ce81a2f612d8a5a58d6fea70c22bab68a25fbaacc92156014d2339",
+  "en": "…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6cd0",
+  "sha256": "07b30780f8f50842b2d2f544399427f6958b2d5df3b5d5cbda3c13cb7d2afc50",
+  "en": "Shiba, Tachibana, come here. It's time to meet Dr. Aoi.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6e70",
+  "sha256": "d80420618b88db598bc0bda3d02bb6e321d142982954628f9cb946fa9018ce0b",
+  "en": "Understood.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6eb0",
+  "sha256": "a8e528654a39a64ba89902eac6b49d41b8652ec1f262a5957fc1dc70a500321e",
+  "en": "Hey, long time no see, little Ko!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6fb0",
+  "sha256": "b5ce8464045441b1d7f242ff4a96844e66977d1592af3d899337d333d37b4045",
+  "en": "Li…?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e6ff0",
+  "sha256": "983a71cf1e33413b23c4c924378b82f5f66fa99f3bdb3a96f380dc44545a8b33",
+  "en": "Little Ko?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7060",
+  "sha256": "fee69e964e5f31e76aa13afaa4fd4f1f4c34cef199d65f9209aed6457f7ba327",
+  "en": "Ahem! D-Dr. Aoi… In front of my staff, could you please refrain from calling me that?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e72d0",
+  "sha256": "ae2bf75523df45dce3506382d3816d0ba4178ad8850fdebff8cf7b3d9f8bee4b",
+  "en": "Oh, what's the harm? We're practically the same age.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7450",
+  "sha256": "21a819eff5f1b47594cd232aa9b66e252db158bd0100c0ca4502aacf405d507d",
+  "en": "Practically…?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e74c0",
+  "sha256": "121ec17667d85734331ccd59139ff56db6afe7e871f5ba86234bea5f810c034e",
+  "en": "The same age?!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7530",
+  "sha256": "e82ddb73a76f7db743e2aba6f9d8e161bc3483136fb2f3e1f1f297e90e7618c6",
+  "en": "He was in my husband's class at college. They sounded so alike, my husband used to get him to answer roll call for him.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e77c0",
+  "sha256": "8f79a906bb13ef3613a596a1a40f917de6ca2045e293d6783ce712d691713507",
+  "en": "Ahem! Cough! Please, Dr. Aoi…",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e78e0",
+  "sha256": "fc441d12db3e69ba95d5d477db13d45590c474ffdc93fd1f0b4b3c0b1f0d2367",
+  "en": "Hahaha! You haven't changed a bit, Aoi!",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7a20",
+  "sha256": "fb4c5cad858848e300eafb9562d7f1cb5d6a49a9996648a6ec67db1c38950f99",
+  "en": "I'm glad to see you looking so well, Dr. Yotsuya.",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7b60",
+  "sha256": "24ef155f4229b29067bf5d0ee5074bc883d6909fbec9e2fec4128b8adc8f8acf",
+  "en": "Now, enough teasing Hazuki. Could you take a look at this?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7da0",
+  "sha256": "f22db423adaf742ce17c28eaac8176fcc81470a532e9dbc1b537106252380bc1",
+  "en": "Habakiri… right?",
+  "name": false,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7e60",
+  "sha256": "26a859a6b7f13674decfb613e2990f3f248ba7c7e4173ab89c889edd4b27ba10",
+  "en": "Ryo",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7e80",
+  "sha256": "7756141690a3fce117ed17bf6c961eb7f6e869256cb39530578562779c398b7d",
+  "en": "Tetsuya",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7eb0",
+  "sha256": "60d641f68cfbe01d70360a65fb0c6160e1d9e7ad47132b0681d9bb5219921242",
+  "en": "Hyoma",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7ee0",
+  "sha256": "94eaab3a1ed49a7fe22b51ed89a55ce3326ce3eada4a5c3201ea04dff2470676",
+  "en": "Keiji",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7f20",
+  "sha256": "6b13fdf3e98db3c92aa4fa9d4f886b3178132d0b64d474bf820125d927ce16a7",
+  "en": "Dr. Hazuki",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7f70",
+  "sha256": "82df1bf9e52cbc98067ed299d7146c5852ad2325980357032c825da59bfe0e91",
+  "en": "Shiba",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7fa0",
+  "sha256": "c598334c77f8a8c72775468a9208caa7db99fb969e535bff94fc4d58f8e692c7",
+  "en": "Kiriko",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7fd0",
+  "sha256": "f0e2034aa4aba57c7b166b4a68af528357f178fdf1652b4bb903391a4aaf0927",
+  "en": "Shinobu",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e7ff0",
+  "sha256": "2c0d8d27af7469c31dbab4c3928cf26c1d8415c06ceba8475dfcdffdf12dffe6",
+  "en": "Masato",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e8020",
+  "sha256": "a5321975d8bf9062fd3f558b5c1993cffa4ca8bda1f3eedbce342e64ce1e39cc",
+  "en": "Sara",
+  "name": true,
+  "status": "reviewed"
+ },
+ {
+  "id": "03:0a7e8050",
+  "sha256": "7d7783c573f380b22e2f0fc8b9c41738741bc4c8a15694ecf2fd368ee885609e",
+  "en": "Dr. Yotsuya",
+  "name": true,
+  "status": "reviewed"
+ }
+]
